@@ -26,7 +26,9 @@
     "elementary_edge_count": 34,
     "conditional_edge_count": 11,
     "level_rubric_count": 22,
-    "max_navigation_depth": 14
+    "max_navigation_depth": 14,
+    "validated_canonical_count": 0,
+    "validated_elementary_count": 0
   },
   "branches": [
     {
@@ -184,14 +186,16 @@
           "title": "Запись и разряды",
           "scope_note": "Читать позиционную запись, раскладывать число по разрядам",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.natural.s02",
           "title": "Сравнение и порядок",
           "scope_note": "Расположить числа на прямой, сравнить и упорядочить",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [],
@@ -207,7 +211,8 @@
         "set.cardinality",
         "stat.data"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "num.add_sub",
@@ -232,21 +237,24 @@
           "title": "Смысл и обратимость",
           "scope_note": "Выбирать сложение или вычитание по условию, проверять обратным действием",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.add_sub.s02",
           "title": "Вычисления",
           "scope_note": "Выполнять сложение и вычитание с переносом разрядов",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.add_sub.s03",
           "title": "Свойства суммы",
           "scope_note": "Использовать перестановку и группировку слагаемых для удобного счета",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -267,7 +275,8 @@
       "applications_in_catalog": [
         "num.mul_div"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "num.measure",
@@ -290,14 +299,16 @@
           "title": "Перевод единиц",
           "scope_note": "Переводить длину, массу, время и объем между единицами",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.measure.s02",
           "title": "Размерность и моделирование",
           "scope_note": "Согласовывать единицы в формулах скорости, работы, стоимости и измерений",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -322,7 +333,8 @@
         "geo.area",
         "stat.data"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "num.mul_div",
@@ -351,7 +363,8 @@
             "2": "Выбрать обратную операцию в составной задаче и обосновать делимость.",
             "3": "Различать деление с остатком и точное деление в нестандартной модели, обосновать ограничения."
           },
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.mul_div.s02",
@@ -362,7 +375,8 @@
             "2": "Самостоятельно выбрать вычислительный прием и проверить ответ обратным действием.",
             "3": "Выполнить нестандартное вычисление, обосновать точность и исключить недопустимые операции."
           },
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.mul_div.s03",
@@ -373,7 +387,8 @@
             "2": "Выбрать и сочетать законы для рационального счета.",
             "3": "Обосновать эквивалентность нестандартного преобразования, обнаружить неверное применение закона."
           },
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -402,7 +417,8 @@
         "alg.expand",
         "comb.rules"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "num.order_ops",
@@ -427,14 +443,16 @@
           "title": "Порядок действий",
           "scope_note": "Вычислять выражения со скобками, учетом приоритетов и знаков",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.order_ops.s02",
           "title": "Рациональный счет",
           "scope_note": "Выбирать преобразования, сокращающие вычисления, сохраняя значение",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -458,7 +476,8 @@
         "num.signed",
         "alg.expr"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "num.fractions",
@@ -483,28 +502,32 @@
           "title": "Смысл дроби",
           "scope_note": "Интерпретировать долю, неправильную дробь, смешанное число и обратное число",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.fractions.s02",
           "title": "Равенство и сравнение",
           "scope_note": "Сокращать, приводить к знаменателю, сравнивать дроби",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.fractions.s03",
           "title": "Сложение и вычитание дробей",
           "scope_note": "Выполнять операции с различными знаменателями",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.fractions.s04",
           "title": "Умножение и деление дробей",
           "scope_note": "Применять взаимно обратные величины и проверять допустимость",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -531,7 +554,8 @@
         "alg.rational",
         "prob.axioms"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "num.divisibility",
@@ -556,21 +580,24 @@
           "title": "Делимость и остаток",
           "scope_note": "Применять признаки делимости, деление с остатком",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.divisibility.s02",
           "title": "Простые множители",
           "scope_note": "Разлагать числа на простые множители, различать простые и составные",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.divisibility.s03",
           "title": "НОД и НОК",
           "scope_note": "Выбирать НОД или НОК по условию, вычислять и проверять",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -592,7 +619,8 @@
       "applications_in_catalog": [
         "num.modular"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "num.powers",
@@ -621,7 +649,8 @@
             "2": "Работать с нулевыми и отрицательными показателями, учитывать нулевое основание.",
             "3": "Разбирать допустимость целых показателей при переменном основании и граничных случаях."
           },
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.powers.s02",
@@ -632,7 +661,8 @@
             "2": "Комбинировать свойства произведения, частного и степени степени, сохраняя ограничения.",
             "3": "Обосновывать эквивалентность сложных преобразований с параметрами, находить контрпримеры к неверным формулам."
           },
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.powers.s03",
@@ -643,7 +673,8 @@
             "2": "Преобразовывать рациональные степени и радикалы, учитывать соглашение об области.",
             "3": "Исследовать допустимость рациональных степеней при переменных основаниях, избегать незаконных преобразований."
           },
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -697,7 +728,8 @@
         "set.power",
         "prob.variance"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "num.decimals",
@@ -722,21 +754,24 @@
           "title": "Запись и переходы",
           "scope_note": "Переводить конечные десятичные дроби в обыкновенные и обратно",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.decimals.s02",
           "title": "Действия с десятичными",
           "scope_note": "Вычислять с учетом положения запятой",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.decimals.s03",
           "title": "Периодические дроби",
           "scope_note": "Распознавать период и переводить простые периодические записи в рациональную дробь",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -759,7 +794,8 @@
         "num.percent",
         "num.round"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "num.ratios",
@@ -784,14 +820,16 @@
           "title": "Отношение и масштаб",
           "scope_note": "Составлять отношения, пользоваться масштабом и делением в заданном отношении",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.ratios.s02",
           "title": "Пропорции",
           "scope_note": "Находить неизвестный член пропорции, различать прямую и обратную зависимости",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -815,7 +853,8 @@
         "num.percent",
         "geo.similarity"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "num.signed",
@@ -841,14 +880,16 @@
           "title": "Числовая прямая",
           "scope_note": "Сравнивать отрицательные числа и противоположные величины",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.signed.s02",
           "title": "Действия со знаками",
           "scope_note": "Выполнять четыре действия с целыми числами, учитывать знак результата",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -880,7 +921,8 @@
         "num.intervals",
         "num.modular"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "num.round",
@@ -905,14 +947,16 @@
           "title": "Округление и погрешность",
           "scope_note": "Округлять и оценивать абсолютную и относительную погрешности",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.round.s02",
           "title": "Научная запись",
           "scope_note": "Переходить к стандартному виду числа и оценивать порядок результата",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -940,7 +984,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 6,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "num.percent",
@@ -965,14 +1010,16 @@
           "title": "Процент от числа",
           "scope_note": "Вычислять часть, целое и процентное отношение",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.percent.s02",
           "title": "Процентное изменение",
           "scope_note": "Вычислять последовательные изменения и отличать проценты от процентных пунктов",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -1000,7 +1047,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 6,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "num.abs",
@@ -1025,14 +1073,16 @@
           "title": "Определение модуля",
           "scope_note": "Интерпретировать модуль как расстояние до нуля, раскрывать по знаку",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.abs.s02",
           "title": "Расстояния на прямой",
           "scope_note": "Находить расстояние между числами и описывать условия с модулем",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -1056,7 +1106,8 @@
         "num.roots",
         "alg.abs_eq"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "num.rational",
@@ -1081,14 +1132,16 @@
           "title": "Классификация",
           "scope_note": "Распознавать рациональные числа и их различные записи",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.rational.s02",
           "title": "Смешанные вычисления",
           "scope_note": "Выполнять операции с рациональными числами разных форм записи",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -1121,7 +1174,8 @@
         "stat.summary",
         "prob.expectation"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "num.modular",
@@ -1146,14 +1200,16 @@
           "title": "Арифметика остатков",
           "scope_note": "Вычислять остатки сумм, произведений и степеней",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.modular.s02",
           "title": "Алгоритм Евклида и целочисленные задачи",
           "scope_note": "Применять алгоритм Евклида и рассуждать о делимости выражений",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -1182,7 +1238,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 6,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "num.intervals",
@@ -1207,14 +1264,16 @@
           "title": "Запись промежутка",
           "scope_note": "Переводить неравенства в интервальную запись, учитывать включенность границ",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.intervals.s02",
           "title": "Операции с промежутками",
           "scope_note": "Находить пересечение и объединение нескольких промежутков",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -1240,7 +1299,8 @@
         "fun.range",
         "fun.piecewise"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "num.roots",
@@ -1269,7 +1329,8 @@
             "2": "Определять допустимость корней разных степеней и выбирать правильный знак.",
             "3": "Исследовать зависимость допустимости от параметра и обосновывать пограничные случаи."
           },
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.roots.s02",
@@ -1280,7 +1341,8 @@
             "2": "Выбирать вынос, внесение множителей и рационализацию знаменателя.",
             "3": "Преобразовывать радикалы с переменными и проверять равносильность на заданной области."
           },
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.roots.s03",
@@ -1291,7 +1353,8 @@
             "2": "Использовать sqrt(x²)=|x| и аналогичные четные/нечетные случаи.",
             "3": "Обосновывать корневые тождества и находить контрпримеры при нарушении условий."
           },
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -1339,7 +1402,8 @@
         "fun.power",
         "geo.pythagoras"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "num.real",
@@ -1364,14 +1428,16 @@
           "title": "Числовые множества",
           "scope_note": "Различать натуральные, целые, рациональные и иррациональные числа",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.num.real.s02",
           "title": "Сравнение действительных",
           "scope_note": "Сравнивать точные записи, оценивать иррациональные величины",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -1404,7 +1470,8 @@
         "calc.seq_limit",
         "calc.limit"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.expr",
@@ -1429,14 +1496,16 @@
           "title": "Переменная и параметр",
           "scope_note": "Различать неизвестную, аргумент и фиксированный параметр",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.expr.s02",
           "title": "Модель и подстановка",
           "scope_note": "Составлять выражение по условию и вычислять его значение",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -1472,7 +1541,8 @@
         "alg.sequences",
         "fun.definition"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.expand",
@@ -1497,14 +1567,16 @@
           "title": "Раскрытие скобок",
           "scope_note": "Применять распределительный закон с учетом знаков",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.expand.s02",
           "title": "Подобные слагаемые",
           "scope_note": "Группировать и приводить подобные слагаемые, обосновывать эквивалентность",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -1537,7 +1609,8 @@
         "alg.equivalence",
         "alg.linear"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.linear",
@@ -1562,21 +1635,24 @@
           "title": "Выделение неизвестной",
           "scope_note": "Изолировать неизвестную с помощью равносильных операций",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.linear.s02",
           "title": "Число решений",
           "scope_note": "Различать единственный корень, отсутствие решений и тождество",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.linear.s03",
           "title": "Уравнение как модель",
           "scope_note": "Составлять линейное уравнение по тексту и интерпретировать корень",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -1612,7 +1688,8 @@
         "alg.arith_progression",
         "fun.linear"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.polynomial",
@@ -1638,21 +1715,24 @@
           "title": "Стандартный вид и степень",
           "scope_note": "Определять коэффициенты, степени и стандартный вид",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.polynomial.s02",
           "title": "Операции с многочленами",
           "scope_note": "Складывать, умножать и делить на одночлен при допустимости",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.polynomial.s03",
           "title": "Корни многочлена и деление",
           "scope_note": "Выполнять деление многочлена, применять теорему Безу в углубленном контексте",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -1689,7 +1769,8 @@
         "comb.binomial",
         "calc.diff_rules"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.equivalence",
@@ -1715,14 +1796,16 @@
           "title": "Тождество и уравнение",
           "scope_note": "Различать равенство на области и условие на отдельные значения",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.equivalence.s02",
           "title": "Равносильные переходы",
           "scope_note": "Различать эквивалентное преобразование и следствие, контролировать посторонние и потерянные решения",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -1756,7 +1839,8 @@
         "alg.radical_eq",
         "alg.param"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.factor",
@@ -1781,14 +1865,16 @@
           "title": "Общий множитель и группировка",
           "scope_note": "Выбирать общий множитель или группировку",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.factor.s02",
           "title": "Разложение по тождествам",
           "scope_note": "Распознавать формулы, сочетать их с вынесением множителя и проверять результат",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -1814,7 +1900,8 @@
         "alg.quadratic",
         "alg.sign_chart"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.systems",
@@ -1839,21 +1926,24 @@
           "title": "Подстановка",
           "scope_note": "Выбирать переменную для выражения и подстановки",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.systems.s02",
           "title": "Исключение",
           "scope_note": "Устранять переменную сложением или вычитанием уравнений",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.systems.s03",
           "title": "Совместность",
           "scope_note": "Различать единственное решение, несовместность и множество решений",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -1878,7 +1968,8 @@
         "la.matrix",
         "la.det"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.identities",
@@ -1904,14 +1995,16 @@
           "title": "Квадратичные тождества",
           "scope_note": "Применять квадрат суммы и разности, разность квадратов",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.identities.s02",
           "title": "Кубические тождества",
           "scope_note": "Применять сумму и разность кубов, куб суммы и разности в углубленных задачах",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -1935,7 +2028,8 @@
       "applications_in_catalog": [
         "geo.trig_id"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.abs_eq",
@@ -1961,14 +2055,16 @@
           "title": "Раскрытие по случаям",
           "scope_note": "Разбивать область на интервалы и решать с учетом условия знака",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.abs_eq.s02",
           "title": "Геометрическая интерпретация",
           "scope_note": "Использовать расстояния на прямой и проверять границы",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -1998,7 +2094,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 11,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.radicals",
@@ -2024,14 +2121,16 @@
           "title": "ОДЗ радикала",
           "scope_note": "Находить ограничения переменной под корнем и в знаменателе",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.radicals.s02",
           "title": "Преобразование выражений",
           "scope_note": "Упрощать радикалы с переменными без потери условий, рационализировать знаменатели",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -2064,7 +2163,8 @@
       "applications_in_catalog": [
         "alg.radical_eq"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.ineq",
@@ -2089,14 +2189,16 @@
           "title": "Решение неравенства",
           "scope_note": "Учитывать смену знака при умножении или делении",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.ineq.s02",
           "title": "Системы и совокупности",
           "scope_note": "Находить пересечения и объединения множеств решений",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -2131,7 +2233,8 @@
         "alg.log_eq",
         "geo.trig_eq"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.rational",
@@ -2156,14 +2259,16 @@
           "title": "ОДЗ дроби",
           "scope_note": "Определять ограничения исходного знаменателя и сохранять их при сокращении",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.rational.s02",
           "title": "Преобразования дробей",
           "scope_note": "Сокращать, приводить к общему знаменателю, выполнять четыре действия",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -2198,7 +2303,8 @@
         "alg.sign_chart",
         "fun.rational"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.quadratic",
@@ -2223,21 +2329,24 @@
           "title": "Корни и дискриминант",
           "scope_note": "Выбирать способ решения полного или неполного квадратного уравнения",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.quadratic.s02",
           "title": "Теорема Виета",
           "scope_note": "Использовать связь корней с коэффициентами",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.quadratic.s03",
           "title": "Уравнения, сводимые к квадратным",
           "scope_note": "Выполнять замену переменной и проверять возвращение к исходной",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -2280,7 +2389,8 @@
         "alg.complex",
         "fun.quadratic"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.rational_eq",
@@ -2306,14 +2416,16 @@
           "title": "Решение на ОДЗ",
           "scope_note": "Устранять знаменатели, проверять решения по исходным ограничениям",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.rational_eq.s02",
           "title": "Выбор преобразования",
           "scope_note": "Распознавать полезное сокращение или замену и контролировать эквивалентность",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -2344,7 +2456,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 12,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.sequences",
@@ -2369,14 +2482,16 @@
           "title": "Задание последовательности",
           "scope_note": "Читать явную и рекуррентную формулы, вычислять члены",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.sequences.s02",
           "title": "Свойства последовательности",
           "scope_note": "Исследовать монотонность и ограниченность простых последовательностей",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -2406,7 +2521,8 @@
         "logic.induction",
         "calc.seq_limit"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.geom_progression",
@@ -2431,21 +2547,24 @@
           "title": "Общий член",
           "scope_note": "Находить знаменатель, индекс и члены, учитывать особые случаи",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.geom_progression.s02",
           "title": "Конечная сумма",
           "scope_note": "Применять формулу суммы с учетом q=1",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.geom_progression.s03",
           "title": "Бесконечная сумма",
           "scope_note": "Применять сумму при |q|<1 и объяснять ограничение сходимости",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -2478,7 +2597,8 @@
       "applications_in_catalog": [
         "prob.geometric_dist"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.sigma",
@@ -2503,14 +2623,16 @@
           "title": "Индексация",
           "scope_note": "Разворачивать и сворачивать записи Σ и Π",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.sigma.s02",
           "title": "Преобразования сумм",
           "scope_note": "Менять индекс, выносить константы, разбивать конечные суммы",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -2530,7 +2652,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 9,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.arith_progression",
@@ -2555,14 +2678,16 @@
           "title": "Общий член",
           "scope_note": "Вычислять разность, индекс и общий член",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.arith_progression.s02",
           "title": "Сумма членов",
           "scope_note": "Выводить или применять формулу суммы, моделировать линейный рост",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -2591,7 +2716,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 10,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.sign_chart",
@@ -2616,14 +2742,16 @@
           "title": "Знаки множителей",
           "scope_note": "Находить критические точки, знак произведения и частного",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.sign_chart.s02",
           "title": "Границы и кратность",
           "scope_note": "Учитывать нули, полюса, кратность и строгость неравенства",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -2661,7 +2789,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 12,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.poly_eq",
@@ -2686,14 +2815,16 @@
           "title": "Разложение и замена",
           "scope_note": "Решать биквадратные и другие сводимые многочленные уравнения",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.poly_eq.s02",
           "title": "Целые корни и кратность",
           "scope_note": "Искать рациональные или целые корни при заданных условиях, учитывать кратность",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -2723,7 +2854,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 12,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.param",
@@ -2748,14 +2880,16 @@
           "title": "Разбиение на случаи",
           "scope_note": "Определять особые значения параметров, число решений",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.param.s02",
           "title": "Графический или алгебраический метод",
           "scope_note": "Выбирать способ исследования семейства и обосновывать полноту случаев",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -2792,7 +2926,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 12,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.logarithm",
@@ -2821,7 +2956,8 @@
             "2": "Определить допустимость при переменном основании и аргументе, объяснить однозначность на допустимой области.",
             "3": "Самостоятельно исследовать граничные и параметрические случаи, обосновать или опровергнуть утверждение о допустимости."
           },
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.logarithm.s02",
@@ -2832,7 +2968,8 @@
             "2": "Вычислять логарифмы дробных оснований, обратных величин и степеней с рациональными показателями.",
             "3": "Выбирать нестандартное представление числа для точного вычисления и обосновывать сравнение значений без калькулятора, когда возможно."
           },
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.logarithm.s03",
@@ -2843,7 +2980,8 @@
             "2": "Самостоятельно сочетать несколько свойств и сохранять ограничения исходного выражения.",
             "3": "Доказывать или опровергать преобразования с переменными основаниями и аргументами, выбирать эквивалентную форму без расширения области."
           },
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.logarithm.s04",
@@ -2854,7 +2992,8 @@
             "2": "Применять смену основания и связывать ln с e; корректно переходить между основаниями.",
             "3": "Выбирать основание в нестандартном преобразовании, обосновывать допустимость и интерпретировать логарифмический масштаб."
           },
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -2914,7 +3053,8 @@
         "alg.log_eq",
         "fun.logarithmic"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.exp_eq",
@@ -2939,21 +3079,24 @@
           "title": "Показательные уравнения",
           "scope_note": "Приводить к общему основанию или применять логарифм при необходимости",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.exp_eq.s02",
           "title": "Показательные неравенства",
           "scope_note": "Учитывать монотонность при основаниях больше единицы и между нулем и единицей",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.exp_eq.s03",
           "title": "Замена переменной",
           "scope_note": "Сводить к алгебраическому условию, учитывая положительность экспоненты",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -2988,7 +3131,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 11,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.radical_eq",
@@ -3013,14 +3157,16 @@
           "title": "Возведение в степень",
           "scope_note": "Устранять радикал с учетом знака и проверкой корней",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.radical_eq.s02",
           "title": "Системы условий",
           "scope_note": "Выбирать равносильные преобразования для нескольких радикалов",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -3054,7 +3200,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 12,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.log_eq",
@@ -3079,21 +3226,24 @@
           "title": "Логарифмические уравнения",
           "scope_note": "Решать с учетом основания, аргумента и ОДЗ",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.log_eq.s02",
           "title": "Логарифмические неравенства",
           "scope_note": "Учитывать монотонность и ограничения при преобразовании",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.log_eq.s03",
           "title": "Замена и комбинация методов",
           "scope_note": "Выбирать замену, проверять решения и полноту случаев",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -3140,7 +3290,8 @@
       ],
       "navigation_depth": 12,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "alg.complex",
@@ -3165,14 +3316,16 @@
           "title": "Алгебраическая форма",
           "scope_note": "Выполнять арифметику, использовать сопряжение и модуль",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.alg.complex.s02",
           "title": "Тригонометрическая форма",
           "scope_note": "Переходить между формами, умножать и возводить в степень при знании тригонометрии",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -3199,7 +3352,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 12,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "fun.graph",
@@ -3224,14 +3378,16 @@
           "title": "Чтение координат",
           "scope_note": "Читать значения, прообразы, нули и пересечения, учитывать открытые точки",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.fun.graph.s02",
           "title": "Построение и интерпретация",
           "scope_note": "Строить график по данным, выбирать масштаб и интерпретировать графические решения",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -3268,7 +3424,8 @@
         "calc.derivative",
         "prob.continuous"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "fun.definition",
@@ -3293,14 +3450,16 @@
           "title": "Однозначность",
           "scope_note": "Распознавать функцию в таблице, формуле, графике и отношении",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.fun.definition.s02",
           "title": "Аргумент и значение",
           "scope_note": "Вычислять значение, различать образ, прообраз, область и множество значений",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -3328,7 +3487,8 @@
         "fun.composition",
         "fun.inverse"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "fun.piecewise",
@@ -3353,14 +3513,16 @@
           "title": "Выбор ветви",
           "scope_note": "Вычислять значение с учетом границ и условий",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.fun.piecewise.s02",
           "title": "Кусочный график",
           "scope_note": "Строить ветви, отмечать открытые и закрытые точки, проверять однозначность",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -3391,7 +3553,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 10,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "fun.linear",
@@ -3416,14 +3579,16 @@
           "title": "Коэффициенты",
           "scope_note": "Интерпретировать наклон и свободный член в формуле и модели",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.fun.linear.s02",
           "title": "Построение прямой",
           "scope_note": "Находить формулу по точкам или наклону, строить и анализировать график",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -3454,7 +3619,8 @@
       "applications_in_catalog": [
         "geo.coord"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "fun.rational",
@@ -3479,14 +3645,16 @@
           "title": "Гипербола",
           "scope_note": "Строить y=k/x, анализировать знаки, асимптоты и монотонность",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.fun.rational.s02",
           "title": "Дробно-линейная функция",
           "scope_note": "Определять область и образ, преобразовывать и исследовать график",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -3517,7 +3685,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 12,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "fun.range",
@@ -3542,14 +3711,16 @@
           "title": "Образ по графику",
           "scope_note": "Определять фактически достигаемые значения и границы",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.fun.range.s02",
           "title": "Образ по формуле",
           "scope_note": "Обосновывать достижимость и недостижимость значений на заданной области",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -3582,7 +3753,8 @@
       "applications_in_catalog": [
         "fun.properties"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "fun.domain",
@@ -3607,14 +3779,16 @@
           "title": "Область по представлению",
           "scope_note": "Читать допустимые аргументы по таблице или графику с границами",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.fun.domain.s02",
           "title": "Область по формуле",
           "scope_note": "Совмещать ограничения знаменателей, корней и логарифмов, если соответствующие операции освоены",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -3648,7 +3822,8 @@
         "fun.composition",
         "calc.continuity"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "fun.properties",
@@ -3673,21 +3848,24 @@
           "title": "Монотонность и экстремумы",
           "scope_note": "Определять интервалы роста, убывания, постоянства, локальные и глобальные экстремумы",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.fun.properties.s02",
           "title": "Знак и симметрия",
           "scope_note": "Определять интервалы знакопостоянства, четность и нечетность",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.fun.properties.s03",
           "title": "Периодичность и поведение",
           "scope_note": "Распознавать период и исследовать поведение на границах области",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -3721,7 +3899,8 @@
         "fun.inverse",
         "calc.extrema"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "fun.power",
@@ -3746,14 +3925,16 @@
           "title": "Степенные графики",
           "scope_note": "Строить и сравнивать графики целых степеней с учетом четности и знака",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.fun.power.s02",
           "title": "Корневые графики",
           "scope_note": "Определять область, образ и монотонность корневых функций",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -3784,7 +3965,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 10,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "fun.quadratic",
@@ -3809,14 +3991,16 @@
           "title": "Парабола",
           "scope_note": "Определять вершину, ось симметрии, нули и направление ветвей",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.fun.quadratic.s02",
           "title": "Исследование квадратичной",
           "scope_note": "Находить множество значений, экстремум и интервалы монотонности",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -3845,7 +4029,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 12,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "fun.transform",
@@ -3870,14 +4055,16 @@
           "title": "Сдвиги и отражения",
           "scope_note": "Связывать изменения аргумента и значения с преобразованием графика",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.fun.transform.s02",
           "title": "Масштабирование",
           "scope_note": "Строить сочетания растяжений, сжатий и отражений с корректным порядком",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -3901,7 +4088,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 10,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "fun.composition",
@@ -3926,14 +4114,16 @@
           "title": "Порядок и вычисление",
           "scope_note": "Строить композиции в обоих порядках, вычислять значения",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.fun.composition.s02",
           "title": "Область композиции",
           "scope_note": "Учитывать область внутренней функции и допустимость промежуточного результата",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -3962,7 +4152,8 @@
       "applications_in_catalog": [
         "calc.chain"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "fun.exponential",
@@ -3987,14 +4178,16 @@
           "title": "Семейство и свойства",
           "scope_note": "Различать допустимые основания, рост и убывание, область и образ",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.fun.exponential.s02",
           "title": "Графики и модели",
           "scope_note": "Строить графики a^x и e^x, интерпретировать экспоненциальный рост и спад",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -4038,7 +4231,8 @@
         "fun.logarithmic",
         "prob.exponential_dist"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "fun.logarithmic",
@@ -4067,7 +4261,8 @@
             "2": "Сравнивать семейства с 0<a<1 и a>1, определять область, образ, нуль, монотонность, асимптоту.",
             "3": "Исследовать изменение графика при параметрах с обоснованием всех граничных случаев."
           },
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.fun.logarithmic.s02",
@@ -4078,7 +4273,8 @@
             "2": "Обосновать обратность на соответствующих областях, строить отраженный график.",
             "3": "Исследовать обратность ограниченных или преобразованных семейств без неявного расширения области."
           },
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.fun.logarithmic.s03",
@@ -4089,7 +4285,8 @@
             "2": "Исследовать область и образ преобразованного логарифмического графика с совместными ограничениями.",
             "3": "Исследовать составную или параметрическую зависимость и обосновать достижимость границ."
           },
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -4138,7 +4335,8 @@
       "applications_in_catalog": [
         "alg.log_eq"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "fun.inverse",
@@ -4163,14 +4361,16 @@
           "title": "Обратимость",
           "scope_note": "Проверять инъективность на заданной области, при необходимости ограничивать ее",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.fun.inverse.s02",
           "title": "Формула и график",
           "scope_note": "Находить обратную формулу, проверять композицию и отражение относительно y=x",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -4197,7 +4397,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 11,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "geo.area",
@@ -4222,14 +4423,16 @@
           "title": "Основные формулы",
           "scope_note": "Вычислять площади прямоугольника, треугольника, параллелограмма и трапеции",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.area.s02",
           "title": "Составные фигуры",
           "scope_note": "Выбирать разбиение, вычитание, отношения площадей и обосновывать результат",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -4263,7 +4466,8 @@
         "calc.def_integral",
         "prob.geometric"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "geo.basics",
@@ -4288,14 +4492,16 @@
           "title": "Геометрические объекты",
           "scope_note": "Распознавать точку, луч, прямую, отрезок, виды углов",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.basics.s02",
           "title": "Измерения и свойства",
           "scope_note": "Вычислять длины и углы, применять свойства вертикальных и смежных углов",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -4322,7 +4528,8 @@
         "geo.area",
         "geo.circle"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "geo.parallel",
@@ -4347,14 +4554,16 @@
           "title": "Признаки параллельности",
           "scope_note": "Использовать соответственные, накрест лежащие и односторонние углы",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.parallel.s02",
           "title": "Перпендикулярность",
           "scope_note": "Строить и обосновывать перпендикуляр, расстояние до прямой",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -4379,7 +4588,8 @@
         "geo.triangles",
         "geo.solid_rel"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "geo.triangles",
@@ -4404,21 +4614,24 @@
           "title": "Углы и стороны",
           "scope_note": "Применять сумму углов, внешние углы, неравенство треугольника",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.triangles.s02",
           "title": "Признаки равенства",
           "scope_note": "Выбирать признак равенства, доказывать равенство элементов",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.triangles.s03",
           "title": "Особые линии",
           "scope_note": "Работать с медианой, биссектрисой, высотой и их свойствами",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -4455,7 +4668,8 @@
         "geo.transforms",
         "geo.solid_rel"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "geo.circle",
@@ -4480,21 +4694,24 @@
           "title": "Элементы и касательные",
           "scope_note": "Применять свойства хорд, радиусов, касательных и секущих",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.circle.s02",
           "title": "Углы и вписанные фигуры",
           "scope_note": "Применять теоремы о центральных и вписанных углах, свойства вписанных четырехугольников",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.circle.s03",
           "title": "Длины и площади",
           "scope_note": "Вычислять длины дуг, окружности и площади круга, сектора",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -4526,7 +4743,8 @@
         "geo.construction",
         "geo.solids_round"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "geo.construction",
@@ -4551,14 +4769,16 @@
           "title": "Циркуль и линейка",
           "scope_note": "Строить биссектрисы, перпендикуляры, треугольники с обоснованием",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.construction.s02",
           "title": "Геометрические места",
           "scope_note": "Описывать множество точек по условию, находить пересечения мест точек",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -4587,7 +4807,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 9,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "geo.similarity",
@@ -4612,14 +4833,16 @@
           "title": "Признаки подобия",
           "scope_note": "Распознавать подобные треугольники и соответствующие стороны",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.similarity.s02",
           "title": "Масштаб и пропорции",
           "scope_note": "Находить неизвестные длины и отношения площадей, применять гомотетию",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -4650,7 +4873,8 @@
       "applications_in_catalog": [
         "geo.trig_triangle"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "geo.pythagoras",
@@ -4675,14 +4899,16 @@
           "title": "Прямоугольный треугольник",
           "scope_note": "Вычислять гипотенузу и катеты",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.pythagoras.s02",
           "title": "Обратная теорема",
           "scope_note": "Проверять прямоугольность и применять теорему в составной фигуре",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -4714,7 +4940,8 @@
         "geo.coord",
         "geo.trig_triangle"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "geo.quadrilaterals",
@@ -4739,21 +4966,24 @@
           "title": "Параллелограмм и частные виды",
           "scope_note": "Применять свойства и признаки параллелограмма, ромба, прямоугольника, квадрата",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.quadrilaterals.s02",
           "title": "Трапеция и средние линии",
           "scope_note": "Вычислять и доказывать свойства трапеции и средних линий",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.quadrilaterals.s03",
           "title": "Углы многоугольников",
           "scope_note": "Находить суммы углов и свойства правильных многоугольников",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -4775,7 +5005,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 8,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "geo.trig_triangle",
@@ -4800,21 +5031,24 @@
           "title": "Отношения сторон",
           "scope_note": "Вычислять sin, cos, tan острых углов и неизвестные стороны",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.trig_triangle.s02",
           "title": "Решение треугольника",
           "scope_note": "Выбирать теорему синусов или косинусов, учитывать неоднозначность",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.trig_triangle.s03",
           "title": "Тригонометрические площади",
           "scope_note": "Вычислять площади по сторонам и углу, формуле Герона",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -4846,7 +5080,8 @@
         "geo.trig",
         "la.dot"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "geo.transforms",
@@ -4871,14 +5106,16 @@
           "title": "Симметрии и перенос",
           "scope_note": "Строить изображения при симметрии, повороте и переносе",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.transforms.s02",
           "title": "Инварианты",
           "scope_note": "Обосновывать сохранение расстояний и углов, комбинировать движения",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -4907,7 +5144,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 10,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "geo.coord",
@@ -4932,14 +5170,16 @@
           "title": "Расстояния и середины",
           "scope_note": "Находить длины и середины отрезков по координатам",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.coord.s02",
           "title": "Прямая и окружность",
           "scope_note": "Составлять уравнения, находить пересечения, исследовать взаимное расположение",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -4973,7 +5213,8 @@
         "geo.spatial_coord",
         "la.vector"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "geo.solid_rel",
@@ -4998,21 +5239,24 @@
           "title": "Взаимное расположение",
           "scope_note": "Различать пересечение, параллельность, скрещивание, применять признаки",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.solid_rel.s02",
           "title": "Перпендикулярность и проекции",
           "scope_note": "Применять признаки, определять углы и расстояния в пространстве",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.solid_rel.s03",
           "title": "Сечения",
           "scope_note": "Строить сечения многогранников с обоснованием принадлежности точек",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -5044,7 +5288,8 @@
         "geo.solids_round",
         "geo.spatial_coord"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "geo.polyhedra",
@@ -5069,21 +5314,24 @@
           "title": "Строение многогранников",
           "scope_note": "Распознавать призмы, пирамиды, развертки, элементы",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.polyhedra.s02",
           "title": "Площади поверхностей",
           "scope_note": "Вычислять боковые и полные площади",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.polyhedra.s03",
           "title": "Объемы",
           "scope_note": "Находить объемы призм и пирамид, комбинировать тела",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -5111,7 +5359,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 9,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "geo.trig",
@@ -5136,21 +5385,24 @@
           "title": "Радианы и окружность",
           "scope_note": "Переводить меры углов, определять значения и знаки по окружности",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.trig.s02",
           "title": "Графики тригонометрических функций",
           "scope_note": "Исследовать область, образ, период, симметрию, асимптоты",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.trig.s03",
           "title": "Обратные тригонометрические",
           "scope_note": "Определять главные значения arcsin, arccos, arctan в углубленном контексте",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -5180,7 +5432,8 @@
       "applications_in_catalog": [
         "geo.trig_id"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "geo.trig_id",
@@ -5205,14 +5458,16 @@
           "title": "Основные тождества",
           "scope_note": "Упрощать выражения, учитывать области допустимости",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.trig_id.s02",
           "title": "Формулы сложения и приведения",
           "scope_note": "Применять формулы сложения, двойного угла и приведения",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -5242,7 +5497,8 @@
       "applications_in_catalog": [
         "geo.trig_eq"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "geo.spatial_coord",
@@ -5268,14 +5524,16 @@
           "title": "Расстояния в 3D",
           "scope_note": "Находить расстояния и координаты середины",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.spatial_coord.s02",
           "title": "Углы и плоскости",
           "scope_note": "Применять координаты и векторы к расчету углов и расстояний при наличии векторных навыков",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -5303,7 +5561,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 12,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "geo.trig_eq",
@@ -5328,21 +5587,24 @@
           "title": "Простейшие уравнения",
           "scope_note": "Записывать полное периодическое множество решений",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.trig_eq.s02",
           "title": "Составные уравнения",
           "scope_note": "Выбирать замену и тождества, отбирать решения на промежутке",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.trig_eq.s03",
           "title": "Неравенства",
           "scope_note": "Использовать окружность или график и периодичность для решения",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -5370,7 +5632,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 12,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "geo.solids_round",
@@ -5395,21 +5658,24 @@
           "title": "Цилиндр и конус",
           "scope_note": "Вычислять элементы, площади и объемы",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.solids_round.s02",
           "title": "Сфера и шар",
           "scope_note": "Работать с сечениями, площадью сферы и объемом шара",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.geo.solids_round.s03",
           "title": "Комбинации тел",
           "scope_note": "Выбирать геометрическую модель вложенных или составных тел",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -5437,7 +5703,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 9,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "set.definition",
@@ -5462,14 +5729,16 @@
           "title": "Способы задания",
           "scope_note": "Задавать множество перечислением и условием, различать пустое множество и равенство",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.set.definition.s02",
           "title": "Множества как объекты",
           "scope_note": "Распознавать вложенные множества и описывать заданное множество без повторов",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [],
@@ -5488,7 +5757,8 @@
         "set.cartesian",
         "comb.graphs"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "set.membership",
@@ -5513,14 +5783,16 @@
           "title": "Принадлежность",
           "scope_note": "Проверять принадлежность по условию, различать элемент и множество",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.set.membership.s02",
           "title": "Вложенные элементы",
           "scope_note": "Корректно интерпретировать фигурные скобки и принадлежность множеств-элементов",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -5547,7 +5819,8 @@
         "set.subset",
         "set.operations"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "set.cardinality",
@@ -5572,14 +5845,16 @@
           "title": "Подсчет элементов",
           "scope_note": "Находить число различных элементов, не путать мощность и объект",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.set.cardinality.s02",
           "title": "Мощность по описанию",
           "scope_note": "Находить число элементов по условиям без полного перебора, если применимо",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -5613,7 +5888,8 @@
         "comb.rules",
         "comb.inclusion"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "set.operations",
@@ -5638,14 +5914,16 @@
           "title": "Объединение и пересечение",
           "scope_note": "Вычислять операции, читать и строить диаграммы",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.set.operations.s02",
           "title": "Разность",
           "scope_note": "Находить элементы, принадлежащие одному множеству и не принадлежащие другому",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -5673,7 +5951,8 @@
         "comb.inclusion",
         "prob.space"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "set.subset",
@@ -5698,14 +5977,16 @@
           "title": "Включение",
           "scope_note": "Проверять включение, строгое включение, равенство через два включения",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.set.subset.s02",
           "title": "Контрпример",
           "scope_note": "Опровергать включение конкретным элементом и различать ∈ и ⊆",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -5730,7 +6011,8 @@
       "applications_in_catalog": [
         "set.power"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "set.cartesian",
@@ -5755,14 +6037,16 @@
           "title": "Упорядоченные пары",
           "scope_note": "Строить декартово произведение, отличать пары от множеств",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.set.cartesian.s02",
           "title": "Мощность произведения",
           "scope_note": "Вычислять число элементов конечного произведения и применять к моделям",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -5788,7 +6072,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 4,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "set.complement",
@@ -5813,14 +6098,16 @@
           "title": "Дополнение",
           "scope_note": "Выбирать универсум, определять дополнение, отличать от разности",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.set.complement.s02",
           "title": "Сложные области",
           "scope_note": "Вычислять дополнение составных областей с учетом универсального множества",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -5845,7 +6132,8 @@
       "applications_in_catalog": [
         "set.demorgan"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "set.power",
@@ -5874,7 +6162,8 @@
             "2": "Построить булеан множества с вложенными элементами, исключить повторы.",
             "3": "Обосновать полноту систематического построения и различать уровни вложенности."
           },
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.set.power.s02",
@@ -5885,7 +6174,8 @@
             "2": "Обосновать формулу мощности через независимый выбор включения каждого элемента.",
             "3": "Применить формулу к нестандартным условиям на подмножества и доказать соответствие."
           },
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -5918,7 +6208,8 @@
       ],
       "navigation_depth": 5,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "set.demorgan",
@@ -5947,7 +6238,8 @@
             "2": "Самостоятельно применить законы к составному выражению с несколькими множествами.",
             "3": "Выбрать цепочку эквивалентных преобразований, учитывая универсум и вложенные дополнения."
           },
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.set.demorgan.s02",
@@ -5958,7 +6250,8 @@
             "2": "Доказать закон через произвольный элемент и логические операции.",
             "3": "Обобщить на конечное семейство и доказать с явным учетом универсума."
           },
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -5991,7 +6284,8 @@
       ],
       "navigation_depth": 5,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "logic.props",
@@ -6016,14 +6310,16 @@
           "title": "Высказывание и отрицание",
           "scope_note": "Распознавать высказывания, формулировать отрицание",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.logic.props.s02",
           "title": "Логические операции",
           "scope_note": "Определять истинность конъюнкции, дизъюнкции и составных высказываний",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [],
@@ -6040,7 +6336,8 @@
         "logic.implies",
         "logic.quantifiers"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "logic.implies",
@@ -6065,14 +6362,16 @@
           "title": "Условие и следствие",
           "scope_note": "Различать прямое, обратное, противоположное утверждения, необходимые и достаточные условия",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.logic.implies.s02",
           "title": "Эквивалентность",
           "scope_note": "Проверять равносильность и строить контрпримеры к неверной импликации",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -6096,7 +6395,8 @@
       "applications_in_catalog": [
         "logic.proof"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "logic.proof",
@@ -6121,14 +6421,16 @@
           "title": "Прямой вывод",
           "scope_note": "Выводить утверждение из условий, определений и известных результатов",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.logic.proof.s02",
           "title": "Контрпример",
           "scope_note": "Опровергать всеобщность допустимым примером, отличать пример от доказательства",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -6154,7 +6456,8 @@
         "logic.contradiction",
         "logic.induction"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "logic.contradiction",
@@ -6179,14 +6482,16 @@
           "title": "Отрицание цели",
           "scope_note": "Формулировать противоположное предположение и получать противоречие",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.logic.contradiction.s02",
           "title": "Контрапозиция",
           "scope_note": "Выбирать контрапозицию или противное, отличать методы",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -6208,7 +6513,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 4,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "logic.quantifiers",
@@ -6233,14 +6539,16 @@
           "title": "Всеобщность и существование",
           "scope_note": "Формализовать утверждения с «для всех» и «существует»",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.logic.quantifiers.s02",
           "title": "Отрицание",
           "scope_note": "Отрицать утверждения, учитывать порядок кванторов",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -6259,7 +6567,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 2,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "logic.induction",
@@ -6284,14 +6593,16 @@
           "title": "База и переход",
           "scope_note": "Доказывать начальный случай и переход для произвольного n",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.logic.induction.s02",
           "title": "Выбор утверждения",
           "scope_note": "Формулировать подходящее индукционное утверждение и область индексов",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -6318,7 +6629,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 9,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "comb.graphs",
@@ -6343,14 +6655,16 @@
           "title": "Граф и путь",
           "scope_note": "Распознавать вершины, ребра, степени, пути, циклы и связность",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.comb.graphs.s02",
           "title": "Деревья",
           "scope_note": "Использовать единственность пути и связь количества ребер с вершинами, строить дерево выбора",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -6373,7 +6687,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 2,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "comb.inclusion",
@@ -6398,14 +6713,16 @@
           "title": "Два и три множества",
           "scope_note": "Считать мощность объединения с учетом пересечений",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.comb.inclusion.s02",
           "title": "Выбор разбиения",
           "scope_note": "Применять включения–исключения и проверять отсутствие двойного счета",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -6434,7 +6751,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 4,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "comb.rules",
@@ -6459,14 +6777,16 @@
           "title": "Сумма случаев",
           "scope_note": "Разбивать выбор на непересекающиеся случаи",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.comb.rules.s02",
           "title": "Произведение этапов",
           "scope_note": "Считать последовательные выборы и контролировать двойной счет",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -6497,7 +6817,8 @@
         "comb.permutations",
         "prob.count"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "comb.permutations",
@@ -6522,14 +6843,16 @@
           "title": "Факториал и перестановки",
           "scope_note": "Считать упорядочивания различных элементов",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.comb.permutations.s02",
           "title": "Размещения",
           "scope_note": "Считать упорядоченные выборки с возвращением и без него",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -6554,7 +6877,8 @@
       "applications_in_catalog": [
         "comb.combinations"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "comb.combinations",
@@ -6579,14 +6903,16 @@
           "title": "Неупорядоченный выбор",
           "scope_note": "Выбирать формулу сочетаний и объяснять устранение порядка",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.comb.combinations.s02",
           "title": "Свойства сочетаний",
           "scope_note": "Применять симметрию, тождество Паскаля, комбинаторное обоснование",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -6612,7 +6938,8 @@
         "comb.binomial",
         "prob.binomial"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "comb.binomial",
@@ -6637,14 +6964,16 @@
           "title": "Разложение",
           "scope_note": "Находить коэффициенты и члены биномиального разложения",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.comb.binomial.s02",
           "title": "Биномиальные суммы",
           "scope_note": "Использовать подстановки и свойства коэффициентов для вычисления сумм",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -6673,7 +7002,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 10,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "la.vector",
@@ -6698,14 +7028,16 @@
           "title": "Вектор и координаты",
           "scope_note": "Различать точку и вектор, находить координаты и длину вектора",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.la.vector.s02",
           "title": "Операции",
           "scope_note": "Складывать, вычитать, умножать на скаляр, интерпретировать коллинеарность",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -6730,7 +7062,8 @@
       "applications_in_catalog": [
         "la.dot"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "la.dot",
@@ -6755,14 +7088,16 @@
           "title": "Вычисление",
           "scope_note": "Находить скалярное произведение по координатам или углу",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.la.dot.s02",
           "title": "Геометрический смысл",
           "scope_note": "Определять угол, ортогональность и проекцию на направление",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -6792,7 +7127,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 13,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "la.matrix",
@@ -6817,7 +7153,8 @@
           "title": "Матрица системы",
           "scope_note": "Записывать коэффициенты системы в матрицу, различать строки и столбцы",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -6839,7 +7176,8 @@
       "applications_in_catalog": [
         "la.det"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "kind": "canonical",
@@ -6864,14 +7202,16 @@
           "title": "Определитель 2×2",
           "scope_note": "Вычислять определитель и интерпретировать его знак и нулевое значение",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.la.det.s02",
           "title": "Применение к системе",
           "scope_note": "Решать систему 2×2 методом определителей и учитывать вырожденный случай",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -6898,7 +7238,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 12,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "calc.seq_limit",
@@ -6923,14 +7264,16 @@
           "title": "Сходимость",
           "scope_note": "Интерпретировать приближение членов к пределу и различать расходимость",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.calc.seq_limit.s02",
           "title": "Типовые пределы",
           "scope_note": "Вычислять простые пределы, в том числе геометрических последовательностей",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -6957,7 +7300,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 9,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "calc.limit",
@@ -6982,14 +7326,16 @@
           "title": "Смысл предела",
           "scope_note": "Читать односторонние и двусторонние пределы по графику, отличать значение в точке",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.calc.limit.s02",
           "title": "Вычисление простых пределов",
           "scope_note": "Применять допустимые алгебраические преобразования и известные пределы",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -7019,7 +7365,8 @@
         "calc.continuity",
         "calc.derivative"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "calc.continuity",
@@ -7044,14 +7391,16 @@
           "title": "Непрерывность и разрывы",
           "scope_note": "Распознавать непрерывность и типовые разрывы",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.calc.continuity.s02",
           "title": "Свойства на отрезке",
           "scope_note": "Использовать достижение экстремумов и промежуточных значений при выполнении условий",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -7079,7 +7428,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 11,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "calc.derivative",
@@ -7104,14 +7454,16 @@
           "title": "Смысл производной",
           "scope_note": "Интерпретировать наклон касательной и скорость изменения",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.calc.derivative.s02",
           "title": "Определение и касательная",
           "scope_note": "Вычислять простые производные через предел, составлять уравнение касательной",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -7141,7 +7493,8 @@
       "applications_in_catalog": [
         "calc.diff_rules"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "calc.diff_rules",
@@ -7166,21 +7519,24 @@
           "title": "Базовые производные",
           "scope_note": "Дифференцировать степени и суммы",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.calc.diff_rules.s02",
           "title": "Произведение и частное",
           "scope_note": "Выбирать правила и сохранять область допустимости",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.calc.diff_rules.s03",
           "title": "Производные exp, log, trig",
           "scope_note": "Применять формулы к соответствующим семействам после освоения их свойств",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -7222,7 +7578,8 @@
         "calc.higher",
         "calc.antiderivative"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "calc.higher",
@@ -7247,14 +7604,16 @@
           "title": "Вычисление второй производной",
           "scope_note": "Дифференцировать первую производную",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.calc.higher.s02",
           "title": "Интерпретация",
           "scope_note": "Связывать знак второй производной с выпуклостью и исследовать простые точки перегиба",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -7274,7 +7633,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 13,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "calc.extrema",
@@ -7299,14 +7659,16 @@
           "title": "Монотонность и критические точки",
           "scope_note": "Связывать знак производной с поведением функции",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.calc.extrema.s02",
           "title": "Экстремумы и оптимизация",
           "scope_note": "Находить локальные и глобальные экстремумы с учетом границ и недифференцируемых точек",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -7339,7 +7701,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 13,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "calc.chain",
@@ -7364,14 +7727,16 @@
           "title": "Вложенность",
           "scope_note": "Выделять внутреннюю и внешнюю функции и вычислять производную композиции",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.calc.chain.s02",
           "title": "Многослойная композиция",
           "scope_note": "Применять правило несколько раз, контролируя множители",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -7398,7 +7763,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 13,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "calc.antiderivative",
@@ -7423,14 +7789,16 @@
           "title": "Смысл первообразной",
           "scope_note": "Проверять первообразную дифференцированием, учитывать константу",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.calc.antiderivative.s02",
           "title": "Табличные первообразные",
           "scope_note": "Находить первообразные простых сумм и степеней",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -7453,7 +7821,8 @@
       "applications_in_catalog": [
         "calc.def_integral"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "calc.def_integral",
@@ -7478,14 +7847,16 @@
           "title": "Вычисление интеграла",
           "scope_note": "Применять формулу Ньютона–Лейбница к простым функциям",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.calc.def_integral.s02",
           "title": "Площадь и накопление",
           "scope_note": "Различать знаковый интеграл и геометрическую площадь, разбивать область по пересечениям",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -7513,7 +7884,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 14,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "stat.data",
@@ -7538,14 +7910,16 @@
           "title": "Представление данных",
           "scope_note": "Читать и строить таблицы, столбчатые и круговые диаграммы",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.stat.data.s02",
           "title": "Интерпретация",
           "scope_note": "Выбирать представление, извлекать данные и выявлять искажения шкал",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -7576,7 +7950,8 @@
         "stat.summary",
         "stat.sample"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "stat.summary",
@@ -7601,21 +7976,24 @@
           "title": "Центральная тенденция",
           "scope_note": "Вычислять и выбирать среднее, медиану, моду",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.stat.summary.s02",
           "title": "Рассеивание",
           "scope_note": "Вычислять размах, дисперсию, стандартное отклонение и интерпретировать",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.stat.summary.s03",
           "title": "Квантили",
           "scope_note": "Определять квартильные характеристики по принятому соглашению",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -7642,7 +8020,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 7,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "stat.sample",
@@ -7667,14 +8046,16 @@
           "title": "Выборка",
           "scope_note": "Различать совокупность и выборку, объяснять репрезентативность",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.stat.sample.s02",
           "title": "Случайный отбор",
           "scope_note": "Распознавать смещение отбора, интерпретировать частоты выборки",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -7696,7 +8077,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 6,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "prob.space",
@@ -7721,14 +8103,16 @@
           "title": "Модель эксперимента",
           "scope_note": "Описывать пространство исходов и события",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.prob.space.s02",
           "title": "Операции над событиями",
           "scope_note": "Строить объединение, пересечение и дополнение в заданном пространстве",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -7753,7 +8137,8 @@
         "prob.axioms",
         "prob.rv"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "prob.axioms",
@@ -7778,14 +8163,16 @@
           "title": "Вероятность и частота",
           "scope_note": "Различать вероятность и наблюдаемую частоту, использовать границы 0 и 1",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.prob.axioms.s02",
           "title": "Сложение и дополнение",
           "scope_note": "Вычислять вероятности противоположных и объединенных событий, учитывать пересечения",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -7820,7 +8207,8 @@
         "prob.geometric",
         "prob.rv"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "prob.count",
@@ -7845,14 +8233,16 @@
           "title": "Равновозможная модель",
           "scope_note": "Проверять равновозможность и считать отношение благоприятных исходов ко всем",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.prob.count.s02",
           "title": "Комбинаторная вероятность",
           "scope_note": "Выбирать способ подсчета исходов и избегать двойного счета",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -7881,7 +8271,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 6,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "prob.conditional",
@@ -7906,14 +8297,16 @@
           "title": "Условное пространство",
           "scope_note": "Определять P(A|B) при положительной вероятности B и различать направления условности",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.prob.conditional.s02",
           "title": "Правило умножения",
           "scope_note": "Применять условные вероятности в последовательных экспериментах и деревьях",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -7939,7 +8332,8 @@
         "prob.total",
         "prob.bayes"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "prob.independence",
@@ -7964,14 +8358,16 @@
           "title": "Проверка независимости",
           "scope_note": "Проверять равенство произведения вероятностей",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.prob.independence.s02",
           "title": "Несовместность и независимость",
           "scope_note": "Различать понятия, рассуждать о сериях независимых испытаний",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -7995,7 +8391,8 @@
       "applications_in_catalog": [
         "prob.bernoulli"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "prob.geometric",
@@ -8020,14 +8417,16 @@
           "title": "Равномерная модель",
           "scope_note": "Обосновывать равномерный выбор точки на отрезке или плоскости",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.prob.geometric.s02",
           "title": "Отношение мер",
           "scope_note": "Вычислять вероятность по отношению длин или площадей",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -8055,7 +8454,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 7,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "prob.total",
@@ -8080,14 +8480,16 @@
           "title": "Разбиение",
           "scope_note": "Выбирать полную группу несовместных событий",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.prob.total.s02",
           "title": "Маргинализация",
           "scope_note": "Суммировать условные вероятности с весами, строить дерево",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -8116,7 +8518,8 @@
       "applications_in_catalog": [
         "prob.bayes"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "prob.bayes",
@@ -8145,7 +8548,8 @@
             "2": "Выделить априорные, условные и апостериорные вероятности из текста и объяснить их смысл.",
             "3": "Сравнивать гипотезы после последовательных наблюдений, обосновывая предпосылки."
           },
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.prob.bayes.s02",
@@ -8156,7 +8560,8 @@
             "2": "Самостоятельно построить разбиение, вычислить нормировку и апостериорную вероятность.",
             "3": "Решать нетипичную задачу обратного условного вывода, проверять полноту разбиения и неприменимость формулы при нулевом знаменателе."
           },
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -8195,7 +8600,8 @@
       ],
       "navigation_depth": 8,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "prob.rv",
@@ -8221,14 +8627,16 @@
           "title": "Случайная величина",
           "scope_note": "Задавать числовое отображение исходов и возможные значения",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.prob.rv.s02",
           "title": "Дискретное распределение",
           "scope_note": "Строить таблицу вероятностей, проверять нормировку, вычислять вероятность условия",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -8262,7 +8670,8 @@
         "prob.joint",
         "prob.continuous"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "prob.expectation",
@@ -8287,14 +8696,16 @@
           "title": "Взвешенное среднее",
           "scope_note": "Вычислять ожидание по дискретному распределению",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.prob.expectation.s02",
           "title": "Интерпретация",
           "scope_note": "Использовать линейность и интерпретировать средний результат серии опытов",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -8327,7 +8738,8 @@
         "prob.joint",
         "prob.lln"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "prob.variance",
@@ -8352,14 +8764,16 @@
           "title": "Вычисление",
           "scope_note": "Находить дисперсию и стандартное отклонение по дискретному закону",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.prob.variance.s02",
           "title": "Преобразования",
           "scope_note": "Использовать свойства при сдвиге и масштабировании, объяснять разброс",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -8392,7 +8806,8 @@
         "prob.cov",
         "prob.gaussian"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "prob.bernoulli",
@@ -8417,7 +8832,8 @@
           "title": "Модель испытаний",
           "scope_note": "Определять успех, неудачу и условия одинаковых независимых испытаний",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -8449,7 +8865,8 @@
         "prob.binomial",
         "prob.geometric_dist"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "kind": "canonical",
@@ -8474,14 +8891,16 @@
           "title": "Вероятности числа успехов",
           "scope_note": "Выводить и применять формулу для числа успехов в n независимых испытаниях",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.prob.binomial.s02",
           "title": "Характеристики распределения",
           "scope_note": "Вычислять ожидание и дисперсию числа успехов после освоения соответствующих навыков",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -8510,7 +8929,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 9,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "kind": "canonical",
@@ -8535,14 +8955,16 @@
           "title": "Время до успеха",
           "scope_note": "Вычислять вероятность первого успеха с учетом соглашения об отсчете",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.prob.geometric_dist.s02",
           "title": "Хвост и характеристики",
           "scope_note": "Вычислять хвостовые вероятности и применять сумму геометрической прогрессии",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -8571,7 +8993,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 10,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "prob.continuous",
@@ -8596,7 +9019,8 @@
           "title": "Непрерывная модель",
           "scope_note": "Интерпретировать вероятность интервала как площадь под плотностью",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -8625,7 +9049,8 @@
         "prob.gaussian",
         "prob.exponential_dist"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "kind": "canonical",
@@ -8650,14 +9075,16 @@
           "title": "Форма и параметры",
           "scope_note": "Интерпретировать центр, масштаб и симметрию нормальной кривой",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.prob.gaussian.s02",
           "title": "Вероятности по графику",
           "scope_note": "Интерпретировать площадь, хвосты и интервальные вероятности по данным таблицы или графика",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -8683,7 +9110,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 11,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "kind": "canonical",
@@ -8708,14 +9136,16 @@
           "title": "Модель времени ожидания",
           "scope_note": "Интерпретировать параметр и форму показательной плотности",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.prob.exponential_dist.s02",
           "title": "Вероятности интервалов",
           "scope_note": "Использовать функцию распределения и экспоненциальный хвост",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -8741,7 +9171,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 11,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "prob.lln",
@@ -8766,14 +9197,16 @@
           "title": "Частота и среднее",
           "scope_note": "Объяснять стабилизацию частот и средних при независимых повторениях",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.prob.lln.s02",
           "title": "Ограничения",
           "scope_note": "Различать вероятностную сходимость и гарантированный исход отдельной серии",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -8801,7 +9234,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 9,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "id": "prob.joint",
@@ -8826,14 +9260,16 @@
           "title": "Совместная таблица",
           "scope_note": "Вычислять маргинальные и условные вероятности по таблице",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.prob.joint.s03",
           "title": "Независимость величин",
           "scope_note": "Проверять факторизацию совместного дискретного закона.",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -8861,7 +9297,8 @@
       "applications_in_catalog": [
         "prob.cov"
       ],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     },
     {
       "kind": "canonical",
@@ -8886,14 +9323,16 @@
           "title": "Связь величин",
           "scope_note": "Читать диаграмму рассеяния, интерпретировать знак и силу линейной связи",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         },
         {
           "id": "draft.prob.cov.s02",
           "title": "Коэффициент корреляции",
           "scope_note": "Вычислять в простом случае и различать корреляцию, независимость и причинность",
           "levels": null,
-          "status": "draft"
+          "status": "draft",
+          "validated": false
         }
       ],
       "prerequisites": [
@@ -8919,7 +9358,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 9,
       "applications_in_catalog": [],
-      "domain_id": "mathematics"
+      "domain_id": "mathematics",
+      "validated": false
     }
   ],
   "elementary_dependency_candidates": [
