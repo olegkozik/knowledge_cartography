@@ -1,7 +1,7 @@
 {
   "package_type": "knowledge_cartography_catalog",
   "schema_version": 1,
-  "catalog_version": "mathematics-school-draft-0.1.0",
+  "catalog_version": "mathematics-school-draft-0.1.1",
   "as_of": "2026-12-09",
   "importable_into_current_app": false,
   "status": "review_only",
@@ -18,12 +18,12 @@
     "atomicity": "Атомарность означает независимо проверяемое умение на выбранном уровне детализации, а не математическую неделимость. Проверить фундаментальные умения счета, включая перечисление и взаимно-однозначное соответствие; не дублировать подсчет мощности множества без содержательного основания."
   },
   "statistics": {
-    "canonical_count": 137,
+    "canonical_count": 139,
     "school_foundation_count": 79,
-    "cross_branch_count": 58,
-    "elementary_count": 301,
-    "canonical_edge_count": 234,
-    "elementary_edge_count": 34,
+    "cross_branch_count": 60,
+    "elementary_count": 305,
+    "canonical_edge_count": 238,
+    "elementary_edge_count": 41,
     "conditional_edge_count": 11,
     "level_rubric_count": 22,
     "max_navigation_depth": 14,
@@ -209,7 +209,8 @@
         "num.add_sub",
         "num.signed",
         "set.cardinality",
-        "stat.data"
+        "stat.data",
+        "logic.well_ordering"
       ],
       "domain_id": "mathematics",
       "validated": false
@@ -329,8 +330,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 4,
       "applications_in_catalog": [
-        "geo.basics",
         "geo.area",
+        "geo.basics",
         "stat.data"
       ],
       "domain_id": "mathematics",
@@ -409,10 +410,10 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 3,
       "applications_in_catalog": [
-        "num.order_ops",
         "num.measure",
-        "num.divisibility",
+        "num.order_ops",
         "num.fractions",
+        "num.divisibility",
         "num.powers",
         "alg.expand",
         "comb.rules"
@@ -549,8 +550,8 @@
       "navigation_depth": 4,
       "applications_in_catalog": [
         "num.decimals",
-        "num.rational",
         "num.ratios",
+        "num.rational",
         "alg.rational",
         "prob.axioms"
       ],
@@ -598,6 +599,49 @@
           "levels": null,
           "status": "draft",
           "validated": false
+        },
+        {
+          "id": "draft.num.divisibility.s04",
+          "title": "Доказательство существования деления с остатком",
+          "scope_note": "Для a и положительного b объяснить существование q,r с a=bq+r и 0≤r<b с помощью минимального элемента.",
+          "levels": null,
+          "status": "draft",
+          "validated": false,
+          "educational_scope": "extension",
+          "proposal_source": {
+            "proposal_id": "proposal.num.division_algorithm_proof",
+            "book": {
+              "title": "Книга доказательств",
+              "authors": [
+                "Ричард Хаммак (Richard Hammack)"
+              ],
+              "edition": "Третье издание, версия 3.4; оригинал © 2018; неофициальный русский перевод, дата перевода не установлена",
+              "language": "ru"
+            },
+            "evidence": [
+              {
+                "chapter": "1. Множества",
+                "section": "1.9",
+                "printed_page": 38,
+                "pdf_page": 38,
+                "reason": "Изложение: Обосновывать алгоритм деления целых."
+              }
+            ],
+            "scope": "Существование деления с остатком; не алгоритм Евклида и не вычислительные признаки.",
+            "action": "Для a и положительного b объяснить существование q,r с a=bq+r и 0≤r<b с помощью минимального элемента.",
+            "report_catalog_version": "mathematics-school-draft-0.1.0"
+          },
+          "prerequisite_proposals": [
+            {
+              "original_id": "proposal.logic.well_ordering",
+              "id": "draft.logic.well_ordering.s01",
+              "reason": "Используется непосредственно при действии «Обосновывать алгоритм деления целых»; конкретизация: Применять принцип хорошей упорядоченности к непустому множеству неотрицательных целых.",
+              "basis": "inferred",
+              "confidence": "medium",
+              "at_level": null,
+              "min_level": null
+            }
+          ]
         }
       ],
       "prerequisites": [
@@ -718,12 +762,12 @@
       ],
       "navigation_depth": 4,
       "applications_in_catalog": [
-        "num.roots",
         "num.round",
+        "num.roots",
         "alg.polynomial",
+        "alg.geom_progression",
         "alg.logarithm",
         "alg.exp_eq",
-        "alg.geom_progression",
         "fun.exponential",
         "set.power",
         "prob.variance"
@@ -791,8 +835,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 5,
       "applications_in_catalog": [
-        "num.percent",
-        "num.round"
+        "num.round",
+        "num.percent"
       ],
       "domain_id": "mathematics",
       "validated": false
@@ -916,10 +960,10 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 5,
       "applications_in_catalog": [
-        "num.rational",
         "num.abs",
-        "num.intervals",
-        "num.modular"
+        "num.rational",
+        "num.modular",
+        "num.intervals"
       ],
       "domain_id": "mathematics",
       "validated": false
@@ -1295,9 +1339,9 @@
       "navigation_depth": 6,
       "applications_in_catalog": [
         "alg.ineq",
-        "fun.domain",
+        "fun.piecewise",
         "fun.range",
-        "fun.piecewise"
+        "fun.domain"
       ],
       "domain_id": "mathematics",
       "validated": false
@@ -1535,9 +1579,9 @@
       "navigation_depth": 7,
       "applications_in_catalog": [
         "alg.expand",
-        "alg.radicals",
-        "alg.equivalence",
         "alg.linear",
+        "alg.equivalence",
+        "alg.radicals",
         "alg.sequences",
         "fun.definition"
       ],
@@ -1605,9 +1649,9 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 8,
       "applications_in_catalog": [
+        "alg.linear",
         "alg.polynomial",
-        "alg.equivalence",
-        "alg.linear"
+        "alg.equivalence"
       ],
       "domain_id": "mathematics",
       "validated": false
@@ -1682,10 +1726,10 @@
       "navigation_depth": 9,
       "applications_in_catalog": [
         "alg.systems",
-        "alg.quadratic",
         "alg.ineq",
-        "alg.exp_eq",
+        "alg.quadratic",
         "alg.arith_progression",
+        "alg.exp_eq",
         "fun.linear"
       ],
       "domain_id": "mathematics",
@@ -1763,8 +1807,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 9,
       "applications_in_catalog": [
-        "alg.identities",
         "alg.factor",
+        "alg.identities",
         "alg.poly_eq",
         "comb.binomial",
         "calc.diff_rules"
@@ -1836,8 +1880,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 9,
       "applications_in_catalog": [
-        "alg.radical_eq",
-        "alg.param"
+        "alg.param",
+        "alg.radical_eq"
       ],
       "domain_id": "mathematics",
       "validated": false
@@ -2227,8 +2271,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 10,
       "applications_in_catalog": [
-        "alg.sign_chart",
         "alg.abs_eq",
+        "alg.sign_chart",
         "alg.param",
         "alg.log_eq",
         "geo.trig_eq"
@@ -2382,10 +2426,10 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 11,
       "applications_in_catalog": [
-        "alg.poly_eq",
         "alg.rational_eq",
-        "alg.radical_eq",
+        "alg.poly_eq",
         "alg.param",
+        "alg.radical_eq",
         "alg.complex",
         "fun.quadratic"
       ],
@@ -2515,9 +2559,9 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 8,
       "applications_in_catalog": [
-        "alg.arith_progression",
         "alg.geom_progression",
         "alg.sigma",
+        "alg.arith_progression",
         "logic.induction",
         "calc.seq_limit"
       ],
@@ -3409,13 +3453,13 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 9,
       "applications_in_catalog": [
-        "fun.properties",
-        "fun.linear",
-        "fun.quadratic",
-        "fun.power",
-        "fun.rational",
-        "fun.transform",
         "fun.piecewise",
+        "fun.linear",
+        "fun.rational",
+        "fun.properties",
+        "fun.power",
+        "fun.quadratic",
+        "fun.transform",
         "fun.exponential",
         "fun.logarithmic",
         "geo.transforms",
@@ -3481,9 +3525,9 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 8,
       "applications_in_catalog": [
-        "fun.domain",
-        "fun.range",
         "fun.graph",
+        "fun.range",
+        "fun.domain",
         "fun.composition",
         "fun.inverse"
       ],
@@ -4523,9 +4567,9 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 5,
       "applications_in_catalog": [
+        "geo.area",
         "geo.parallel",
         "geo.triangles",
-        "geo.area",
         "geo.circle"
       ],
       "domain_id": "mathematics",
@@ -4660,11 +4704,11 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 7,
       "applications_in_catalog": [
-        "geo.quadrilaterals",
-        "geo.similarity",
-        "geo.pythagoras",
         "geo.circle",
         "geo.construction",
+        "geo.similarity",
+        "geo.pythagoras",
+        "geo.quadrilaterals",
         "geo.transforms",
         "geo.solid_rel"
       ],
@@ -4937,8 +4981,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 8,
       "applications_in_catalog": [
-        "geo.coord",
-        "geo.trig_triangle"
+        "geo.trig_triangle",
+        "geo.coord"
       ],
       "domain_id": "mathematics",
       "validated": false
@@ -5285,8 +5329,8 @@
       "navigation_depth": 8,
       "applications_in_catalog": [
         "geo.polyhedra",
-        "geo.solids_round",
-        "geo.spatial_coord"
+        "geo.spatial_coord",
+        "geo.solids_round"
       ],
       "domain_id": "mathematics",
       "validated": false
@@ -5755,7 +5799,8 @@
       "applications_in_catalog": [
         "set.membership",
         "set.cartesian",
-        "comb.graphs"
+        "comb.graphs",
+        "set.russell_paradox"
       ],
       "domain_id": "mathematics",
       "validated": false
@@ -5816,8 +5861,9 @@
       "navigation_depth": 2,
       "applications_in_catalog": [
         "set.cardinality",
+        "set.operations",
         "set.subset",
-        "set.operations"
+        "set.russell_paradox"
       ],
       "domain_id": "mathematics",
       "validated": false
@@ -5885,8 +5931,8 @@
       "navigation_depth": 3,
       "applications_in_catalog": [
         "set.cartesian",
-        "comb.rules",
-        "comb.inclusion"
+        "comb.inclusion",
+        "comb.rules"
       ],
       "domain_id": "mathematics",
       "validated": false
@@ -5924,6 +5970,65 @@
           "levels": null,
           "status": "draft",
           "validated": false
+        },
+        {
+          "id": "draft.set.operations.s03",
+          "title": "Операции над индексированными семействами",
+          "scope_note": "По заданной формуле семейства и индексному множеству вычислить конечное или бесконечное объединение и пересечение, обосновав принадлежность.",
+          "levels": null,
+          "status": "draft",
+          "validated": false,
+          "educational_scope": "extension",
+          "proposal_source": {
+            "proposal_id": "proposal.set.indexed_operations",
+            "book": {
+              "title": "Книга доказательств",
+              "authors": [
+                "Ричард Хаммак (Richard Hammack)"
+              ],
+              "edition": "Третье издание, версия 3.4; оригинал © 2018; неофициальный русский перевод, дата перевода не установлена",
+              "language": "ru"
+            },
+            "evidence": [
+              {
+                "chapter": "1. Множества",
+                "section": "1.8",
+                "printed_page": 33,
+                "pdf_page": 33,
+                "reason": "Изложение: Вычислять объединения и пересечения индексированных семейств."
+              },
+              {
+                "chapter": "1. Множества",
+                "section": "Упражнения к § 1.8",
+                "printed_page": 37,
+                "pdf_page": 37,
+                "reason": "Проверенный блок заданий по разделу; критерий ниже — диагностическая интерпретация, не авторская рубрика."
+              }
+            ],
+            "scope": "Семейства с явным индексным множеством; не общая теория классов.",
+            "action": "По заданной формуле семейства и индексному множеству вычислить конечное или бесконечное объединение и пересечение, обосновав принадлежность.",
+            "report_catalog_version": "mathematics-school-draft-0.1.0"
+          },
+          "prerequisite_proposals": [
+            {
+              "original_id": "draft.set.operations.s01",
+              "id": "draft.set.operations.s01",
+              "reason": "Используется непосредственно при действии «Вычислять объединения и пересечения индексированных семейств»; конкретизация: Вычислять объединение, пересечение и разность.",
+              "basis": "inferred",
+              "confidence": "medium",
+              "at_level": null,
+              "min_level": null
+            },
+            {
+              "original_id": "draft.set.membership.s01",
+              "id": "draft.set.membership.s01",
+              "reason": "Используется непосредственно при действии «Вычислять объединения и пересечения индексированных семейств»; конкретизация: Проверять принадлежность и конечную мощность.",
+              "basis": "inferred",
+              "confidence": "medium",
+              "at_level": null,
+              "min_level": null
+            }
+          ]
         }
       ],
       "prerequisites": [
@@ -6009,7 +6114,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 3,
       "applications_in_catalog": [
-        "set.power"
+        "set.power",
+        "logic.well_ordering"
       ],
       "domain_id": "mathematics",
       "validated": false
@@ -7573,9 +7679,9 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 12,
       "applications_in_catalog": [
-        "calc.chain",
-        "calc.extrema",
         "calc.higher",
+        "calc.extrema",
+        "calc.chain",
         "calc.antiderivative"
       ],
       "domain_id": "mathematics",
@@ -8203,8 +8309,8 @@
       "applications_in_catalog": [
         "prob.count",
         "prob.conditional",
-        "prob.total",
         "prob.geometric",
+        "prob.total",
         "prob.rv"
       ],
       "domain_id": "mathematics",
@@ -8665,10 +8771,10 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 6,
       "applications_in_catalog": [
-        "prob.bernoulli",
         "prob.expectation",
-        "prob.joint",
-        "prob.continuous"
+        "prob.bernoulli",
+        "prob.continuous",
+        "prob.joint"
       ],
       "domain_id": "mathematics",
       "validated": false
@@ -8735,8 +8841,8 @@
       "navigation_depth": 7,
       "applications_in_catalog": [
         "prob.variance",
-        "prob.joint",
-        "prob.lln"
+        "prob.lln",
+        "prob.joint"
       ],
       "domain_id": "mathematics",
       "validated": false
@@ -8802,9 +8908,9 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 8,
       "applications_in_catalog": [
+        "prob.gaussian",
         "prob.lln",
-        "prob.cov",
-        "prob.gaussian"
+        "prob.cov"
       ],
       "domain_id": "mathematics",
       "validated": false
@@ -9360,6 +9466,177 @@
       "applications_in_catalog": [],
       "domain_id": "mathematics",
       "validated": false
+    },
+    {
+      "id": "logic.well_ordering",
+      "kind": "canonical",
+      "title": "Принцип хорошей упорядоченности",
+      "branch_id": "logic",
+      "scope": "school_curriculum_cross_branch",
+      "grade_band_estimate": null,
+      "profile_estimate": "extension",
+      "existing_canonical_candidates": [],
+      "long_term_target_proposal": null,
+      "exam_target": null,
+      "status": "draft",
+      "validated": false,
+      "children": [
+        {
+          "id": "draft.logic.well_ordering.s01",
+          "title": "Применение принципа наименьшего элемента",
+          "scope_note": "Указать множество допустимых целых, обосновать непустоту, выбрать наименьший элемент и использовать его минимальность.",
+          "levels": null,
+          "status": "draft",
+          "validated": false,
+          "educational_scope": "extension",
+          "proposal_source": {
+            "proposal_id": "proposal.logic.well_ordering",
+            "book": {
+              "title": "Книга доказательств",
+              "authors": [
+                "Ричард Хаммак (Richard Hammack)"
+              ],
+              "edition": "Третье издание, версия 3.4; оригинал © 2018; неофициальный русский перевод, дата перевода не установлена",
+              "language": "ru"
+            },
+            "evidence": [
+              {
+                "chapter": "1. Множества",
+                "section": "1.9",
+                "printed_page": 38,
+                "pdf_page": 38,
+                "reason": "Изложение: Применять принцип хорошей упорядоченности к непустому множеству неотрицательных целых."
+              }
+            ],
+            "scope": "Только N и неотрицательные целые; не теорема о вполне упорядочении произвольного множества.",
+            "action": "Указать множество допустимых целых, обосновать непустоту, выбрать наименьший элемент и использовать его минимальность.",
+            "report_catalog_version": "mathematics-school-draft-0.1.0"
+          },
+          "prerequisite_proposals": [
+            {
+              "original_id": "draft.set.subset.s01",
+              "id": "draft.set.subset.s01",
+              "reason": "Используется непосредственно при действии «Применять принцип хорошей упорядоченности к непустому множеству неотрицательных целых»; конкретизация: Проверять включение и перечислять подмножества.",
+              "basis": "inferred",
+              "confidence": "medium",
+              "at_level": null,
+              "min_level": null
+            }
+          ]
+        }
+      ],
+      "prerequisites": [
+        {
+          "id": "set.subset",
+          "at_level": null,
+          "min_level": null,
+          "relation": "candidate",
+          "reason": "Предложено в отчёте книги; порог и необходимость не подтверждены."
+        },
+        {
+          "id": "num.natural",
+          "relation": "candidate",
+          "min_level": null,
+          "at_level": null,
+          "reason": "Нужно понимать порядок неотрицательных целых; порог требует проверки."
+        }
+      ],
+      "applications_external": [],
+      "source_candidates": [],
+      "source_mapping_status": "book_report_candidate",
+      "navigation_depth": 4,
+      "applications_in_catalog": [],
+      "domain_id": "mathematics"
+    },
+    {
+      "id": "set.russell_paradox",
+      "kind": "canonical",
+      "title": "Парадокс Рассела",
+      "branch_id": "sets",
+      "scope": "school_curriculum_cross_branch",
+      "grade_band_estimate": null,
+      "profile_estimate": "extension",
+      "existing_canonical_candidates": [],
+      "long_term_target_proposal": null,
+      "exam_target": null,
+      "status": "draft",
+      "validated": false,
+      "children": [
+        {
+          "id": "draft.set.russell_paradox.s01",
+          "title": "Объяснение противоречия",
+          "scope_note": "Для предполагаемого множества всех множеств, не содержащих себя, вывести противоречие из обоих вариантов принадлежности.",
+          "levels": null,
+          "status": "draft",
+          "validated": false,
+          "educational_scope": "extension",
+          "proposal_source": {
+            "proposal_id": "proposal.set.russell_paradox",
+            "book": {
+              "title": "Книга доказательств",
+              "authors": [
+                "Ричард Хаммак (Richard Hammack)"
+              ],
+              "edition": "Третье издание, версия 3.4; оригинал © 2018; неофициальный русский перевод, дата перевода не установлена",
+              "language": "ru"
+            },
+            "evidence": [
+              {
+                "chapter": "1. Множества",
+                "section": "1.10",
+                "printed_page": 39,
+                "pdf_page": 39,
+                "reason": "Изложение: Разбирать парадокс Рассела."
+              }
+            ],
+            "scope": "Иллюстрация ограничения на образование множеств; не курс аксиоматической теории множеств.",
+            "action": "Для предполагаемого множества всех множеств, не содержащих себя, вывести противоречие из обоих вариантов принадлежности.",
+            "report_catalog_version": "mathematics-school-draft-0.1.0"
+          },
+          "prerequisite_proposals": [
+            {
+              "original_id": "draft.set.membership.s01",
+              "id": "draft.set.membership.s01",
+              "reason": "Используется непосредственно при действии «Разбирать парадокс Рассела»; конкретизация: Проверять принадлежность и конечную мощность.",
+              "basis": "inferred",
+              "confidence": "medium",
+              "at_level": null,
+              "min_level": null
+            },
+            {
+              "original_id": "draft.set.definition.s01",
+              "id": "draft.set.definition.s01",
+              "reason": "Используется непосредственно при действии «Разбирать парадокс Рассела»; конкретизация: Задавать множества перечислением и условием, различать пустое и вложенное множества.",
+              "basis": "inferred",
+              "confidence": "medium",
+              "at_level": null,
+              "min_level": null
+            }
+          ]
+        }
+      ],
+      "prerequisites": [
+        {
+          "id": "set.membership",
+          "at_level": null,
+          "min_level": null,
+          "relation": "candidate",
+          "reason": "Предложено в отчёте книги; порог и необходимость не подтверждены."
+        },
+        {
+          "id": "set.definition",
+          "at_level": null,
+          "min_level": null,
+          "relation": "candidate",
+          "reason": "Предложено в отчёте книги; порог и необходимость не подтверждены."
+        }
+      ],
+      "applications_external": [],
+      "source_candidates": [],
+      "source_mapping_status": "book_report_candidate",
+      "navigation_depth": 3,
+      "applications_in_catalog": [],
+      "domain_id": "mathematics"
     }
   ],
   "elementary_dependency_candidates": [
@@ -9634,6 +9911,62 @@
       "min_level": 1,
       "relation": "hard_candidate",
       "reason": "Логические операции и отрицание."
+    },
+    {
+      "target_id": "draft.set.operations.s03",
+      "prerequisite_id": "draft.set.operations.s01",
+      "at_level": null,
+      "min_level": null,
+      "relation": "candidate",
+      "reason": "Используется непосредственно при действии «Вычислять объединения и пересечения индексированных семейств»; конкретизация: Вычислять объединение, пересечение и разность."
+    },
+    {
+      "target_id": "draft.set.operations.s03",
+      "prerequisite_id": "draft.set.membership.s01",
+      "at_level": null,
+      "min_level": null,
+      "relation": "candidate",
+      "reason": "Используется непосредственно при действии «Вычислять объединения и пересечения индексированных семейств»; конкретизация: Проверять принадлежность и конечную мощность."
+    },
+    {
+      "target_id": "draft.logic.well_ordering.s01",
+      "prerequisite_id": "draft.set.subset.s01",
+      "at_level": null,
+      "min_level": null,
+      "relation": "candidate",
+      "reason": "Используется непосредственно при действии «Применять принцип хорошей упорядоченности к непустому множеству неотрицательных целых»; конкретизация: Проверять включение и перечислять подмножества."
+    },
+    {
+      "target_id": "draft.num.divisibility.s04",
+      "prerequisite_id": "draft.logic.well_ordering.s01",
+      "at_level": null,
+      "min_level": null,
+      "relation": "candidate",
+      "reason": "Используется непосредственно при действии «Обосновывать алгоритм деления целых»; конкретизация: Применять принцип хорошей упорядоченности к непустому множеству неотрицательных целых."
+    },
+    {
+      "target_id": "draft.set.russell_paradox.s01",
+      "prerequisite_id": "draft.set.membership.s01",
+      "at_level": null,
+      "min_level": null,
+      "relation": "candidate",
+      "reason": "Используется непосредственно при действии «Разбирать парадокс Рассела»; конкретизация: Проверять принадлежность и конечную мощность."
+    },
+    {
+      "target_id": "draft.set.russell_paradox.s01",
+      "prerequisite_id": "draft.set.definition.s01",
+      "at_level": null,
+      "min_level": null,
+      "relation": "candidate",
+      "reason": "Используется непосредственно при действии «Разбирать парадокс Рассела»; конкретизация: Задавать множества перечислением и условием, различать пустое и вложенное множества."
+    },
+    {
+      "target_id": "draft.logic.well_ordering.s01",
+      "prerequisite_id": "draft.num.natural.s02",
+      "relation": "candidate",
+      "min_level": null,
+      "at_level": null,
+      "reason": "Порядок чисел необходим для интерпретации минимального элемента; предварительная связь."
     }
   ],
   "conditional_dependency_candidates": [
@@ -9717,142 +10050,144 @@
   ],
   "navigation_topological_order": [
     "num.natural",
-    "set.definition",
-    "logic.props",
     "num.add_sub",
-    "set.membership",
-    "comb.graphs",
-    "logic.implies",
-    "logic.quantifiers",
     "num.mul_div",
-    "set.cardinality",
-    "set.subset",
-    "set.operations",
-    "logic.proof",
-    "num.order_ops",
     "num.measure",
-    "num.divisibility",
+    "num.order_ops",
     "num.fractions",
+    "num.divisibility",
     "num.powers",
-    "set.cartesian",
-    "comb.rules",
-    "set.complement",
-    "comb.inclusion",
-    "prob.space",
-    "logic.contradiction",
-    "num.signed",
-    "geo.basics",
-    "stat.data",
     "num.decimals",
     "num.ratios",
-    "set.power",
-    "comb.permutations",
-    "set.demorgan",
-    "prob.axioms",
-    "num.rational",
-    "num.abs",
-    "num.intervals",
-    "num.modular",
-    "geo.parallel",
-    "geo.area",
-    "stat.sample",
+    "num.signed",
     "num.round",
     "num.percent",
-    "comb.combinations",
-    "prob.count",
-    "prob.conditional",
-    "prob.rv",
-    "alg.expr",
-    "stat.summary",
+    "num.abs",
+    "num.rational",
+    "num.modular",
+    "num.intervals",
     "num.roots",
-    "geo.triangles",
-    "prob.geometric",
-    "prob.independence",
-    "prob.total",
-    "prob.expectation",
-    "alg.expand",
-    "alg.sequences",
-    "fun.definition",
     "num.real",
-    "alg.radicals",
-    "geo.quadrilaterals",
-    "geo.similarity",
-    "geo.pythagoras",
-    "geo.circle",
-    "geo.solid_rel",
-    "prob.bernoulli",
-    "prob.bayes",
-    "prob.variance",
-    "prob.joint",
+    "alg.expr",
+    "alg.expand",
+    "alg.linear",
     "alg.polynomial",
     "alg.equivalence",
-    "alg.linear",
-    "alg.geom_progression",
-    "alg.sigma",
-    "logic.induction",
-    "fun.domain",
-    "fun.range",
-    "fun.graph",
-    "alg.logarithm",
-    "calc.seq_limit",
-    "geo.trig_triangle",
-    "geo.construction",
-    "geo.polyhedra",
-    "geo.solids_round",
-    "prob.binomial",
-    "prob.lln",
-    "prob.cov",
-    "alg.identities",
     "alg.factor",
-    "comb.binomial",
     "alg.systems",
+    "alg.identities",
     "alg.ineq",
-    "alg.arith_progression",
-    "prob.geometric_dist",
-    "fun.composition",
-    "fun.properties",
-    "fun.linear",
-    "fun.power",
-    "fun.transform",
-    "fun.piecewise",
-    "fun.exponential",
-    "geo.transforms",
-    "calc.limit",
-    "prob.continuous",
-    "geo.trig",
+    "alg.abs_eq",
+    "alg.radicals",
     "alg.rational",
     "alg.quadratic",
-    "la.matrix",
-    "alg.abs_eq",
-    "fun.inverse",
-    "geo.coord",
+    "alg.rational_eq",
+    "alg.sequences",
+    "alg.geom_progression",
+    "alg.sigma",
+    "alg.arith_progression",
+    "alg.sign_chart",
+    "alg.poly_eq",
+    "alg.param",
+    "alg.logarithm",
+    "fun.definition",
+    "fun.graph",
+    "fun.exponential",
     "alg.exp_eq",
+    "alg.radical_eq",
     "fun.logarithmic",
+    "alg.log_eq",
+    "alg.complex",
+    "fun.piecewise",
+    "fun.linear",
+    "fun.rational",
+    "fun.range",
+    "fun.domain",
+    "fun.properties",
+    "fun.power",
+    "fun.quadratic",
+    "fun.transform",
+    "fun.composition",
+    "fun.inverse",
+    "geo.basics",
+    "geo.area",
+    "geo.parallel",
+    "geo.triangles",
+    "geo.circle",
+    "geo.construction",
+    "geo.similarity",
+    "geo.pythagoras",
+    "geo.quadrilaterals",
+    "geo.trig_triangle",
+    "geo.transforms",
+    "geo.coord",
+    "geo.solid_rel",
+    "geo.polyhedra",
+    "geo.trig",
+    "geo.trig_id",
+    "geo.spatial_coord",
+    "geo.trig_eq",
+    "geo.solids_round",
+    "set.definition",
+    "set.membership",
+    "set.cardinality",
+    "set.operations",
+    "set.subset",
+    "set.cartesian",
+    "set.complement",
+    "set.power",
+    "set.demorgan",
+    "logic.props",
+    "logic.implies",
+    "logic.proof",
+    "logic.contradiction",
+    "logic.quantifiers",
+    "logic.induction",
+    "comb.graphs",
+    "comb.inclusion",
+    "comb.rules",
+    "comb.permutations",
+    "comb.combinations",
+    "comb.binomial",
+    "la.vector",
+    "la.dot",
+    "la.matrix",
+    "la.det",
+    "calc.seq_limit",
+    "calc.limit",
     "calc.continuity",
     "calc.derivative",
+    "calc.diff_rules",
+    "calc.higher",
+    "calc.extrema",
+    "calc.chain",
+    "calc.antiderivative",
+    "calc.def_integral",
+    "stat.data",
+    "stat.summary",
+    "stat.sample",
+    "prob.space",
+    "prob.axioms",
+    "prob.count",
+    "prob.conditional",
+    "prob.independence",
+    "prob.geometric",
+    "prob.total",
+    "prob.bayes",
+    "prob.rv",
+    "prob.expectation",
+    "prob.variance",
+    "prob.bernoulli",
+    "prob.binomial",
+    "prob.geometric_dist",
+    "prob.continuous",
     "prob.gaussian",
     "prob.exponential_dist",
-    "geo.trig_id",
-    "alg.sign_chart",
-    "fun.rational",
-    "alg.poly_eq",
-    "alg.rational_eq",
-    "alg.radical_eq",
-    "alg.param",
-    "alg.complex",
-    "fun.quadratic",
-    "la.det",
-    "geo.spatial_coord",
-    "la.vector",
-    "alg.log_eq",
-    "calc.diff_rules",
-    "geo.trig_eq",
-    "la.dot",
-    "calc.chain",
-    "calc.extrema",
-    "calc.higher",
-    "calc.antiderivative",
-    "calc.def_integral"
+    "prob.lln",
+    "prob.joint",
+    "prob.cov",
+    "logic.well_ordering",
+    "set.russell_paradox"
   ],
   "domain_id": "mathematics"
 }
