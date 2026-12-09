@@ -34,7 +34,7 @@ function rebuildDerived(d){
   visit(eg,'элементарных связей');
   d.navigation_topological_order=order;
   const kids=N.flatMap(n=>n.children);
-  d.statistics={...d.statistics,canonical_count:N.length,school_foundation_count:N.filter(n=>n.scope==='school_foundation').length,cross_branch_count:N.filter(n=>n.scope!=='school_foundation').length,elementary_count:kids.length,canonical_edge_count:N.reduce((s,n)=>s+n.prerequisites.length,0),elementary_edge_count:d.elementary_dependency_candidates.length,conditional_edge_count:d.conditional_dependency_candidates.length,level_rubric_count:kids.filter(c=>c.levels!==null).length,max_navigation_depth:Math.max(0,...N.map(n=>n.navigation_depth)),validated_canonical_count:N.filter(n=>n.validated).length,validated_elementary_count:kids.filter(c=>c.validated).length};
+  d.statistics={...d.statistics,canonical_count:N.length,school_foundation_count:N.filter(n=>n.scope==='school_foundation').length,cross_branch_count:N.filter(n=>n.scope!=='school_foundation').length,elementary_count:kids.length,canonical_edge_count:N.reduce((s,n)=>s+n.prerequisites.length,0),elementary_edge_count:d.elementary_dependency_candidates.length,conditional_edge_count:d.conditional_dependency_candidates.length,level_rubric_count:kids.filter(c=>c.levels!==null).length,max_navigation_depth:Math.max(0,...N.map(n=>n.navigation_depth)),validated_canonical_count:N.filter(n=>n.validated).length,validated_elementary_count:kids.filter(c=>c.validated).length,validated_level_count:kids.reduce((s,c)=>s+Object.values(c.level_validated||{}).filter(v=>v===true).length,0)};
   return d
 }
 function freshWorkspace(base){return {package_type:'knowledge_cartography_catalog_review',schema_version:1,base_catalog_version:base.catalog_version,catalog:cloneJSON(base),proposals:[],decisions:{},reviewer:''}}
@@ -106,7 +106,7 @@ function acceptProposal(w,item,edit){
   }
   const node=nodes[parent];checkReview(!node.children.some(c=>normalizeTitle(c.title)===normalizeTitle(edit.title)),'Такое название уже есть в выбранной карточке. Проверьте дубликат.');
   let i=1,id;do{id='draft.'+parent+'.s'+String(i++).padStart(2,'0')}while(skills[id]||nodes[id]);
-  const child={id,title:textField(edit.title),scope_note:textField(edit.criterion),levels:null,status:'draft',validated:false,educational_scope:'extension',proposal_source:{proposal_id:p.proposal_id,book:item.book,evidence:Array.isArray(p.evidence)?p.evidence:[],scope:textField(p.scope),action:textField(p.action),report_catalog_version:item.report_catalog_version},prerequisite_proposals:pre};
+  const child={id,title:textField(edit.title),scope_note:textField(edit.criterion),levels:null,level_validated:{'1':false,'2':false,'3':false},status:'draft',validated:false,educational_scope:'extension',proposal_source:{proposal_id:p.proposal_id,book:item.book,evidence:Array.isArray(p.evidence)?p.evidence:[],scope:textField(p.scope),action:textField(p.action),report_catalog_version:item.report_catalog_version},prerequisite_proposals:pre};
   node.children.push(child);node.validated=false;delete node.validation;
   // Only precisely identified elementary prerequisites become graph candidates. Unknown thresholds stay null.
   for(const dep of [...new Map(pre.filter(x=>x.id&&skills[x.id]).map(x=>[x.id,x])).values()])d.elementary_dependency_candidates.push({target_id:id,prerequisite_id:dep.id,at_level:null,min_level:null,relation:'candidate',reason:dep.reason||'Предпосылка предложена в отчёте книги; требуется проверка.'});
@@ -123,6 +123,40 @@ function setValidation(w,id,value,reviewer){
   else delete found.validation;
   rebuildDerived(d);w.catalog=d
 }
+
+function setLevel(w,id,k,value,reviewer,validated){
+  checkReview(['1','2','3'].includes(k),'Неизвестный уровень');
+  const d=cloneJSON(w.catalog),c=d.canonical_skills.flatMap(n=>n.children).find(c=>c.id===id);
+  checkReview(!!c,'Навык не найден');
+  c.level_validated=c.level_validated||{'1':false,'2':false,'3':false};
+  c.level_validation=c.level_validation||{};
+  if(value!==undefined){
+    const t=textField(value);
+    const old=c.levels?.[k]||'';
+    if(t!==old){
+      c.levels=c.levels||{'1':null,'2':null,'3':null};
+      c.levels[k]=t||null;
+      if(!Object.values(c.levels).some(Boolean))c.levels=null;
+      c.level_validated[k]=false;delete c.level_validation[k]
+    }
+  }
+  if(validated!==undefined){
+    checkReview(!validated||!!c.levels?.[k],'Сначала задайте описание уровня');
+    checkReview(!validated||textField(reviewer),'Укажите имя проверяющего');
+    c.level_validated[k]=validated;
+    if(validated)c.level_validation[k]={reviewer:textField(reviewer),reviewed_at:new Date().toISOString()};
+    else delete c.level_validation[k]
+  }
+  if(!Object.keys(c.level_validation).length)delete c.level_validation;
+  rebuildDerived(d);w.catalog=d
+}
+function rubricMarkup(c){
+  return '<div class="rubric">'+['1','2','3'].map(k=>{
+    const v=c.levels?.[k]||'',checked=c.level_validated?.[k]===true;
+    return '<div><b>Уровень '+k+'</b><span>'+esc(v||'Описание не задано')+'</span><label class="validation-line"><input type="checkbox" data-level-validate="'+esc(c.id)+'" data-level="'+k+'" '+(checked?'checked ':'')+(!v?'disabled ':'')+'> '+(checked?'Рубрика проверена':'Рубрика не проверена')+'</label>'+(c.level_validation?.[k]?.reviewer?'<small>'+esc(c.level_validation[k].reviewer)+'</small>':'')+'<details><summary class="faint">Изменить описание</summary><textarea data-level-text="'+esc(c.id)+'" data-level="'+k+'" rows="3">'+esc(v)+'</textarea><button class="action" data-save-level="'+esc(c.id)+'" data-level="'+k+'">Сохранить описание</button></details></div>'
+  }).join('')+'</div>'
+}
+
 function packageFromCatalog(basePackage,d,baseVersion){
   const p=cloneJSON(basePackage);
   p.catalog_version=d.catalog_version;
@@ -190,5 +224,7 @@ function initProposalUI(){
   $('restoreWorkspace').onchange=async()=>{try{const f=$('restoreWorkspace').files[0];if(!f)return;const w=checkWorkspace(JSON.parse(await f.text()),BASE);if(!confirm('Заменить текущий локальный черновик импортированным?'))return;W=w;$('reviewerName').value=W.reviewer||'';refreshWorkspace(false)}catch(e){$('proposalMessage').textContent=e.message}finally{$('restoreWorkspace').value=''}};
   document.addEventListener('click',e=>{const t=e.target.closest('[data-proposal]');if(t){proposalActive=t.dataset.proposal;renderProposals()}});
   document.addEventListener('change',e=>{const t=e.target.closest('[data-validate]');if(!t)return;try{setValidation(W,t.dataset.validate,t.checked,$('reviewerName').value);refreshWorkspace(true);$('validationMessage').textContent='Экспертная отметка сохранена локально.'}catch(err){t.checked=!t.checked;$('validationMessage').textContent=err.message}});
+  document.addEventListener('change',e=>{const t=e.target.closest('[data-level-validate]');if(!t)return;try{setLevel(W,t.dataset.levelValidate,t.dataset.level,undefined,$('reviewerName').value,t.checked);refreshWorkspace(true);$('validationMessage').textContent='Отметка рубрики сохранена локально.'}catch(err){t.checked=!t.checked;$('validationMessage').textContent=err.message}});
+  document.addEventListener('click',e=>{const t=e.target.closest('[data-save-level]');if(!t)return;try{const input=t.parentElement.querySelector('[data-level-text]');setLevel(W,t.dataset.saveLevel,t.dataset.level,input.value,$('reviewerName').value,undefined);refreshWorkspace(true);$('validationMessage').textContent='Описание сохранено; изменённая рубрика требует повторной проверки.'}catch(err){$('validationMessage').textContent=err.message}});
   renderProposals();if(workspaceLoadWarning)$('proposalMessage').textContent=workspaceLoadWarning
 }
