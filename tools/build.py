@@ -23,7 +23,8 @@ def build():
     package['elementary_provenance'] = json.loads((ROOT / 'data/provenance/elementary.json').read_text(encoding='utf-8'))
     (ROOT / 'exports/book-analysis-pilot.json').write_text(json.dumps(package, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
     html = (ROOT / 'web/template.html').read_text(encoding='utf-8')
-    for key, obj in [('__CATALOG_JSON__',catalog), ('__MANIFEST_JSON__',manifest), ('__BOOK_PACKAGE_JSON__',package)]:
+    external = json.loads((ROOT / 'external/catalog-browser.json').read_text(encoding='utf-8'))
+    for key, obj in [('__CATALOG_JSON__',catalog), ('__MANIFEST_JSON__',manifest), ('__BOOK_PACKAGE_JSON__',package), ('__EXTERNAL_CATALOG_JSON__',external)]:
         if html.count(key) != 1:
             raise ValueError(f'Expected exactly one placeholder {key}')
         html = html.replace(key, json_for_html(obj))
