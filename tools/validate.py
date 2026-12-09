@@ -51,13 +51,19 @@ def validate(d, manifest):
         require(set(n['source_candidates'])<=set(d['sources']),'Unknown source '+n['id'])
         require(all(s['source_id'] in d['sources'] for s in n.get('source_notes',[])),'Unknown source note')
         require(n['children'],'Empty canonical node '+n['id'])
+        require(type(n.get('validated')) is bool,'Missing expert validation flag '+n['id'])
+        if n['validated']:
+            require(isinstance(n.get('validation'),dict) and bool(n['validation'].get('reviewer')) and bool(n['validation'].get('reviewed_at')),'Missing review provenance '+n['id'])
         pre=[p['id'] for p in n['prerequisites']]
         require(len(pre)==len(set(pre)) and set(pre)<=ids and n['id'] not in pre,'Invalid prerequisite '+n['id'])
         graph[n['id']]=pre
         for p in n['prerequisites']:
-            require(p['at_level'] in (1,2,3) and p['min_level'] in (1,2,3),'Invalid canonical level')
+            require((p['at_level'] in (1,2,3) and p['min_level'] in (1,2,3)) or (p.get('relation')=='candidate' and p['at_level'] is None and p['min_level'] is None),'Invalid canonical level')
             reverse[p['id']].add(n['id'])
         for c in n['children']:
+            require(type(c.get('validated')) is bool,'Missing expert validation flag '+c['id'])
+            if c['validated']:
+                require(isinstance(c.get('validation'),dict) and bool(c['validation'].get('reviewer')) and bool(c['validation'].get('reviewed_at')),'Missing review provenance '+c['id'])
             require(c['scope_note'].strip() and c['title'].strip(),'Empty elementary criterion')
             require(c['levels'] is None or (set(c['levels'])=={'1','2','3'} and all(isinstance(v,str) and v.strip() for v in c['levels'].values())),'Invalid rubric '+c['id'])
     for n in nodes:
@@ -67,7 +73,7 @@ def validate(d, manifest):
         a,b=e['target_id'],e['prerequisite_id']
         require(a in eids and b in eids and a!=b,'Invalid elementary edge')
         require(b not in elementary[a],'Duplicate elementary edge')
-        require(e['at_level'] in (1,2,3) and e['min_level'] in (1,2,3),'Invalid elementary level')
+        require((e['at_level'] in (1,2,3) and e['min_level'] in (1,2,3)) or (e.get('relation')=='candidate' and e['at_level'] is None and e['min_level'] is None),'Invalid elementary level')
         elementary[a].add(b)
     acyclic(elementary,'elementary candidates')
     for e in d['conditional_dependency_candidates']:
@@ -77,6 +83,7 @@ def validate(d, manifest):
     pos={x:i for i,x in enumerate(order)}
     require(all(pos[p]<pos[n] for n,ps in graph.items() for p in ps),'Topological order violates edge')
     stats={'canonical_count':len(nodes),'school_foundation_count':sum(n['scope']=='school_foundation' for n in nodes),'cross_branch_count':sum(n['scope']!='school_foundation' for n in nodes),'elementary_count':len(kids),'canonical_edge_count':sum(map(len,graph.values())),'elementary_edge_count':len(d['elementary_dependency_candidates']),'conditional_edge_count':len(d['conditional_dependency_candidates']),'level_rubric_count':sum(c['levels'] is not None for c in kids)}
+    stats.update(validated_canonical_count=sum(n['validated'] for n in nodes),validated_elementary_count=sum(c['validated'] for c in kids))
     require(all(d['statistics'][k]==v for k,v in stats.items()),'Stale statistics')
     return stats
 
