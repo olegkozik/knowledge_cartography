@@ -16,6 +16,17 @@ class CatalogTest(unittest.TestCase):
     def test_validation_provenance(self):
         self.d['canonical_skills'][0]['validated']=True
         with self.assertRaises(ValueError): validate(self.d,self.m)
+    def test_level_flags(self):
+        c=self.d['canonical_skills'][0]['children'][0]
+        c['level_validated']['1']=True
+        with self.assertRaises(ValueError): validate(self.d,self.m)
+    def test_level_review_independent(self):
+        c=next(c for n in self.d['canonical_skills'] for c in n['children'] if c['levels'])
+        c['level_validated']['1']=True
+        c['level_validation']={'1':{'reviewer':'test','reviewed_at':'2026-12-09'}}
+        self.d['statistics']['validated_level_count']+=1
+        self.assertEqual(validate(self.d,self.m)['validated_level_count'],1)
+        self.assertFalse(c['validated'])
     def test_duplicate(self):
         self.d['canonical_skills'].append(copy.deepcopy(self.d['canonical_skills'][0]))
         with self.assertRaises(ValueError): validate(self.d,self.m)
