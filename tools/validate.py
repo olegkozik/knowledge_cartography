@@ -65,7 +65,14 @@ def validate(d, manifest):
             if c['validated']:
                 require(isinstance(c.get('validation'),dict) and bool(c['validation'].get('reviewer')) and bool(c['validation'].get('reviewed_at')),'Missing review provenance '+c['id'])
             require(c['scope_note'].strip() and c['title'].strip(),'Empty elementary criterion')
-            require(c['levels'] is None or (set(c['levels'])=={'1','2','3'} and all(isinstance(v,str) and v.strip() for v in c['levels'].values())),'Invalid rubric '+c['id'])
+            require(c['levels'] is None or (isinstance(c['levels'],dict) and set(c['levels'])=={'1','2','3'} and any(c['levels'].values()) and all(v is None or isinstance(v,str) and v.strip() for v in c['levels'].values())),'Invalid rubric '+c['id'])
+            flags=c.get('level_validated')
+            require(isinstance(flags,dict) and set(flags)=={'1','2','3'} and all(type(v) is bool for v in flags.values()),'Invalid level flags '+c['id'])
+            provenance=c.get('level_validation',{})
+            require(isinstance(provenance,dict) and set(provenance)=={k for k,v in flags.items() if v},'Invalid level review provenance '+c['id'])
+            for k,checked in flags.items():
+                if checked:
+                    require(bool((c['levels'] or {}).get(k)) and isinstance(provenance[k],dict) and bool(provenance[k].get('reviewer')) and bool(provenance[k].get('reviewed_at')),'Cannot validate missing level or provenance '+c['id'])
     for n in nodes:
         require(set(n['applications_in_catalog'])==reverse[n['id']],'Reverse links mismatch '+n['id'])
     acyclic(graph,'canonical navigation')
@@ -83,7 +90,7 @@ def validate(d, manifest):
     pos={x:i for i,x in enumerate(order)}
     require(all(pos[p]<pos[n] for n,ps in graph.items() for p in ps),'Topological order violates edge')
     stats={'canonical_count':len(nodes),'school_foundation_count':sum(n['scope']=='school_foundation' for n in nodes),'cross_branch_count':sum(n['scope']!='school_foundation' for n in nodes),'elementary_count':len(kids),'canonical_edge_count':sum(map(len,graph.values())),'elementary_edge_count':len(d['elementary_dependency_candidates']),'conditional_edge_count':len(d['conditional_dependency_candidates']),'level_rubric_count':sum(c['levels'] is not None for c in kids)}
-    stats.update(validated_canonical_count=sum(n['validated'] for n in nodes),validated_elementary_count=sum(c['validated'] for c in kids))
+    stats.update(validated_canonical_count=sum(n['validated'] for n in nodes),validated_elementary_count=sum(c['validated'] for c in kids),validated_level_count=sum(sum(c['level_validated'].values()) for c in kids))
     require(all(d['statistics'][k]==v for k,v in stats.items()),'Stale statistics')
     return stats
 
