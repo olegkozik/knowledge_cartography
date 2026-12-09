@@ -1,0 +1,38 @@
+[
+  {
+    "id": "eedi",
+    "title": "Eedi Misconceptions Graph",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://huggingface.co/datasets/Eedi/Eedi-Misconceptions-Graph",
+    "source_url": "https://huggingface.co/datasets/Eedi/Eedi-Misconceptions-Graph/tree/2ae0839debf73c0ce7dd6578d8ea8b99e7be8631",
+    "attribution": "Eedi, Eedi Misconceptions Graph v1.0, CC BY 4.0. Иерархия и карточки адаптированы для Knowledge Cartography; исходные английские тексты сохранены.",
+    "coverage": "Официальный Eedi v1.0: 2 258 умений, 8 117 заблуждений и 19 294 связей по документации. Загружаются два CSV при выборе источника. Связи с заблуждениями не являются пререквизитами; вес — доля разметок конкретного заблуждения в данном умении, не вероятность ошибки ученика.",
+    "files": [
+      {
+        "name": "construct-map.csv",
+        "url": "https://huggingface.co/datasets/Eedi/Eedi-Misconceptions-Graph/resolve/2ae0839debf73c0ce7dd6578d8ea8b99e7be8631/data/construct-map.csv"
+      },
+      {
+        "name": "misconception-map.csv",
+        "url": "https://huggingface.co/datasets/Eedi/Eedi-Misconceptions-Graph/resolve/2ae0839debf73c0ce7dd6578d8ea8b99e7be8631/data/misconception-map.csv"
+      }
+    ]
+  },
+  {
+    "id": "coherence",
+    "title": "Math Coherence Map · AllenAI",
+    "license": "ODC-BY 1.0",
+    "license_url": "https://opendatacommons.org/licenses/by/1-0/",
+    "url": "https://tools.achievethecore.org/coherence-map/",
+    "source_url": "https://huggingface.co/datasets/allenai/achieve-the-core",
+    "attribution": "Achieve the Core / Student Achievement Partners; derived dataset: Lucy Li, Tal August, Rose E Wang, Luca Soldaini, Courtney Allison, Kyle Lo (AllenAI), achieve-the-core, ODC-BY 1.0. Иерархия отображается в Knowledge Cartography.",
+    "coverage": "Исследовательская выгрузка AllenAI, не прямой экспорт Learning Commons. Узлы — стандарты и их иерархия, связи progress from / progress to / related. Это образовательные последовательности, не доказанные обязательные элементарные пререквизиты. Загружается standards.jsonl.",
+    "files": [
+      {
+        "name": "standards.jsonl",
+        "url": "https://huggingface.co/datasets/allenai/achieve-the-core/resolve/7578d94a2e7f65fd785542987328ce2629b40c90/standards.jsonl"
+      }
+    ]
+  }
+]

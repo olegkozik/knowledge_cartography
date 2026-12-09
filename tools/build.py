@@ -24,13 +24,17 @@ def build():
     (ROOT / 'exports/book-analysis-pilot.json').write_text(json.dumps(package, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
     html = (ROOT / 'web/template.html').read_text(encoding='utf-8')
     external = json.loads((ROOT / 'external/catalog-browser.json').read_text(encoding='utf-8'))
-    for key, obj in [('__CATALOG_JSON__',catalog), ('__MANIFEST_JSON__',manifest), ('__BOOK_PACKAGE_JSON__',package), ('__EXTERNAL_CATALOG_JSON__',external)]:
+    remote = json.loads((ROOT / 'external/remote-sources.json').read_text(encoding='utf-8'))
+    for key, obj in [('__CATALOG_JSON__',catalog), ('__MANIFEST_JSON__',manifest), ('__BOOK_PACKAGE_JSON__',package), ('__EXTERNAL_CATALOG_JSON__',external), ('__EXTERNAL_REMOTE_JSON__',remote)]:
         if html.count(key) != 1:
             raise ValueError(f'Expected exactly one placeholder {key}')
         html = html.replace(key, json_for_html(obj))
     if html.count('__REVIEW_JS__') != 1:
         raise ValueError('Expected one review script placeholder')
     html = html.replace('__REVIEW_JS__', (ROOT / 'web/review.js').read_text(encoding='utf-8'))
+    if html.count('__EXTERNAL_JS__') != 1:
+        raise ValueError('Expected one external catalog script placeholder')
+    html = html.replace('__EXTERNAL_JS__', (ROOT / 'web/external.js').read_text(encoding='utf-8'))
     (ROOT / 'index.html').write_text(html, encoding='utf-8')
     print('Built index.html')
 
