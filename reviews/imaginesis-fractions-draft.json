@@ -1,0 +1,105 @@
+{
+  "package_type": "knowledge_cartography_external_crosswalk_draft",
+  "schema_version": 1,
+  "catalog_version": "mathematics-school-draft-0.1.3",
+  "source_id": "imaginesis_school_maths_2026_10_18",
+  "scope": "num.fractions",
+  "status": "draft_pending_review",
+  "source_counts": {
+    "rows": 473,
+    "by_hierarchy_level": {
+      "1": 6,
+      "2": 50,
+      "3": 416,
+      "4": 1
+    },
+    "edges": 577,
+    "hard": 435,
+    "soft": 142
+  },
+  "reviewed_elementary_ids": [
+    "draft.num.fractions.s01",
+    "draft.num.fractions.s02",
+    "draft.num.fractions.s03",
+    "draft.num.fractions.s04"
+  ],
+  "proposals": [
+    {
+      "target_id": "draft.num.fractions.s02",
+      "action": "consider_split",
+      "external_ids": [
+        "fraction-expand",
+        "fraction-simplify",
+        "fraction-common-denominator",
+        "fractions-compare-unlike"
+      ],
+      "reason": "Отдельно проверяемые действия. Перед декомпозицией проверить границы и правила переноса исторических наблюдений; не переносить баллы автоматически."
+    },
+    {
+      "target_id": "draft.num.fractions.s03",
+      "action": "consider_distinct_criteria",
+      "external_ids": [
+        "fraction-add-subtract-like",
+        "fraction-add-subtract-unlike"
+      ],
+      "reason": "Проверить, достаточно ли разных уровней одного навыка вместо двух отдельных ID."
+    },
+    {
+      "target_id": "draft.num.fractions.s04",
+      "action": "consider_split",
+      "external_ids": [
+        "fraction-times-fraction",
+        "fraction-divide-fraction"
+      ],
+      "reason": "Разные действия; проверка обратной величины и ограничений на деление не должна считаться выполненной по одному умножению."
+    },
+    {
+      "target_id": "draft.num.fractions.s01",
+      "action": "review_scope",
+      "external_ids": [
+        "unit-fractions",
+        "mixed-number-conversion",
+        "fraction-as-division",
+        "fractions-on-number-line"
+      ],
+      "reason": "Проверить границы смысла дроби, положения на прямой, преобразования смешанного числа и обратной величины по всей карте."
+    }
+  ],
+  "dependency_review": [
+    {
+      "skill_slug": "fraction-common-denominator",
+      "requires_slug": "fraction-expand",
+      "strength": "hard",
+      "decision": "candidate",
+      "reason": "Прямое расширение требуется при стандартном приведении; проверить соответствие будущим отдельным ID."
+    },
+    {
+      "skill_slug": "fractions-compare-unlike",
+      "requires_slug": "fraction-common-denominator",
+      "strength": "hard",
+      "decision": "conditional_candidate",
+      "reason": "Общий знаменатель нужен для конкретного метода; возможны другие методы, например сравнение с опорной дробью."
+    },
+    {
+      "skill_slug": "fraction-add-subtract-unlike",
+      "requires_slug": "fraction-common-denominator",
+      "strength": "hard",
+      "decision": "candidate",
+      "reason": "Стандартный метод вычисления; проверить обоснование порога сложности."
+    },
+    {
+      "skill_slug": "probability-single-event",
+      "requires_slug": "fraction-simplify",
+      "strength": "hard",
+      "decision": "conditional_candidate",
+      "reason": "Сокращение требуется только если ожидается несократимая форма ответа."
+    }
+  ],
+  "limitations": [
+    "Первый пилот, не полная сверка 473 записей.",
+    "level в CSV — глубина иерархии, не сложность.",
+    "Часть строк — домены и темы, не элементарные навыки.",
+    "Внешние описания в основном названия; эквивалентность полному критерию не установлена.",
+    "Никаких изменений существующих навыков, рубрик, флагов валидации и зависимостей."
+  ]
+}

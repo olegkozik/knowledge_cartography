@@ -1,0 +1,578 @@
+skill_slug,requires_slug,strength,rationale_en,rationale_pl
+absolute-value,linear-inequality,hard,An inequality with a modulus is two linear inequalities.,Nierownosc z modulem to dwie nierownosci liniowe.
+accumulation,integrals,hard,Integral of the rate of change.,Calka z tempa zmian.
+analytic-lines,linear-function-from-points,hard,Line formula from a point and coefficient.,Wzor prostej z punktu i wspolczynnika.
+analytic-lines,linear-system-elimination,hard,The intersection point is the solution to the system.,Punkt przeciecia to rozwiazanie ukladu.
+angle-classify,directional-lines,soft,A right angle is the perpendicularity of horizontal and vertical lines.,Kąt prosty to prostopadłość linii poziomej i pionowej.
+angle-measure-protractor,angle-classify,hard,"First, see if the angle is acute or obtuse — this selects the scale.","Najpierw widac, czy kat jest ostry czy rozwarty — to wybiera skale."
+angle-sum-polygon,angles-missing-part,hard,The missing angle is the whole 180° or 360° minus the known angles.,Brakujący kąt to całość 180° albo 360° minus znane kąty.
+angles-missing-part,addition-within-1000,soft,The missing part is calculated by subtracting measures.,Brakującą część liczy się odejmowaniem miar.
+angles-missing-part,angle-classify,hard,"Right angle 90° and straight angle 180° form the whole, from which a part is missing.","Kąt prosty 90° i półpełny 180° to całość, z której brakuje części."
+area-decomposition,lattice-polygon-area,hard,Areas of rectangles on a grid.,Pola prostokatow na kratce.
+area-integral,integrals,hard,Definite integral.,Calka oznaczona.
+area-integral,quadratic-equation,hard,Integration limits are the zeros.,Granice calkowania to miejsca zerowe.
+arithmetic-mean,addition-within-1000,hard,The mean starts with the sum of all data.,Średnia zaczyna się od sumy wszystkich danych.
+arithmetic-mean,division-table,hard,The sum is divided by the number of data points.,Sumę dzieli się przez liczbę danych.
+arithmetic-sequence,sequence-terms,hard,The nth term is the term of the sequence given by the formula.,n-ty wyraz to wyraz ciagu ze wzoru.
+average-rate-of-change,linear-function-slope,hard,It is the slope of the secant.,To nachylenie siecznej.
+average-rate-of-change,quadratic-function-value,hard,Values at the endpoints of the interval.,Wartosci na koncach przedzialu.
+bearings,angles-missing-part,hard,Angles at a point and on a line.,Katy przy punkcie i na prostej.
+bernoulli-trials,binomial-coefficient,hard,The number of sequences with k successes is the binomial coefficient.,Liczba ciagow z k sukcesami to symbol Newtona.
+bernoulli-trials,probability-two-stage,hard,Independent trials multiply like stages of a tree.,Proby niezalezne mnozy sie jak etapy drzewa.
+binomial-coefficient,counting-rules,hard,The binomial coefficient counts combinations without order from variations.,Symbol Newtona liczy wybory bez kolejnosci z wariacji.
+binomial-expansion,binomial-coefficient,hard,Expansion coefficients are binomial coefficients.,Wspolczynniki rozwiniecia to symbole Newtona.
+binomial-expansion,special-products,soft,(a + b)^2 is the simplest case.,(a + b)^2 to najprostszy przypadek.
+binomial-product,distributive-property,hard,Each term of one bracket is multiplied by the other bracket.,Każdy wyraz jednego nawiasu mnoży się przez drugi nawias.
+binomial-product,powers-evaluate,soft,Product yields the square of the variable.,Iloczyn daje kwadrat zmiennej.
+bisector-properties,triangle-classify,soft,A point on the perpendicular bisector forms an isosceles triangle with the endpoints.,Punkt symetralnej tworzy z koncami trojkat rownoramienny.
+calendar-calculations,calendar-dates,hard,"The same work with the calendar, over longer periods.","Ta sama praca z kalendarzem, w dluzszych okresach."
+calendar-calculations,multiplication-table,hard,A week is 7 days — conversion involves multiplication.,Tydzien to 7 dni — przeliczenie to mnozenie.
+chebyshev-inequality,expected-value,hard,Expected value and variance.,Wartosc oczekiwana i wariancja.
+chebyshev-inequality,sampling-inference,soft,Sample and its mean.,Proba i jej srednia.
+circle-equation,coordinate-distance-pythagoras,hard,A circle is points at a constant distance from the center.,Okrag to punkty w stalej odleglosci od srodka.
+circle-equation,special-products,hard,Completing the square.,Uzupelnianie do kwadratu.
+circle-line-intersection,circle-equation,hard,Equation of a circle.,Rownanie okregu.
+circle-line-intersection,quadratic-equation,hard,"After substitution, a quadratic equation remains.",Po podstawieniu zostaje rownanie kwadratowe.
+circle-measures,powers-evaluate,soft,The area of a circle is π times the square of the radius; it suffices to compute r·r.,Pole koła to π razy kwadrat promienia; wystarczy iloczyn r·r.
+circle-measures,rectangle-area,soft,The area of a circle is derived from a rectangle with sides πr and r.,Pole koła wyprowadza się z prostokąta o bokach πr i r.
+circle-parts,figure-recognition,soft,Circle and circumference from grades 1-3.,Kolo i okrag z kl. 1-3.
+circle-tangent-line,analytic-lines,hard,Perpendicular line through a point.,Prosta prostopadla przez punkt.
+circle-tangent-line,circle-equation,hard,Center of the circle.,Srodek okregu.
+circles-position,circle-equation,hard,Center and radius from the circle equation.,Srodek i promien z rownania okregu.
+circles-position,coordinate-distance-pythagoras,hard,Distance between centers.,Odleglosc srodkow.
+compare-difference-ratio,division-table,hard,"""How many times larger"" means quotient.",„Ile razy wieksza” to iloraz.
+compare-difference-ratio,written-add-subtract-multidigit,soft,"""How much larger"" means difference of multi-digit numbers.",„O ile wieksza” to roznica liczb wielocyfrowych.
+compare-two-distributions,arithmetic-mean,hard,Averages are compared.,Porownuje sie srednie.
+compare-two-distributions,data-range,hard,Differences in means are measured by the range.,Roznice srednich mierzy sie rozstepem.
+complex-arithmetic,special-products,soft,Multiplying (a + bi)(c + di) like binomials.,Mnozenie (a + bi)(c + di) jak dwumianow.
+complex-conjugate-modulus,complex-arithmetic,hard,Multiplying by the conjugate of the denominator.,Mnozenie przez sprzezenie mianownika.
+complex-conjugate-modulus,coordinate-distance-pythagoras,hard,The modulus is like the distance of a point from the origin.,Modul jak odleglosc punktu od poczatku ukladu.
+complex-polar-form,complex-conjugate-modulus,hard,Modulus of a complex number.,Modul liczby zespolonej.
+complex-polar-form,trig-values,hard,Values of trigonometric functions for special angles.,Wartosci funkcji trygonometrycznych katow szczegolnych.
+complex-polar-operations,complex-polar-form,hard,Trigonometric form and special angles.,Postac trygonometryczna i katy szczegolne.
+complex-quadratic-roots,complex-arithmetic,hard,Root of a negative number via i.,Pierwiastek z liczby ujemnej przez i.
+complex-quadratic-roots,quadratic-equation,hard,Formulas for roots from the discriminant.,Wzory na pierwiastki z wyroznika.
+compound-interest,percent-change,hard,Each period is a raise by p%.,Kazdy okres to podwyzka o p%.
+compound-interest,powers-evaluate,hard,n periods correspond to the power of the factor 1 + p/100.,n okresow to potega czynnika 1 + p/100.
+compound-measure-decimal,decimal-place-value,hard,25 cm is 25 hundredths of a meter — the position of digits after the decimal point.,25 cm to 25 setnych metra — pozycja cyfr po przecinku.
+compound-measure-decimal,unit-convert-length,hard,3 m 25 cm = 3.25 m requires the meter-centimeter relationship.,"3 m 25 cm = 3,25 m wymaga relacji metr-centymetr."
+compound-unit-conversion,distance-speed-time,hard,Speed as a composite unit.,Predkosc jako jednostka zlozona.
+compound-unit-conversion,unit-convert-length,hard,Length unit conversion.,Zamiana jednostek dlugosci.
+conditional-probability,probability-single-event,hard,Conditional probability is the classical model restricted to event B.,Warunkowe to model klasyczny zawezony do zdarzenia B.
+conditional-probability,two-way-table,soft,Frequencies are read from a contingency table.,Liczebnosci czyta sie z tabeli dwudzielczej.
+converse-statement,counterexample,soft,Falsity is shown by a counterexample.,Falsz pokazuje sie kontrprzykladem.
+converse-statement,least-common-multiple,hard,The LCM determines the validity of both directions.,Prawdziwosc obu kierunkow rozstrzyga NWW.
+coordinate-distance-aligned,coordinate-point-read,hard,"First, read the coordinates of both points.",Najpierw trzeba odczytać współrzędne obu punktów.
+coordinate-distance-aligned,integers-distance,soft,Distance along one axis is the distance of numbers on the axis.,Odległość po jednej osi to odległość liczb na osi.
+coordinate-distance-pythagoras,coordinate-distance-aligned,hard,Coordinate differences are the legs of a right triangle.,Roznice wspolrzednych to przyprostokatne.
+coordinate-distance-pythagoras,pythagoras,hard,Distance is the hypotenuse.,Odleglosc to przeciwprostokatna.
+coordinate-point-read,integers-on-number-line,soft,Negative coordinates are numbers on the axis; the US system starts in the first quadrant.,Współrzędne ujemne to liczby na osi; US zaczyna od pierwszej ćwiartki.
+coordinate-transformations,coordinate-point-read,hard,Point coordinates before and after transformation.,Wspolrzedne punktu przed i po przeksztalceniu.
+coordinate-transformations,symmetry-central,soft,A 180-degree rotation is point symmetry with respect to O.,Obrot o 180 stopni to symetria srodkowa wzgledem O.
+correlation-coefficient,data-variance,hard,r divides covariance by the product of standard deviations — without variance or any step.,r dzieli kowariancje przez iloczyn odchylen standardowych — bez wariancji ani kroku.
+correlation-coefficient,linear-model-scatter,soft,r measures how close the points on the scatter plot are to the line.,"r mierzy, jak blisko prostej leza punkty wykresu rozrzutu."
+counterexample,divisibility-rules,hard,Counterexample checks divisibility.,Kontrprzyklad sprawdza sie podzielnoscia.
+counting-rules,combinatorics-simple,hard,Counting rules organize the systematic listing of possibilities.,Reguly zliczania porzadkuja systematyczne wypisywanie mozliwosci.
+counting-rules,multiplication-rule-counting,hard,Permutations and variations are multiple applications of the multiplication rule.,Permutacje i wariacje to wielokrotna regula mnozenia.
+counting-with-conditions,factors-and-multiples,hard,The condition is usually divisibility — multiples are counted.,Warunkiem jest zwykle podzielnosc — liczy sie wielokrotnosci.
+cross-product,dot-product-space,soft,Orthogonality of the result is checked via the dot product.,Prostopadlosc wyniku sprawdza sie iloczynem skalarnym.
+cross-product,vectors-3d,hard,Vector coordinates in space.,Wspolrzedne wektora w przestrzeni.
+cuboid-surface-area,rectangle-area,hard,"The surface is formed by six rectangles, two of each identical.","Powierzchnię tworzy sześć prostokątów, po dwa jednakowe."
+cuboid-surface-area,solids-nets,soft,The net shows all faces at once.,Siatka pokazuje wszystkie ściany naraz.
+cuboid-volume,multiplication-table,hard,Volume is the product of three edges.,Objętość to iloczyn trzech krawędzi.
+cuboid-volume,rectangle-area,hard,Volume is the base area times the height.,Objętość to pole podstawy razy wysokość.
+cyclic-tangential-quadrilateral,inscribed-central-angles,hard,Vertical angles are inscribed angles on complementary arcs.,Katy przeciwlegle to katy wpisane na dopelniajacych lukach.
+cylinder-cone-sphere,circle-measures,hard,The base of a cylinder and a cone is a circle.,Podstawą walca i stożka jest koło.
+cylinder-cone-sphere,prism-volume-surface,soft,A cylinder is calculated like a prism: base area times height.,Walec liczy się jak graniastosłup: podstawa razy wysokość.
+data-distribution-compare,arithmetic-mean,hard,Arithmetic mean.,Srednia arytmetyczna.
+data-distribution-compare,data-median,hard,Median.,Mediana.
+data-distribution-compare,data-plot-read,hard,Reading dot and box plots (grade 6).,Odczyt wykresu kropkowego i pudelkowego (kl. 6).
+data-median,compare-within-1000,hard,The median is read after sorting the data from smallest to largest.,Medianę odczytuje się po uporządkowaniu danych od najmniejszej.
+data-mode,count-objects,hard,The mode is found by counting how many times each value occurs.,"Dominante znajduje sie, liczac, ile razy wystepuje kazda dana."
+data-mode,data-tables-charts,soft,Frequencies are usually recorded in a table or graph.,Liczebnosci zapisuje sie zwykle w tabeli albo na wykresie.
+data-plot-read,data-median,hard,The median and range are read from the graph instead of calculated from the list.,"Mediane i rozstep odczytuje sie z wykresu, zamiast liczyc z listy."
+data-plot-read,data-read-charts,soft,Reading values from a drawing is like with a bar chart.,Odczyt wartosci z rysunku jak przy diagramie slupkowym.
+data-range,addition-within-1000,soft,The range is the difference between extreme values.,Rozstęp to różnica wartości skrajnych.
+data-range,compare-within-1000,hard,The minimum and maximum values are found by comparison.,Najmniejszą i największą wartość znajduje się porównaniem.
+data-read-charts,addition-within-1000,soft,Comparing data usually involves the difference or sum of the recorded values.,Porównanie danych to zwykle różnica albo suma odczytanych wartości.
+data-read-charts,data-interpretation,hard,Reading one value from a diagram is the basis for comparing several.,Odczyt jednej wartości z diagramu to podstawa porównywania kilku.
+data-storage-units,decimal-times-power-of-ten,hard,"The conversion factor of 1000 between kB, MB, and GB involves multiplying by powers of ten.","Przelicznik 1000 miedzy kB, MB i GB to mnozenie przez potege dziesieciu."
+data-variance,arithmetic-mean,hard,Variance measures deviations from the mean.,Wariancja mierzy odchylenia od sredniej.
+data-variance,powers-evaluate,hard,Deviations are squared.,Odchylenia podnosi sie do kwadratu.
+decimal-add-subtract,decimal-place-value,hard,Add digits of the same place value — decimal point under decimal point.,Dodaje się cyfry tych samych rzędów — przecinek pod przecinkiem.
+decimal-add-subtract,written-algorithms,soft,Written arithmetic as for natural numbers.,Rachunek pisemny jak dla liczb naturalnych.
+decimal-divide,decimal-times-power-of-ten,hard,The divisor is converted to a natural number by shifting the decimal point in both numbers.,Dzielnik sprowadza się do liczby naturalnej przesunięciem przecinka w obu liczbach.
+decimal-divide,division-table,hard,"After moving the decimal point, divide as with natural numbers.",Po przesunięciu przecinka dzieli się jak liczby naturalne.
+decimal-multiply,decimal-times-power-of-ten,hard,The number of decimal places in a product results from multiplication by powers of 10.,Liczba cyfr po przecinku iloczynu wynika z mnożenia przez potęgi 10.
+decimal-multiply,multiplication-table,hard,"Multiply as natural numbers, placing the decimal point at the end.","Mnoży się jak liczby naturalne, przecinek stawia na końcu."
+decimal-place-value,place-value-3digit,hard,Decimal places extend the positional system of natural numbers.,Rzędy po przecinku przedłużają system pozycyjny liczb naturalnych.
+decimal-place-value,unit-fractions,hard,The digit in the tenths place is the number of parts of 1/10.,Cyfra dziesiątych to liczba części po 1/10.
+decimal-times-power-of-ten,decimal-place-value,hard,Shifting the decimal point changes the place value of each digit.,Przesunięcie przecinka to zmiana rzędu każdej cyfry.
+decimal-to-fraction,decimal-place-value,hard,"Denominators of 10, 100, 1000 result from the place value of the last digit.","Mianownik 10, 100, 1000 wynika z rzędu ostatniej cyfry."
+decimal-to-fraction,fraction-simplify,soft,The result is usually written in irreducible form.,Wynik zapisuje się zwykle w postaci nieskracalnej.
+decimals-compare,compare-within-1000,soft,"The same rule as for natural numbers, after aligning orders.","Ta sama reguła co dla liczb naturalnych, po wyrównaniu rzędów."
+decimals-compare,decimal-place-value,hard,Comparison proceeds place by place from the highest.,Porównanie idzie rząd po rzędzie od najwyższego.
+decimals-on-number-line,decimal-place-value,hard,A scale with intervals of 0.1 or 0.01 represents the tenths or hundredths place.,"Podziałka co 0,1 albo 0,01 to rząd dziesiątych albo setnych."
+decimals-on-number-line,number-line,hard,Reading and marking on the axis as for natural numbers.,Odczyt i zaznaczanie na osi jak dla liczb naturalnych.
+decimals-round,decimal-place-value,hard,Round to the specified decimal place.,Zaokrągla się do wskazanego rzędu po przecinku.
+decimals-round,rounding-10-100,soft,The same rule: the result is determined by the digit of the lower order.,Ta sama reguła: o wyniku decyduje cyfra rzędu niżej.
+density-modeling,cuboid-volume,hard,Volume of a solid.,Objetosc bryly.
+derivative-graph,function-graph-reading,hard,Intervals and zeros read from the graph.,Przedzialy i miejsca zerowe odczytane z wykresu.
+derivative-graph,monotonicity-extrema,hard,"Sign of the derivative, monotonicity, and extrema.",Znak pochodnej a monotonicznosc i ekstrema.
+derivatives,average-rate-of-change,hard,The derivative is the limit of the average rate of change.,Pochodna to granica sredniego tempa zmian.
+derivatives,polynomial-operations,hard,Operations on polynomials.,Dzialania na wielomianach.
+differential-equation-linear,derivatives,hard,Checking the solution requires a derivative.,Sprawdzenie rozwiazania wymaga pochodnej.
+differential-equation-linear,exponential-function-value,hard,The solution is an exponential function.,Rozwiazanie to funkcja wykladnicza.
+differential-equation-linear,integrals,soft,Primitive function (y′ = f).,Funkcja pierwotna (y′ = f).
+distance-speed-time,unit-rate,hard,Speed is distance per unit of time — the value per unit.,Predkosc to droga na jednostke czasu — wartosc dla jednostki.
+distributive-property,like-terms,hard,"After multiplying, combine like terms.",Po wymnożeniu porządkuje się wyrazy podobne.
+distributive-property,signed-multiply-divide,soft,Multiply coefficients with signs.,Mnoży się współczynniki ze znakami.
+divisibility-rules,factors-and-multiples,hard,The rule determines whether a number is a multiple of the divisor.,"Cecha rozstrzyga, czy liczba jest wielokrotnością dzielnika."
+divisibility-rules,odd-even,soft,The divisibility rule for 2 is evenness.,Cecha podzielności przez 2 to parzystość.
+divisibility-rules,place-value-3digit,soft,"The rules read the units digit, tens digit, and the sum of digits.","Cechy czytają cyfry jedności, dziesiątek i sumę cyfr."
+dot-product,vectors-basic,hard,Vector coordinates.,Wspolrzedne wektorow.
+dot-product-space,dot-product,hard,Scalar product on a plane.,Iloczyn skalarny na plaszczyznie.
+dot-product-space,trig-values,soft,Angle from the cosine value.,Kat z wartosci cosinusa.
+dot-product-space,vectors-3d,hard,Coordinates and vector length in space.,Wspolrzedne i dlugosc wektora w przestrzeni.
+elapsed-time-hms,clock-reading,soft,Hours are given in clock notation.,Godziny podaje sie w zapisie zegarowym.
+elapsed-time-hms,time-duration,hard,"The same time calculation, exceeding a full hour.","Ten sam rachunek czasu, przekraczajacy pelna godzine."
+ellipse-hyperbola-foci,circle-equation,hard,Equation of a second-degree curve in a system.,Rownanie krzywej stopnia drugiego w ukladzie.
+ellipse-hyperbola-foci,pythagoras,hard,"c² = a² - b² (ellipse), c² = a² + b² (hyperbola).","c^2 = a^2 - b^2 (elipsa), c^2 = a^2 + b^2 (hiperbola)."
+equation-both-sides,distributive-property,soft,The equation may contain parentheses.,Równanie bywa z nawiasem.
+equation-both-sides,equation-two-step,hard,"After collecting unknowns on one side, a two-step equation remains.",Po zebraniu niewiadomych po jednej stronie zostaje równanie dwukrokowe.
+equation-both-sides,like-terms,hard,Terms with unknowns are reduced like like terms.,Wyrazy z niewiadomą redukuje się jak wyrazy podobne.
+equation-check-solution,expression-evaluate,hard,Checking means calculating both sides after substituting the number.,Sprawdzenie to obliczenie obu stron po podstawieniu liczby.
+equation-from-context,equation-one-step,hard,A constructed equation is solved like a single-operation equation.,Ulozone rownanie rozwiazuje sie jak rownanie jednodzialaniowe.
+equation-one-step,inverse-operations-check,soft,The equation is solved by inverse operation.,Rownanie rozwiazuje sie dzialaniem odwrotnym.
+equation-one-step,placeholder-equation,hard,"The same unknown as in the window from grades 1-3, written as a letter.","Ta sama niewiadoma co w okienku z kl. 1-3, zapisana litera."
+equation-two-step,equation-check-solution,soft,The solution is checked by substitution.,Rozwiązanie sprawdza się podstawieniem.
+equation-two-step,integers-add-subtract,hard,Moving terms along with their signs.,Przenosi się wyrazy ze znakami.
+equation-two-step,placeholder-equation,soft,An equation with a blank is solved by inverse operation.,Równanie z okienkiem to rozwiązywanie przez działanie odwrotne.
+estimate-calculation,rounding-10-100,hard,It is estimated on rounded numbers.,Szacuje sie na liczbach zaokraglonych.
+events-independence,probability-combinatorial,hard,Probability of an event.,Prawdopodobienstwo zdarzenia.
+expected-value,arithmetic-mean,hard,Expected value is the weighted average with probabilities.,Wartosc oczekiwana to srednia wazona prawdopodobienstwami.
+expected-value,probability-single-event,hard,The weights are the probabilities of the values.,Wagami sa prawdopodobienstwa wartosci.
+exponential-equation,equation-two-step,hard,Exponents yield a linear equation.,Wykladniki daja rownanie liniowe.
+exponential-equation,power-rules,hard,Equality of powers with the same base implies equality of exponents.,Rownosc poteg o tej samej podstawie daje rownosc wykladnikow.
+exponential-function-value,linear-function-value,soft,The value of a function for an argument — the same operation as for a linear function.,Wartosc funkcji dla argumentu — ta sama czynnosc co dla liniowej.
+exponential-function-value,powers-evaluate,hard,The value is the power of the base.,Wartosc to potega podstawy.
+exponential-function-value,powers-negative-exponent,hard,A negative argument gives the reciprocal.,Argument ujemny daje odwrotnosc.
+exponential-vs-linear,exponential-function-value,hard,Values of b^x at integer points.,Wartosci b^x w punktach calkowitych.
+exponential-vs-linear,linear-function-value,hard,Values of a linear function.,Wartosci funkcji liniowej.
+expression-evaluate,integers-add-subtract,soft,Variable values can be negative.,Wartości zmiennych bywają ujemne.
+expression-evaluate,order-of-operations-brackets,hard,"After substitution, numbers are calculated in a fixed order of operations.",Po podstawieniu liczb liczy się w ustalonej kolejności działań.
+expression-evaluate,powers-evaluate,soft,A monomial may contain the square of a variable.,Jednomian może zawierać kwadrat zmiennej.
+expression-from-words,expression-evaluate,hard,One must understand what the letter in the expression means.,"Trzeba rozumiec, co znaczy litera w wyrazeniu."
+expression-simple-evaluate,order-of-operations-brackets,hard,"After substitution, calculate according to the order of operations.",Po podstawieniu liczy sie wg kolejnosci dzialan.
+expression-structure,exponential-function-value,soft,Exponential function.,Funkcja wykladnicza.
+expression-structure,like-terms,hard,Like terms and algebraic sum components.,Wyrazy podobne i skladniki sumy algebraicznej.
+factors-and-multiples,division-table,hard,The divisor is checked by division without remainder.,Dzielnik sprawdza się dzieleniem bez reszty.
+factors-and-multiples,multiplication-table,hard,A pair of divisors is a pair of factors of the product.,Para dzielników to para czynników iloczynu.
+formula-rearrange,equation-two-step,hard,"The same moves as in an equation: subtract, then divide.","Te same ruchy co w rownaniu: odejmij, potem podziel."
+fraction-add-subtract-like,unit-fractions,hard,Add numbers of parts of the same size 1/b.,Dodaje się liczby części tej samej wielkości 1/b.
+fraction-add-subtract-unlike,fraction-add-subtract-like,hard,"After simplifying, the task is adding fractions with the same denominator.",Po sprowadzeniu zadanie jest dodawaniem ułamków o jednakowych mianownikach.
+fraction-add-subtract-unlike,fraction-common-denominator,hard,The first step is bringing to a common denominator.,Pierwszy krok to sprowadzenie do wspólnego mianownika.
+fraction-as-division,unit-fractions,hard,"a/b is read as 'a parts of size 1/b', and dividing a whole into b parts gives the same result.","a/b czyta się jako a części po 1/b, a podział a całości na b osób daje tyle samo."
+fraction-common-denominator,fraction-expand,hard,Each fraction is expanded to a common denominator.,Każdy ułamek rozszerza się do wspólnego mianownika.
+fraction-divide-fraction,fraction-divide-unit-whole,soft,The case with unit fractions builds intuition for quotients.,Przypadek z ułamkiem jednostkowym buduje intuicję ilorazu.
+fraction-divide-fraction,fraction-times-fraction,hard,Division is changed to multiplication by the reciprocal.,Dzielenie zamienia się na mnożenie przez odwrotność.
+fraction-divide-unit-whole,fraction-times-whole,soft,Division is checked by multiplication.,Dzielenie sprawdza się mnożeniem.
+fraction-divide-unit-whole,unit-fractions,hard,Quotient is calculated as the number of parts of size 1/b.,Iloraz liczy się jako liczbę części wielkości 1/b.
+fraction-expand,multiplication-table,hard,The numerator and denominator are multiplied by the same number.,Licznik i mianownik mnoży się przez tę samą liczbę.
+fraction-expand,unit-fractions,hard,"Extension changes the number and size of parts, assuming a fraction a/b as a parts of 1/b.","Rozszerzenie zmienia liczbę i wielkość części, więc zakłada ułamek a/b jako a części po 1/b."
+fraction-multiplication-scaling,fraction-times-whole,hard,Determining whether a product is greater or smaller assumes knowledge of multiplying a fraction by a number.,"Ocena, czy iloczyn jest większy czy mniejszy, zakłada znajomość mnożenia ułamka przez liczbę."
+fraction-of-quantity,division-table,hard,1/b of a quantity is the quantity divided by b.,1/b wielkości to wielkość podzielona przez b.
+fraction-of-quantity,unit-fractions,hard,"First 1/b of the quantity, then a such parts.","Najpierw 1/b wielkości, potem a takich części."
+fraction-simplify,division-table,hard,The numerator and denominator are divided by their greatest common divisor.,Licznik i mianownik dzieli się przez wspólny dzielnik.
+fraction-simplify,unit-fractions,hard,"Simplification combines parts, thus assuming the fraction a/b as a parts of 1/b.","Skrócenie łączy części, więc zakłada ułamek a/b jako a części po 1/b."
+fraction-times-fraction,fraction-simplify,soft,The result is usually simplified before or during presentation.,Wynik zwykle skraca się przed podaniem albo w trakcie.
+fraction-times-fraction,fraction-times-whole,soft,Multiplication by a number is a special case.,Mnożenie przez liczbę jest przypadkiem szczególnym.
+fraction-times-fraction,multiplication-table,hard,Multiply numerators by numerators and denominators by denominators.,Mnoży się liczniki przez liczniki i mianowniki przez mianowniki.
+fraction-times-whole,fraction-add-subtract-like,soft,Product is sometimes introduced as repeated addition of the same fraction.,Iloczyn bywa wprowadzany jako wielokrotne dodawanie tego samego ułamka.
+fraction-times-whole,unit-fractions,hard,n · a/b means n times 'a parts of size 1/b'.,n · a/b to n razy po a części wielkości 1/b.
+fraction-to-decimal,decimal-place-value,hard,The result is read from the rows after the decimal point.,Wynik odczytuje się z rzędów po przecinku.
+fraction-to-decimal,fraction-expand,hard,"Fractions with denominators 2, 4, 5, 20, 25 can be expanded to 10, 100, 1000.","Ułamek o mianowniku 2, 4, 5, 20, 25 rozszerza się do 10, 100, 1000."
+fraction-to-repeating-decimal,fraction-as-division,hard,The expansion is obtained by dividing the numerator by the denominator.,Rozwinięcie powstaje z dzielenia licznika przez mianownik.
+fraction-to-repeating-decimal,fraction-to-decimal,hard,An infinite expansion is a case where extension to 10^k is impossible.,"Rozwinięcie nieskończone to przypadek, w którym rozszerzenie do 10^k jest niemożliwe."
+fractions-compare-unlike,fraction-common-denominator,hard,Comparison proceeds by bringing to a common denominator (or numerator).,Porównanie idzie przez sprowadzenie do wspólnego mianownika (albo licznika).
+fractions-on-number-line,number-line,soft,The number line is known from natural numbers.,Oś liczbowa jest znana z liczb naturalnych.
+fractions-on-number-line,unit-fractions,hard,"The 0-1 segment is divided into b equal parts, and a of them are counted.",Odcinek 0-1 dzieli się na b równych części i odlicza a z nich.
+function-comparison,function-graph-reading,hard,One function from the graph.,Jedna funkcja z wykresu.
+function-comparison,quadratic-vertex-form,hard,Maximum value from the canonical form.,Najwieksza wartosc z postaci kanonicznej.
+function-composition,linear-function-value,hard,The value of the inner function.,Wartosc funkcji wewnetrznej.
+function-composition,quadratic-function-value,hard,The value of the outer function.,Wartosc funkcji zewnetrznej.
+function-graph-reading,coordinate-point-read,hard,Graph point coordinates.,Wspolrzedne punktu wykresu.
+function-graph-reading,quadratic-vertex-form,soft,The vertex of the parabola determines monotonicity and the range.,Wierzcholek paraboli wyznacza monotonicznosc i zbior wartosci.
+function-limits,polynomial-factoring,hard,Canceling a factor.,Skracanie czynnika.
+function-limits,sequence-limit,soft,Limit of a sequence.,Granica ciagu.
+geometric-constructions,bisector-properties,soft,Construction of perpendicular bisector and angle bisector uses their properties.,Konstrukcja symetralnej i dwusiecznej korzysta z ich wlasnosci.
+geometric-constructions,triangle-inequality,soft,A triangle from three segments exists only under the triangle inequality.,Trojkat z trzech odcinkow istnieje tylko przy nierownosci trojkata.
+geometric-constructions-circle,geometric-constructions,hard,Perpendicular bisector and marking a segment with a compass (D4.3).,Symetralna i odkladanie odcinka cyrklem (D4.3).
+geometric-constructions-circle,regular-polygon-properties,soft,Regular polyhedron (E4.15).,Wielokat foremny (E4.15).
+geometric-design-optimization,optimization,hard,Maximum value of a quadratic function.,Najwieksza wartosc funkcji kwadratowej.
+geometric-design-optimization,rectangle-area,soft,Area of a rectangle.,Pole prostokata.
+geometric-sequence,powers-evaluate,hard,The term contains a power of a quotient.,Wyraz zawiera potege ilorazu.
+geometric-sequence,sequence-terms,hard,The nth term is the term of the sequence given by the formula.,n-ty wyraz to wyraz ciagu ze wzoru.
+geometric-series,geometric-sequence,hard,A series is the sum of terms of a geometric sequence.,Szereg to suma wyrazow ciagu geometrycznego.
+geometric-series,sequence-limit,soft,The sum of a series is the limit of partial sums.,Suma szeregu to granica sum czesciowych.
+graph-change-over-time,coordinate-point-read,hard,Reading a graph means reading the coordinates of its vertices.,Odczyt wykresu to odczyt wspolrzednych jego wierzcholkow.
+graph-reflections,function-graph-reading,hard,Point and vertex read from the graph of f.,Punkt i wierzcholek odczytane z wykresu f.
+graph-reflections,graph-transformations,soft,Graph translation — the second transformation from the same family.,Przesuniecie wykresu — drugie przeksztalcenie z tej samej rodziny.
+graph-reflections,symmetry-axial,hard,Symmetry with respect to the axis of the coordinate system.,Symetria wzgledem osi ukladu.
+graph-transformations,coordinate-transformations,soft,Translation by a vector in a coordinate system.,Przesuniecie o wektor w ukladzie wspolrzednych.
+graph-transformations,quadratic-vertex-form,hard,Translating a parabola results in canonical form.,Przesuniecie paraboli to postac kanoniczna.
+greatest-common-factor,factors-and-multiples,hard,GCD is chosen from the common divisors of both numbers.,NWD wybiera się ze wspólnych dzielników obu liczb.
+greatest-common-factor,prime-factorization,soft,GCD is the product of common prime factors.,NWD to iloczyn wspólnych czynników pierwszych.
+grouped-frequency-mean,arithmetic-mean,hard,Arithmetic mean.,Srednia arytmetyczna.
+grouped-frequency-mean,weighted-mean,soft,Weighted mean — the same idea with weights.,Srednia wazona — ta sama idea z wagami.
+inscribed-central-angles,tangent-chord,soft,Radii and chords of the same circle.,Promienie i cieciwy tego samego okregu.
+integers-add-subtract,addition-within-1000,soft,Absolute values are added and subtracted like natural numbers.,Wartości bez znaku dodaje i odejmuje się jak liczby naturalne.
+integers-add-subtract,integers-on-number-line,hard,"Addition is a shift to the right, subtraction — to the left on the axis.","Dodanie to przesunięcie w prawo, odjęcie — w lewo na osi."
+integers-compare,compare-within-1000,soft,"For positive numbers, the rule is the same as for natural numbers.",Dla liczb dodatnich reguła jak dla naturalnych.
+integers-compare,integers-on-number-line,hard,The number further to the right on the axis is larger.,Większa jest liczba leżąca na osi dalej w prawo.
+integers-distance,integers-on-number-line,hard,Distance is read as the number of units between points on the axis.,Odległość odczytuje się jako liczbę jednostek między punktami osi.
+integers-in-context,number-line,hard,"The sign of a number indicates direction from zero on the axis (above/below zero, profit/loss).","Znak liczby to kierunek od zera na osi (nad/pod zerem, zysk/strata)."
+integers-in-context,temperature-reading,soft,A thermometer is the first axis with numbers below zero.,Termometr to pierwsza oś z liczbami poniżej zera.
+integers-on-number-line,number-line,hard,"The axis extended to the left from zero, with the same scale.","Oś przedłużona w lewo od zera, ta sama podziałka."
+integrals,derivatives,hard,Integration reverses differentiation.,Calkowanie odwraca rozniczkowanie.
+interval-notation,number-line-inequality,hard,Numbers satisfying the inequality on the number line.,Liczby spelniajace nierownosc na osi.
+inverse-function,equation-two-step,hard,Finding x from y = f(x).,Wyznaczenie x z y = f(x).
+inverse-proportion,proportion-missing-value,hard,"The same value table, but the product is constant, not the quotient.","Ta sama tabela wartości, ale stały jest iloczyn, nie iloraz."
+lattice-points-on-line,coordinate-point-read,hard,A lattice point is a pair of integers.,Punkt kratowy to para liczb calkowitych.
+lattice-points-on-line,greatest-common-factor,soft,The smallest step along a line gives the GCD of the increments.,Najmniejszy krok po prostej daje NWD przyrostow.
+lattice-polygon-area,coordinate-point-read,hard,Side lengths result from the coordinates of the vertices.,Dlugosci bokow wynikaja ze wspolrzednych wierzcholkow.
+lattice-polygon-area,triangle-area,hard,The area of a triangle and trapezoid is calculated using known formulas.,Pole trojkata i trapezu liczy sie znanymi wzorami.
+law-of-cosines-sines,right-triangle-trig,hard,Generalization to an arbitrary triangle.,Uogolnienie na trojkat dowolny.
+least-common-multiple,factors-and-multiples,hard,LCM is chosen from the common multiples of both numbers.,NWW wybiera się ze wspólnych wielokrotności obu liczb.
+least-common-multiple,prime-factorization,soft,LCM is the product of prime factors in their highest powers.,NWW to iloczyn czynników pierwszych w najwyższych krotnościach.
+like-terms,expression-evaluate,soft,Like terms are recognized by those who understand what the expression means.,"Wyrazy podobne rozpoznaje ten, kto rozumie, co znaczy wyrażenie."
+like-terms,integers-add-subtract,soft,Coefficients are added with their signs.,Współczynniki dodaje się ze znakami.
+line-objects,figure-recognition,soft,Recognizing shapes from grades 1-3.,Rozpoznawanie figur z kl. 1-3.
+line-parabola-system,linear-system-elimination,soft,A system of two equations.,Uklad dwoch rownan.
+line-parabola-system,quadratic-equation,hard,"After substitution, a quadratic equation remains.",Po podstawieniu zostaje rownanie kwadratowe.
+line-plane-position,lines-in-space,hard,Parametric form of a line.,Postac parametryczna prostej.
+line-plane-position,planes-in-space,hard,Equation of a plane.,Rownanie plaszczyzny.
+line-plot-fraction-difference,fraction-add-subtract-like,hard,The difference of measurements is subtracting fractions with a common denominator.,Roznica pomiarow to odejmowanie ulamkow o wspolnym mianowniku.
+line-plot-fraction-total,fraction-times-whole,hard,Each column is a fraction times the number of characters.,Kazda kolumna to ulamek razy liczba znakow.
+line-plot-fraction-total,line-plot-fraction-difference,hard,"The same graph reading, then operations on all measurements.","Ten sam odczyt wykresu, potem dzialania na wszystkich pomiarach."
+linear-approximation,derivatives,hard,The value of the derivative at a point.,Wartosc pochodnej w punkcie.
+linear-approximation,tangent-line-derivative,soft,Tangent as the best linear approximation.,Styczna jako najlepsze przyblizenie liniowe.
+linear-equation-special,equation-both-sides,hard,Moving x terms to one side.,Przenoszenie wyrazow z x na jedna strone.
+linear-function-from-points,equation-two-step,hard,Constant term from a linear equation.,Wyraz wolny z rownania liniowego.
+linear-function-from-points,linear-function-slope,hard,Slope from increments.,Wspolczynnik kierunkowy z przyrostow.
+linear-function-point-check,coordinate-point-read,soft,A point is given as a pair of coordinates.,Punkt podany jest parą współrzędnych.
+linear-function-point-check,linear-function-value,hard,Checking means calculating the function value and comparing it with the second coordinate.,Sprawdzenie to obliczenie wartości funkcji i porównanie z drugą współrzędną.
+linear-function-slope,coordinate-point-read,hard,Slope is read from points on the graph.,Nachylenie odczytuje się z punktów wykresu.
+linear-function-slope,linear-function-value,soft,The constant term is the function value for x = 0.,Wyraz wolny to wartość funkcji dla x = 0.
+linear-function-slope,signed-multiply-divide,soft,Slope is the ratio of differences with signs.,Nachylenie to iloraz różnic ze znakami.
+linear-function-value,expression-evaluate,hard,The value of the function is the value of the expression ax + b after substitution.,Wartość funkcji to wartość wyrażenia ax + b po podstawieniu.
+linear-function-zero,equation-two-step,hard,A zero is the solution to the equation ax + b = 0.,Miejsce zerowe to rozwiązanie równania ax + b = 0.
+linear-function-zero,linear-function-value,soft,A zero is the argument for which the function value is 0.,"Miejsce zerowe to argument, dla którego wartość funkcji wynosi 0."
+linear-inequality,equation-two-step,hard,"Transformations as in an equation, plus reversing the sign when dividing by a negative.","Przeksztalcenia jak w rownaniu, plus odwrocenie znaku przy ujemnym dzielniku."
+linear-inequality-two-variables,linear-function-point-check,hard,Checking if a point lies on a line — substituting coordinates.,Czy punkt lezy na prostej — podstawienie wspolrzednych.
+linear-inequality-two-variables,linear-inequality,hard,Linear inequality with one variable.,Nierownosc liniowa z jedna niewiadoma.
+linear-model-meaning,linear-function-slope,hard,Slope.,Wspolczynnik kierunkowy.
+linear-model-scatter,linear-function-value,hard,Prediction is the value of a linear function for a given x.,Przewidywanie to wartosc funkcji liniowej dla danego x.
+linear-programming,linear-system-two,hard,The vertex of the region is the solution to the system of two linear boundary equations.,Wierzcholek obszaru to rozwiazanie ukladu dwoch rownan prostych brzegowych.
+linear-programming,modeling-constraints,hard,The feasible region is a system of inequalities in two variables.,Obszar dopuszczalny to uklad nierownosci w dwoch zmiennych.
+linear-system-3x3,linear-system-elimination,hard,Eliminating a variable as in a 2x2 system.,Eliminacja niewiadomej jak w ukladzie 2x2.
+linear-system-elimination,linear-system-two,hard,Substitution method from grades 7-8.,Uklad przez podstawienie z klas 7-8.
+linear-system-two,equation-both-sides,hard,Substitution reduces the system to a single equation.,Podstawienie sprowadza układ do jednego równania.
+linear-system-word-problems,equation-from-context,soft,Equation from a word problem (grades 5-6).,Rownanie z tresci zadania (kl. 5-6).
+linear-system-word-problems,linear-system-elimination,hard,Solution of a 2x2 system.,Rozwiazanie ukladu 2x2.
+lines-in-space,vectors-3d,hard,A point on a line as a point plus a multiple of the direction vector.,Punkt prostej jako punkt plus wielokrotnosc wektora kierunkowego.
+lines-parallel-perpendicular,angle-classify,soft,Perpendiculars form a right angle.,Prostopadle tworza kat prosty.
+lines3-position,dot-product-space,soft,Scalar product (condition for coplanarity).,Iloczyn skalarny (warunek wspolplaszczyznowosci).
+lines3-position,lines-in-space,hard,Parametric form of a line.,Postac parametryczna prostej.
+logarithm-change-base,logarithm-rules,hard,Base change is the quotient of logarithms with a common base.,Zamiana podstawy to iloraz logarytmow o wspolnej podstawie.
+logarithm-evaluate,powers-evaluate,hard,A logarithm is an exponent of a power.,Logarytm to wykladnik potegi.
+logarithm-evaluate,powers-negative-exponent,hard,The logarithm of a number less than 1 is negative.,Logarytm liczby mniejszej od 1 jest ujemny.
+logarithm-evaluate,rational-exponents,soft,A logarithm can be a fraction.,Logarytm bywa ulamkiem.
+logarithm-rules,logarithm-evaluate,hard,Formulas transform to the logarithm of a known power.,Wzory przeksztalcaja do logarytmu znanej potegi.
+logarithm-rules,power-rules,hard,Logarithm formulas correspond to exponent laws.,Wzory na logarytmy odpowiadaja prawom dzialan na potegach.
+long-division-one-digit,division-table,hard,Each digit of the quotient is a quotient from the multiplication table.,Kazda cyfra ilorazu to iloraz z tabliczki.
+long-division-one-digit,written-add-subtract-multidigit,hard,The remainder at each step is calculated by subtraction.,Reszte w kazdym kroku liczy sie odejmowaniem.
+long-division-one-digit,written-multiply-one-digit,hard,"Under the dividend, write the product of the quotient digit and the divisor.",Pod dzielna zapisuje sie iloczyn cyfry ilorazu i dzielnika.
+long-division-two-digit,estimate-calculation,soft,The quotient digit is estimated by rounding the divisor.,Cyfre ilorazu szacuje sie przez zaokraglenie dzielnika.
+long-division-two-digit,long-division-one-digit,hard,The same long division scheme.,Ten sam schemat dzielenia pisemnego.
+markov-limit,linear-system-3x3,hard,A system of linear equations.,Uklad rownan liniowych.
+markov-limit,matrix-powers,hard,Matrix powers in multi-stage processes (E4.14).,Potegi macierzy w procesach wieloetapowych (E4.14).
+matrix-determinant-3x3,matrix-determinant-inverse,hard,2x2 determinant.,Wyznacznik 2×2.
+matrix-determinant-inverse,matrix-operations,hard,Matrix product (A times inverse yields identity).,Iloczyn macierzy (A razy odwrotna daje jednostkowa).
+matrix-linear-systems,linear-system-elimination,soft,A system of two linear equations.,Uklad dwoch rownan liniowych.
+matrix-linear-systems,matrix-determinant-inverse,hard,Inverse matrix.,Macierz odwrotna.
+matrix-operations,vectors-basic,soft,A vector as a column matrix.,Wektor jako macierz jednokolumnowa.
+matrix-powers,matrix-operations,hard,Matrix product.,Iloczyn macierzy.
+matrix-transformations,matrix-determinant-inverse,soft,Determinant as area scale.,Wyznacznik jako skala pola.
+matrix-transformations,matrix-operations,hard,Matrix times vector.,Macierz razy wektor.
+measurement-accuracy,rectangle-area,hard,Area of a rectangle.,Pole prostokata.
+measurement-accuracy,round-whole-numbers,hard,Rounding numbers.,Zaokraglanie liczb.
+mental-calculation-properties,multiplication-table,hard,A pair of factors must yield a round number from the multiplication table.,Para czynnikow musi dac okragla liczbe z tabliczki.
+mental-calculation-properties,operation-properties,hard,Commutativity and associativity are tools for mental arithmetic.,Przemiennosc i lacznosc sa narzedziem rachunku sprytnego.
+mixed-number-conversion,division-table,soft,The whole number is the quotient of numerator by denominator; the remainder stays in the fraction.,"Liczba całości to iloraz licznika przez mianownik, reszta zostaje w ułamku."
+mixed-number-conversion,unit-fractions,hard,The whole is extracted from a number by parts of size 1/b.,Całości wydziela się z liczby części o wielkości 1/b.
+modeling-constraints,linear-inequality,hard,Linear inequality with one variable.,Nierownosc liniowa z jedna niewiadoma.
+modeling-constraints,linear-inequality-two-variables,hard,Inequality with two variables.,Nierownosc z dwiema niewiadomymi.
+modeling-inequality-one-variable,equation-from-context,hard,Translating word problems into equations.,Przelozenie tresci na rownanie.
+modeling-inequality-one-variable,linear-inequality,hard,Solution of a linear inequality.,Rozwiazanie nierownosci liniowej.
+modeling-linear-relation,linear-function-slope,soft,Slope and y-intercept on the graph.,Wspolczynnik kierunkowy i wyraz wolny na wykresie.
+modeling-linear-relation,linear-model-meaning,hard,Meaning of linear model coefficients.,Znaczenie wspolczynnikow modelu liniowego.
+modeling-with-solids,cylinder-cone-sphere,hard,Volume of a cylinder and cone.,Objetosc walca i stozka.
+money-calculations,division-table,hard,The price of one item in a package is the quotient.,Cena jednej sztuki w pakiecie to iloraz.
+money-calculations,money-shopping-change,hard,"Remainder and total cost as in grades 1-3, but with larger amounts.","Reszta i suma zakupow jak w kl. 1-3, na wiekszych kwotach."
+monotonicity-extrema,derivatives,hard,Sign of the derivative.,Znak pochodnej.
+monotonicity-extrema,quadratic-inequality,hard,Sign of the quadratic derivative.,Znak pochodnej kwadratowej.
+multiplication-rule-counting,combinatorics-simple,hard,The multiplication rule generalizes the systematic listing of possibilities.,Regula mnozenia uogolnia systematyczne wypisywanie mozliwosci.
+natural-logarithm,integrals,soft,Definite integral of an antiderivative.,Calka oznaczona z funkcji pierwotnej.
+natural-logarithm,logarithm-evaluate,hard,Logarithm by definition.,Logarytm z definicji.
+normal-distribution,bernoulli-trials,soft,Binomial expansion approximated by normal distribution.,Rozklad dwumianowy przyblizany normalnym.
+normal-distribution,data-variance,hard,Mean and standard deviation.,Srednia i odchylenie standardowe.
+number-bases,long-division-one-digit,soft,Conversion from decimal involves division with remainder by the base.,Zamiana z dziesiatkowego to dzielenie z reszta przez podstawe.
+number-bases,place-value-multidigit,hard,"The same positional principle, just with a different base.","Ta sama zasada pozycyjna, tylko z inna podstawa."
+number-bases,powers-evaluate,hard,"Expansion in powers of the base (2^3, 5^2).","Rozwiniecie wg poteg podstawy (2^3, 5^2)."
+number-line-inequality,integers-on-number-line,hard,The set is marked on the number line.,Zbior zaznacza sie na osi liczbowej.
+number-pattern-rule,counting-in-steps,hard,A sequence with the rule 'add d' is counting by a constant step.,Ciag z regula „dodaj d” to liczenie o staly krok.
+numerical-iteration,decimals-round,hard,Rounding the result.,Zaokraglanie wyniku.
+numerical-iteration,expression-evaluate,hard,The value of the expression.,Wartosc wyrazenia.
+optimization,quadratic-vertex-form,hard,Extremum of a quadratic function at the vertex.,Ekstremum funkcji kwadratowej w wierzcholku.
+order-of-operations-brackets,order-of-operations,hard,Extending the multiplication rule before addition to include parentheses.,Rozszerza regule mnozenia przed dodawaniem o nawiasy.
+parallelogram-area,rectangle-area,hard,A parallelogram transforms into a rectangle with the same base and height.,Równoległobok przekształca się w prostokąt o tej samej podstawie i wysokości.
+percent-change,percent-of-quantity,hard,Change is the percentage of the original value added or subtracted.,Zmiana to procent pierwotnej wartości dodany albo odjęty.
+percent-find-whole,percent-of-quantity,hard,"Same dependency, the unknown is the whole.","Zależność ta sama, niewiadomą jest całość."
+percent-find-whole,unit-rate,soft,"First 1%, then 100% — reasoning by unity.","Najpierw 1%, potem 100% — rozumowanie przez jedność."
+percent-of-quantity,decimal-to-fraction,soft,25% = 0.25 = 1/4 — conversion simplifies calculation.,"25% = 0,25 = 1/4 — zamiana ulatwia rachunek."
+percent-of-quantity,fraction-of-quantity,hard,A percent is a fraction with denominator 100 — it is calculated like a fraction of a number.,Procent to ulamek o mianowniku 100 — liczy sie go jak ulamek z liczby.
+percent-what-percent,fraction-simplify,soft,The ratio of part to whole simplifies to a fraction with denominator 100.,Stosunek części do całości skraca się do ułamka o mianowniku 100.
+percent-what-percent,percent-of-quantity,hard,The reverse question to finding a percentage of a number.,Pytanie odwrotne do procentu danej liczby.
+periodic-functions,trig-values,soft,Sine on the interval from −1 to 1.,Sinus w przedziale od −1 do 1.
+pie-chart-angle,data-read-charts,hard,Reading diagrams.,Odczyt diagramow.
+pie-chart-angle,fraction-of-quantity,hard,Part of the whole (360°).,Czesc calosci (360°).
+place-value-multidigit,compare-within-1000,soft,"Comparison starts with the highest place value, as with 1000.","Porownanie zaczyna sie od najwyzszego rzedu, jak do 1000."
+place-value-multidigit,place-value-3digit,hard,"The same positional notation, just with more orders.","Ten sam zapis pozycyjny, tylko wiecej rzedow."
+plane-transformations,coordinate-transformations,hard,Translation and rotation of a point (D3.7).,Przesuniecie i obrot punktu (D3.7).
+plane-transformations,symmetry-axial,hard,Axial symmetry.,Symetria osiowa.
+plane-transformations,symmetry-central,soft,Point symmetry is a 180-degree rotation.,Symetria srodkowa to obrot o 180 stopni.
+planes-in-space,dot-product-space,hard,A normal vector perpendicular to every vector in the plane.,Wektor normalny prostopadly do kazdego wektora plaszczyzny.
+planes-in-space,vectors-3d,hard,Coordinates and vector length in space.,Wspolrzedne i dlugosc wektora w przestrzeni.
+point-line-distance,lines-parallel-perpendicular,hard,Distance is measured by a perpendicular segment.,Odleglosc mierzy sie odcinkiem prostopadlym.
+poisson-distribution,bernoulli-trials,soft,Poisson as the limit of the binomial distribution.,Poisson jako granica rozkladu dwumianowego.
+poisson-distribution,exponential-function-value,hard,Factor e^(-lambda).,Czynnik e^(-lambda).
+polar-coordinates,trig-values,hard,x = r·cos φ and y = r·sin φ require precise values of trigonometric functions for special angles.,x = r·cos φ i y = r·sin φ wymagaja dokladnych wartosci funkcji katow szczegolnych.
+polygon-diagonals,figure-recognition,soft,A polyhedron is identified by the number of sides.,Wielokat rozpoznaje sie po liczbie bokow.
+polygon-perimeter,addition-within-1000,hard,The perimeter is the sum of the side lengths.,Obwód to suma długości boków.
+polygon-perimeter,perimeter-rectangle,hard,"The perimeter of a polygon is the same sum of sides as in a rectangle, for n sides.","Obwód wielokąta to ta sama suma boków co w prostokącie, dla n boków."
+polynomial-division,expression-evaluate,hard,The remainder is the value of the polynomial at a point.,Reszta to wartosc wielomianu w punkcie.
+polynomial-division,polynomial-operations,hard,Division is checked by multiplication.,Dzielenie sprawdza sie mnozeniem.
+polynomial-equation,polynomial-factoring,hard,Factorization.,Rozklad na czynniki.
+polynomial-equation,quadratic-equation,hard,Factors of degree 2 and substitution t = x^2.,Czynniki stopnia 2 i podstawienie t = x^2.
+polynomial-factoring,distributive-property,hard,Factoring out is distributivity read backwards.,Wylaczanie przed nawias to rozdzielnosc czytana od konca.
+polynomial-factoring,special-products,hard,Short multiplication formulas read backwards.,Wzory skroconego mnozenia czytane od konca.
+polynomial-graph-zeros,function-graph-reading,hard,Zeros from the graph.,Miejsca zerowe z wykresu.
+polynomial-graph-zeros,polynomial-factoring,soft,A root r is a factor (x - r).,Pierwiastek r to czynnik (x - r).
+polynomial-inequality,polynomial-equation,hard,Zeros from the factored form.,Miejsca zerowe z postaci iloczynowej.
+polynomial-inequality,quadratic-inequality,hard,The axis of signs generalizes the sign of a parabola.,Os znakow uogolnia znak paraboli.
+polynomial-integer-roots,polynomial-division,hard,Remainder theorem: W(k) = 0.,Twierdzenie o reszcie: W(k) = 0.
+polynomial-operations,binomial-product,hard,Polynomial multiplication generalizes binomial multiplication.,Mnozenie wielomianow uogolnia mnozenie dwumianow.
+polynomial-operations,like-terms,hard,Adding polynomials is reducing like terms.,Dodawanie wielomianow to redukcja wyrazow podobnych.
+polynomial-root-count,complex-quadratic-roots,hard,A trinomial without real roots has two complex ones.,Trojmian bez pierwiastkow rzeczywistych ma dwa zespolone.
+polynomial-root-count,polynomial-factoring,hard,Factored form of a polynomial.,Postac iloczynowa wielomianu.
+power-monotonicity,exponential-function-value,hard,Exponential function.,Funkcja wykladnicza.
+power-rules,powers-evaluate,hard,Exponent laws simplify the calculation of products of identical factors.,Prawa działań skracają liczenie iloczynów jednakowych czynników.
+powers-evaluate,decimal-multiply,soft,The power of a decimal fraction is the product of decimal fractions.,Potęga ułamka dziesiętnego to iloczyn ułamków dziesiętnych.
+powers-evaluate,fraction-times-fraction,soft,The power of a fraction is the product of fractions.,Potęga ułamka to iloczyn ułamków.
+powers-evaluate,multiplication-table,hard,A power is the product of identical factors.,Potęga to iloczyn jednakowych czynników.
+powers-negative-exponent,powers-evaluate,hard,a⁻ⁿ is the reciprocal of aⁿ — one must be able to calculate aⁿ.,a⁻ⁿ to odwrotność aⁿ — trzeba umieć obliczyć aⁿ.
+powers-whole-fraction,decimal-multiply,soft,Square of a decimal fraction is the product of decimal fractions.,Kwadrat ulamka dziesietnego to iloczyn ulamkow dziesietnych.
+powers-whole-fraction,fraction-times-fraction,soft,Square of a fraction is the product of fractions.,Kwadrat ulamka to iloczyn ulamkow.
+powers-whole-fraction,multiplication-table,hard,Square of a number is the product of two identical factors.,Kwadrat liczby to iloczyn dwoch jednakowych czynnikow.
+prime-composite,divisibility-rules,soft,The divisibility rule indicates the divisor of a composite number.,Cecha podzielności wskazuje dzielnik liczby złożonej.
+prime-composite,factors-and-multiples,hard,A prime number is a number with exactly two divisors.,Liczba pierwsza to liczba o dokładnie dwóch dzielnikach.
+prime-factorization,divisibility-rules,soft,The next factor is found by divisibility rules.,Kolejny czynnik znajduje się cechą podzielności.
+prime-factorization,prime-composite,hard,It is factored into prime numbers.,"Rozkłada się na czynniki, które są liczbami pierwszymi."
+prism-volume-surface,cuboid-volume,hard,"The volume of a prism is the base area times the height, as in a cuboid.","Objętość graniastosłupa to pole podstawy razy wysokość, jak w prostopadłościanie."
+prism-volume-surface,triangle-area,hard,The base is often a triangle.,Podstawą bywa trójkąt.
+probability-addition-rule,probability-single-event,hard,The sum formula combines probabilities of individual events.,Wzor sumy laczy prawdopodobienstwa pojedynczych zdarzen.
+probability-combinatorial,binomial-coefficient,hard,Sampling without replacement is calculated using the binomial coefficient.,Losowanie bez zwracania liczy sie symbolem Newtona.
+probability-combinatorial,probability-single-event,hard,The classical model is the ratio of favorable outcomes to all outcomes.,Model klasyczny to iloraz liczby wynikow sprzyjajacych i wszystkich.
+probability-single-event,chance-estimation,hard,The number expressing chance orders comparisons 'more/less probable'.,Liczba wyrażająca szansę porządkuje porównania „bardziej/mniej prawdopodobne”.
+probability-single-event,fraction-simplify,hard,Probability is written as an irreducible fraction.,Prawdopodobieństwo zapisuje się ułamkiem nieskracalnym.
+probability-two-stage,combinatorics-simple,hard,Results of two stages are calculated systematically: table or tree.,Wyniki dwóch etapów liczy się systematycznie: tabela albo drzewo.
+probability-two-stage,probability-single-event,hard,A two-stage experiment consists of two simple ones.,Dwuetapowe doświadczenie składa się z dwóch prostych.
+proportion-equation,inverse-proportion,hard,Inverse proportionality.,Proporcjonalnosc odwrotna.
+proportion-equation,powers-evaluate,hard,Powers.,Potegi.
+proportion-equation,proportion-missing-value,hard,Direct proportionality.,Proporcjonalnosc prosta.
+proportion-missing-value,unit-rate,hard,"Rule of three: first value per one, then for the desired number.","Dreisatz: najpierw wartosc na jeden, potem na szukana liczbe."
+proportional-division,ratio-simplify,hard,Parts correspond to terms of the ratio.,Części odpowiadają wyrazom stosunku.
+proportional-division,unit-rate,hard,"First the value of one part, then each part.","Najpierw wartość jednej części, potem każda część."
+pyramid-slant-height,pythagoras,hard,Face height is the hypotenuse of the triangle formed by H and half the edge.,Wysokosc sciany to przeciwprostokatna trojkata z H i polowy krawedzi.
+pyramid-slant-height,solid-elements,soft,You need to know where the lateral face and the height of the pyramid are.,"Trzeba wiedziec, gdzie lezy sciana boczna i wysokosc ostroslupa."
+pyramid-volume-surface,prism-volume-surface,hard,A pyramid has one-third the volume of a prism with the same base and height.,Ostrosłup ma jedną trzecią objętości graniastosłupa o tej samej podstawie i wysokości.
+pyramid-volume-surface,triangle-area,hard,Lateral faces are triangles.,Ściany boczne to trójkąty.
+pythagoras,powers-evaluate,hard,The theorem refers to the squares of the side lengths.,Twierdzenie mówi o kwadratach długości boków.
+pythagoras,roots-evaluate,hard,The side length is the square root of the sum or difference of squares.,Długość boku to pierwiastek z sumy albo różnicy kwadratów.
+quadratic-equation,roots-evaluate,hard,Root of the discriminant.,Pierwiastek z wyroznika.
+quadratic-equation,special-products,hard,Factored form and short multiplication formulas.,Postac iloczynowa i wzory skroconego mnozenia.
+quadratic-extreme-interval,quadratic-vertex-form,hard,The vertex is a candidate if it lies within the interval.,"Wierzcholek jest kandydatem, gdy lezy w przedziale."
+quadratic-formula-from-graph,function-graph-reading,hard,Vertex and lattice point read from the graph.,Wierzcholek i punkt kratowy odczytane z wykresu.
+quadratic-formula-from-graph,quadratic-vertex-form,hard,Canonical form a(x - p)^2 + q.,Postac kanoniczna a(x - p)^2 + q.
+quadratic-function-value,expression-evaluate,hard,Substitution into the formula.,Podstawienie do wzoru.
+quadratic-function-value,powers-evaluate,hard,Square of the argument.,Kwadrat argumentu.
+quadratic-graph-sketch,quadratic-equation,hard,Zeros.,Miejsca zerowe.
+quadratic-graph-sketch,quadratic-vertex-form,hard,The vertex of the parabola.,Wierzcholek paraboli.
+quadratic-inequality,linear-inequality,hard,Write the solution as an interval.,Zapis rozwiazania przedzialem.
+quadratic-inequality,quadratic-equation,hard,The zeros of the parabola are the roots of the equation.,Miejsca zerowe paraboli to pierwiastki rownania.
+quadratic-parameter,quadratic-equation,hard,Discriminant and number of solutions.,Wyroznik i liczba rozwiazan.
+quadratic-parameter,vieta-formulas,hard,Product of roots from Vieta's formulas.,Iloczyn pierwiastkow ze wzorow Viete'a.
+quadratic-vertex-form,quadratic-function-value,hard,q is the value of the function at p.,q to wartosc funkcji w p.
+quadratic-vertex-form,special-products,soft,The canonical form is the square of a binomial.,Postac kanoniczna to kwadrat dwumianu.
+quadrilateral-angle-properties,angle-sum-polygon,hard,Sum of angles of a quadrilateral is 360 degrees.,Suma katow czworokata 360 stopni.
+quadrilateral-angle-properties,quadrilateral-classify,hard,"Properties of parallelograms, rhombuses, and trapezoids.","Wlasnosci rownolegloboku, rombu i trapezu."
+quadrilateral-classify,figure-recognition,hard,Recognizing rectangles and squares from grades 1-3.,Rozpoznanie prostokata i kwadratu z kl. 1-3.
+radian-measure,fraction-simplify,hard,A multiple of π as an irreducible fraction.,Wielokrotnosc π jako ulamek nieskracalny.
+radian-measure,trig-values,soft,Special angles in radians.,Katy szczegolne w radianach.
+ratio-simplify,fraction-simplify,hard,A ratio simplifies like a fraction — by the common divisor.,Stosunek skraca sie jak ulamek — przez wspolny dzielnik.
+rational-equation,equation-both-sides,hard,"After transformation, a linear equation remains.",Po przeksztalceniu zostaje rownanie liniowe.
+rational-equation,rational-expressions,hard,Domain and multiplication by the denominator.,Dziedzina i mnozenie przez mianownik.
+rational-exponents,power-rules,hard,A rational exponent extends exponent laws.,Wykladnik wymierny rozszerza prawa dzialan na potegach.
+rational-exponents,powers-negative-exponent,soft,A negative exponent gives the reciprocal.,Wykladnik ujemny daje odwrotnosc.
+rational-exponents,roots-nth,hard,The denominator of the exponent is the root degree.,Mianownik wykladnika to stopien pierwiastka.
+rational-expressions,fraction-add-subtract-unlike,hard,"Common denominator, as with fractions.",Wspolny mianownik jak przy ulamkach.
+rational-expressions,polynomial-factoring,hard,Canceling requires factoring the numerator and denominator.,Skracanie wymaga rozkladu licznika i mianownika.
+rational-multistep,fraction-of-quantity,hard,Each step is a fraction of a given number.,Kazdy krok to ulamek danej liczby.
+reciprocal-function,inverse-proportion,hard,Inverse proportionality: x · y = a.,Proporcjonalnosc odwrotna: x · y = a.
+rectangle-area,area-by-tiling,hard,The formula a · b simplifies counting unit squares.,Wzór a · b skraca liczenie kwadratów jednostkowych.
+rectangle-area,multiplication-table,hard,Area is the product of side lengths.,Pole to iloczyn długości boków.
+regular-polygon-angle,angle-sum-polygon,hard,Sum of angles of a polygon generalizes the sum of angles of a triangle and quadrilateral.,Suma katow wielokata uogolnia sume katow trojkata i czworokata.
+regular-polygon-properties,regular-polygon-angle,hard,Interior angle of a regular n-gon (grades 7-8).,Kat wewnetrzny n-kata foremnego (kl. 7-8).
+relative-frequency-estimate,fraction-of-quantity,hard,Expected value is a fraction of the number of trials.,Oczekiwana liczba to ułamek z liczby prób.
+relative-frequency-estimate,probability-single-event,hard,Prediction starts with the probability of a single outcome.,Przewidywanie zaczyna się od prawdopodobieństwa jednego wyniku.
+relative-frequency-from-trials,fraction-simplify,soft,Frequency is written as an irreducible fraction.,Czestosc zapisuje sie ulamkiem nieskracalnym.
+relative-frequency-from-trials,probability-single-event,hard,Estimation takes the form of the probability of one outcome.,Szacunek ma postac prawdopodobienstwa jednego wyniku.
+repeating-decimal-to-fraction,fraction-simplify,soft,The result simplifies to irreducible form.,Wynik skraca sie do postaci nieskracalnej.
+repeating-decimal-to-fraction,fraction-to-repeating-decimal,hard,The inverse of converting a fraction to a repeating decimal.,Odwrotnosc zamiany ulamka na rozwiniecie okresowe.
+right-triangle-trig,pythagoras,soft,The third side from the Pythagorean theorem.,Trzeci bok z twierdzenia Pitagorasa.
+right-triangle-trig,trig-values,hard,Values of acute angles.,Wartosci katow ostrych.
+roman-numerals,place-value-3digit,soft,"Symbols I, X, C, M correspond to units, tens, hundreds, thousands.","Znaki I, X, C, M odpowiadaja jednosciom, dziesiatkom, setkom, tysiacom."
+roman-numerals-3000,place-value-3digit,soft,"Symbols I, X, C, M correspond to units, tens, hundreds, thousands.","Znaki I, X, C, M odpowiadaja jednosciom, dziesiatkom, setkom, tysiacom."
+roman-numerals-3000,roman-numerals,hard,"Symbols I, V, X and the subtraction rule known from grades 1-3 (up to grade 12).","Znaki I, V, X i zasada odejmowania znane z kl. 1-3 (do XII)."
+root-rules,power-rules,soft,Root laws correspond to exponent laws.,Prawa pierwiastków odpowiadają prawom potęg.
+root-rules,roots-evaluate,hard,Extracting a factor from a radical requires recognizing a square.,Wyłączenie czynnika przed pierwiastek wymaga rozpoznania kwadratu.
+roots-estimate,roots-evaluate,hard,It is estimated between the square roots of squares of adjacent numbers.,Szacuje się między pierwiastkami kwadratów sąsiednich liczb.
+roots-evaluate,powers-evaluate,hard,"Rooting reverses exponentiation: √a = b, when b² = a.","Pierwiastek odwraca potęgowanie: √a = b, gdy b² = a."
+roots-nth,powers-evaluate,hard,Rooting reverses exponentiation.,Pierwiastek odwraca potegowanie.
+roots-nth,roots-evaluate,hard,Square root is a special case.,Pierwiastek kwadratowy to szczegolny przypadek.
+rotational-symmetry,regular-polygon-angle,soft,Central angle of a regular n-gon is 360/n.,Kat srodkowy wielokata foremnego 360/n.
+rotational-symmetry,symmetry-axial,soft,Axes of symmetry of the same figure.,Osie symetrii tej samej figury.
+round-solids-surface,cylinder-cone-sphere,hard,Elements of solids of revolution and their volumes.,Elementy bryl obrotowych i ich objetosci.
+round-solids-surface,pythagoras,hard,The slant height of the cone.,Tworzaca stozka.
+round-whole-numbers,place-value-multidigit,hard,You need to know which digit is in which place value.,"Trzeba wiedziec, ktora cyfra stoi w ktorym rzedzie."
+round-whole-numbers,rounding-10-100,hard,"The same rounding rule, extended to higher orders.","Ta sama regula zaokraglania, przeniesiona na wyzsze rzedy."
+sample-to-population,fraction-of-quantity,hard,The population part is the same fraction as in the sample.,"Czesc populacji to ten sam ulamek, co w probie."
+sampling-inference,percent-what-percent,hard,Fraction as a percentage.,Frakcja w procentach.
+sampling-inference,probability-single-event,soft,Fraction as probability.,Frakcja jako prawdopodobienstwo.
+scale-length,proportion-missing-value,soft,"Scale 1:n is a ratio; in 5th grade DE (Maßstab) it is calculated by multiplication, the rule of three comes in 7th grade.","Skala 1:n to stosunek; w kl. 5 DE (Maßstab) liczy sie ja mnozeniem, Dreisatz przychodzi w kl. 7."
+scale-length,unit-convert-length,hard,The result in cm usually needs to be converted to m or km.,Wynik w cm trzeba zwykle zamienic na m albo km.
+scientific-notation,decimal-times-power-of-ten,hard,Multiplying by 10ⁿ is shifting the decimal point.,Mnożenie przez 10ⁿ to przesunięcie przecinka.
+scientific-notation,powers-evaluate,hard,Scientific notation writes a number with a power of ten.,Notacja wykładnicza zapisuje liczbę z potęgą dziesięciu.
+sector-arc,circle-measures,hard,Area of a circle and circumference of a circle.,Pole kola i obwod okregu.
+sector-arc,fraction-simplify,hard,Part of a full angle as a fraction.,Czesc kata pelnego jako ulamek.
+segment-midpoint,coordinate-point-read,hard,Terminal coordinates are read from the system.,Wspolrzedne koncow odczytuje sie z ukladu.
+segment-partition,segment-midpoint,hard,Center is a 1:1 division.,Srodek to podzial 1 : 1.
+segment-partition,vectors-basic,soft,Point as A plus a fraction of vector AB.,Punkt jako A plus czesc wektora AB.
+sequence-limit,sequence-terms,hard,The limit describes the behavior of terms for large n.,Granica opisuje zachowanie wyrazow dla duzych n.
+sequence-monotonicity,rational-expressions,soft,Subtracting rational expressions.,Odejmowanie wyrazen wymiernych.
+sequence-monotonicity,sequence-terms,hard,Sequence term from the general formula.,Wyraz ciagu ze wzoru ogolnego.
+sequence-nth-term,arithmetic-sequence,hard,Arithmetic sequence.,Ciag arytmetyczny.
+sequence-nth-term,expression-from-words,soft,Expression with a letter.,Wyrazenie z litera.
+sequence-terms,expression-evaluate,hard,A sequence term is the value of the expression for n.,Wyraz ciagu to wartosc wyrazenia dla n.
+sequence-terms,number-pattern-rule,soft,A sequence is the rule of a numerical pattern.,Ciag to regula wzorca liczbowego.
+signed-add-subtract-rational,decimal-add-subtract,hard,Absolute values are added and subtracted like decimal fractions.,Wartości bezwzględne dodaje się i odejmuje jak ułamki dziesiętne.
+signed-add-subtract-rational,integers-add-subtract,hard,The same sign rule as for integers.,Ta sama reguła znaku co dla liczb całkowitych.
+signed-multiply-divide,integers-on-number-line,hard,The sign of the result requires understanding the opposite number.,Znak wyniku wymaga rozumienia liczby przeciwnej.
+signed-multiply-divide,multiplication-table,hard,The absolute value of a product is the ordinary product.,Wartość bezwzględna iloczynu to zwykły iloczyn.
+significant-figures,decimals-round,hard,Rounding decimal fractions.,Zaokraglanie ulamkow dziesietnych.
+significant-figures,round-whole-numbers,hard,Rounding natural numbers.,Zaokraglanie liczb naturalnych.
+similar-figures-ratios,powers-evaluate,hard,Area scales with the square.,Pole skaluje sie kwadratem.
+similar-figures-ratios,thales-theorem,soft,Similarity scale.,Skala podobienstwa.
+similar-solids,similar-figures-ratios,hard,"Areas scale with the square, volumes with the cube.","Pola skaluja sie kwadratem, objetosci szescianem."
+similar-triangles-criteria,similar-figures-ratios,soft,Similarity scale.,Skala podobienstwa.
+similar-triangles-criteria,thales-theorem,soft,Proportionality of segments.,Proporcjonalnosc odcinkow.
+simple-interest,percent-of-quantity,hard,Annual interest is a percentage of the principal.,Odsetki roczne to procent kapitału.
+solid-angles,right-triangle-trig,hard,Tangent of an acute angle in a right triangle.,Tangens kata ostrego w trojkacie prostokatnym.
+solid-angles,solid-segments,hard,"Base diagonal, half the diagonal, height of the face.","Przekatna podstawy, polowa przekatnej, wysokosc sciany."
+solid-cross-sections,solid-recognition,hard,The cross-section depends on what solid it is.,"Przekroj zalezy od tego, jaka to bryla."
+solid-elements,polygon-diagonals,soft,The base is a polygon with n sides.,Podstawa to wielokat o n bokach.
+solid-nets,solid-recognition,hard,A net is read as a solid unfolded onto a plane.,Siatke czyta sie jako bryle rozlozona na plaszczyznie.
+solid-recognition,classify-solids,soft,"Names of solids from grades 1-3 (cube, rectangular prism) extended to families.","Nazwy brył z klas 1-3 (szescian, prostopadloscian) rozszerzone o rodziny."
+solid-sections-area,solid-cross-sections,hard,Shape of the cross-section.,Ksztalt przekroju.
+solid-sections-area,solid-segments,hard,Face diagonal.,Przekatna sciany.
+solid-segments,pythagoras,hard,Right triangles in a solid.,Trojkaty prostokatne w bryle.
+solid-segments,solid-elements,soft,Elements of a solid.,Elementy bryly.
+solids-of-revolution,cylinder-cone-sphere,hard,"Volume of a cylinder, cone, and sphere.","Objetosc walca, stozka i kuli."
+special-products,binomial-product,hard,The formula is a binomial multiplication shortcut.,Wzor to skrot mnozenia dwumianow.
+special-products,powers-evaluate,hard,Squares and cubes of terms.,Kwadraty i szesciany wyrazow.
+special-right-triangles,pythagoras,hard,Side dependencies result from the Pythagorean theorem.,Zależności między bokami wynikają z twierdzenia Pitagorasa.
+special-right-triangles,root-rules,soft,Lengths are written as a multiple of √2 or √3.,Długości zapisuje się jako wielokrotność √2 albo √3.
+symmetry-axial,coordinate-point-read,soft,The reflected point is read in the coordinate system.,Punkt odbity odczytuje sie w ukladzie wspolrzednych.
+symmetry-axial,figure-recognition,soft,The axis of symmetry is indicated on a known figure.,Os symetrii wskazuje sie na znanej figurze.
+symmetry-central,symmetry-axial,hard,Point reflection is the second type of reflection after axial reflection.,Odbicie przez punkt to drugi rodzaj odbicia po osiowym.
+tangent-chord,pythagoras,hard,Right triangle: radius-tangent or radius-chord bisector.,Trojkat prostokatny promien-styczna albo promien-polowa cieciwy.
+tangent-line-derivative,derivatives,hard,Slope is f'(x0).,Wspolczynnik kierunkowy to f'(x0).
+tangent-line-derivative,linear-function-from-points,hard,Line from a point and a coefficient.,Prosta z punktu i wspolczynnika.
+thales-theorem,proportion-missing-value,hard,Proportion with one unknown.,Proporcja z jedna niewiadoma.
+three-perpendiculars,pythagoras,hard,Distance from the Pythagorean theorem.,Odleglosc z twierdzenia Pitagorasa.
+three-perpendiculars,solid-angles,hard,Angle between a line and a plane and dihedral angle (E4.15).,Kat miedzy prosta a plaszczyzna i kat dwuscienny (E4.15).
+total-probability-bayes,conditional-probability,hard,Both formulas consist of conditional probabilities.,Oba wzory skladaja sie z prawdopodobienstw warunkowych.
+total-probability-bayes,probability-two-stage,hard,Two-stage experiment with a tree.,Doswiadczenie dwuetapowe z drzewem.
+trapezoid-area,parallelogram-area,soft,Two trapezoids form a parallelogram.,Dwa trapezy składają się w równoległobok.
+trapezoid-area,triangle-area,hard,A trapezoid is cut by a diagonal into two triangles with a common height.,Trapez rozcina się przekątną na dwa trójkąty o wspólnej wysokości.
+triangle-area,rectangle-area,hard,A triangle is half a rectangle with the same base and height.,Trójkąt to połowa prostokąta o tej samej podstawie i wysokości.
+triangle-area-coordinates,coordinate-point-read,hard,Vertex coordinates.,Wspolrzedne wierzcholkow.
+triangle-area-coordinates,triangle-area,hard,Area of a triangle.,Pole trojkata.
+triangle-area-coordinates,vectors-basic,soft,"Formula with vectors AB and AC determinant — a shortcut, not a condition.","Wzor z wyznacznikiem wektorow AB i AC — skrot, nie warunek."
+triangle-circles,pythagoras,hard,Sides of a right triangle.,Boki trojkata prostokatnego.
+triangle-classify,angle-classify,hard,A triangle is named by its angles after its largest angle.,Trojkat wg katow nazywa sie po jego najwiekszym kacie.
+triangle-classify,figure-recognition,hard,"First, identify the triangle.",Najpierw trzeba rozpoznac trojkat.
+triangle-congruence,angle-sum-polygon,hard,The missing angle from the sum of angles in a triangle.,Brakujacy kat z sumy katow trojkata.
+triangle-heights,lines-parallel-perpendicular,hard,Height is perpendicular to the base.,Wysokosc jest prostopadla do podstawy.
+triangle-inequality,polygon-perimeter,soft,Triangle sides as segments of given lengths.,Boki trojkata jako odcinki o danych dlugosciach.
+triangle-kind-sides,pythagoras,hard,The converse of the Pythagorean theorem and its generalization.,Odwrotne twierdzenie Pitagorasa i jego uogolnienie.
+trig-addition-formulas,trig-identities,hard,Trigonometric identity (cosine from sine).,Jedynka trygonometryczna (cosinus z sinusa).
+trig-addition-formulas,trig-values,hard,Exact values of special angles.,Wartosci dokladne katow szczegolnych.
+trig-equations,trig-values,hard,Basic angle from the table.,Kat podstawowy z tabeli.
+trig-graphs,periodic-functions,soft,Period and amplitude of a sine wave.,Okres i amplituda sinusoidy.
+trig-graphs,radian-measure,hard,The x-axis in multiples of pi.,Os x w wielokrotnosciach pi.
+trig-graphs,trig-values,hard,Values of sin and cos at special angles.,Wartosci sin i cos w katach szczegolnych.
+trig-identities,powers-evaluate,hard,Squares of values.,Kwadraty wartosci.
+trig-identities,trig-values,hard,Sign in the quadrant.,Znak w cwiartce.
+trig-plane-figures,law-of-cosines-sines,hard,Area with the sine of the angle.,Pole z sinusem kata.
+trig-values,pythagoras,hard,Values of special angles from 30-60-90 and 45-45-90 triangles.,Wartosci katow szczegolnych z trojkatow 30-60-90 i 45-45-90.
+trig-values,roots-evaluate,hard,Values with square roots.,Wartosci z pierwiastkami.
+two-patterns-relationship,number-pattern-rule,hard,Each of the two sequences is built according to a rule.,Kazdy z dwoch ciagow buduje sie z reguly.
+two-way-table,data-read-charts,soft,Reading numbers from a table is like reading from a diagram.,Odczyt liczb z tabeli jak z diagramu.
+two-way-table,fraction-simplify,soft,Relative frequency in the row is written as an irreducible fraction.,Czestosc wzgledna w wierszu zapisuje sie ulamkiem nieskracalnym.
+unit-convert-area-volume,rectangle-area,soft,The unit of area is a square with side length of one unit.,Jednostka pola to kwadrat o boku jednostki dlugosci.
+unit-convert-area-volume,unit-convert-length,hard,The area conversion factor is the square of the length conversion factor.,Przelicznik pola to kwadrat przelicznika dlugosci.
+unit-convert-capacity,capacity-units,hard,Liters and half-liters from grades 1-3 precede milliliters.,Litr i pol litra z kl. 1-3 poprzedzaja mililitry.
+unit-convert-length,compound-units-length,hard,Conversion starts with knowing the 1 m = 100 cm relation from grades 1-3.,Zamiana zaczyna sie od znajomosci relacji 1 m = 100 cm z kl. 1-3.
+unit-convert-length,decimal-times-power-of-ten,soft,"Conversion factors 10, 100, 1000 involve multiplying by a power of ten.","Przelicznik 10, 100, 1000 to mnozenie przez potege dziesieciu."
+unit-convert-mass,decimal-times-power-of-ten,soft,"Conversion factors 10, 100, 1000 involve multiplying by a power of ten.","Przelicznik 10, 100, 1000 to mnozenie przez potege dziesieciu."
+unit-convert-mass,mass-units,hard,kg-g relationships from grades 1-3 are the basis for conversion.,Relacje kg-g z kl. 1-3 sa podstawa zamiany.
+unit-rate,division-table,hard,Unit value is the quotient of the whole by the number of units.,Wartosc na jeden to iloraz calosci przez liczbe jednostek.
+vectors-3d,coordinate-distance-pythagoras,soft,Length from the Pythagorean theorem.,Dlugosc z twierdzenia Pitagorasa.
+vectors-3d,vectors-basic,hard,"The same operations as on the plane, with one more coordinate.","Te same dzialania co na plaszczyznie, o jedna wspolrzedna wiecej."
+vectors-basic,coordinate-distance-pythagoras,hard,Vector length like the distance between points.,Dlugosc wektora jak odleglosc punktow.
+vectors-on-grid,coordinate-point-read,hard,Start and end coordinates of the arrow.,Wspolrzedne poczatku i konca strzalki.
+vectors-on-grid,vectors-basic,hard,Coordinates and vector length.,Wspolrzedne i dlugosc wektora.
+venn-diagram-counts,combinatorics-simple,soft,Systematic counting.,Systematyczne zliczanie.
+venn-diagram-counts,subtract-within-100-basic,hard,Subtraction.,Odejmowanie.
+vieta-formulas,quadratic-equation,hard,Formulas describing quadratic equation roots.,Wzory opisuja pierwiastki rownania kwadratowego.
+volume-of-revolution,cylinder-cone-sphere,soft,Cone as a solid of revolution.,Stozek jako bryla obrotowa.
+volume-of-revolution,integrals,hard,Integral of the square of a function.,Calka z kwadratu funkcji.
+weighted-mean,arithmetic-mean,hard,Weighted mean generalizes the arithmetic mean.,Srednia wazona uogolnia srednia arytmetyczna.
+written-add-subtract-multidigit,place-value-3digit,hard,Digits are aligned by place value.,Cyfry podpisuje sie rzad pod rzedem.
+written-add-subtract-multidigit,written-algorithms,hard,"The same column algorithm as up to 1000, just with more orders.","Ten sam algorytm kolumnowy co do 1000, tylko wiecej rzedow."
+written-multiply-multidigit,multiply-by-tens,soft,Partial product by tens shifts by one order.,Iloczyn czesciowy przez dziesiatki przesuwa sie o rzad.
+written-multiply-multidigit,written-multiply-one-digit,hard,Partial products are multiplications by a single digit.,Iloczyny czesciowe to mnozenia przez jedna cyfre.
+written-multiply-one-digit,multiplication-table,hard,Each step is a product from the multiplication table.,Kazdy krok to iloczyn z tabliczki.
+written-multiply-one-digit,written-add-subtract-multidigit,hard,"Carrying over to the next place value, as in written addition.",Przeniesienia do nastepnego rzedu jak w dodawaniu pisemnym.

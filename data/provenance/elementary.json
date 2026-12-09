@@ -1,0 +1,91 @@
+{
+  "package_type": "knowledge_cartography_elementary_provenance",
+  "schema_version": 1,
+  "sources": {
+    "imaginesis_school_maths_2026_10_18": {
+      "name": "Imaginesis",
+      "title": "Imaginesis school maths skill prerequisite graph",
+      "year": 2026,
+      "snapshot_date": "2026-10-18",
+      "commit": "faaa2f4782ed1b73317bca86f83c937b15ed395a",
+      "doi": "https://doi.org/10.5281/zenodo.23451451",
+      "url": "https://github.com/imaginesis/school-maths-prerequisites",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Imaginesis school maths skill prerequisite graph, 2026, https://doi.org/10.5281/zenodo.23451451",
+      "local_path": "external/imaginesis/2026-10-18",
+      "note": "Исходные CSV сохранены без преобразований; русские сопоставления — черновые адаптации Knowledge Cartography."
+    }
+  },
+  "entries": {
+    "draft.num.fractions.s01": {
+      "references": [
+        {
+          "source_id": "imaginesis_school_maths_2026_10_18",
+          "external_ids": [
+            "unit-fractions",
+            "mixed-number-conversion"
+          ],
+          "relation": "partial_overlap",
+          "reason": "Смысл дроби и смешанные числа совпадают частично; обратное число в этих карточках не покрыто.",
+          "review_status": "draft"
+        }
+      ]
+    },
+    "draft.num.fractions.s02": {
+      "references": [
+        {
+          "source_id": "imaginesis_school_maths_2026_10_18",
+          "external_ids": [
+            "fraction-expand",
+            "fraction-simplify",
+            "fraction-common-denominator",
+            "fractions-compare",
+            "fractions-compare-unlike"
+          ],
+          "relation": "partial_overlap",
+          "reason": "Набор действий частично совпадает; внешние карточки разделяют преобразования и сравнение. Это не подтверждает полный критерий или уровни KC.",
+          "review_status": "draft"
+        }
+      ]
+    },
+    "draft.num.fractions.s03": {
+      "references": [
+        {
+          "source_id": "imaginesis_school_maths_2026_10_18",
+          "external_ids": [
+            "fraction-add-subtract-like",
+            "fraction-add-subtract-unlike"
+          ],
+          "relation": "partial_overlap",
+          "reason": "Два внешних действия соответствуют частям нашего навыка; уровень сложности и существенные условия отдельно не проверены.",
+          "review_status": "draft"
+        }
+      ]
+    },
+    "draft.num.fractions.s04": {
+      "references": [
+        {
+          "source_id": "imaginesis_school_maths_2026_10_18",
+          "external_ids": [
+            "fraction-times-fraction",
+            "fraction-divide-fraction",
+            "fraction-times-whole",
+            "fraction-divide-unit-whole"
+          ],
+          "relation": "partial_overlap",
+          "reason": "Совпадают основные операции; использование обратного числа и проверка допустимости отдельно не подтверждены.",
+          "review_status": "draft"
+        }
+      ]
+    },
+    "draft.logic.props.s03": {
+      "origin": "AI generated",
+      "origin_note": "Предложение независимой модельной индексации главы 2 Хаммака, принято в черновой каталог."
+    },
+    "draft.logic.proof.s03": {
+      "origin": "AI generated",
+      "origin_note": "Предложение независимой модельной индексации главы 2 Хаммака, принято в черновой каталог."
+    }
+  }
+}

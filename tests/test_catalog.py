@@ -8,6 +8,13 @@ from validate import load, validate, acyclic
 class CatalogTest(unittest.TestCase):
     def setUp(self):
         self.d,self.m=load()
+    def test_external_provenance(self):
+        import json
+        from validate_provenance import validate_provenance
+        p=json.loads((Path(__file__).resolve().parents[1]/'data/provenance/elementary.json').read_text(encoding='utf-8'))
+        self.assertTrue(validate_provenance(self.d,p))
+        p['entries']['draft.num.fractions.s01']['references'][0]['external_ids']=['unknown']
+        with self.assertRaises(ValueError):validate_provenance(self.d,p)
     def test_valid(self):
         self.assertEqual(validate(self.d,self.m)['canonical_count'],len(self.d['canonical_skills']))
     def test_validation_flag(self):
