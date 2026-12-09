@@ -1,7 +1,7 @@
 {
   "package_type": "knowledge_cartography_catalog",
   "schema_version": 1,
-  "catalog_version": "mathematics-school-draft-0.1.3",
+  "catalog_version": "mathematics-school-draft-0.1.4",
   "as_of": "2026-12-09",
   "importable_into_current_app": false,
   "status": "review_only",
@@ -18,14 +18,14 @@
     "atomicity": "Атомарность означает независимо проверяемое умение на выбранном уровне детализации, а не математическую неделимость. Проверить фундаментальные умения счета, включая перечисление и взаимно-однозначное соответствие; не дублировать подсчет мощности множества без содержательного основания."
   },
   "statistics": {
-    "canonical_count": 139,
-    "school_foundation_count": 79,
+    "canonical_count": 140,
+    "school_foundation_count": 80,
     "cross_branch_count": 60,
-    "elementary_count": 307,
-    "canonical_edge_count": 238,
-    "elementary_edge_count": 44,
+    "elementary_count": 312,
+    "canonical_edge_count": 241,
+    "elementary_edge_count": 49,
     "conditional_edge_count": 11,
-    "level_rubric_count": 34,
+    "level_rubric_count": 38,
     "max_navigation_depth": 14,
     "validated_canonical_count": 0,
     "validated_elementary_count": 0,
@@ -186,7 +186,11 @@
           "id": "draft.num.natural.s01",
           "title": "Запись и разряды",
           "scope_note": "Читать позиционную запись, раскладывать число по разрядам",
-          "levels": null,
+          "levels": {
+            "1": "Читать позиционную запись, определять разряды.",
+            "2": "Составлять и преобразовывать разрядное представление числа.",
+            "3": "Восстанавливать неизвестные элементы записи по ограничениям, обосновывать преобразования."
+          },
           "status": "draft",
           "validated": false,
           "level_validated": {
@@ -198,8 +202,46 @@
         {
           "id": "draft.num.natural.s02",
           "title": "Сравнение и порядок",
-          "scope_note": "Расположить числа на прямой, сравнить и упорядочить",
-          "levels": null,
+          "scope_note": "Сравнивать и упорядочивать натуральные числа и ноль, определять допустимые значения.",
+          "levels": {
+            "1": "Сравнивать числа.",
+            "2": "Упорядочивать числа и определять допустимые значения.",
+            "3": "Исследовать порядок при неполной информации, обосновывать выводы."
+          },
+          "status": "draft",
+          "validated": false,
+          "level_validated": {
+            "1": false,
+            "2": false,
+            "3": false
+          }
+        },
+        {
+          "id": "draft.num.natural.s03",
+          "title": "Счёт и количество",
+          "scope_note": "Определять количество объектов, понимать смысл нуля, считать с заданным шагом и определять количество элементов конечных последовательностей.",
+          "levels": {
+            "1": "Определять количество объектов, понимать смысл нуля.",
+            "2": "Считать с заданным шагом, определять количество элементов последовательности.",
+            "3": "Определять количество без непосредственного перечисления, учитывать граничные условия."
+          },
+          "status": "draft",
+          "validated": false,
+          "level_validated": {
+            "1": false,
+            "2": false,
+            "3": false
+          }
+        },
+        {
+          "id": "draft.num.natural.s04",
+          "title": "Числовая прямая",
+          "scope_note": "Читать и отмечать неотрицательные целочисленные координаты, определять масштаб и восстанавливать неизвестные отметки.",
+          "levels": {
+            "1": "Читать и отмечать координаты.",
+            "2": "Работать с различными масштабами.",
+            "3": "Восстанавливать неизвестный масштаб и координаты по имеющимся данным."
+          },
           "status": "draft",
           "validated": false,
           "level_validated": {
@@ -221,10 +263,97 @@
         "num.signed",
         "set.cardinality",
         "stat.data",
-        "logic.well_ordering"
+        "logic.well_ordering",
+        "num.numeral_systems"
       ],
       "domain_id": "mathematics",
       "validated": false
+    },
+    {
+      "id": "num.numeral_systems",
+      "kind": "canonical",
+      "title": "Системы счисления",
+      "branch_id": "numbers",
+      "scope": "school_foundation",
+      "grade_band_estimate": null,
+      "profile_estimate": "extension",
+      "existing_canonical_candidates": [],
+      "long_term_target_proposal": null,
+      "exam_target": null,
+      "status": "draft",
+      "validated": false,
+      "children": [
+        {
+          "id": "draft.num.numeral_systems.s01",
+          "title": "Позиционные системы счисления",
+          "scope_note": "Понимать основание системы, значение разрядов и допустимые цифры.",
+          "levels": null,
+          "status": "draft",
+          "validated": false,
+          "level_validated": {
+            "1": false,
+            "2": false,
+            "3": false
+          }
+        },
+        {
+          "id": "draft.num.numeral_systems.s02",
+          "title": "Перевод между системами",
+          "scope_note": "Преобразовывать представление числа между различными основаниями.",
+          "levels": null,
+          "status": "draft",
+          "validated": false,
+          "level_validated": {
+            "1": false,
+            "2": false,
+            "3": false
+          }
+        },
+        {
+          "id": "draft.num.numeral_systems.s03",
+          "title": "Арифметика в системах счисления",
+          "scope_note": "Выполнять арифметические операции в различных основаниях.",
+          "levels": null,
+          "status": "draft",
+          "validated": false,
+          "level_validated": {
+            "1": false,
+            "2": false,
+            "3": false
+          }
+        }
+      ],
+      "prerequisites": [
+        {
+          "id": "num.natural",
+          "at_level": null,
+          "min_level": null,
+          "relation": "candidate",
+          "reason": "Позиционная запись обобщается на другие основания."
+        },
+        {
+          "id": "num.add_sub",
+          "at_level": null,
+          "min_level": null,
+          "relation": "candidate",
+          "reason": "Для соответствующих операций нужно понимать сложение и вычитание."
+        },
+        {
+          "id": "num.mul_div",
+          "at_level": null,
+          "min_level": null,
+          "relation": "candidate",
+          "reason": "Умножение и деление применяются при переводах и соответствующих операциях."
+        }
+      ],
+      "applications_external": [
+        "Представление целых чисел в информатике, двоичная и шестнадцатеричная запись."
+      ],
+      "source_candidates": [],
+      "source_mapping_status": "external_comparison_candidate",
+      "navigation_depth": 4,
+      "applications_in_catalog": [],
+      "domain_id": "mathematics"
     },
     {
       "id": "num.add_sub",
@@ -300,7 +429,8 @@
       "source_mapping_status": "section_candidate_not_line_audited",
       "navigation_depth": 2,
       "applications_in_catalog": [
-        "num.mul_div"
+        "num.mul_div",
+        "num.numeral_systems"
       ],
       "domain_id": "mathematics",
       "validated": false
@@ -467,7 +597,8 @@
         "num.divisibility",
         "num.powers",
         "alg.expand",
-        "comb.rules"
+        "comb.rules",
+        "num.numeral_systems"
       ],
       "domain_id": "mathematics",
       "validated": false
@@ -11593,6 +11724,46 @@
       "min_level": 1,
       "relation": "candidate",
       "reason": "Различать условие и следствие."
+    },
+    {
+      "target_id": "draft.num.numeral_systems.s01",
+      "prerequisite_id": "draft.num.natural.s01",
+      "at_level": null,
+      "min_level": null,
+      "relation": "candidate",
+      "reason": "Обобщение позиционной записи на произвольное основание."
+    },
+    {
+      "target_id": "draft.num.numeral_systems.s02",
+      "prerequisite_id": "draft.num.numeral_systems.s01",
+      "at_level": null,
+      "min_level": null,
+      "relation": "candidate",
+      "reason": "Перевод требует понимания основания и разрядов."
+    },
+    {
+      "target_id": "draft.num.numeral_systems.s03",
+      "prerequisite_id": "draft.num.numeral_systems.s01",
+      "at_level": null,
+      "min_level": null,
+      "relation": "candidate",
+      "reason": "Арифметика требует понимания позиционной записи."
+    },
+    {
+      "target_id": "draft.num.numeral_systems.s03",
+      "prerequisite_id": "draft.num.add_sub.s02",
+      "at_level": null,
+      "min_level": null,
+      "relation": "candidate",
+      "reason": "Зависит от выполняемой операции: сложение и вычитание."
+    },
+    {
+      "target_id": "draft.num.numeral_systems.s03",
+      "prerequisite_id": "draft.num.mul_div.s02",
+      "at_level": null,
+      "min_level": null,
+      "relation": "candidate",
+      "reason": "Зависит от выполняемой операции: умножение и деление."
     }
   ],
   "conditional_dependency_candidates": [
@@ -11678,6 +11849,7 @@
     "num.natural",
     "num.add_sub",
     "num.mul_div",
+    "num.numeral_systems",
     "num.measure",
     "num.order_ops",
     "num.fractions",

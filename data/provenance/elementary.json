@@ -86,6 +86,78 @@
     "draft.logic.proof.s03": {
       "origin": "AI generated",
       "origin_note": "Предложение независимой модельной индексации главы 2 Хаммака, принято в черновой каталог."
+    },
+    "draft.num.natural.s01": {
+      "references": [
+        {
+          "source_id": "imaginesis_school_maths_2026_10_18",
+          "external_ids": [
+            "place-value-3digit",
+            "place-value-multidigit",
+            "number-word-form"
+          ],
+          "relation": "partial_overlap",
+          "reason": "Чтение и разрядная запись частично совпадают; внешняя детализация не является шкалой сложности KC.",
+          "review_status": "draft"
+        }
+      ]
+    },
+    "draft.num.natural.s02": {
+      "references": [
+        {
+          "source_id": "imaginesis_school_maths_2026_10_18",
+          "external_ids": [
+            "compare-within-100",
+            "compare-within-1000",
+            "place-value-multidigit"
+          ],
+          "relation": "partial_overlap",
+          "reason": "Сравнение и порядок; обоснование и ограничения требуют отдельной проверки.",
+          "review_status": "draft"
+        }
+      ]
+    },
+    "draft.num.natural.s03": {
+      "origin": "AI generated",
+      "origin_note": "Согласованное расширение при сравнении внешних каталогов; ноль и подсчёт без перечисления — собственные критерии.",
+      "references": [
+        {
+          "source_id": "imaginesis_school_maths_2026_10_18",
+          "external_ids": [
+            "counting-in-steps"
+          ],
+          "relation": "partial_overlap",
+          "reason": "Частичное совпадение: счёт с заданным шагом.",
+          "review_status": "draft"
+        }
+      ]
+    },
+    "draft.num.natural.s04": {
+      "origin": "AI generated",
+      "origin_note": "Выделено из прежнего критерия s02; старые наблюдения не переносятся автоматически.",
+      "references": [
+        {
+          "source_id": "imaginesis_school_maths_2026_10_18",
+          "external_ids": [
+            "number-line"
+          ],
+          "relation": "partial_overlap",
+          "reason": "Частичное совпадение: числа на прямой.",
+          "review_status": "draft"
+        }
+      ]
+    },
+    "draft.num.numeral_systems.s01": {
+      "origin": "AI generated",
+      "origin_note": "Согласованный новый узел; идеи из Mathua (arith.place.binary, arith.place.base_five); собственная декомпозиция, не точное соответствие. https://github.com/chuma-beep/mathua/tree/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts"
+    },
+    "draft.num.numeral_systems.s02": {
+      "origin": "AI generated",
+      "origin_note": "Согласованный новый узел; идеи из Mathua (arith.place.binary, arith.place.base_five); собственная декомпозиция, не точное соответствие. https://github.com/chuma-beep/mathua/tree/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts"
+    },
+    "draft.num.numeral_systems.s03": {
+      "origin": "AI generated",
+      "origin_note": "Согласованный новый узел; идеи из Mathua (arith.place.binary, arith.place.base_five); собственная декомпозиция, не точное соответствие. https://github.com/chuma-beep/mathua/tree/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts"
     }
   }
 }
