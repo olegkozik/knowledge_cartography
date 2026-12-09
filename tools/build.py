@@ -11,11 +11,23 @@ def build():
     path = next(x['catalog'] for x in manifest['domains'] if x['id'] == 'mathematics')
     catalog = json.loads((ROOT / path).read_text(encoding='utf-8'))
     package = json.loads((ROOT / 'exports/book-analysis-pilot.json').read_text(encoding='utf-8'))
+    # Synchronize the downloadable package with the published catalog.
+    if package['catalog_version'] != catalog['catalog_version']:
+        package['catalog_source_commit'] = None
+    package['catalog_version'] = catalog['catalog_version']
+    package['map'].update({k: catalog[k] for k in ('branches','statistics','elementary_dependency_candidates','conditional_dependency_candidates')})
+    package['map']['canonical_skills'] = [{k:v for k,v in n.items() if k not in ('existing_canonical_candidates','long_term_target_proposal','exam_target')} for n in catalog['canonical_skills']]
+    package['map']['domains'] = manifest['domains']
+    package['map']['interdisciplinary'] = manifest['interdisciplinary']
+    (ROOT / 'exports/book-analysis-pilot.json').write_text(json.dumps(package, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
     html = (ROOT / 'web/template.html').read_text(encoding='utf-8')
     for key, obj in [('__CATALOG_JSON__',catalog), ('__MANIFEST_JSON__',manifest), ('__BOOK_PACKAGE_JSON__',package)]:
         if html.count(key) != 1:
             raise ValueError(f'Expected exactly one placeholder {key}')
         html = html.replace(key, json_for_html(obj))
+    if html.count('__REVIEW_JS__') != 1:
+        raise ValueError('Expected one review script placeholder')
+    html = html.replace('__REVIEW_JS__', (ROOT / 'web/review.js').read_text(encoding='utf-8'))
     (ROOT / 'index.html').write_text(html, encoding='utf-8')
     print('Built index.html')
 
