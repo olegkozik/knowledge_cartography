@@ -34,5 +34,114 @@
         "url": "https://huggingface.co/datasets/allenai/achieve-the-core/resolve/7578d94a2e7f65fd785542987328ce2629b40c90/standards.jsonl"
       }
     ]
+  },
+  {
+    "id": "mathua",
+    "title": "Mathua · Concept Graph",
+    "license": "MIT (репозиторий; не лицензия адаптированных уроков)",
+    "license_url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/LICENSE",
+    "url": "https://github.com/chuma-beep/mathua",
+    "source_url": "https://github.com/chuma-beep/mathua/tree/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts",
+    "source_commit": "483fcfb5ca6c72e0f6d8750e5e75f940c354f877",
+    "attribution": "Mathua, Wisdom Chukwuemeka (Copyright © 2025). Исходный граф из закреплённого коммита, MIT по лицензии репозитория; сторонние уроки и диаграммы не импортируются.",
+    "coverage": "3 015 понятий в 24 областях по README закреплённого коммита. Загружаются 24 JSON; показываются исходные ID, названия, область/подобласть, прямые и обратные пререквизиты, тип проверки и исходные пороги. Дополнительные эвристики и уроки не импортируются. Связи Mathua не являются подтверждёнными зависимостями KC.",
+    "files": [
+      {
+        "name": "arithmetic.json",
+        "url": "https://raw.githubusercontent.com/chuma-beep/mathua/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/arithmetic.json"
+      },
+      {
+        "name": "fractions.json",
+        "url": "https://raw.githubusercontent.com/chuma-beep/mathua/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/fractions.json"
+      },
+      {
+        "name": "prealgebra.json",
+        "url": "https://raw.githubusercontent.com/chuma-beep/mathua/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/prealgebra.json"
+      },
+      {
+        "name": "algebra.json",
+        "url": "https://raw.githubusercontent.com/chuma-beep/mathua/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/algebra.json"
+      },
+      {
+        "name": "geometry.json",
+        "url": "https://raw.githubusercontent.com/chuma-beep/mathua/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/geometry.json"
+      },
+      {
+        "name": "trigonometry.json",
+        "url": "https://raw.githubusercontent.com/chuma-beep/mathua/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/trigonometry.json"
+      },
+      {
+        "name": "complex_numbers.json",
+        "url": "https://raw.githubusercontent.com/chuma-beep/mathua/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/complex_numbers.json"
+      },
+      {
+        "name": "precalculus.json",
+        "url": "https://raw.githubusercontent.com/chuma-beep/mathua/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/precalculus.json"
+      },
+      {
+        "name": "calc1.json",
+        "url": "https://raw.githubusercontent.com/chuma-beep/mathua/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/calc1.json"
+      },
+      {
+        "name": "calc2.json",
+        "url": "https://raw.githubusercontent.com/chuma-beep/mathua/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/calc2.json"
+      },
+      {
+        "name": "calc3.json",
+        "url": "https://raw.githubusercontent.com/chuma-beep/mathua/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/calc3.json"
+      },
+      {
+        "name": "linear_algebra.json",
+        "url": "https://raw.githubusercontent.com/chuma-beep/mathua/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/linear_algebra.json"
+      },
+      {
+        "name": "statistics.json",
+        "url": "https://raw.githubusercontent.com/chuma-beep/mathua/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/statistics.json"
+      },
+      {
+        "name": "machine_learning.json",
+        "url": "https://raw.githubusercontent.com/chuma-beep/mathua/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/machine_learning.json"
+      },
+      {
+        "name": "discrete_math.json",
+        "url": "https://raw.githubusercontent.com/chuma-beep/mathua/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json"
+      },
+      {
+        "name": "number_theory.json",
+        "url": "https://raw.githubusercontent.com/chuma-beep/mathua/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/number_theory.json"
+      },
+      {
+        "name": "differential_equations.json",
+        "url": "https://raw.githubusercontent.com/chuma-beep/mathua/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/differential_equations.json"
+      },
+      {
+        "name": "abstract_algebra.json",
+        "url": "https://raw.githubusercontent.com/chuma-beep/mathua/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/abstract_algebra.json"
+      },
+      {
+        "name": "topology.json",
+        "url": "https://raw.githubusercontent.com/chuma-beep/mathua/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/topology.json"
+      },
+      {
+        "name": "graph_theory.json",
+        "url": "https://raw.githubusercontent.com/chuma-beep/mathua/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/graph_theory.json"
+      },
+      {
+        "name": "probability_theory.json",
+        "url": "https://raw.githubusercontent.com/chuma-beep/mathua/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/probability_theory.json"
+      },
+      {
+        "name": "numerical_analysis.json",
+        "url": "https://raw.githubusercontent.com/chuma-beep/mathua/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/numerical_analysis.json"
+      },
+      {
+        "name": "real_analysis.json",
+        "url": "https://raw.githubusercontent.com/chuma-beep/mathua/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/real_analysis.json"
+      },
+      {
+        "name": "optimization.json",
+        "url": "https://raw.githubusercontent.com/chuma-beep/mathua/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/optimization.json"
+      }
+    ]
   }
 ]

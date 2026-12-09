@@ -35,6 +35,33 @@ function parseCoherence(input){
  return {records:[...by.values()],prerequisites:[...deps.values()],related:[...related.values()],counts:{standards:rows.length,progressions:deps.size,related:related.size,missing_endpoints:dangling}};
 }
 
+function parseMathua(contents,expected=3015,expectedDomains=24){
+ const nodes=new Map(),concepts=new Map(),edges=[];
+ const need=(r,k)=>{if(typeof r[k]!=='string'||!r[k].trim())throw Error('Mathua: нет поля '+k);return r[k]};
+ const group=(id,title,parent_id,kind,hierarchy_level)=>{if(!nodes.has(id))nodes.set(id,{id,title,parent_id,kind,hierarchy_level});else if(nodes.get(id).parent_id!==parent_id)throw Error('Mathua: конфликт иерархии '+id)};
+ for(const text of contents){
+  const rows=JSON.parse(text.replace(/^\uFEFF/,''));if(!Array.isArray(rows)||!rows.length)throw Error('Mathua: ожидается непустой массив понятий');
+  for(const r of rows){
+   const id=need(r,'id'),title=need(r,'label'),domain=need(r,'domain'),subdomain=need(r,'subdomain');
+   if(concepts.has(id)||id.startsWith('mathua-group:'))throw Error('Mathua: повтор или зарезервированный ID '+id);
+   if(!Array.isArray(r.prerequisites)||r.prerequisites.some(x=>typeof x!=='string'||!x)||new Set(r.prerequisites).size!==r.prerequisites.length)throw Error('Mathua: некорректные пререквизиты '+id);
+   const d='mathua-group:domain:'+domain,s='mathua-group:subdomain:'+domain+':'+subdomain;
+   group(d,domain.replaceAll('_',' '),null,'Область',1);group(s,subdomain.split('.').at(-1).replaceAll('_',' '),d,'Подобласть',2);
+   const threshold=r.mastery_threshold||{};
+   nodes.set(id,{id,title,parent_id:s,kind:'Понятие Mathua',hierarchy_level:3,grading_type:r.grading_type||null,mastery_threshold:{streak:threshold.streak??null,avg_time_seconds:threshold.avg_time_seconds??null}});
+   concepts.set(id,r);
+  }
+ }
+ const domains=[...nodes.values()].filter(n=>n.hierarchy_level===1).length;
+ if((expected!==null&&concepts.size!==expected)||(expectedDomains!==null&&domains!==expectedDomains))throw Error('Mathua: неполный или другой снимок ('+concepts.size+' понятий, '+domains+' областей)');
+ const degree=new Map(),uses=new Map();
+ for(const [id,r] of concepts){degree.set(id,r.prerequisites.length);for(const p of r.prerequisites){if(!concepts.has(p)||p===id)throw Error('Mathua: отсутствующая или циклическая ссылка '+p+' → '+id);if(!uses.has(p))uses.set(p,[]);uses.get(p).push(id);edges.push({target_id:id,prerequisite_id:p,strength:'hard',reason:'Пререквизит в исходном DAG Mathua; не подтверждённая зависимость KC.'})}}
+ const queue=[...degree].filter(([id,n])=>n===0).map(([id])=>id);
+ for(let i=0;i<queue.length;i++)for(const target of uses.get(queue[i])||[]){const n=degree.get(target)-1;degree.set(target,n);if(n===0)queue.push(target)}
+ if(queue.length!==concepts.size)throw Error('Mathua: цикл пререквизитов');
+ return {records:[...nodes.values()],prerequisites:edges,counts:{concepts:concepts.size,domains,links:edges.length}};
+}
+
 const externalGroups=JSON.parse($('externalCatalog').textContent).groups;
 const externalRemote=JSON.parse($('externalRemote').textContent);
 let externalSelected=null, externalOpen=new Set(), externalLoadToken=0;
@@ -44,6 +71,7 @@ function extLink(id,byId){const name=byId.get(id)?.title||id;return byId.has(id)
 function externalDetail(g,r){if(!r){$('externalDetail').innerHTML='<p class="faint">Нет совпадений.</p>';return}externalSelected=r.id;const byId=new Map(g.records.map(x=>[x.id,x]));
 const edge=(e,id)=>'<div class="edge">'+extLink(id,byId)+'<p>'+esc(e.strength==='hard'?'Обязательный по источнику':e.strength==='soft'?'Вспомогательный по источнику':e.strength==='progression'?'Последовательность стандартов':e.strength)+'</p><p>'+esc(e.reason)+'</p></div>';
 let html='<div class="meta">'+esc(g.title)+' · '+esc(r.kind||'внешний каталог')+'</div><h2>'+esc(r.title)+'</h2><div class="id">'+esc(r.id)+'</div><p><a href="'+esc(g.url)+'" target="_blank" rel="noopener">'+esc(g.title)+'</a> · <a href="'+esc(g.license_url)+'" target="_blank" rel="noopener">'+esc(g.license)+'</a></p>';
+if(g.id==='mathua'&&r.hierarchy_level===3){const t=r.mastery_threshold||{};html+='<p>Тип проверки: '+esc(r.grading_type||'не указан')+'</p><p>Порог Mathua: серия '+esc(t.streak??'—')+', среднее время '+esc(t.avg_time_seconds??'—')+' с. Это исходные параметры, не уровни KC и не личные оценки.</p>'}
 if(r.original_title)html+='<p>Оригинал (PL): '+esc(r.original_title)+'</p>';
 if(r.hierarchy_level)html+='<p>Глубина иерархии: '+esc(r.hierarchy_level)+' (не уровень сложности)</p>';
 if(r.parent_id)html+='<p>Родитель: '+extLink(r.parent_id,byId)+'</p>';
@@ -86,17 +114,17 @@ function renderExternal(){const g=externalGroup(),remote=remoteSource(),meta=g||
  const list=g.records.filter(r=>(!l||(l==='skill'?r.hierarchy_level>=3:String(r.hierarchy_level)===l))&&(!q||[r.id,r.title,r.original_title,...(r.alternate_descriptions||[])].join(' ').toLowerCase().includes(q)));
  const selected=list.find(r=>r.id===externalSelected)||(externalSelected&&g.records.find(r=>r.id===externalSelected)&&!q?g.records.find(r=>r.id===externalSelected):null)||null;
  externalSelected=selected?.id||null;
- $('externalCount').textContent='Найдено '+list.length+' из '+g.records.length+(g.counts?' · '+(g.id==='eedi'?g.counts.constructs+' умений, '+g.counts.links+' связей':g.counts.progressions+' последовательностей'):'');
+ $('externalCount').textContent='Найдено '+list.length+' из '+g.records.length+(g.counts?' · '+(g.id==='eedi'?g.counts.constructs+' умений, '+g.counts.links+' связей':g.id==='mathua'?g.counts.concepts+' понятий, '+g.counts.domains+' областей, '+g.counts.links+' пререквизитов':g.counts.progressions+' последовательностей'):'');
  $('externalList').innerHTML=g.id==='learning_commons'?list.map(r=>'<button class="node '+(r.id===externalSelected?'selected':'')+'" data-external-id="'+esc(r.id)+'">'+esc(r.title)+'<span>'+esc(r.id)+'</span></button>').join(''):externalTree(g,list,q);
  if(selected)externalDetail(g,selected);else $('externalDetail').innerHTML='<p>Выберите запись в левом меню.</p>'
 }
-function configureRemote(remote){$('externalLoadStatus').textContent='';$('externalFileInputs').innerHTML=remote?remote.files.map((f,i)=>'<label><a href="'+esc(f.url)+'" target="_blank" rel="noopener">'+esc(f.name)+'</a> <input type="file" id="externalFile'+i+'" accept=".csv,.jsonl,.txt"></label>').join(' '):''}
+function configureRemote(remote){$('externalLoadStatus').textContent='';$('externalFileInputs').innerHTML=remote?remote.files.map((f,i)=>'<label><a href="'+esc(f.url)+'" target="_blank" rel="noopener">'+esc(f.name)+'</a> <input type="file" id="externalFile'+i+'" accept=".csv,.json,.jsonl,.txt"></label>').join(' '):''}
 async function loadExternal(manual=false){
  const remote=remoteSource();if(!remote||externalGroup())return;const token=++externalLoadToken;
  $('externalLoadStatus').textContent='Чтение и проверка данных…';$('externalFetch').disabled=true;$('externalImport').disabled=true;
  try{
  const contents=await Promise.all(remote.files.map(async(f,i)=>{if(manual){const file=$('externalFile'+i)?.files[0];if(!file)throw Error('Выберите '+f.name);if(file.size>30000000)throw Error('Слишком большой файл');return await file.text()}const response=await fetch(f.url,{credentials:'omit',signal:AbortSignal.timeout(45000)});if(!response.ok)throw Error('HTTP '+response.status+' · '+f.name);const txt=await response.text();if(txt.length>30000000)throw Error('Слишком большой файл');return txt}));
- const data=remote.id==='eedi'?parseEedi(...contents):parseCoherence(contents[0]);
+ const data=remote.id==='eedi'?parseEedi(...contents):remote.id==='mathua'?parseMathua(contents):parseCoherence(contents[0]);
  if(token!==externalLoadToken||$('skillSource').value!==remote.id)return;
  externalGroups.push({...remote,...data});$('externalLoadStatus').textContent='Данные проверены и загружены в эту вкладку.';renderExternal()
  }catch(err){if(token===externalLoadToken)$('externalLoadStatus').textContent='Не удалось загрузить: '+err.message+'. Скачайте оригинальные файлы по ссылкам и выберите их вручную.'}
