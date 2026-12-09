@@ -29,9 +29,6 @@ def build():
         if html.count(key) != 1:
             raise ValueError(f'Expected exactly one placeholder {key}')
         html = html.replace(key, json_for_html(obj))
-    if html.count('__REVIEW_JS__') != 1:
-        raise ValueError('Expected one review script placeholder')
-    html = html.replace('__REVIEW_JS__', (ROOT / 'web/review.js').read_text(encoding='utf-8'))
     if html.count('__EXTERNAL_JS__') != 1:
         raise ValueError('Expected one external catalog script placeholder')
     html = html.replace('__EXTERNAL_JS__', (ROOT / 'web/external.js').read_text(encoding='utf-8'))
