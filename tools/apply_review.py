@@ -32,7 +32,12 @@ def prepare(workspace, base, manifest, version):
         kids=by_id(nn['children'])
         for c in n['children']:
             require(c['id'] in kids,'Removed or moved skill '+c['id'])
-            require(without(c,{'validated','validation'})==without(kids[c['id']],{'validated','validation'}),'Existing skill content edited: '+c['id'])
+            ignored={'validated','validation','levels','level_validated','level_validation'}
+            nc=kids[c['id']]
+            require(without(c,ignored)==without(nc,ignored),'Existing skill content edited: '+c['id'])
+            for k in ('1','2','3'):
+                if (c['levels'] or {}).get(k)!=(nc['levels'] or {}).get(k) and nc['level_validated'][k]:
+                    require(nc.get('level_validation',{}).get(k)!=c.get('level_validation',{}).get(k),'Changed rubric requires fresh review '+c['id'])
     for edge in base['elementary_dependency_candidates']:
         require(edge in d['elementary_dependency_candidates'],'Removed existing elementary edge')
     d['catalog_version']=version
