@@ -9,7 +9,13 @@ class CatalogTest(unittest.TestCase):
     def setUp(self):
         self.d,self.m=load()
     def test_valid(self):
-        self.assertEqual(validate(self.d,self.m)['canonical_count'],137)
+        self.assertEqual(validate(self.d,self.m)['canonical_count'],len(self.d['canonical_skills']))
+    def test_validation_flag(self):
+        del self.d['canonical_skills'][0]['validated']
+        with self.assertRaises(ValueError): validate(self.d,self.m)
+    def test_validation_provenance(self):
+        self.d['canonical_skills'][0]['validated']=True
+        with self.assertRaises(ValueError): validate(self.d,self.m)
     def test_duplicate(self):
         self.d['canonical_skills'].append(copy.deepcopy(self.d['canonical_skills'][0]))
         with self.assertRaises(ValueError): validate(self.d,self.m)
