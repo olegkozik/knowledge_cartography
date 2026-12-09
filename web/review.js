@@ -61,6 +61,13 @@ function importBookReport(w,report){
   }
   const known=new Set(w.proposals.map(x=>x.key)),added=items.filter(x=>!known.has(x.key));
   w.proposals.push(...added);
+  // A published skill already accepted from this exact book/edition must not be added again.
+  for(const item of added){
+    for(const n of w.catalog.canonical_skills){
+      const c=n.children.find(c=>c.proposal_source?.proposal_id===item.proposal.proposal_id&&JSON.stringify([c.proposal_source.book.title,c.proposal_source.book.authors,c.proposal_source.book.edition])===item.sourceKey);
+      if(c){w.decisions[item.key]={state:'accepted',skill_id:c.id,canonical_id:n.id,published:true};break}
+    }
+  }
   return {added:added.length,duplicates:items.length-added.length,mismatch:report.catalog_version!==w.base_catalog_version&&report.catalog_version!==w.catalog.catalog_version}
 }
 const presetPlacement={
