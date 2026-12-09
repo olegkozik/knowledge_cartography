@@ -1,0 +1,370 @@
+{
+  "package_type": "knowledge_cartography_section_index",
+  "schema_version": 1,
+  "catalog_version": "mathematics-school-draft-0.1.3",
+  "source_id": "hammack.book-of-proof.3.4.ru",
+  "book": {
+    "title": "Книга доказательств",
+    "author": "Richard Hammack",
+    "edition": "3, редакция 3.4 (05.02.2025)"
+  },
+  "chapter": 2,
+  "chapter_title": "Логика",
+  "approval": "approved_for_pilot",
+  "coverage": "partial",
+  "outcomes": [
+    {
+      "elementary_id": "draft.logic.props.s01",
+      "canonical_id": "logic.props",
+      "match": "partial",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "2.1",
+        "2.2",
+        "2.10"
+      ],
+      "criterion": "Распознавание высказываний и формирование отрицания."
+    },
+    {
+      "elementary_id": "draft.logic.props.s02",
+      "canonical_id": "logic.props",
+      "match": "partial",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6"
+      ],
+      "criterion": "Истинностные значения связок и таблицы составных формул."
+    },
+    {
+      "elementary_id": "draft.logic.implies.s01",
+      "canonical_id": "logic.implies",
+      "match": "partial",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "2.3",
+        "2.4",
+        "2.6",
+        "2.8",
+        "2.9"
+      ],
+      "criterion": "Направление импликации, необходимые и достаточные условия, обратное и контрапозиция."
+    },
+    {
+      "elementary_id": "draft.logic.implies.s02",
+      "canonical_id": "logic.implies",
+      "match": "partial",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "2.1",
+        "2.4",
+        "2.6",
+        "2.7",
+        "2.8"
+      ],
+      "criterion": "Бикондиционал, равносильность и контрпримеры."
+    },
+    {
+      "elementary_id": "draft.logic.quantifiers.s01",
+      "canonical_id": "logic.quantifiers",
+      "match": "partial",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "2.7",
+        "2.8",
+        "2.9"
+      ],
+      "criterion": "Кванторы, области, порядок, неявная всеобщность и формализация."
+    },
+    {
+      "elementary_id": "draft.logic.quantifiers.s02",
+      "canonical_id": "logic.quantifiers",
+      "match": "partial",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "2.7",
+        "2.10"
+      ],
+      "criterion": "Отрицание утверждений, сохранение областей и порядка кванторов."
+    },
+    {
+      "elementary_id": "draft.logic.proof.s01",
+      "canonical_id": "logic.proof",
+      "match": "partial",
+      "level": 1,
+      "learning_mode": "explained",
+      "sections": [
+        "2.0",
+        "2.11"
+      ],
+      "criterion": "Элементарные схемы вывода; не полный курс доказательств."
+    },
+    {
+      "elementary_id": "draft.logic.proof.s02",
+      "canonical_id": "logic.proof",
+      "match": "partial",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "2.1",
+        "2.4",
+        "2.7",
+        "2.8",
+        "2.9"
+      ],
+      "criterion": "Контрпример к всеобщности и импликации."
+    },
+    {
+      "elementary_id": "draft.logic.props.s03",
+      "canonical_id": "logic.props",
+      "match": "partial",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "2.2",
+        "2.9"
+      ],
+      "criterion": "Символизация высказываний без кванторов."
+    },
+    {
+      "elementary_id": "draft.logic.proof.s03",
+      "canonical_id": "logic.proof",
+      "match": "partial",
+      "level": 1,
+      "learning_mode": "explained",
+      "sections": [
+        "2.0",
+        "2.11"
+      ],
+      "criterion": "Корректность вывода независимо от истинности посылок."
+    }
+  ],
+  "prerequisites": [
+    {
+      "elementary_id": "draft.set.membership.s01",
+      "canonical_id": "set.membership",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_core",
+      "sections": [
+        "2.1",
+        "2.2"
+      ],
+      "criterion": "Чтение принадлежности и записи множества."
+    },
+    {
+      "elementary_id": "draft.set.definition.s01",
+      "canonical_id": "set.definition",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_core",
+      "sections": [
+        "2.1",
+        "2.2"
+      ],
+      "criterion": "Чтение принадлежности и записи множества."
+    },
+    {
+      "elementary_id": "draft.num.real.s01",
+      "canonical_id": "num.real",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_core",
+      "sections": [
+        "2.1",
+        "2.7"
+      ],
+      "criterion": "Числовые множества как области."
+    },
+    {
+      "elementary_id": "draft.alg.expr.s01",
+      "canonical_id": "alg.expr",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_core",
+      "sections": [
+        "2.1"
+      ],
+      "criterion": "Переменная и подстановка в предикат."
+    },
+    {
+      "elementary_id": "draft.alg.expr.s02",
+      "canonical_id": "alg.expr",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_core",
+      "sections": [
+        "2.1"
+      ],
+      "criterion": "Переменная и подстановка в предикат."
+    },
+    {
+      "elementary_id": "draft.set.subset.s01",
+      "canonical_id": "set.subset",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "2.1",
+        "2.7"
+      ],
+      "criterion": "Включение, булеан, конечная мощность в примерах."
+    },
+    {
+      "elementary_id": "draft.set.power.s01",
+      "canonical_id": "set.power",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "2.1",
+        "2.7"
+      ],
+      "criterion": "Включение, булеан, конечная мощность в примерах."
+    },
+    {
+      "elementary_id": "draft.set.cardinality.s01",
+      "canonical_id": "set.cardinality",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "2.1",
+        "2.7"
+      ],
+      "criterion": "Включение, булеан, конечная мощность в примерах."
+    },
+    {
+      "elementary_id": "draft.set.operations.s01",
+      "canonical_id": "set.operations",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "2.1",
+        "2.2"
+      ],
+      "criterion": "Операции и декартово произведение в упражнениях."
+    },
+    {
+      "elementary_id": "draft.set.operations.s02",
+      "canonical_id": "set.operations",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "2.1",
+        "2.2"
+      ],
+      "criterion": "Операции и декартово произведение в упражнениях."
+    },
+    {
+      "elementary_id": "draft.set.cartesian.s01",
+      "canonical_id": "set.cartesian",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "2.1",
+        "2.2"
+      ],
+      "criterion": "Операции и декартово произведение в упражнениях."
+    },
+    {
+      "elementary_id": "draft.num.divisibility.s01",
+      "canonical_id": "num.divisibility",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "2.1",
+        "2.3",
+        "2.9"
+      ],
+      "criterion": "Делимость, чётность, простые числа."
+    },
+    {
+      "elementary_id": "draft.num.divisibility.s02",
+      "canonical_id": "num.divisibility",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "2.1",
+        "2.3",
+        "2.9"
+      ],
+      "criterion": "Делимость, чётность, простые числа."
+    },
+    {
+      "elementary_id": "draft.num.real.s02",
+      "canonical_id": "num.real",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "2.1"
+      ],
+      "criterion": "Числовые отношения, степени и корни."
+    },
+    {
+      "elementary_id": "draft.num.powers.s01",
+      "canonical_id": "num.powers",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "2.1"
+      ],
+      "criterion": "Числовые отношения, степени и корни."
+    },
+    {
+      "elementary_id": "draft.num.roots.s01",
+      "canonical_id": "num.roots",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "2.1"
+      ],
+      "criterion": "Числовые отношения, степени и корни."
+    },
+    {
+      "elementary_id": "draft.num.abs.s01",
+      "canonical_id": "num.abs",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "2.9"
+      ],
+      "criterion": "Модуль и интервалы в формализации."
+    },
+    {
+      "elementary_id": "draft.num.intervals.s01",
+      "canonical_id": "num.intervals",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "2.9"
+      ],
+      "criterion": "Модуль и интервалы в формализации."
+    }
+  ],
+  "limitations": [
+    "Сводное ревью отчётов Claude и GPT, структура Gemini; оригинальные страницы при ревью не проверены.",
+    "Уровень в индексе не означает личное освоение или целевой уровень. Контекстные предпосылки нужны только для соответствующих задач.",
+    "Сложность 3 может потребовать собственных заданий; не считать полностью покрытой учебником.",
+    "Матанализ, матрицы, тригонометрия и иные предметные примеры не являются обязательными предпосылками логики."
+  ]
+}

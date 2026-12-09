@@ -1,0 +1,23 @@
+{
+  "package_type": "knowledge_cartography_source_index_registry",
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "hammack.book-of-proof.3.4.ru",
+      "title": "Книга доказательств",
+      "authors": [
+        "Richard Hammack"
+      ],
+      "edition": "3, версия 3.4, русский перевод",
+      "language": "ru",
+      "sections": [
+        {
+          "number": 2,
+          "title": "Логика",
+          "path": "indexes/hammack.book-of-proof.3.4.ru/ch02.json",
+          "catalog_version": "mathematics-school-draft-0.1.3"
+        }
+      ]
+    }
+  ]
+}
