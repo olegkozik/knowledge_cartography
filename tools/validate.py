@@ -1,0 +1,89 @@
+"""Structural validation; does not certify mathematical or pedagogical correctness."""
+import json
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[1]
+
+def unique(items, label, key='id'):
+    ids = [x[key] for x in items]
+    if len(set(ids)) != len(ids):
+        raise ValueError(f'Duplicate {label} ID')
+    return set(ids)
+
+def require(condition, msg):
+    if not condition:
+        raise ValueError(msg)
+
+def acyclic(graph, label):
+    visiting, done = set(), set()
+    def visit(node):
+        if node in visiting:
+            raise ValueError(f'Cycle in {label}: {node}')
+        if node in done:
+            return
+        visiting.add(node)
+        for p in graph[node]:
+            visit(p)
+        visiting.remove(node)
+        done.add(node)
+    for node in graph:
+        visit(node)
+
+def validate(d, manifest):
+    require(d['schema_version']==1 and manifest['schema_version']==1,'Unsupported schema')
+    domains=unique(manifest['domains'],'domain')
+    unique(manifest['interdisciplinary'],'interdisciplinary direction')
+    math=next(x for x in manifest['domains'] if x['id']==d['domain_id'])
+    areas=unique(math['areas'],'area')
+    bs=unique(d['branches'],'branch')
+    assigned=[b for a in math['areas'] for b in a['branches']]
+    require(set(assigned)==bs and len(assigned)==len(bs),'Branch assignment mismatch')
+    for direction in manifest['interdisciplinary']:
+        require(set(direction['related_domains'])<=domains,'Unknown related domain')
+        require(set(direction['related_areas'])<=areas,'Unknown related area')
+    for book in manifest['book_candidates']:
+        require(book['area'] in areas,'Unknown book area')
+    nodes=d['canonical_skills']; ids=unique(nodes,'canonical'); kids=[c for n in nodes for c in n['children']]; eids=unique(kids,'elementary')
+    require(not ids & eids,'ID overlap')
+    require(all(n['domain_id']==d['domain_id'] for n in nodes),'Domain mismatch')
+    graph={}; reverse={i:set() for i in ids}; elementary={i:set() for i in eids}
+    for n in nodes:
+        require(n['branch_id'] in bs,'Unknown branch '+n['id'])
+        require(set(n['source_candidates'])<=set(d['sources']),'Unknown source '+n['id'])
+        require(all(s['source_id'] in d['sources'] for s in n.get('source_notes',[])),'Unknown source note')
+        require(n['children'],'Empty canonical node '+n['id'])
+        pre=[p['id'] for p in n['prerequisites']]
+        require(len(pre)==len(set(pre)) and set(pre)<=ids and n['id'] not in pre,'Invalid prerequisite '+n['id'])
+        graph[n['id']]=pre
+        for p in n['prerequisites']:
+            require(p['at_level'] in (1,2,3) and p['min_level'] in (1,2,3),'Invalid canonical level')
+            reverse[p['id']].add(n['id'])
+        for c in n['children']:
+            require(c['scope_note'].strip() and c['title'].strip(),'Empty elementary criterion')
+            require(c['levels'] is None or (set(c['levels'])=={'1','2','3'} and all(isinstance(v,str) and v.strip() for v in c['levels'].values())),'Invalid rubric '+c['id'])
+    for n in nodes:
+        require(set(n['applications_in_catalog'])==reverse[n['id']],'Reverse links mismatch '+n['id'])
+    acyclic(graph,'canonical navigation')
+    for e in d['elementary_dependency_candidates']:
+        a,b=e['target_id'],e['prerequisite_id']
+        require(a in eids and b in eids and a!=b,'Invalid elementary edge')
+        require(b not in elementary[a],'Duplicate elementary edge')
+        require(e['at_level'] in (1,2,3) and e['min_level'] in (1,2,3),'Invalid elementary level')
+        elementary[a].add(b)
+    acyclic(elementary,'elementary candidates')
+    for e in d['conditional_dependency_candidates']:
+        require(e['target_id'] in ids and e['prerequisite_id'] in ids and e['target_id']!=e['prerequisite_id'],'Invalid conditional edge')
+        require(e['condition'].strip(),'Missing condition')
+    order=d['navigation_topological_order']; require(set(order)==ids and len(order)==len(ids),'Invalid topological order')
+    pos={x:i for i,x in enumerate(order)}
+    require(all(pos[p]<pos[n] for n,ps in graph.items() for p in ps),'Topological order violates edge')
+    stats={'canonical_count':len(nodes),'school_foundation_count':sum(n['scope']=='school_foundation' for n in nodes),'cross_branch_count':sum(n['scope']!='school_foundation' for n in nodes),'elementary_count':len(kids),'canonical_edge_count':sum(map(len,graph.values())),'elementary_edge_count':len(d['elementary_dependency_candidates']),'conditional_edge_count':len(d['conditional_dependency_candidates']),'level_rubric_count':sum(c['levels'] is not None for c in kids)}
+    require(all(d['statistics'][k]==v for k,v in stats.items()),'Stale statistics')
+    return stats
+
+def load():
+    manifest=json.loads((ROOT/'data/manifest.json').read_text(encoding='utf-8'))
+    path=next(x['catalog'] for x in manifest['domains'] if x['id']=='mathematics')
+    return json.loads((ROOT/path).read_text(encoding='utf-8')),manifest
+
+if __name__=='__main__':
+    print(json.dumps(validate(*load()),ensure_ascii=False,indent=2)); print('OK — structural validation only')

@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "project_version": "0.1.0-alpha",
+  "title": "Knowledge Cartography",
+  "status": "draft",
+  "domains": [
+    {
+      "id": "mathematics",
+      "title": "Математика",
+      "status": "pilot",
+      "catalog": "data/domains/mathematics/school.json",
+      "areas": [
+        {
+          "id": "math.school",
+          "title": "Школьный математический фундамент",
+          "branches": [
+            "numbers",
+            "algebra",
+            "functions",
+            "geometry"
+          ],
+          "note": "Числа, арифметика, алгебра, функции, геометрия; основной пилот."
+        },
+        {
+          "id": "math.discrete",
+          "title": "Множества, логика и дискретная математика",
+          "branches": [
+            "sets",
+            "logic",
+            "counting"
+          ],
+          "note": "Школьные и вводные темы; Хаммак — кандидат на последующую индексацию."
+        },
+        {
+          "id": "math.probability",
+          "title": "Теория вероятностей",
+          "branches": [
+            "events",
+            "random_variables",
+            "joint"
+          ],
+          "note": "Вводный слой; Блицстайн и Ширяев — будущие источники."
+        },
+        {
+          "id": "math.statistics",
+          "title": "Статистика",
+          "branches": [
+            "descriptive"
+          ],
+          "note": "Начальные понятия; дальнейшая математическая статистика не размечена."
+        },
+        {
+          "id": "math.linear_algebra",
+          "title": "Линейная алгебра",
+          "branches": [
+            "vectors",
+            "matrices"
+          ],
+          "note": "Вводный слой; векторные пространства и спектральная теория предстоит добавить."
+        },
+        {
+          "id": "math.analysis",
+          "title": "Математический анализ",
+          "branches": [
+            "limits",
+            "derivatives",
+            "integrals"
+          ],
+          "note": "Начала анализа; университетский курс предстоит проработать."
+        },
+        {
+          "id": "math.optimization",
+          "title": "Оптимизация",
+          "branches": [],
+          "note": "Будущий модуль: методы оптимизации, в том числе градиентный спуск."
+        },
+        {
+          "id": "math.other",
+          "title": "Другие разделы математики",
+          "branches": [],
+          "note": "Высшая алгебра, теория чисел, топология, дифференциальные уравнения и др. Структура не утверждена."
+        }
+      ]
+    },
+    {
+      "id": "computer_science",
+      "title": "Информатика",
+      "status": "planned",
+      "note": "Будущие модули: алгоритмы, программирование, данные, операционные системы."
+    },
+    {
+      "id": "physics",
+      "title": "Физика",
+      "status": "planned",
+      "note": "Будущий предметный модуль."
+    },
+    {
+      "id": "chemistry",
+      "title": "Химия",
+      "status": "planned",
+      "note": "Будущий предметный модуль."
+    },
+    {
+      "id": "biology",
+      "title": "Биология",
+      "status": "planned",
+      "note": "Будущий предметный модуль."
+    },
+    {
+      "id": "humanities",
+      "title": "Гуманитарные и общественные науки",
+      "status": "planned",
+      "note": "Будущие предметные модули; деление предстоит согласовать."
+    }
+  ],
+  "interdisciplinary": [
+    {
+      "id": "machine_learning",
+      "title": "Машинное обучение",
+      "status": "planned",
+      "related_domains": [
+        "mathematics",
+        "computer_science"
+      ],
+      "related_areas": [
+        "math.analysis",
+        "math.linear_algebra",
+        "math.probability",
+        "math.statistics",
+        "math.optimization"
+      ],
+      "note": "Междисциплинарное направление: математические модели, статистическое обучение, алгоритмы и программная реализация. Прикладные области добавляют собственные знания. Это не список обязательных предпосылок."
+    }
+  ],
+  "book_candidates": [
+    {
+      "title": "Book of Proof",
+      "authors": "Richard Hammack",
+      "area": "math.discrete",
+      "status": "not_indexed"
+    },
+    {
+      "title": "Introduction to Probability",
+      "authors": "Joseph K. Blitzstein, Jessica Hwang",
+      "area": "math.probability",
+      "status": "not_indexed"
+    },
+    {
+      "title": "Вероятность",
+      "authors": "А. Н. Ширяев",
+      "area": "math.probability",
+      "status": "not_indexed"
+    }
+  ]
+}
