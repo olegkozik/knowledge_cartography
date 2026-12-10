@@ -1,7 +1,7 @@
 {
   "package_type": "knowledge_cartography_catalog",
   "schema_version": 1,
-  "catalog_version": "mathematics-school-draft-0.1.5",
+  "catalog_version": "mathematics-school-draft-0.1.6-dev.1",
   "as_of": "2026-12-09",
   "importable_into_current_app": false,
   "status": "review_only",
@@ -21,11 +21,11 @@
     "canonical_count": 140,
     "school_foundation_count": 80,
     "cross_branch_count": 60,
-    "elementary_count": 312,
+    "elementary_count": 318,
     "canonical_edge_count": 241,
     "elementary_edge_count": 49,
     "conditional_edge_count": 11,
-    "level_rubric_count": 312,
+    "level_rubric_count": 318,
     "max_navigation_depth": 14,
     "validated_canonical_count": 0,
     "validated_elementary_count": 0,
@@ -8397,7 +8397,7 @@
     {
       "id": "logic.implies",
       "kind": "canonical",
-      "title": "Импликация и эквивалентность",
+      "title": "Условные утверждения",
       "branch_id": "logic",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": [
@@ -8413,6 +8413,324 @@
       "status": "draft",
       "children": [
         {
+          "id": "logic.implies.direct",
+          "title": "Прямое условное утверждение",
+          "scope_note": "Выделять условие и следствие, формализовать, вычислять истинность и объяснять семантику импликации.",
+          "levels": {
+            "1": "Выделить P и Q в простом утверждении и определить истинность P ⇒ Q при заданных значениях.",
+            "2": "Самостоятельно формализовать составное условие, построить таблицу истинности и объяснить единственный ложный набор.",
+            "3": "В нетипичном контексте с областью определения выделить и обосновать структуру импликации, проверить её истинность и ограничения."
+          },
+          "status": "draft",
+          "validated": false,
+          "level_validated": {
+            "1": false,
+            "2": false,
+            "3": false
+          },
+          "abilities": [
+            {
+              "key": "identify_parts",
+              "criterion": "Выделить условие и следствие",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "formalize",
+              "criterion": "Записать импликацию символически и словами",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "evaluate",
+              "criterion": "Определить истинность",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "truth_table",
+              "criterion": "Построить таблицу истинности",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "explain_semantics",
+              "criterion": "Объяснить семантику импликации",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "apply",
+              "criterion": "Применить условное утверждение в ситуации",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            }
+          ]
+        },
+        {
+          "id": "logic.implies.converse",
+          "title": "Обратное утверждение",
+          "scope_note": "Распознавать и строить обратное утверждение Q ⇒ P, отличать его истинность от исходной.",
+          "levels": {
+            "1": "Распознать и самостоятельно построить обратное простого утверждения.",
+            "2": "Построить обратное с составным условием, проверить его истинность и объяснить, почему прямое не гарантирует обратное.",
+            "3": "В нетипичном контексте выделить направление, построить обратное и обосновать его истинность или опровергнуть контрпримером."
+          },
+          "status": "draft",
+          "validated": false,
+          "level_validated": {
+            "1": false,
+            "2": false,
+            "3": false
+          },
+          "abilities": [
+            {
+              "key": "recognize",
+              "criterion": "Распознать обратное",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "construct",
+              "criterion": "Переставить условие и следствие",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "verbalize",
+              "criterion": "Сформулировать обратное словами",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "truth_table",
+              "criterion": "Построить или прочитать таблицу истинности",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "compare",
+              "criterion": "Различить истинность прямого и обратного",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "apply",
+              "criterion": "Проверить обратное в конкретной области",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            }
+          ]
+        },
+        {
+          "id": "logic.implies.inverse",
+          "title": "Противоположное утверждение",
+          "scope_note": "Распознавать и строить ¬P ⇒ ¬Q, отличая его от отрицания всей импликации.",
+          "levels": {
+            "1": "Распознать и построить противоположное простого условного утверждения.",
+            "2": "Корректно отрицать составные условия без перестановки, различить противоположное и отрицание всей импликации.",
+            "3": "В нетипичном утверждении с областью определения построить противоположное, обосновать отрицания и проверить его истинность."
+          },
+          "status": "draft",
+          "validated": false,
+          "level_validated": {
+            "1": false,
+            "2": false,
+            "3": false
+          },
+          "abilities": [
+            {
+              "key": "recognize",
+              "criterion": "Распознать противоположное",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "construct",
+              "criterion": "Отрицать обе части без перестановки",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "verbalize",
+              "criterion": "Сформулировать противоположное словами",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "truth_table",
+              "criterion": "Построить или прочитать таблицу истинности",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "compare",
+              "criterion": "Отличить противоположное от отрицания импликации",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "apply",
+              "criterion": "Проверить противоположное в контексте",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            }
+          ]
+        },
+        {
+          "id": "logic.implies.contrapositive",
+          "title": "Контрапозиция",
+          "scope_note": "Распознавать, строить ¬Q ⇒ ¬P, обосновывать равносильность и применять.",
+          "levels": {
+            "1": "Распознать и построить контрапозицию простого утверждения.",
+            "2": "Самостоятельно построить контрапозицию составного утверждения, корректно отрицать обе части и обосновать равносильность.",
+            "3": "Выбрать контрапозицию в нетипичной ситуации, корректно учесть область и обосновать применимость вывода."
+          },
+          "status": "draft",
+          "validated": false,
+          "level_validated": {
+            "1": false,
+            "2": false,
+            "3": false
+          },
+          "abilities": [
+            {
+              "key": "recognize",
+              "criterion": "Распознать контрапозицию",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "construct",
+              "criterion": "Переставить и отрицать обе части",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "verbalize",
+              "criterion": "Сформулировать контрапозицию словами",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "truth_table",
+              "criterion": "Построить или прочитать таблицу истинности",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "justify_equivalence",
+              "criterion": "Обосновать равносильность прямого и контрапозиции",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "apply",
+              "criterion": "Применить контрапозицию для заключения",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            }
+          ]
+        },
+        {
+          "id": "logic.implies.conditions",
+          "title": "Необходимые и достаточные условия",
+          "scope_note": "Определять необходимые и достаточные условия и корректно выражать их импликациями.",
+          "levels": {
+            "1": "Выделить необходимое и достаточное условие в простом утверждении.",
+            "2": "Перевести «если», «только если», «необходимо», «достаточно» в символическую форму и объяснить направления.",
+            "3": "В нетипичном контексте с составными условиями классифицировать и обосновать необходимые и достаточные условия, при необходимости контрпримером."
+          },
+          "status": "draft",
+          "validated": false,
+          "level_validated": {
+            "1": false,
+            "2": false,
+            "3": false
+          },
+          "abilities": [
+            {
+              "key": "identify_necessary",
+              "criterion": "Определить необходимое условие",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "identify_sufficient",
+              "criterion": "Определить достаточное условие",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "formalize",
+              "criterion": "Формализовать словесные условия",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "distinguish",
+              "criterion": "Различить необходимые, достаточные и равносильные условия",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "justify",
+              "criterion": "Обосновать классификацию",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            }
+          ]
+        },
+        {
+          "id": "logic.implies.equivalence",
+          "title": "Логическая эквивалентность",
+          "scope_note": "Интерпретировать бикондиционал, проверять равносильность логических формул и предъявлять контрпримеры к неверной импликации.",
+          "levels": {
+            "1": "Интерпретировать ⇔ как две импликации, сравнить истинностные столбцы простых формул, предъявить простой различающий набор или контрпример неверной импликации.",
+            "2": "Проверять равносильность составных формул таблицей либо законами логики; отличать конкретную истинность ⇔ от эквивалентности на всех наборах, подобрать контрпример.",
+            "3": "Обосновать нетипичную цепочку эквивалентных преобразований либо опровергнуть предполагаемую эквивалентность/импликацию в заданной области."
+          },
+          "status": "draft",
+          "validated": false,
+          "level_validated": {
+            "1": false,
+            "2": false,
+            "3": false
+          },
+          "abilities": [
+            {
+              "key": "interpret",
+              "criterion": "Интерпретировать ⇔ как две импликации",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "evaluate",
+              "criterion": "Определить истинность ⇔",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "compare_tables",
+              "criterion": "Проверить равносильность на всех наборах",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "disprove",
+              "criterion": "Найти различающий набор или контрпример",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "justify",
+              "criterion": "Обосновать равносильность преобразованиями",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            }
+          ]
+        },
+        {
           "id": "draft.logic.implies.s01",
           "title": "Условие и следствие",
           "scope_note": "Различать прямое, обратное, противоположное утверждения, необходимые и достаточные условия",
@@ -8427,7 +8745,15 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "legacy_only": true,
+          "superseded_by": [
+            "logic.implies.direct",
+            "logic.implies.converse",
+            "logic.implies.inverse",
+            "logic.implies.contrapositive",
+            "logic.implies.conditions"
+          ]
         },
         {
           "id": "draft.logic.implies.s02",
@@ -8444,7 +8770,11 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "legacy_only": true,
+          "superseded_by": [
+            "logic.implies.equivalence"
+          ]
         }
       ],
       "prerequisites": [
@@ -13086,5 +13416,24 @@
     "logic.well_ordering",
     "set.russell_paradox"
   ],
-  "domain_id": "mathematics"
+  "domain_id": "mathematics",
+  "revision": {
+    "kind": "live_additive_split",
+    "previous_version": "mathematics-school-draft-0.1.5",
+    "superseded": {
+      "draft.logic.implies.s01": [
+        "logic.implies.direct",
+        "logic.implies.converse",
+        "logic.implies.inverse",
+        "logic.implies.contrapositive",
+        "logic.implies.conditions"
+      ],
+      "draft.logic.implies.s02": [
+        "logic.implies.equivalence"
+      ]
+    },
+    "legacy_ids_retained": true,
+    "coverage_policy": "legacy_scope_union_distinct_tasks",
+    "note": "Старые ID только для истории и сохранения области уже начатой итерации. Новые наблюдения по шести новым ID; старые оценки не копируются. Умения — проект, отдельные рубрики и веса ещё не утверждены."
+  }
 }
