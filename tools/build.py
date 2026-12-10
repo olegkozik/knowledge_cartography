@@ -24,6 +24,10 @@ def build():
         package['map']['revision'] = catalog['revision']
     else:
         package['map'].pop('revision', None)
+    if 'review_candidates' in catalog:
+        package['map']['review_candidates'] = catalog['review_candidates']
+    else:
+        package['map'].pop('review_candidates', None)
     package['catalog_digest'] = hashlib.sha256(json.dumps(package['map'], ensure_ascii=False, indent=2, sort_keys=True).encode()).hexdigest()
     # Provenance metadata is separate from the assessed map snapshot/digest.
     package['elementary_provenance'] = json.loads((ROOT / 'data/provenance/elementary.json').read_text(encoding='utf-8'))
