@@ -18,7 +18,7 @@
     }
   },
   "entries": {
-    "draft.num.fractions.s01": {
+    "num.fractions.fraction_meaning": {
       "references": [
         {
           "source_id": "imaginesis_school_maths_2026_10_18",
@@ -32,7 +32,7 @@
         }
       ]
     },
-    "draft.num.fractions.s02": {
+    "num.fractions.equivalence_comparison": {
       "references": [
         {
           "source_id": "imaginesis_school_maths_2026_10_18",
@@ -49,7 +49,7 @@
         }
       ]
     },
-    "draft.num.fractions.s03": {
+    "num.fractions.addition_subtraction": {
       "references": [
         {
           "source_id": "imaginesis_school_maths_2026_10_18",
@@ -63,7 +63,7 @@
         }
       ]
     },
-    "draft.num.fractions.s04": {
+    "num.fractions.multiplication_division": {
       "references": [
         {
           "source_id": "imaginesis_school_maths_2026_10_18",
@@ -79,15 +79,15 @@
         }
       ]
     },
-    "draft.logic.props.s03": {
+    "logic.props.symbolization": {
       "origin": "AI generated",
       "origin_note": "Предложение независимой модельной индексации главы 2 Хаммака, принято в черновой каталог."
     },
-    "draft.logic.proof.s03": {
+    "logic.proof.valid_inference": {
       "origin": "AI generated",
       "origin_note": "Предложение независимой модельной индексации главы 2 Хаммака, принято в черновой каталог."
     },
-    "draft.num.natural.s01": {
+    "num.natural.place_value": {
       "references": [
         {
           "source_id": "imaginesis_school_maths_2026_10_18",
@@ -102,7 +102,7 @@
         }
       ]
     },
-    "draft.num.natural.s02": {
+    "num.natural.comparison": {
       "references": [
         {
           "source_id": "imaginesis_school_maths_2026_10_18",
@@ -117,7 +117,7 @@
         }
       ]
     },
-    "draft.num.natural.s03": {
+    "num.natural.counting": {
       "origin": "AI generated",
       "origin_note": "Согласованное расширение при сравнении внешних каталогов; ноль и подсчёт без перечисления — собственные критерии.",
       "references": [
@@ -132,7 +132,7 @@
         }
       ]
     },
-    "draft.num.natural.s04": {
+    "num.natural.number_line": {
       "origin": "AI generated",
       "origin_note": "Выделено из прежнего критерия s02; старые наблюдения не переносятся автоматически.",
       "references": [
@@ -147,15 +147,15 @@
         }
       ]
     },
-    "draft.num.numeral_systems.s01": {
+    "num.numeral_systems.positional_notation": {
       "origin": "AI generated",
       "origin_note": "Согласованный новый узел; идеи из Mathua (arith.place.binary, arith.place.base_five); собственная декомпозиция, не точное соответствие. https://github.com/chuma-beep/mathua/tree/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts"
     },
-    "draft.num.numeral_systems.s02": {
+    "num.numeral_systems.conversion": {
       "origin": "AI generated",
       "origin_note": "Согласованный новый узел; идеи из Mathua (arith.place.binary, arith.place.base_five); собственная декомпозиция, не точное соответствие. https://github.com/chuma-beep/mathua/tree/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts"
     },
-    "draft.num.numeral_systems.s03": {
+    "num.numeral_systems.arithmetic": {
       "origin": "AI generated",
       "origin_note": "Согласованный новый узел; идеи из Mathua (arith.place.binary, arith.place.base_five); собственная декомпозиция, не точное соответствие. https://github.com/chuma-beep/mathua/tree/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts"
     },

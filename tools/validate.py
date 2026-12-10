@@ -114,6 +114,33 @@ def validate(d, manifest):
         for version,source_ids in revision['report_skill_ids'].items():
             require(version in revision['compatible_report_digests'] and len(source_ids)==len(set(source_ids)) and set(source_ids)<=eids|set(archived),'Invalid source snapshot ID set')
         require(set(revision['report_skill_ids'])==set(revision['compatible_report_digests']),'Missing historical source ID set')
+    if revision.get('kind')=='live_semantic_rename':
+        import re
+        require(all(not i.startswith('draft.') and not re.search(r'\.[sc]\d+
+    unique(candidates,'review candidate',key='key')
+    for p in candidates:
+        if p['kind']=='dependency':
+            require(p['prerequisite_id'] in eids and p['dependent_id'] in eids and p['prerequisite_id']!=p['dependent_id'],'Invalid dependency review candidate')
+        elif p['kind']=='skill':
+            require(p['proposed_parent_id'] in ids and set(p.get('related_elementary_ids',[]))<=eids,'Invalid skill review candidate')
+    return stats
+
+def load():
+    manifest=json.loads((ROOT/'data/manifest.json').read_text(encoding='utf-8'))
+    path=next(x['catalog'] for x in manifest['domains'] if x['id']=='mathematics')
+    return json.loads((ROOT/path).read_text(encoding='utf-8')),manifest
+
+if __name__=='__main__':
+    print(json.dumps(validate(*load()),ensure_ascii=False,indent=2)); print('OK — structural validation only')
+,i) for i in ids|eids),'Invalid active semantic ID')
+        require(all('status' not in n for n in nodes+kids),'Active skill status must not exist')
+        renames=revision['pure_renames']
+        require(isinstance(renames,dict) and len(renames)==len(set(renames.values())) and set(renames)<=set(archived) and set(renames.values())<=eids,'Invalid pure renames')
+        active={c['id']:(n['id'],c) for n in nodes for c in n['children']}
+        for old,new in renames.items():
+            record=archived[old];parent,leaf=active[new]
+            require(replacements[old]==[new] and record['canonical_id']==parent,'Invalid rename successor')
+            require(all(record['skill'].get(k)==leaf.get(k) for k in ('title','scope_note','levels')),'Pure rename changes criterion')
     candidates=d.get('review_candidates',[])
     unique(candidates,'review candidate',key='key')
     for p in candidates:
