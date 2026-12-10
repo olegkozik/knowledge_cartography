@@ -1,0 +1,701 @@
+{
+  "package_type": "knowledge_cartography_section_index",
+  "schema_version": 1,
+  "catalog_version": "mathematics-school-draft-0.1.5",
+  "source_id": "hammack.book-of-proof.3.4.ru",
+  "book": {
+    "title": "Книга доказательств",
+    "author": "Richard Hammack",
+    "edition": "3, редакция 3.4 (05.02.2025)"
+  },
+  "chapter": 1,
+  "chapter_title": "Множества",
+  "approval": "approved_for_pilot",
+  "coverage": "partial",
+  "outcomes": [
+    {
+      "elementary_id": "draft.set.definition.s01",
+      "canonical_id": "set.definition",
+      "match": "exact",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "1.1"
+      ],
+      "criterion": "Переход между перечислением и условием, пустота и равенство множеств."
+    },
+    {
+      "elementary_id": "draft.set.definition.s02",
+      "canonical_id": "set.definition",
+      "match": "exact",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "1.1",
+        "1.3",
+        "1.4"
+      ],
+      "criterion": "Чтение вложенных объектов и устранение повторов; пример чисел в §1.9 не отдельная цель."
+    },
+    {
+      "elementary_id": "draft.set.membership.s01",
+      "canonical_id": "set.membership",
+      "match": "exact",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "1.1",
+        "1.3",
+        "1.4"
+      ],
+      "criterion": "Проверка принадлежности по записи и условию."
+    },
+    {
+      "elementary_id": "draft.set.membership.s02",
+      "canonical_id": "set.membership",
+      "match": "exact",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "1.1",
+        "1.3",
+        "1.4"
+      ],
+      "criterion": "Различение элемента и множества-элемента, пустого и одноэлементного множества."
+    },
+    {
+      "elementary_id": "draft.set.cardinality.s01",
+      "canonical_id": "set.cardinality",
+      "match": "exact",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "1.1"
+      ],
+      "criterion": "Подсчёт различных элементов с вложенностью."
+    },
+    {
+      "elementary_id": "draft.set.cardinality.s02",
+      "canonical_id": "set.cardinality",
+      "match": "partial",
+      "level": 1,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "1.1",
+        "1.4"
+      ],
+      "criterion": "Подсчёт по числовому условию; уровень 2 возможен при достаточной проверке нескольких ограничений."
+    },
+    {
+      "elementary_id": "draft.num.real.s01",
+      "canonical_id": "num.real",
+      "match": "partial",
+      "level": 1,
+      "learning_mode": "explained",
+      "sections": [
+        "1.1",
+        "1.3"
+      ],
+      "criterion": "Обозначения числовых множеств, соглашение N без нуля; полная классификация не установлена."
+    },
+    {
+      "elementary_id": "draft.num.rational.s01",
+      "canonical_id": "num.rational",
+      "match": "partial",
+      "level": 1,
+      "learning_mode": "explained",
+      "sections": [
+        "1.1"
+      ],
+      "criterion": "Дробное определение Q; не отдельная тренировка всех представлений рациональных чисел."
+    },
+    {
+      "elementary_id": "draft.num.intervals.s01",
+      "canonical_id": "num.intervals",
+      "match": "partial",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "1.1",
+        "1.2"
+      ],
+      "criterion": "Связь интервальной записи, границ и изображения; не все формы перехода проверены отдельным упражнением."
+    },
+    {
+      "elementary_id": "draft.num.intervals.s02",
+      "canonical_id": "num.intervals",
+      "match": "partial",
+      "level": 1,
+      "learning_mode": "explained",
+      "sections": [
+        "1.5"
+      ],
+      "criterion": "Операции над двумя промежутками в примерах; составные операции требуют отдельной проверки."
+    },
+    {
+      "elementary_id": "draft.set.cartesian.s01",
+      "canonical_id": "set.cartesian",
+      "match": "partial",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "1.2"
+      ],
+      "criterion": "Пары, порядок множителей, декартовы степени и вложенность; полное обоснование свойств уровня 3 не установлено."
+    },
+    {
+      "elementary_id": "draft.set.cartesian.s02",
+      "canonical_id": "set.cartesian",
+      "match": "exact",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "1.2",
+        "1.4"
+      ],
+      "criterion": "Мощность произведения и последовательные выборы."
+    },
+    {
+      "elementary_id": "draft.geo.construction.s02",
+      "canonical_id": "geo.construction",
+      "match": "partial",
+      "level": 1,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "1.1",
+        "1.2",
+        "1.5",
+        "1.6"
+      ],
+      "criterion": "Множества точек и области; частичное соответствие геометрическим местам, не весь навык."
+    },
+    {
+      "elementary_id": "draft.fun.graph.s02",
+      "canonical_id": "fun.graph",
+      "match": "partial",
+      "level": 1,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "1.1",
+        "1.2",
+        "1.5",
+        "1.6"
+      ],
+      "criterion": "Изображение точек и знакомых графиков; области не сводятся к графикам функций."
+    },
+    {
+      "elementary_id": "draft.set.subset.s01",
+      "canonical_id": "set.subset",
+      "match": "partial",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "1.1",
+        "1.3",
+        "1.8"
+      ],
+      "criterion": "Включения и равенство через два включения; формальное обоснование строгих случаев требует отдельной проверки."
+    },
+    {
+      "elementary_id": "draft.set.subset.s02",
+      "canonical_id": "set.subset",
+      "match": "exact",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "1.3"
+      ],
+      "criterion": "Различение принадлежности и включения, контрпример."
+    },
+    {
+      "elementary_id": "draft.set.power.s01",
+      "canonical_id": "set.power",
+      "match": "exact",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "1.3",
+        "1.4"
+      ],
+      "criterion": "Систематическое перечисление подмножеств, включая вложенные объекты."
+    },
+    {
+      "elementary_id": "draft.set.power.s02",
+      "canonical_id": "set.power",
+      "match": "exact",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "1.3",
+        "1.4"
+      ],
+      "criterion": "Обоснование мощности булеана независимым выбором; нестандартные ограничения уровня 3 не гарантированы."
+    },
+    {
+      "elementary_id": "draft.set.operations.s01",
+      "canonical_id": "set.operations",
+      "match": "exact",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "1.5",
+        "1.7"
+      ],
+      "criterion": "Составные объединения и пересечения, диаграммы Венна; рисунок не доказательство."
+    },
+    {
+      "elementary_id": "draft.set.operations.s02",
+      "canonical_id": "set.operations",
+      "match": "exact",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "1.5",
+        "1.7"
+      ],
+      "criterion": "Разность составных множеств, направление разности."
+    },
+    {
+      "elementary_id": "draft.set.complement.s01",
+      "canonical_id": "set.complement",
+      "match": "partial",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "1.6",
+        "1.7"
+      ],
+      "criterion": "Дополнение относительно универсума, отличие от разности."
+    },
+    {
+      "elementary_id": "draft.set.complement.s02",
+      "canonical_id": "set.complement",
+      "match": "partial",
+      "level": 1,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "1.6",
+        "1.7"
+      ],
+      "criterion": "Вычисление составного дополнения; явное применение законов де Моргана не установлено."
+    },
+    {
+      "elementary_id": "draft.set.demorgan.s01",
+      "canonical_id": "set.demorgan",
+      "match": "partial",
+      "level": 1,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "1.7"
+      ],
+      "criterion": "Сравнение областей на диаграммах, не формальный вывод закона."
+    },
+    {
+      "elementary_id": "draft.set.demorgan.s02",
+      "canonical_id": "set.demorgan",
+      "match": "partial",
+      "level": 1,
+      "learning_mode": "mentioned",
+      "sections": [
+        "1.7"
+      ],
+      "criterion": "Оговорка о различии рисунка и доказательства; самостоятельное доказательство не требуется."
+    },
+    {
+      "elementary_id": "draft.set.operations.s03",
+      "canonical_id": "set.operations",
+      "match": "exact",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "1.8"
+      ],
+      "criterion": "Конечные и бесконечные индексированные семейства; упражнения на включения дают возможность проверки уровня 3, не гарантируют её."
+    },
+    {
+      "elementary_id": "draft.logic.well_ordering.s01",
+      "canonical_id": "logic.well_ordering",
+      "match": "partial",
+      "level": 1,
+      "learning_mode": "explained",
+      "sections": [
+        "1.9"
+      ],
+      "criterion": "Принцип минимума и границы применимости; непустота вспомогательного множества не обоснована отдельно."
+    },
+    {
+      "elementary_id": "draft.num.divisibility.s04",
+      "canonical_id": "num.divisibility",
+      "match": "partial",
+      "level": 2,
+      "learning_mode": "explained",
+      "sections": [
+        "1.9"
+      ],
+      "criterion": "Идея доказательства существования частного и остатка; единственность отложена, непустота требует пояснения."
+    },
+    {
+      "elementary_id": "draft.set.russell_paradox.s01",
+      "canonical_id": "set.russell_paradox",
+      "match": "exact",
+      "level": 2,
+      "learning_mode": "explained",
+      "sections": [
+        "1.10"
+      ],
+      "criterion": "Оба случая самопринадлежности ведут к противоречию."
+    }
+  ],
+  "prerequisites": [
+    {
+      "elementary_id": "draft.num.signed.s01",
+      "canonical_id": "num.signed",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_core",
+      "sections": [
+        "1.1",
+        "1.9"
+      ],
+      "criterion": "Целые числа, порядок и знаки."
+    },
+    {
+      "elementary_id": "draft.num.signed.s02",
+      "canonical_id": "num.signed",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_core",
+      "sections": [
+        "1.1"
+      ],
+      "criterion": "Вычисление значений выражений."
+    },
+    {
+      "elementary_id": "draft.num.natural.s03",
+      "canonical_id": "num.natural",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_core",
+      "sections": [
+        "1.1",
+        "1.3"
+      ],
+      "criterion": "Счёт конечного числа элементов."
+    },
+    {
+      "elementary_id": "draft.num.powers.s01",
+      "canonical_id": "num.powers",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_core",
+      "sections": [
+        "1.2",
+        "1.4"
+      ],
+      "criterion": "Степени при подсчёте произведений и подмножеств."
+    },
+    {
+      "elementary_id": "draft.alg.expr.s01",
+      "canonical_id": "alg.expr",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_core",
+      "sections": [
+        "1.1"
+      ],
+      "criterion": "Роли переменных в описании множества."
+    },
+    {
+      "elementary_id": "draft.alg.expr.s02",
+      "canonical_id": "alg.expr",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_core",
+      "sections": [
+        "1.1"
+      ],
+      "criterion": "Подстановка значений в выражение."
+    },
+    {
+      "elementary_id": "draft.num.fractions.s04",
+      "canonical_id": "num.fractions",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "1.1",
+        "1.8",
+        "1.9"
+      ],
+      "criterion": "Дробные и обратные величины в примерах."
+    },
+    {
+      "elementary_id": "draft.num.rational.s01",
+      "canonical_id": "num.rational",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "1.1"
+      ],
+      "criterion": "Дробное представление рациональных чисел."
+    },
+    {
+      "elementary_id": "draft.num.divisibility.s01",
+      "canonical_id": "num.divisibility",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "1.1",
+        "1.9"
+      ],
+      "criterion": "Чётность, делимость и остаток."
+    },
+    {
+      "elementary_id": "draft.num.divisibility.s02",
+      "canonical_id": "num.divisibility",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "1.1"
+      ],
+      "criterion": "Распознавание простых чисел."
+    },
+    {
+      "elementary_id": "draft.num.modular.s02",
+      "canonical_id": "num.modular",
+      "match": "partial",
+      "level": 2,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "1.1"
+      ],
+      "criterion": "Целочисленные линейные комбинации; не обязательный алгоритм Евклида."
+    },
+    {
+      "elementary_id": "draft.num.abs.s01",
+      "canonical_id": "num.abs",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "1.1"
+      ],
+      "criterion": "Чтение модуля числа."
+    },
+    {
+      "elementary_id": "draft.alg.abs_eq.s01",
+      "canonical_id": "alg.abs_eq",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "1.1",
+        "1.2"
+      ],
+      "criterion": "Условия с модулем."
+    },
+    {
+      "elementary_id": "draft.alg.abs_eq.s02",
+      "canonical_id": "alg.abs_eq",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "1.1"
+      ],
+      "criterion": "Интерпретация ограничений через расстояние."
+    },
+    {
+      "elementary_id": "draft.alg.quadratic.s01",
+      "canonical_id": "alg.quadratic",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "1.1"
+      ],
+      "criterion": "Корни квадратных уравнений."
+    },
+    {
+      "elementary_id": "draft.alg.poly_eq.s01",
+      "canonical_id": "alg.poly_eq",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "1.1"
+      ],
+      "criterion": "Простые полиномиальные уравнения."
+    },
+    {
+      "elementary_id": "draft.geo.trig_eq.s01",
+      "canonical_id": "geo.trig_eq",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "1.1"
+      ],
+      "criterion": "Простейшие тригонометрические уравнения в отдельных упражнениях."
+    },
+    {
+      "elementary_id": "draft.alg.ineq.s01",
+      "canonical_id": "alg.ineq",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "1.1",
+        "1.9"
+      ],
+      "criterion": "Преобразование линейных неравенств."
+    },
+    {
+      "elementary_id": "draft.fun.graph.s01",
+      "canonical_id": "fun.graph",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "1.1",
+        "1.2"
+      ],
+      "criterion": "Чтение координатных рисунков."
+    },
+    {
+      "elementary_id": "draft.fun.graph.s02",
+      "canonical_id": "fun.graph",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "1.1",
+        "1.2"
+      ],
+      "criterion": "Изображение знакомых зависимостей."
+    },
+    {
+      "elementary_id": "draft.geo.basics.s01",
+      "canonical_id": "geo.basics",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "1.1"
+      ],
+      "criterion": "Базовые геометрические объекты."
+    },
+    {
+      "elementary_id": "draft.fun.definition.s01",
+      "canonical_id": "fun.definition",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "1.3",
+        "1.4"
+      ],
+      "criterion": "График функции как множество точек."
+    },
+    {
+      "elementary_id": "draft.fun.quadratic.s01",
+      "canonical_id": "fun.quadratic",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "1.1",
+        "1.6"
+      ],
+      "criterion": "Парабола в примерах."
+    },
+    {
+      "elementary_id": "draft.geo.coord.s02",
+      "canonical_id": "geo.coord",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "1.1"
+      ],
+      "criterion": "Уравнение окружности."
+    },
+    {
+      "elementary_id": "draft.alg.sequences.s01",
+      "canonical_id": "alg.sequences",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "1.1"
+      ],
+      "criterion": "Закономерность перечисления."
+    },
+    {
+      "elementary_id": "draft.alg.arith_progression.s01",
+      "canonical_id": "alg.arith_progression",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "1.1"
+      ],
+      "criterion": "Арифметическая закономерность."
+    },
+    {
+      "elementary_id": "draft.alg.geom_progression.s01",
+      "canonical_id": "alg.geom_progression",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "1.1"
+      ],
+      "criterion": "Геометрическая закономерность."
+    },
+    {
+      "elementary_id": "draft.alg.sigma.s01",
+      "canonical_id": "alg.sigma",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "1.8"
+      ],
+      "criterion": "Аналогия индексной записи с суммой."
+    },
+    {
+      "elementary_id": "draft.num.mul_div.s03",
+      "canonical_id": "num.mul_div",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "1.9"
+      ],
+      "criterion": "Свойства арифметических операций."
+    },
+    {
+      "elementary_id": "draft.num.add_sub.s03",
+      "canonical_id": "num.add_sub",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "1.9"
+      ],
+      "criterion": "Свойства суммы."
+    }
+  ],
+  "limitations": [
+    "Сводное ревью двух пользовательских отчётов Claude Sonnet 5.5 и GPT-6.2, оба по снимку 0.1.5; текст и решения главы при сводке заново не проверялись. Оба отчёта охватывают §1.1–1.10 и 152 нумерованных упражнения, различаются полнотой визуальной проверки.",
+    "Уровень индекса — приблизительная сложность содержания главы, не целевой уровень маршрута и не личное освоение. При разногласиях выбран осторожный уровень по действующим критериям. Объяснённое и упомянутое не приравнено к самостоятельной практике.",
+    "Рисование множеств точек: Claude предложил отдельный навык, GPT — существующие geo.construction.s02 и fun.graph.s02. Оставлены частичные соответствия; отдельный ID и изменение рубрик не приняты автоматически. Пространственное изображение остаётся спорным соответствием.",
+    "Кортежи и декартовы степени: оба отчёта предлагают уточнить критерии set.cartesian.s01, предложение отложено, чтобы сохранить исторические критерии. Возможное пересечение set.complement.s02 и set.demorgan.s01 отмечено для предметного аудита.",
+    "Представление натуральных чисел множествами — ознакомительный пример, не отдельная цель; единственность деления с остатком не входит в эту главу.",
+    "Идентичность book скопирована из главы 2 того же зарегистрированного издания, чтобы последующие итерации использовали единый объект. Связь со старой личной записью проверяется локально; индекс не изменяет оценки."
+  ]
+}
