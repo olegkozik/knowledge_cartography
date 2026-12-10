@@ -1,7 +1,7 @@
 {
   "package_type": "knowledge_cartography_catalog",
   "schema_version": 1,
-  "catalog_version": "mathematics-school-draft-0.1.6-dev.1",
+  "catalog_version": "mathematics-school-draft-0.1.6-dev.2",
   "as_of": "2026-12-09",
   "importable_into_current_app": false,
   "status": "review_only",
@@ -23,7 +23,7 @@
     "cross_branch_count": 60,
     "elementary_count": 318,
     "canonical_edge_count": 241,
-    "elementary_edge_count": 49,
+    "elementary_edge_count": 51,
     "conditional_edge_count": 11,
     "level_rubric_count": 318,
     "max_navigation_depth": 14,
@@ -8356,7 +8356,11 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "assessment_notes": [
+            "Общий критерий логических связок включает вычисление истинности нескольких операторов. Проверка только импликации даёт частичное свидетельство о широкой рубрике, а не полный зачёт.",
+            "Профильное понимание структуры, семантики и применения импликации относится к logic.implies.direct. Если один ответ сопоставлен с обоими навыками, сохранять единое происхождение свидетельства (итерация, задание, конкретное действие); не считать его двумя независимыми проверками и не удваивать вес ошибки."
+          ]
         },
         {
           "id": "draft.logic.props.s03",
@@ -8431,19 +8435,19 @@
           "abilities": [
             {
               "key": "identify_parts",
-              "criterion": "Выделить условие и следствие",
+              "criterion": "Выделить P и Q, различить условие, следствие и всё условное утверждение.",
               "level_rubrics_status": "proposed_not_defined",
               "validated": false
             },
             {
               "key": "formalize",
-              "criterion": "Записать импликацию символически и словами",
+              "criterion": "Сопоставить термины «условное высказывание», «импликация» и символ ⇒; записать утверждение символически и словами, сохранив направление и содержание.",
               "level_rubrics_status": "proposed_not_defined",
               "validated": false
             },
             {
               "key": "evaluate",
-              "criterion": "Определить истинность",
+              "criterion": "При заданных значениях P и Q вычислить истинность всего P ⇒ Q, включая оба случая ложного P; не подменять истинность формулы истинностью Q.",
               "level_rubrics_status": "proposed_not_defined",
               "validated": false
             },
@@ -8455,7 +8459,7 @@
             },
             {
               "key": "explain_semantics",
-              "criterion": "Объяснить семантику импликации",
+              "criterion": "Объяснить связь нарушения условного утверждения с ложностью P ⇒ Q, почему И ⇒ Л — единственный ложный набор и почему оба случая ложного P дают истинную импликацию.",
               "level_rubrics_status": "proposed_not_defined",
               "validated": false
             },
@@ -8465,6 +8469,11 @@
               "level_rubrics_status": "proposed_not_defined",
               "validated": false
             }
+          ],
+          "assessment_notes": [
+            "Вычисление истинности и объяснение семантики проверять раздельно: правильное бытовое суждение о нарушении условия не гарантирует правильного вычисления формулы и наоборот.",
+            "При проверке общей рубрики связок и профильной импликации различать критерии; одно действие не является двумя независимыми свидетельствами.",
+            "Незнание термина «импликация» при понимании условного высказывания — не само по себе концептуальная ошибка; сначала определить термин."
           ]
         },
         {
@@ -8498,7 +8507,7 @@
             },
             {
               "key": "verbalize",
-              "criterion": "Сформулировать обратное словами",
+              "criterion": "Сформулировать обратное словами, точно сохранив содержание исходных атомов, числа, область, отрицания и порядок условия и следствия.",
               "level_rubrics_status": "proposed_not_defined",
               "validated": false
             },
@@ -8520,6 +8529,9 @@
               "level_rubrics_status": "proposed_not_defined",
               "validated": false
             }
+          ],
+          "assessment_notes": [
+            "Различать распознавание/выбор готовой формулы, самостоятельное построение и точную словесную формулировку; выбор из вариантов не подтверждает самостоятельное построение."
           ]
         },
         {
@@ -8553,7 +8565,7 @@
             },
             {
               "key": "verbalize",
-              "criterion": "Сформулировать противоположное словами",
+              "criterion": "Сформулировать противоположное словами, точно сохранив содержание исходных атомов, числа, область, отрицания и порядок условия и следствия.",
               "level_rubrics_status": "proposed_not_defined",
               "validated": false
             },
@@ -8575,6 +8587,9 @@
               "level_rubrics_status": "proposed_not_defined",
               "validated": false
             }
+          ],
+          "assessment_notes": [
+            "Различать распознавание/выбор готовой формулы, самостоятельное построение и точную словесную формулировку; выбор из вариантов не подтверждает самостоятельное построение."
           ]
         },
         {
@@ -8608,7 +8623,7 @@
             },
             {
               "key": "verbalize",
-              "criterion": "Сформулировать контрапозицию словами",
+              "criterion": "Сформулировать контрапозицию словами, точно сохранив содержание исходных атомов, числа, область, отрицания и порядок условия и следствия.",
               "level_rubrics_status": "proposed_not_defined",
               "validated": false
             },
@@ -8630,6 +8645,9 @@
               "level_rubrics_status": "proposed_not_defined",
               "validated": false
             }
+          ],
+          "assessment_notes": [
+            "Различать распознавание/выбор готовой формулы, самостоятельное построение и точную словесную формулировку; выбор из вариантов не подтверждает самостоятельное построение."
           ]
         },
         {
@@ -8728,6 +8746,9 @@
               "level_rubrics_status": "proposed_not_defined",
               "validated": false
             }
+          ],
+          "assessment_notes": [
+            "Различающий набор значений формулы и контрпример универсальному утверждению могут опираться на одно действие; сопоставлять с draft.logic.proof.s02 по фактическому критерию, не считать дубли независимыми наблюдениями. Границы пересечения требуют дальнейшей проверки."
           ]
         },
         {
@@ -13148,11 +13169,11 @@
     },
     {
       "target_id": "draft.logic.proof.s03",
-      "prerequisite_id": "draft.logic.implies.s01",
+      "prerequisite_id": "logic.implies.direct",
       "at_level": 1,
       "min_level": 1,
       "relation": "candidate",
-      "reason": "Различать условие и следствие."
+      "reason": "Различать условие и следствие; для проверки схем вывода существенно именно это умение, а не все формы преобразования импликации."
     },
     {
       "target_id": "draft.num.numeral_systems.s01",
@@ -13193,6 +13214,22 @@
       "min_level": null,
       "relation": "candidate",
       "reason": "Зависит от выполняемой операции: умножение и деление."
+    },
+    {
+      "target_id": "logic.implies.inverse",
+      "prerequisite_id": "draft.logic.props.s01",
+      "at_level": null,
+      "min_level": null,
+      "relation": "candidate",
+      "reason": "Корректное отрицание условия и следствия. Кандидат на уровне конкретного умения; необходимость всего навыка и пороги не установлены."
+    },
+    {
+      "target_id": "logic.implies.contrapositive",
+      "prerequisite_id": "draft.logic.props.s01",
+      "at_level": null,
+      "min_level": null,
+      "relation": "candidate",
+      "reason": "Корректное отрицание условия и следствия. Кандидат на уровне конкретного умения; необходимость всего навыка и пороги не установлены."
     }
   ],
   "conditional_dependency_candidates": [
@@ -13419,7 +13456,7 @@
   "domain_id": "mathematics",
   "revision": {
     "kind": "live_additive_split",
-    "previous_version": "mathematics-school-draft-0.1.5",
+    "previous_version": "mathematics-school-draft-0.1.6-dev.1",
     "superseded": {
       "draft.logic.implies.s01": [
         "logic.implies.direct",
@@ -13434,6 +13471,12 @@
     },
     "legacy_ids_retained": true,
     "coverage_policy": "legacy_scope_union_distinct_tasks",
-    "note": "Старые ID только для истории и сохранения области уже начатой итерации. Новые наблюдения по шести новым ID; старые оценки не копируются. Умения — проект, отдельные рубрики и веса ещё не утверждены."
+    "note": "Старые ID сохранены для истории и исходной области итерации. Ревизия dev.2 уточняет описания умений, границы свидетельств и связи-кандидаты, без изменения ID, основных рубрик levels и экспертных флагов. Отчёты dev.1 с точным хешем совместимы; оценки не переносятся между ID.",
+    "compatible_previous_versions": [
+      "mathematics-school-draft-0.1.5"
+    ],
+    "compatible_report_digests": {
+      "mathematics-school-draft-0.1.6-dev.1": "df37ac18edb4ec2a6d3712ce155255ddeee17f2dab4d34dbd398b373db581bc5"
+    }
   }
 }
