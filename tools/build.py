@@ -1,5 +1,6 @@
 """Build a standalone offline browser viewer from the data and template."""
 import json
+import hashlib
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -19,6 +20,11 @@ def build():
     package['map']['canonical_skills'] = [{k:v for k,v in n.items() if k not in ('existing_canonical_candidates','long_term_target_proposal','exam_target')} for n in catalog['canonical_skills']]
     package['map']['domains'] = manifest['domains']
     package['map']['interdisciplinary'] = manifest['interdisciplinary']
+    if 'revision' in catalog:
+        package['map']['revision'] = catalog['revision']
+    else:
+        package['map'].pop('revision', None)
+    package['catalog_digest'] = hashlib.sha256(json.dumps(package['map'], ensure_ascii=False, indent=2, sort_keys=True).encode()).hexdigest()
     # Provenance metadata is separate from the assessed map snapshot/digest.
     package['elementary_provenance'] = json.loads((ROOT / 'data/provenance/elementary.json').read_text(encoding='utf-8'))
     (ROOT / 'exports/book-analysis-pilot.json').write_text(json.dumps(package, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
