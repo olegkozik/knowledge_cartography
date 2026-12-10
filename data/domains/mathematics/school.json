@@ -1,7 +1,7 @@
 {
   "package_type": "knowledge_cartography_catalog",
   "schema_version": 1,
-  "catalog_version": "mathematics-school-draft-0.1.6-dev.2",
+  "catalog_version": "mathematics-school-draft-0.1.6-dev.3",
   "as_of": "2026-12-09",
   "importable_into_current_app": false,
   "status": "review_only",
@@ -1565,7 +1565,11 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "assessment_notes": [
+            "Раздельно проверять числовое расстояние (уровень 1), выражение расстояния с переменными и перевод условия в запись с модулем и обратно (уровень 2). Вычисление |a| само по себе не подтверждает построение |x−a|.",
+            "Не смешивать построение модели расстояния с геометрическим решением уравнений и неравенств в draft.alg.abs_eq.s02."
+          ]
         }
       ],
       "prerequisites": [
@@ -2093,7 +2097,49 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "identify_operations",
+              "criterion": "Выделить операции и их порядок.",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "model_components",
+              "criterion": "Построить выражения для отдельных величин.",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "compose_model",
+              "criterion": "Собрать модель из компонентов с правильной группировкой.",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "substitute",
+              "criterion": "Подставить заданные значения в выражение.",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "evaluate",
+              "criterion": "Вычислить значение полученного выражения.",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "check_semantics",
+              "criterion": "Проверить единицы, знак и смысл результата; где применимо, область допустимости.",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            }
+          ],
+          "assessment_notes": [
+            "Различать ошибку компоненты модели, сборки, подстановки и вычисления. Правильное вычисление по неверно построенной модели не подтверждает всю рубрику, но сохраняется как положительное свидетельство о вычислении.",
+            "Не выводить общий пробел в арифметике знаков или порядке действий из одной ошибки; проверять независимо."
+          ]
         }
       ],
       "prerequisites": [
@@ -7541,7 +7587,42 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "enumerate_from_condition",
+              "criterion": "Перечислить элементы множества по заданному условию в указанной области.",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "construct_predicate",
+              "criterion": "Составить точный предикат для произвольного элемента x, описывающий заданное множество.",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "write_set_builder",
+              "criterion": "Записать множество условием в форме {x∈U:P(x)}, сохраняя переменную, область и предикат.",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "recognize_empty",
+              "criterion": "Распознать пустое множество по условию или перечислению.",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "compare_descriptions",
+              "criterion": "Сравнить разные описания множества, обосновать равенство или различие.",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            }
+          ],
+          "assessment_notes": [
+            "Перечисление по условию не подтверждает обратный переход; различать построение предиката и владение синтаксисом записи множества условием. До первой самостоятельной попытки не предоставлять готовый образец."
+          ]
         },
         {
           "id": "draft.set.definition.s02",
@@ -7631,7 +7712,10 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "assessment_notes": [
+            "При ошибке со скобками проверить отдельно принадлежность множества как элемента, различение ∅ и {∅}, а не приписывать автоматически ошибку включения."
+          ]
         }
       ],
       "prerequisites": [
@@ -7931,7 +8015,10 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "assessment_notes": [
+            "Различать строгое и нестрогое включение; при ошибке в символе проверить чтение записи отдельно от понимания отношения."
+          ]
         },
         {
           "id": "draft.set.subset.s02",
@@ -8167,7 +8254,10 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "assessment_notes": [
+            "Раздельно проверять уровни вложенности: пустое подмножество ∅, одноэлементное множество {∅} и принадлежность каждого из них булеану конкретного исходного множества. Не создавать отдельный навык пустого множества из одной ошибки."
+          ]
         },
         {
           "id": "draft.set.power.s02",
@@ -8184,7 +8274,10 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "assessment_notes": [
+            "Различать перечисление подмножеств, применение формулы 2^n и её обоснование независимым выбором включения каждого элемента; верный подсчёт малого булеана не подтверждает обоснование."
+          ]
         }
       ],
       "prerequisites": [
@@ -8339,7 +8432,10 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "assessment_notes": [
+            "Различать неизвестную истинность и отсутствие значения истинности у открытого предложения; при неудачном отрицании локализовать фактически проверенное действие."
+          ]
         },
         {
           "id": "draft.logic.props.s02",
@@ -8359,7 +8455,8 @@
           },
           "assessment_notes": [
             "Общий критерий логических связок включает вычисление истинности нескольких операторов. Проверка только импликации даёт частичное свидетельство о широкой рубрике, а не полный зачёт.",
-            "Профильное понимание структуры, семантики и применения импликации относится к logic.implies.direct. Если один ответ сопоставлен с обоими навыками, сохранять единое происхождение свидетельства (итерация, задание, конкретное действие); не считать его двумя независимыми проверками и не удваивать вес ошибки."
+            "Профильное понимание структуры, семантики и применения импликации относится к logic.implies.direct. Если один ответ сопоставлен с обоими навыками, сохранять единое происхождение свидетельства (итерация, задание, конкретное действие); не считать его двумя независимыми проверками и не удваивать вес ошибки.",
+            "При вложенных формулах и законах де Моргана различать вычисление связок, отрицание и сохранение группировки."
           ]
         },
         {
@@ -8378,7 +8475,10 @@
             "2": false,
             "3": false
           },
-          "educational_scope": "extension"
+          "educational_scope": "extension",
+          "assessment_notes": [
+            "Раздельно проверять построение формулы, её чтение и сохранение группировки. Уточнять помехи интерфейса ввода или пропуск ответа до вывода о пробеле."
+          ]
         }
       ],
       "prerequisites": [],
@@ -8872,7 +8972,10 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "assessment_notes": [
+            "Верный выбор контрпримера не равен самостоятельному доказательному обоснованию: различать нахождение объекта, проверку гипотез и ложности заключения, объяснение достаточности контрпримера."
+          ]
         },
         {
           "id": "draft.logic.proof.s03",
@@ -9027,7 +9130,49 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "identify_scope",
+              "criterion": "Выделить связанную переменную, область и предикат; не заменять элемент всем множеством.",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "formalize",
+              "criterion": "Самостоятельно перевести словесное утверждение в формулу, сохранив квантор, область и точный предикат.",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "interpret",
+              "criterion": "Прочитать формулу словами, не меняя смысл и область.",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "evaluate",
+              "criterion": "Определить истинность кванторного утверждения в заданной области.",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "justify_truth",
+              "criterion": "Предъявить свидетель или контрпример либо аргументировать всеобщность или отсутствие свидетеля.",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "witness_dependency",
+              "criterion": "Объяснить зависимость свидетеля от предыдущих переменных при нескольких кванторах.",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            }
+          ],
+          "assessment_notes": [
+            "Правильное чтение или верная оценка истинности не подтверждают самостоятельную формализацию. Проверять обоснование истинности и зависимость свидетелей отдельно; не считать одну формулу несколькими независимыми наблюдениями.",
+            "Разделение элементарного ID рассматривать только после повторяемых независимых различий между формализацией и интерпретацией в разных контекстах."
+          ]
         },
         {
           "id": "draft.logic.quantifiers.s02",
@@ -9044,7 +9189,43 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "semantic_negation",
+              "criterion": "Сформулировать логическое отрицание естественным языком, отличая «не все» от «ни один».",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "dual_quantifier",
+              "criterion": "Заменять ∀ на ∃ и ∃ на ∀ при продвижении отрицания внутрь формулы.",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "preserve_scope",
+              "criterion": "Сохранять переменные, области и порядок кванторов при отрицании.",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "negate_predicate",
+              "criterion": "Точно отрицать предикат, учитывая границы и логические связки.",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            },
+            {
+              "key": "construct_negation",
+              "criterion": "Самостоятельно построить целую формулу отрицания и согласовать её со словесным смыслом.",
+              "level_rubrics_status": "proposed_not_defined",
+              "validated": false
+            }
+          ],
+          "assessment_notes": [
+            "Правильное словесное отрицание не подтверждает преобразование формулы. Отрицание только предиката при прежнем кванторе — конкретный диагностический признак; при отсутствии формулы уточнять причину, а не приписывать ошибку замены квантора.",
+            "Раздельно проверять словесный смысл, замену квантора, сохранение области и отрицание предиката. Не удваивать независимые свидетельства."
+          ]
         }
       ],
       "prerequisites": [
@@ -13456,7 +13637,7 @@
   "domain_id": "mathematics",
   "revision": {
     "kind": "live_additive_split",
-    "previous_version": "mathematics-school-draft-0.1.6-dev.1",
+    "previous_version": "mathematics-school-draft-0.1.6-dev.2",
     "superseded": {
       "draft.logic.implies.s01": [
         "logic.implies.direct",
@@ -13471,12 +13652,82 @@
     },
     "legacy_ids_retained": true,
     "coverage_policy": "legacy_scope_union_distinct_tasks",
-    "note": "Старые ID сохранены для истории и исходной области итерации. Ревизия dev.2 уточняет описания умений, границы свидетельств и связи-кандидаты, без изменения ID, основных рубрик levels и экспертных флагов. Отчёты dev.1 с точным хешем совместимы; оценки не переносятся между ID.",
+    "note": "Ревизия dev.3: проектные abilities и уточнения оценивания по рекомендациям R1–R6, кандидаты на новый навык и контекстные зависимости в review_candidates. ID, основные уровневые рубрики, экспертные флаги, действующие рёбра и обязательная область итерации сохранены. Отчёты dev.1/dev.2 с точным хешем совместимы.",
     "compatible_previous_versions": [
+      "mathematics-school-draft-0.1.6-dev.1",
       "mathematics-school-draft-0.1.5"
     ],
     "compatible_report_digests": {
-      "mathematics-school-draft-0.1.6-dev.1": "df37ac18edb4ec2a6d3712ce155255ddeee17f2dab4d34dbd398b373db581bc5"
+      "mathematics-school-draft-0.1.6-dev.1": "df37ac18edb4ec2a6d3712ce155255ddeee17f2dab4d34dbd398b373db581bc5",
+      "mathematics-school-draft-0.1.6-dev.2": "f2cdff5b62ec8d06b7a684bc237d97700d1d2025e6ae8534a6c159440a42c2f7"
     }
-  }
+  },
+  "review_candidates": [
+    {
+      "key": "numeric_relation_symbolization",
+      "kind": "skill",
+      "status": "candidate",
+      "title": "Символизация числовых отношений",
+      "proposed_parent_id": "alg.ineq",
+      "alternative_parent_ids": [
+        "num.real"
+      ],
+      "related_elementary_ids": [
+        "draft.num.real.s02",
+        "draft.num.intervals.s01",
+        "draft.alg.ineq.s01",
+        "draft.alg.ineq.s02",
+        "draft.alg.expr.s02",
+        "draft.logic.props.s03"
+      ],
+      "criterion": "Переводить словесные числовые отношения в математические символы и обратно, сохранять строгость и включённость границы.",
+      "proposed_levels": {
+        "1": "Переводить однозначные словесные сравнения в =, ≠, <, >, ≤, ≥ и обратно; различать включённую границу.",
+        "2": "Переводить составные ограничения с несколькими отношениями, сохранять порядок операндов, строгость и отрицание.",
+        "3": "Формализовать нетипичные или неоднозначные ограничения, обосновывать эквивалентность и проверять граничные случаи."
+      },
+      "reason": "В текущих карточках языковая формализация числового отношения явно не выделена; ошибка в записи не доказывает самостоятельную компетенцию. Сначала проверить возможность уточнения существующего узла.",
+      "next_check": "Независимо формализовать строгие и нестрогие сравнения на области, содержащей граничное значение, и выполнить обратный перевод; использовать новое условие.",
+      "source": "Рекомендации по развитию Knowledge Cartography, задачи 4–5 главы 2 Хаммака"
+    },
+    {
+      "key": "distance_component_of_model",
+      "kind": "dependency",
+      "status": "candidate",
+      "prerequisite_id": "draft.num.abs.s02",
+      "dependent_id": "draft.alg.expr.s02",
+      "relation": "conditional",
+      "prerequisite_level": null,
+      "dependent_level": null,
+      "condition": "Модель содержит расстояние между двумя координатами.",
+      "reason": "Необходима корректная запись компоненты расстояния; не универсальная предпосылка всех моделей.",
+      "source": "Рекомендации по развитию Knowledge Cartography, задачи 4–5 главы 2 Хаммака"
+    },
+    {
+      "key": "nested_elements_in_power_set",
+      "kind": "dependency",
+      "status": "candidate",
+      "prerequisite_id": "draft.set.membership.s02",
+      "dependent_id": "draft.set.power.s01",
+      "relation": "helpful",
+      "prerequisite_level": null,
+      "dependent_level": null,
+      "condition": "Построение булеана множества, содержащего множества как элементы.",
+      "reason": "Чтение уровней скобок может помочь, но независимость причин ошибок не установлена.",
+      "source": "Рекомендации по развитию Knowledge Cartography, задачи 4–5 главы 2 Хаммака"
+    },
+    {
+      "key": "quantifier_structure_for_negation",
+      "kind": "dependency",
+      "status": "candidate",
+      "prerequisite_id": "draft.logic.quantifiers.s01",
+      "dependent_id": "draft.logic.quantifiers.s02",
+      "relation": "helpful",
+      "prerequisite_level": null,
+      "dependent_level": null,
+      "condition": "Отрицание формулы с квантором требует понимания её структуры.",
+      "reason": "Структурное чтение помогает, но не гарантирует преобразования; не требовать освоения всего s01.",
+      "source": "Рекомендации по развитию Knowledge Cartography, задачи 4–5 главы 2 Хаммака"
+    }
+  ]
 }
