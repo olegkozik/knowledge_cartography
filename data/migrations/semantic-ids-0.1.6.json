@@ -1,0 +1,1549 @@
+{
+  "package_type": "knowledge_cartography_id_renames",
+  "schema_version": 1,
+  "source_version": "mathematics-school-draft-0.1.6-dev.5",
+  "source_digest": "0c2da82b29b47d48e35f724696d1997429296bf8de053506db55eb2b60494316",
+  "target_version": "mathematics-school-0.1.6",
+  "renames": [
+    {
+      "old_id": "draft.num.natural.s01",
+      "new_id": "num.natural.place_value",
+      "title": "Запись и разряды"
+    },
+    {
+      "old_id": "draft.num.natural.s02",
+      "new_id": "num.natural.comparison",
+      "title": "Сравнение и порядок"
+    },
+    {
+      "old_id": "draft.num.natural.s03",
+      "new_id": "num.natural.counting",
+      "title": "Счёт и количество"
+    },
+    {
+      "old_id": "draft.num.natural.s04",
+      "new_id": "num.natural.number_line",
+      "title": "Числовая прямая"
+    },
+    {
+      "old_id": "draft.num.numeral_systems.s01",
+      "new_id": "num.numeral_systems.positional_notation",
+      "title": "Позиционные системы счисления"
+    },
+    {
+      "old_id": "draft.num.numeral_systems.s02",
+      "new_id": "num.numeral_systems.conversion",
+      "title": "Перевод между системами"
+    },
+    {
+      "old_id": "draft.num.numeral_systems.s03",
+      "new_id": "num.numeral_systems.arithmetic",
+      "title": "Арифметика в системах счисления"
+    },
+    {
+      "old_id": "draft.num.add_sub.s01",
+      "new_id": "num.add_sub.meaning_inverse",
+      "title": "Смысл и обратимость"
+    },
+    {
+      "old_id": "draft.num.add_sub.s02",
+      "new_id": "num.add_sub.computation",
+      "title": "Вычисления"
+    },
+    {
+      "old_id": "draft.num.add_sub.s03",
+      "new_id": "num.add_sub.addition_properties",
+      "title": "Свойства суммы"
+    },
+    {
+      "old_id": "draft.num.measure.s01",
+      "new_id": "num.measure.unit_conversion",
+      "title": "Перевод единиц"
+    },
+    {
+      "old_id": "draft.num.measure.s02",
+      "new_id": "num.measure.dimensions_modeling",
+      "title": "Размерность и моделирование"
+    },
+    {
+      "old_id": "draft.num.mul_div.s01",
+      "new_id": "num.mul_div.meaning_inverse",
+      "title": "Смысл и обратимость"
+    },
+    {
+      "old_id": "draft.num.mul_div.s02",
+      "new_id": "num.mul_div.computation",
+      "title": "Вычисления"
+    },
+    {
+      "old_id": "draft.num.mul_div.s03",
+      "new_id": "num.mul_div.multiplication_properties",
+      "title": "Свойства произведения"
+    },
+    {
+      "old_id": "draft.num.order_ops.s01",
+      "new_id": "num.order_ops.precedence",
+      "title": "Порядок действий"
+    },
+    {
+      "old_id": "draft.num.order_ops.s02",
+      "new_id": "num.order_ops.efficient_calculation",
+      "title": "Рациональный счет"
+    },
+    {
+      "old_id": "draft.num.fractions.s01",
+      "new_id": "num.fractions.fraction_meaning",
+      "title": "Смысл дроби"
+    },
+    {
+      "old_id": "draft.num.fractions.s02",
+      "new_id": "num.fractions.equivalence_comparison",
+      "title": "Равенство и сравнение"
+    },
+    {
+      "old_id": "draft.num.fractions.s03",
+      "new_id": "num.fractions.addition_subtraction",
+      "title": "Сложение и вычитание дробей"
+    },
+    {
+      "old_id": "draft.num.fractions.s04",
+      "new_id": "num.fractions.multiplication_division",
+      "title": "Умножение и деление дробей"
+    },
+    {
+      "old_id": "draft.num.divisibility.s01",
+      "new_id": "num.divisibility.divisibility_remainder",
+      "title": "Делимость и остаток"
+    },
+    {
+      "old_id": "draft.num.divisibility.s02",
+      "new_id": "num.divisibility.prime_factorization",
+      "title": "Простые множители"
+    },
+    {
+      "old_id": "draft.num.divisibility.s03",
+      "new_id": "num.divisibility.gcd_lcm",
+      "title": "НОД и НОК"
+    },
+    {
+      "old_id": "draft.num.divisibility.s04",
+      "new_id": "num.divisibility.division_algorithm_proof",
+      "title": "Доказательство существования деления с остатком"
+    },
+    {
+      "old_id": "draft.num.powers.s01",
+      "new_id": "num.powers.integer_exponents",
+      "title": "Определение и целые показатели"
+    },
+    {
+      "old_id": "draft.num.powers.s02",
+      "new_id": "num.powers.exponent_rules",
+      "title": "Свойства степеней"
+    },
+    {
+      "old_id": "draft.num.powers.s03",
+      "new_id": "num.powers.rational_exponents",
+      "title": "Рациональные показатели"
+    },
+    {
+      "old_id": "draft.num.decimals.s01",
+      "new_id": "num.decimals.notation_conversion",
+      "title": "Запись и переходы"
+    },
+    {
+      "old_id": "draft.num.decimals.s02",
+      "new_id": "num.decimals.decimal_operations",
+      "title": "Действия с десятичными"
+    },
+    {
+      "old_id": "draft.num.decimals.s03",
+      "new_id": "num.decimals.repeating_decimals",
+      "title": "Периодические дроби"
+    },
+    {
+      "old_id": "draft.num.ratios.s01",
+      "new_id": "num.ratios.ratios_scale",
+      "title": "Отношение и масштаб"
+    },
+    {
+      "old_id": "draft.num.ratios.s02",
+      "new_id": "num.ratios.proportions",
+      "title": "Пропорции"
+    },
+    {
+      "old_id": "draft.num.signed.s01",
+      "new_id": "num.signed.number_line",
+      "title": "Числовая прямая"
+    },
+    {
+      "old_id": "draft.num.signed.s02",
+      "new_id": "num.signed.signed_operations",
+      "title": "Действия со знаками"
+    },
+    {
+      "old_id": "draft.num.round.s01",
+      "new_id": "num.round.rounding_error",
+      "title": "Округление и погрешность"
+    },
+    {
+      "old_id": "draft.num.round.s02",
+      "new_id": "num.round.scientific_notation",
+      "title": "Научная запись"
+    },
+    {
+      "old_id": "draft.num.percent.s01",
+      "new_id": "num.percent.percentage_of_number",
+      "title": "Процент от числа"
+    },
+    {
+      "old_id": "draft.num.percent.s02",
+      "new_id": "num.percent.percentage_change",
+      "title": "Процентное изменение"
+    },
+    {
+      "old_id": "draft.num.abs.s01",
+      "new_id": "num.abs.absolute_value",
+      "title": "Определение модуля"
+    },
+    {
+      "old_id": "draft.num.abs.s02",
+      "new_id": "num.abs.distance",
+      "title": "Расстояния на прямой"
+    },
+    {
+      "old_id": "draft.num.rational.s01",
+      "new_id": "num.rational.classification",
+      "title": "Классификация"
+    },
+    {
+      "old_id": "draft.num.rational.s02",
+      "new_id": "num.rational.mixed_computation",
+      "title": "Смешанные вычисления"
+    },
+    {
+      "old_id": "draft.num.modular.s01",
+      "new_id": "num.modular.residue_arithmetic",
+      "title": "Арифметика остатков"
+    },
+    {
+      "old_id": "draft.num.modular.s02",
+      "new_id": "num.modular.euclidean_algorithm_integer_problems",
+      "title": "Алгоритм Евклида и целочисленные задачи"
+    },
+    {
+      "old_id": "draft.num.intervals.s01",
+      "new_id": "num.intervals.notation",
+      "title": "Запись промежутка"
+    },
+    {
+      "old_id": "draft.num.intervals.s02",
+      "new_id": "num.intervals.operations",
+      "title": "Операции с промежутками"
+    },
+    {
+      "old_id": "draft.num.roots.s01",
+      "new_id": "num.roots.principal_root",
+      "title": "Арифметический корень"
+    },
+    {
+      "old_id": "draft.num.roots.s02",
+      "new_id": "num.roots.radical_simplification",
+      "title": "Преобразование радикалов"
+    },
+    {
+      "old_id": "draft.num.roots.s03",
+      "new_id": "num.roots.root_power",
+      "title": "Корень и степень"
+    },
+    {
+      "old_id": "draft.num.real.s01",
+      "new_id": "num.real.number_sets",
+      "title": "Числовые множества"
+    },
+    {
+      "old_id": "draft.num.real.s02",
+      "new_id": "num.real.comparison",
+      "title": "Сравнение действительных"
+    },
+    {
+      "old_id": "draft.alg.expr.s01",
+      "new_id": "alg.expr.variable_parameter",
+      "title": "Переменная и параметр"
+    },
+    {
+      "old_id": "draft.alg.expr.s02",
+      "new_id": "alg.expr.modeling_substitution",
+      "title": "Модель и подстановка"
+    },
+    {
+      "old_id": "draft.alg.expand.s01",
+      "new_id": "alg.expand.distributive_expansion",
+      "title": "Раскрытие скобок"
+    },
+    {
+      "old_id": "draft.alg.expand.s02",
+      "new_id": "alg.expand.like_terms",
+      "title": "Подобные слагаемые"
+    },
+    {
+      "old_id": "draft.alg.linear.s01",
+      "new_id": "alg.linear.isolate_unknown",
+      "title": "Выделение неизвестной"
+    },
+    {
+      "old_id": "draft.alg.linear.s02",
+      "new_id": "alg.linear.solution_count",
+      "title": "Число решений"
+    },
+    {
+      "old_id": "draft.alg.linear.s03",
+      "new_id": "alg.linear.equation_modeling",
+      "title": "Уравнение как модель"
+    },
+    {
+      "old_id": "draft.alg.polynomial.s01",
+      "new_id": "alg.polynomial.standard_form_degree",
+      "title": "Стандартный вид и степень"
+    },
+    {
+      "old_id": "draft.alg.polynomial.s02",
+      "new_id": "alg.polynomial.operations",
+      "title": "Операции с многочленами"
+    },
+    {
+      "old_id": "draft.alg.polynomial.s03",
+      "new_id": "alg.polynomial.roots_division",
+      "title": "Корни многочлена и деление"
+    },
+    {
+      "old_id": "draft.alg.equivalence.s01",
+      "new_id": "alg.equivalence.identity_equation",
+      "title": "Тождество и уравнение"
+    },
+    {
+      "old_id": "draft.alg.equivalence.s02",
+      "new_id": "alg.equivalence.equivalent_transformations",
+      "title": "Равносильные переходы"
+    },
+    {
+      "old_id": "draft.alg.factor.s01",
+      "new_id": "alg.factor.common_factor_grouping",
+      "title": "Общий множитель и группировка"
+    },
+    {
+      "old_id": "draft.alg.factor.s02",
+      "new_id": "alg.factor.factor_by_identities",
+      "title": "Разложение по тождествам"
+    },
+    {
+      "old_id": "draft.alg.systems.s01",
+      "new_id": "alg.systems.substitution",
+      "title": "Подстановка"
+    },
+    {
+      "old_id": "draft.alg.systems.s02",
+      "new_id": "alg.systems.elimination",
+      "title": "Исключение"
+    },
+    {
+      "old_id": "draft.alg.systems.s03",
+      "new_id": "alg.systems.consistency",
+      "title": "Совместность"
+    },
+    {
+      "old_id": "draft.alg.identities.s01",
+      "new_id": "alg.identities.quadratic_identities",
+      "title": "Квадратичные тождества"
+    },
+    {
+      "old_id": "draft.alg.identities.s02",
+      "new_id": "alg.identities.cubic_identities",
+      "title": "Кубические тождества"
+    },
+    {
+      "old_id": "draft.alg.abs_eq.s01",
+      "new_id": "alg.abs_eq.case_split",
+      "title": "Раскрытие по случаям"
+    },
+    {
+      "old_id": "draft.alg.abs_eq.s02",
+      "new_id": "alg.abs_eq.geometric_interpretation",
+      "title": "Геометрическая интерпретация"
+    },
+    {
+      "old_id": "draft.alg.radicals.s01",
+      "new_id": "alg.radicals.domain",
+      "title": "ОДЗ радикала"
+    },
+    {
+      "old_id": "draft.alg.radicals.s02",
+      "new_id": "alg.radicals.expression_transformations",
+      "title": "Преобразование выражений"
+    },
+    {
+      "old_id": "draft.alg.ineq.s01",
+      "new_id": "alg.ineq.solving",
+      "title": "Решение неравенства"
+    },
+    {
+      "old_id": "draft.alg.ineq.s02",
+      "new_id": "alg.ineq.systems_unions",
+      "title": "Системы и совокупности"
+    },
+    {
+      "old_id": "draft.alg.rational.s01",
+      "new_id": "alg.rational.denominator_domain",
+      "title": "ОДЗ дроби"
+    },
+    {
+      "old_id": "draft.alg.rational.s02",
+      "new_id": "alg.rational.fraction_transformations",
+      "title": "Преобразования дробей"
+    },
+    {
+      "old_id": "draft.alg.quadratic.s01",
+      "new_id": "alg.quadratic.roots_discriminant",
+      "title": "Корни и дискриминант"
+    },
+    {
+      "old_id": "draft.alg.quadratic.s02",
+      "new_id": "alg.quadratic.vieta",
+      "title": "Теорема Виета"
+    },
+    {
+      "old_id": "draft.alg.quadratic.s03",
+      "new_id": "alg.quadratic.reducible_equations",
+      "title": "Уравнения, сводимые к квадратным"
+    },
+    {
+      "old_id": "draft.alg.rational_eq.s01",
+      "new_id": "alg.rational_eq.solving_on_domain",
+      "title": "Решение на ОДЗ"
+    },
+    {
+      "old_id": "draft.alg.rational_eq.s02",
+      "new_id": "alg.rational_eq.transformation_choice",
+      "title": "Выбор преобразования"
+    },
+    {
+      "old_id": "draft.alg.sequences.s01",
+      "new_id": "alg.sequences.representation",
+      "title": "Задание последовательности"
+    },
+    {
+      "old_id": "draft.alg.sequences.s02",
+      "new_id": "alg.sequences.properties",
+      "title": "Свойства последовательности"
+    },
+    {
+      "old_id": "draft.alg.geom_progression.s01",
+      "new_id": "alg.geom_progression.general_term",
+      "title": "Общий член"
+    },
+    {
+      "old_id": "draft.alg.geom_progression.s02",
+      "new_id": "alg.geom_progression.finite_sum",
+      "title": "Конечная сумма"
+    },
+    {
+      "old_id": "draft.alg.geom_progression.s03",
+      "new_id": "alg.geom_progression.infinite_sum",
+      "title": "Бесконечная сумма"
+    },
+    {
+      "old_id": "draft.alg.sigma.s01",
+      "new_id": "alg.sigma.indexing",
+      "title": "Индексация"
+    },
+    {
+      "old_id": "draft.alg.sigma.s02",
+      "new_id": "alg.sigma.sum_transformations",
+      "title": "Преобразования сумм"
+    },
+    {
+      "old_id": "draft.alg.arith_progression.s01",
+      "new_id": "alg.arith_progression.general_term",
+      "title": "Общий член"
+    },
+    {
+      "old_id": "draft.alg.arith_progression.s02",
+      "new_id": "alg.arith_progression.finite_sum",
+      "title": "Сумма членов"
+    },
+    {
+      "old_id": "draft.alg.sign_chart.s01",
+      "new_id": "alg.sign_chart.factor_signs",
+      "title": "Знаки множителей"
+    },
+    {
+      "old_id": "draft.alg.sign_chart.s02",
+      "new_id": "alg.sign_chart.boundaries_multiplicity",
+      "title": "Границы и кратность"
+    },
+    {
+      "old_id": "draft.alg.poly_eq.s01",
+      "new_id": "alg.poly_eq.factoring_substitution",
+      "title": "Разложение и замена"
+    },
+    {
+      "old_id": "draft.alg.poly_eq.s02",
+      "new_id": "alg.poly_eq.integer_roots_multiplicity",
+      "title": "Целые корни и кратность"
+    },
+    {
+      "old_id": "draft.alg.param.s01",
+      "new_id": "alg.param.case_partition",
+      "title": "Разбиение на случаи"
+    },
+    {
+      "old_id": "draft.alg.param.s02",
+      "new_id": "alg.param.graphical_algebraic_method",
+      "title": "Графический или алгебраический метод"
+    },
+    {
+      "old_id": "draft.alg.logarithm.s01",
+      "new_id": "alg.logarithm.definition_domain",
+      "title": "Определение и допустимость"
+    },
+    {
+      "old_id": "draft.alg.logarithm.s02",
+      "new_id": "alg.logarithm.evaluation",
+      "title": "Вычисление логарифмов"
+    },
+    {
+      "old_id": "draft.alg.logarithm.s03",
+      "new_id": "alg.logarithm.properties_change",
+      "title": "Свойства и преобразования"
+    },
+    {
+      "old_id": "draft.alg.logarithm.s04",
+      "new_id": "alg.logarithm.special_bases_conversion",
+      "title": "Специальные основания и переход"
+    },
+    {
+      "old_id": "draft.alg.exp_eq.s01",
+      "new_id": "alg.exp_eq.equations",
+      "title": "Показательные уравнения"
+    },
+    {
+      "old_id": "draft.alg.exp_eq.s02",
+      "new_id": "alg.exp_eq.inequalities",
+      "title": "Показательные неравенства"
+    },
+    {
+      "old_id": "draft.alg.exp_eq.s03",
+      "new_id": "alg.exp_eq.substitution",
+      "title": "Замена переменной"
+    },
+    {
+      "old_id": "draft.alg.radical_eq.s01",
+      "new_id": "alg.radical_eq.exponentiation",
+      "title": "Возведение в степень"
+    },
+    {
+      "old_id": "draft.alg.radical_eq.s02",
+      "new_id": "alg.radical_eq.condition_systems",
+      "title": "Системы условий"
+    },
+    {
+      "old_id": "draft.alg.log_eq.s01",
+      "new_id": "alg.log_eq.equations",
+      "title": "Логарифмические уравнения"
+    },
+    {
+      "old_id": "draft.alg.log_eq.s02",
+      "new_id": "alg.log_eq.inequalities",
+      "title": "Логарифмические неравенства"
+    },
+    {
+      "old_id": "draft.alg.log_eq.s03",
+      "new_id": "alg.log_eq.combined_methods",
+      "title": "Замена и комбинация методов"
+    },
+    {
+      "old_id": "draft.alg.complex.s01",
+      "new_id": "alg.complex.algebraic_form",
+      "title": "Алгебраическая форма"
+    },
+    {
+      "old_id": "draft.alg.complex.s02",
+      "new_id": "alg.complex.polar_form",
+      "title": "Тригонометрическая форма"
+    },
+    {
+      "old_id": "draft.fun.graph.s01",
+      "new_id": "fun.graph.coordinate_reading",
+      "title": "Чтение координат"
+    },
+    {
+      "old_id": "draft.fun.graph.s02",
+      "new_id": "fun.graph.plotting_interpretation",
+      "title": "Построение и интерпретация"
+    },
+    {
+      "old_id": "draft.fun.definition.s01",
+      "new_id": "fun.definition.single_valuedness",
+      "title": "Однозначность"
+    },
+    {
+      "old_id": "draft.fun.definition.s02",
+      "new_id": "fun.definition.argument_value",
+      "title": "Аргумент и значение"
+    },
+    {
+      "old_id": "draft.fun.piecewise.s01",
+      "new_id": "fun.piecewise.branch_selection",
+      "title": "Выбор ветви"
+    },
+    {
+      "old_id": "draft.fun.piecewise.s02",
+      "new_id": "fun.piecewise.graph",
+      "title": "Кусочный график"
+    },
+    {
+      "old_id": "draft.fun.linear.s01",
+      "new_id": "fun.linear.coefficients",
+      "title": "Коэффициенты"
+    },
+    {
+      "old_id": "draft.fun.linear.s02",
+      "new_id": "fun.linear.line_plotting",
+      "title": "Построение прямой"
+    },
+    {
+      "old_id": "draft.fun.rational.s01",
+      "new_id": "fun.rational.hyperbola",
+      "title": "Гипербола"
+    },
+    {
+      "old_id": "draft.fun.rational.s02",
+      "new_id": "fun.rational.linear_fractional",
+      "title": "Дробно-линейная функция"
+    },
+    {
+      "old_id": "draft.fun.range.s01",
+      "new_id": "fun.range.range_from_graph",
+      "title": "Образ по графику"
+    },
+    {
+      "old_id": "draft.fun.range.s02",
+      "new_id": "fun.range.range_from_formula",
+      "title": "Образ по формуле"
+    },
+    {
+      "old_id": "draft.fun.domain.s01",
+      "new_id": "fun.domain.domain_from_representation",
+      "title": "Область по представлению"
+    },
+    {
+      "old_id": "draft.fun.domain.s02",
+      "new_id": "fun.domain.domain_from_formula",
+      "title": "Область по формуле"
+    },
+    {
+      "old_id": "draft.fun.properties.s01",
+      "new_id": "fun.properties.monotonicity_extrema",
+      "title": "Монотонность и экстремумы"
+    },
+    {
+      "old_id": "draft.fun.properties.s02",
+      "new_id": "fun.properties.sign_symmetry",
+      "title": "Знак и симметрия"
+    },
+    {
+      "old_id": "draft.fun.properties.s03",
+      "new_id": "fun.properties.periodicity_behavior",
+      "title": "Периодичность и поведение"
+    },
+    {
+      "old_id": "draft.fun.power.s01",
+      "new_id": "fun.power.power_graphs",
+      "title": "Степенные графики"
+    },
+    {
+      "old_id": "draft.fun.power.s02",
+      "new_id": "fun.power.root_graphs",
+      "title": "Корневые графики"
+    },
+    {
+      "old_id": "draft.fun.quadratic.s01",
+      "new_id": "fun.quadratic.parabola",
+      "title": "Парабола"
+    },
+    {
+      "old_id": "draft.fun.quadratic.s02",
+      "new_id": "fun.quadratic.analysis",
+      "title": "Исследование квадратичной"
+    },
+    {
+      "old_id": "draft.fun.transform.s01",
+      "new_id": "fun.transform.shifts_reflections",
+      "title": "Сдвиги и отражения"
+    },
+    {
+      "old_id": "draft.fun.transform.s02",
+      "new_id": "fun.transform.scaling",
+      "title": "Масштабирование"
+    },
+    {
+      "old_id": "draft.fun.composition.s01",
+      "new_id": "fun.composition.order_evaluation",
+      "title": "Порядок и вычисление"
+    },
+    {
+      "old_id": "draft.fun.composition.s02",
+      "new_id": "fun.composition.composition_domain",
+      "title": "Область композиции"
+    },
+    {
+      "old_id": "draft.fun.exponential.s01",
+      "new_id": "fun.exponential.family_properties",
+      "title": "Семейство и свойства"
+    },
+    {
+      "old_id": "draft.fun.exponential.s02",
+      "new_id": "fun.exponential.graphs_models",
+      "title": "Графики и модели"
+    },
+    {
+      "old_id": "draft.fun.logarithmic.s01",
+      "new_id": "fun.logarithmic.graph_properties",
+      "title": "Свойства графика"
+    },
+    {
+      "old_id": "draft.fun.logarithmic.s02",
+      "new_id": "fun.logarithmic.inverse_exponential",
+      "title": "Связь с экспонентой"
+    },
+    {
+      "old_id": "draft.fun.logarithmic.s03",
+      "new_id": "fun.logarithmic.composite_relationships",
+      "title": "Составные логарифмические зависимости"
+    },
+    {
+      "old_id": "draft.fun.inverse.s01",
+      "new_id": "fun.inverse.invertibility",
+      "title": "Обратимость"
+    },
+    {
+      "old_id": "draft.fun.inverse.s02",
+      "new_id": "fun.inverse.formula_graph",
+      "title": "Формула и график"
+    },
+    {
+      "old_id": "draft.geo.area.s01",
+      "new_id": "geo.area.basic_formulas",
+      "title": "Основные формулы"
+    },
+    {
+      "old_id": "draft.geo.area.s02",
+      "new_id": "geo.area.composite_figures",
+      "title": "Составные фигуры"
+    },
+    {
+      "old_id": "draft.geo.basics.s01",
+      "new_id": "geo.basics.objects",
+      "title": "Геометрические объекты"
+    },
+    {
+      "old_id": "draft.geo.basics.s02",
+      "new_id": "geo.basics.measurements_properties",
+      "title": "Измерения и свойства"
+    },
+    {
+      "old_id": "draft.geo.parallel.s01",
+      "new_id": "geo.parallel.parallelism",
+      "title": "Признаки параллельности"
+    },
+    {
+      "old_id": "draft.geo.parallel.s02",
+      "new_id": "geo.parallel.perpendicularity",
+      "title": "Перпендикулярность"
+    },
+    {
+      "old_id": "draft.geo.triangles.s01",
+      "new_id": "geo.triangles.angles_sides",
+      "title": "Углы и стороны"
+    },
+    {
+      "old_id": "draft.geo.triangles.s02",
+      "new_id": "geo.triangles.congruence",
+      "title": "Признаки равенства"
+    },
+    {
+      "old_id": "draft.geo.triangles.s03",
+      "new_id": "geo.triangles.special_lines",
+      "title": "Особые линии"
+    },
+    {
+      "old_id": "draft.geo.circle.s01",
+      "new_id": "geo.circle.elements_tangents",
+      "title": "Элементы и касательные"
+    },
+    {
+      "old_id": "draft.geo.circle.s02",
+      "new_id": "geo.circle.inscribed_angles_figures",
+      "title": "Углы и вписанные фигуры"
+    },
+    {
+      "old_id": "draft.geo.circle.s03",
+      "new_id": "geo.circle.length_area",
+      "title": "Длины и площади"
+    },
+    {
+      "old_id": "draft.geo.construction.s01",
+      "new_id": "geo.construction.compass_straightedge",
+      "title": "Циркуль и линейка"
+    },
+    {
+      "old_id": "draft.geo.construction.s02",
+      "new_id": "geo.construction.loci",
+      "title": "Геометрические места"
+    },
+    {
+      "old_id": "draft.geo.similarity.s01",
+      "new_id": "geo.similarity.similarity_criteria",
+      "title": "Признаки подобия"
+    },
+    {
+      "old_id": "draft.geo.similarity.s02",
+      "new_id": "geo.similarity.scale_proportions",
+      "title": "Масштаб и пропорции"
+    },
+    {
+      "old_id": "draft.geo.pythagoras.s01",
+      "new_id": "geo.pythagoras.right_triangle",
+      "title": "Прямоугольный треугольник"
+    },
+    {
+      "old_id": "draft.geo.pythagoras.s02",
+      "new_id": "geo.pythagoras.converse",
+      "title": "Обратная теорема"
+    },
+    {
+      "old_id": "draft.geo.quadrilaterals.s01",
+      "new_id": "geo.quadrilaterals.parallelogram_types",
+      "title": "Параллелограмм и частные виды"
+    },
+    {
+      "old_id": "draft.geo.quadrilaterals.s02",
+      "new_id": "geo.quadrilaterals.trapezoid_midlines",
+      "title": "Трапеция и средние линии"
+    },
+    {
+      "old_id": "draft.geo.quadrilaterals.s03",
+      "new_id": "geo.quadrilaterals.polygon_angles",
+      "title": "Углы многоугольников"
+    },
+    {
+      "old_id": "draft.geo.trig_triangle.s01",
+      "new_id": "geo.trig_triangle.side_ratios",
+      "title": "Отношения сторон"
+    },
+    {
+      "old_id": "draft.geo.trig_triangle.s02",
+      "new_id": "geo.trig_triangle.triangle_solving",
+      "title": "Решение треугольника"
+    },
+    {
+      "old_id": "draft.geo.trig_triangle.s03",
+      "new_id": "geo.trig_triangle.trigonometric_areas",
+      "title": "Тригонометрические площади"
+    },
+    {
+      "old_id": "draft.geo.transforms.s01",
+      "new_id": "geo.transforms.symmetry_translation",
+      "title": "Симметрии и перенос"
+    },
+    {
+      "old_id": "draft.geo.transforms.s02",
+      "new_id": "geo.transforms.invariants",
+      "title": "Инварианты"
+    },
+    {
+      "old_id": "draft.geo.coord.s01",
+      "new_id": "geo.coord.distance_midpoint",
+      "title": "Расстояния и середины"
+    },
+    {
+      "old_id": "draft.geo.coord.s02",
+      "new_id": "geo.coord.line_circle",
+      "title": "Прямая и окружность"
+    },
+    {
+      "old_id": "draft.geo.solid_rel.s01",
+      "new_id": "geo.solid_rel.relative_positions",
+      "title": "Взаимное расположение"
+    },
+    {
+      "old_id": "draft.geo.solid_rel.s02",
+      "new_id": "geo.solid_rel.perpendicular_projections",
+      "title": "Перпендикулярность и проекции"
+    },
+    {
+      "old_id": "draft.geo.solid_rel.s03",
+      "new_id": "geo.solid_rel.sections",
+      "title": "Сечения"
+    },
+    {
+      "old_id": "draft.geo.polyhedra.s01",
+      "new_id": "geo.polyhedra.structure",
+      "title": "Строение многогранников"
+    },
+    {
+      "old_id": "draft.geo.polyhedra.s02",
+      "new_id": "geo.polyhedra.surface_area",
+      "title": "Площади поверхностей"
+    },
+    {
+      "old_id": "draft.geo.polyhedra.s03",
+      "new_id": "geo.polyhedra.volume",
+      "title": "Объемы"
+    },
+    {
+      "old_id": "draft.geo.trig.s01",
+      "new_id": "geo.trig.radians_unit_circle",
+      "title": "Радианы и окружность"
+    },
+    {
+      "old_id": "draft.geo.trig.s02",
+      "new_id": "geo.trig.function_graphs",
+      "title": "Графики тригонометрических функций"
+    },
+    {
+      "old_id": "draft.geo.trig.s03",
+      "new_id": "geo.trig.inverse_functions",
+      "title": "Обратные тригонометрические"
+    },
+    {
+      "old_id": "draft.geo.trig_id.s01",
+      "new_id": "geo.trig_id.basic_identities",
+      "title": "Основные тождества"
+    },
+    {
+      "old_id": "draft.geo.trig_id.s02",
+      "new_id": "geo.trig_id.addition_reduction_formulas",
+      "title": "Формулы сложения и приведения"
+    },
+    {
+      "old_id": "draft.geo.spatial_coord.s01",
+      "new_id": "geo.spatial_coord.distance_3d",
+      "title": "Расстояния в 3D"
+    },
+    {
+      "old_id": "draft.geo.spatial_coord.s02",
+      "new_id": "geo.spatial_coord.angles_planes",
+      "title": "Углы и плоскости"
+    },
+    {
+      "old_id": "draft.geo.trig_eq.s01",
+      "new_id": "geo.trig_eq.basic_equations",
+      "title": "Простейшие уравнения"
+    },
+    {
+      "old_id": "draft.geo.trig_eq.s02",
+      "new_id": "geo.trig_eq.composite_equations",
+      "title": "Составные уравнения"
+    },
+    {
+      "old_id": "draft.geo.trig_eq.s03",
+      "new_id": "geo.trig_eq.inequalities",
+      "title": "Неравенства"
+    },
+    {
+      "old_id": "draft.geo.solids_round.s01",
+      "new_id": "geo.solids_round.cylinder_cone",
+      "title": "Цилиндр и конус"
+    },
+    {
+      "old_id": "draft.geo.solids_round.s02",
+      "new_id": "geo.solids_round.sphere_ball",
+      "title": "Сфера и шар"
+    },
+    {
+      "old_id": "draft.geo.solids_round.s03",
+      "new_id": "geo.solids_round.composite_solids",
+      "title": "Комбинации тел"
+    },
+    {
+      "old_id": "draft.set.definition.s01",
+      "new_id": "set.definition.representations",
+      "title": "Способы задания"
+    },
+    {
+      "old_id": "draft.set.definition.s02",
+      "new_id": "set.definition.sets_as_objects",
+      "title": "Множества как объекты"
+    },
+    {
+      "old_id": "draft.set.membership.s01",
+      "new_id": "set.membership.membership",
+      "title": "Принадлежность"
+    },
+    {
+      "old_id": "draft.set.membership.s02",
+      "new_id": "set.membership.nested_elements",
+      "title": "Вложенные элементы"
+    },
+    {
+      "old_id": "draft.set.cardinality.s01",
+      "new_id": "set.cardinality.element_count",
+      "title": "Подсчет элементов"
+    },
+    {
+      "old_id": "draft.set.cardinality.s02",
+      "new_id": "set.cardinality.count_by_description",
+      "title": "Мощность по описанию"
+    },
+    {
+      "old_id": "draft.set.operations.s01",
+      "new_id": "set.operations.union_intersection",
+      "title": "Объединение и пересечение"
+    },
+    {
+      "old_id": "draft.set.operations.s02",
+      "new_id": "set.operations.difference",
+      "title": "Разность"
+    },
+    {
+      "old_id": "draft.set.operations.s03",
+      "new_id": "set.operations.indexed_family_operations",
+      "title": "Операции над индексированными семействами"
+    },
+    {
+      "old_id": "draft.set.subset.s01",
+      "new_id": "set.subset.inclusion",
+      "title": "Включение"
+    },
+    {
+      "old_id": "draft.set.subset.s02",
+      "new_id": "set.subset.counterexample",
+      "title": "Контрпример"
+    },
+    {
+      "old_id": "draft.set.cartesian.s01",
+      "new_id": "set.cartesian.ordered_pairs",
+      "title": "Упорядоченные пары"
+    },
+    {
+      "old_id": "draft.set.cartesian.s02",
+      "new_id": "set.cartesian.product_cardinality",
+      "title": "Мощность произведения"
+    },
+    {
+      "old_id": "draft.set.complement.s01",
+      "new_id": "set.complement.complement",
+      "title": "Дополнение"
+    },
+    {
+      "old_id": "draft.set.complement.s02",
+      "new_id": "set.complement.complex_universes",
+      "title": "Сложные области"
+    },
+    {
+      "old_id": "draft.set.power.s01",
+      "new_id": "set.power.construction",
+      "title": "Построение"
+    },
+    {
+      "old_id": "draft.set.power.s02",
+      "new_id": "set.power.cardinality",
+      "title": "Мощность булеана"
+    },
+    {
+      "old_id": "draft.set.demorgan.s01",
+      "new_id": "set.demorgan.transformations",
+      "title": "Преобразования"
+    },
+    {
+      "old_id": "draft.set.demorgan.s02",
+      "new_id": "set.demorgan.justification",
+      "title": "Обоснование"
+    },
+    {
+      "old_id": "draft.logic.props.s03",
+      "new_id": "logic.props.symbolization",
+      "title": "Символизация высказываний без кванторов"
+    },
+    {
+      "old_id": "draft.logic.proof.s01",
+      "new_id": "logic.proof.direct_inference",
+      "title": "Прямой вывод"
+    },
+    {
+      "old_id": "draft.logic.proof.s02",
+      "new_id": "logic.proof.counterexample",
+      "title": "Контрпример"
+    },
+    {
+      "old_id": "draft.logic.proof.s03",
+      "new_id": "logic.proof.valid_inference",
+      "title": "Корректность логического вывода"
+    },
+    {
+      "old_id": "draft.logic.contradiction.s01",
+      "new_id": "logic.contradiction.negating_goal",
+      "title": "Отрицание цели"
+    },
+    {
+      "old_id": "draft.logic.contradiction.s02",
+      "new_id": "logic.contradiction.contrapositive_proof",
+      "title": "Контрапозиция"
+    },
+    {
+      "old_id": "draft.logic.quantifiers.s01",
+      "new_id": "logic.quantifiers.quantification",
+      "title": "Всеобщность и существование"
+    },
+    {
+      "old_id": "draft.logic.quantifiers.s02",
+      "new_id": "logic.quantifiers.negation",
+      "title": "Отрицание"
+    },
+    {
+      "old_id": "draft.logic.induction.s01",
+      "new_id": "logic.induction.base_step",
+      "title": "База и переход"
+    },
+    {
+      "old_id": "draft.logic.induction.s02",
+      "new_id": "logic.induction.proposition_choice",
+      "title": "Выбор утверждения"
+    },
+    {
+      "old_id": "draft.comb.graphs.s01",
+      "new_id": "comb.graphs.graphs_paths",
+      "title": "Граф и путь"
+    },
+    {
+      "old_id": "draft.comb.graphs.s02",
+      "new_id": "comb.graphs.trees",
+      "title": "Деревья"
+    },
+    {
+      "old_id": "draft.comb.inclusion.s01",
+      "new_id": "comb.inclusion.two_three_sets",
+      "title": "Два и три множества"
+    },
+    {
+      "old_id": "draft.comb.inclusion.s02",
+      "new_id": "comb.inclusion.partition_choice",
+      "title": "Выбор разбиения"
+    },
+    {
+      "old_id": "draft.comb.rules.s01",
+      "new_id": "comb.rules.sum_rule",
+      "title": "Сумма случаев"
+    },
+    {
+      "old_id": "draft.comb.rules.s02",
+      "new_id": "comb.rules.product_rule",
+      "title": "Произведение этапов"
+    },
+    {
+      "old_id": "draft.comb.permutations.s01",
+      "new_id": "comb.permutations.factorial_permutations",
+      "title": "Факториал и перестановки"
+    },
+    {
+      "old_id": "draft.comb.permutations.s02",
+      "new_id": "comb.permutations.arrangements",
+      "title": "Размещения"
+    },
+    {
+      "old_id": "draft.comb.combinations.s01",
+      "new_id": "comb.combinations.unordered_selection",
+      "title": "Неупорядоченный выбор"
+    },
+    {
+      "old_id": "draft.comb.combinations.s02",
+      "new_id": "comb.combinations.properties",
+      "title": "Свойства сочетаний"
+    },
+    {
+      "old_id": "draft.comb.binomial.s01",
+      "new_id": "comb.binomial.expansion",
+      "title": "Разложение"
+    },
+    {
+      "old_id": "draft.comb.binomial.s02",
+      "new_id": "comb.binomial.binomial_sums",
+      "title": "Биномиальные суммы"
+    },
+    {
+      "old_id": "draft.la.vector.s01",
+      "new_id": "la.vector.coordinates",
+      "title": "Вектор и координаты"
+    },
+    {
+      "old_id": "draft.la.vector.s02",
+      "new_id": "la.vector.operations",
+      "title": "Операции"
+    },
+    {
+      "old_id": "draft.la.dot.s01",
+      "new_id": "la.dot.computation",
+      "title": "Вычисление"
+    },
+    {
+      "old_id": "draft.la.dot.s02",
+      "new_id": "la.dot.geometric_meaning",
+      "title": "Геометрический смысл"
+    },
+    {
+      "old_id": "draft.la.matrix.s01",
+      "new_id": "la.matrix.system_matrix",
+      "title": "Матрица системы"
+    },
+    {
+      "old_id": "draft.la.det.s01",
+      "new_id": "la.det.determinant_2x2",
+      "title": "Определитель 2×2"
+    },
+    {
+      "old_id": "draft.la.det.s02",
+      "new_id": "la.det.system_application",
+      "title": "Применение к системе"
+    },
+    {
+      "old_id": "draft.calc.seq_limit.s01",
+      "new_id": "calc.seq_limit.convergence",
+      "title": "Сходимость"
+    },
+    {
+      "old_id": "draft.calc.seq_limit.s02",
+      "new_id": "calc.seq_limit.standard_limits",
+      "title": "Типовые пределы"
+    },
+    {
+      "old_id": "draft.calc.limit.s01",
+      "new_id": "calc.limit.limit_meaning",
+      "title": "Смысл предела"
+    },
+    {
+      "old_id": "draft.calc.limit.s02",
+      "new_id": "calc.limit.basic_evaluation",
+      "title": "Вычисление простых пределов"
+    },
+    {
+      "old_id": "draft.calc.continuity.s01",
+      "new_id": "calc.continuity.continuity_discontinuities",
+      "title": "Непрерывность и разрывы"
+    },
+    {
+      "old_id": "draft.calc.continuity.s02",
+      "new_id": "calc.continuity.interval_properties",
+      "title": "Свойства на отрезке"
+    },
+    {
+      "old_id": "draft.calc.derivative.s01",
+      "new_id": "calc.derivative.meaning",
+      "title": "Смысл производной"
+    },
+    {
+      "old_id": "draft.calc.derivative.s02",
+      "new_id": "calc.derivative.definition_tangent",
+      "title": "Определение и касательная"
+    },
+    {
+      "old_id": "draft.calc.diff_rules.s01",
+      "new_id": "calc.diff_rules.basic_derivatives",
+      "title": "Базовые производные"
+    },
+    {
+      "old_id": "draft.calc.diff_rules.s02",
+      "new_id": "calc.diff_rules.product_quotient",
+      "title": "Произведение и частное"
+    },
+    {
+      "old_id": "draft.calc.diff_rules.s03",
+      "new_id": "calc.diff_rules.exp_log_trig_derivatives",
+      "title": "Производные exp, log, trig"
+    },
+    {
+      "old_id": "draft.calc.higher.s01",
+      "new_id": "calc.higher.second_derivative",
+      "title": "Вычисление второй производной"
+    },
+    {
+      "old_id": "draft.calc.higher.s02",
+      "new_id": "calc.higher.interpretation",
+      "title": "Интерпретация"
+    },
+    {
+      "old_id": "draft.calc.extrema.s01",
+      "new_id": "calc.extrema.monotonicity_critical_points",
+      "title": "Монотонность и критические точки"
+    },
+    {
+      "old_id": "draft.calc.extrema.s02",
+      "new_id": "calc.extrema.extrema_optimization",
+      "title": "Экстремумы и оптимизация"
+    },
+    {
+      "old_id": "draft.calc.chain.s01",
+      "new_id": "calc.chain.nesting",
+      "title": "Вложенность"
+    },
+    {
+      "old_id": "draft.calc.chain.s02",
+      "new_id": "calc.chain.multilayer_composition",
+      "title": "Многослойная композиция"
+    },
+    {
+      "old_id": "draft.calc.antiderivative.s01",
+      "new_id": "calc.antiderivative.meaning",
+      "title": "Смысл первообразной"
+    },
+    {
+      "old_id": "draft.calc.antiderivative.s02",
+      "new_id": "calc.antiderivative.standard_antiderivatives",
+      "title": "Табличные первообразные"
+    },
+    {
+      "old_id": "draft.calc.def_integral.s01",
+      "new_id": "calc.def_integral.integral_evaluation",
+      "title": "Вычисление интеграла"
+    },
+    {
+      "old_id": "draft.calc.def_integral.s02",
+      "new_id": "calc.def_integral.area_accumulation",
+      "title": "Площадь и накопление"
+    },
+    {
+      "old_id": "draft.stat.data.s01",
+      "new_id": "stat.data.representation",
+      "title": "Представление данных"
+    },
+    {
+      "old_id": "draft.stat.data.s02",
+      "new_id": "stat.data.interpretation",
+      "title": "Интерпретация"
+    },
+    {
+      "old_id": "draft.stat.summary.s01",
+      "new_id": "stat.summary.central_tendency",
+      "title": "Центральная тенденция"
+    },
+    {
+      "old_id": "draft.stat.summary.s02",
+      "new_id": "stat.summary.dispersion",
+      "title": "Рассеивание"
+    },
+    {
+      "old_id": "draft.stat.summary.s03",
+      "new_id": "stat.summary.quantiles",
+      "title": "Квантили"
+    },
+    {
+      "old_id": "draft.stat.sample.s01",
+      "new_id": "stat.sample.sample",
+      "title": "Выборка"
+    },
+    {
+      "old_id": "draft.stat.sample.s02",
+      "new_id": "stat.sample.random_selection",
+      "title": "Случайный отбор"
+    },
+    {
+      "old_id": "draft.prob.space.s01",
+      "new_id": "prob.space.experiment_model",
+      "title": "Модель эксперимента"
+    },
+    {
+      "old_id": "draft.prob.space.s02",
+      "new_id": "prob.space.event_operations",
+      "title": "Операции над событиями"
+    },
+    {
+      "old_id": "draft.prob.axioms.s01",
+      "new_id": "prob.axioms.probability_frequency",
+      "title": "Вероятность и частота"
+    },
+    {
+      "old_id": "draft.prob.axioms.s02",
+      "new_id": "prob.axioms.addition_complement",
+      "title": "Сложение и дополнение"
+    },
+    {
+      "old_id": "draft.prob.count.s01",
+      "new_id": "prob.count.equiprobable_model",
+      "title": "Равновозможная модель"
+    },
+    {
+      "old_id": "draft.prob.count.s02",
+      "new_id": "prob.count.combinatorial_probability",
+      "title": "Комбинаторная вероятность"
+    },
+    {
+      "old_id": "draft.prob.conditional.s01",
+      "new_id": "prob.conditional.conditional_space",
+      "title": "Условное пространство"
+    },
+    {
+      "old_id": "draft.prob.conditional.s02",
+      "new_id": "prob.conditional.multiplication_rule",
+      "title": "Правило умножения"
+    },
+    {
+      "old_id": "draft.prob.independence.s01",
+      "new_id": "prob.independence.independence_check",
+      "title": "Проверка независимости"
+    },
+    {
+      "old_id": "draft.prob.independence.s02",
+      "new_id": "prob.independence.disjointness_independence",
+      "title": "Несовместность и независимость"
+    },
+    {
+      "old_id": "draft.prob.geometric.s01",
+      "new_id": "prob.geometric.uniform_model",
+      "title": "Равномерная модель"
+    },
+    {
+      "old_id": "draft.prob.geometric.s02",
+      "new_id": "prob.geometric.measure_ratio",
+      "title": "Отношение мер"
+    },
+    {
+      "old_id": "draft.prob.total.s01",
+      "new_id": "prob.total.partition",
+      "title": "Разбиение"
+    },
+    {
+      "old_id": "draft.prob.total.s02",
+      "new_id": "prob.total.marginalization",
+      "title": "Маргинализация"
+    },
+    {
+      "old_id": "draft.prob.bayes.s01",
+      "new_id": "prob.bayes.reverse_condition",
+      "title": "Обратная условность"
+    },
+    {
+      "old_id": "draft.prob.bayes.s02",
+      "new_id": "prob.bayes.formula_application",
+      "title": "Применение формулы"
+    },
+    {
+      "old_id": "draft.prob.rv.s01",
+      "new_id": "prob.rv.random_variable",
+      "title": "Случайная величина"
+    },
+    {
+      "old_id": "draft.prob.rv.s02",
+      "new_id": "prob.rv.discrete_distribution",
+      "title": "Дискретное распределение"
+    },
+    {
+      "old_id": "draft.prob.expectation.s01",
+      "new_id": "prob.expectation.weighted_mean",
+      "title": "Взвешенное среднее"
+    },
+    {
+      "old_id": "draft.prob.expectation.s02",
+      "new_id": "prob.expectation.interpretation",
+      "title": "Интерпретация"
+    },
+    {
+      "old_id": "draft.prob.variance.s01",
+      "new_id": "prob.variance.computation",
+      "title": "Вычисление"
+    },
+    {
+      "old_id": "draft.prob.variance.s02",
+      "new_id": "prob.variance.transformations",
+      "title": "Преобразования"
+    },
+    {
+      "old_id": "draft.prob.bernoulli.s01",
+      "new_id": "prob.bernoulli.trial_model",
+      "title": "Модель испытаний"
+    },
+    {
+      "old_id": "draft.prob.binomial.s01",
+      "new_id": "prob.binomial.success_count_probabilities",
+      "title": "Вероятности числа успехов"
+    },
+    {
+      "old_id": "draft.prob.binomial.s02",
+      "new_id": "prob.binomial.distribution_properties",
+      "title": "Характеристики распределения"
+    },
+    {
+      "old_id": "draft.prob.geometric_dist.s01",
+      "new_id": "prob.geometric_dist.waiting_for_success",
+      "title": "Время до успеха"
+    },
+    {
+      "old_id": "draft.prob.geometric_dist.s02",
+      "new_id": "prob.geometric_dist.tail_properties",
+      "title": "Хвост и характеристики"
+    },
+    {
+      "old_id": "draft.prob.continuous.s01",
+      "new_id": "prob.continuous.continuous_model",
+      "title": "Непрерывная модель"
+    },
+    {
+      "old_id": "draft.prob.gaussian.s01",
+      "new_id": "prob.gaussian.shape_parameters",
+      "title": "Форма и параметры"
+    },
+    {
+      "old_id": "draft.prob.gaussian.s02",
+      "new_id": "prob.gaussian.graphical_probabilities",
+      "title": "Вероятности по графику"
+    },
+    {
+      "old_id": "draft.prob.exponential_dist.s01",
+      "new_id": "prob.exponential_dist.waiting_time_model",
+      "title": "Модель времени ожидания"
+    },
+    {
+      "old_id": "draft.prob.exponential_dist.s02",
+      "new_id": "prob.exponential_dist.interval_probabilities",
+      "title": "Вероятности интервалов"
+    },
+    {
+      "old_id": "draft.prob.lln.s01",
+      "new_id": "prob.lln.frequency_mean",
+      "title": "Частота и среднее"
+    },
+    {
+      "old_id": "draft.prob.lln.s02",
+      "new_id": "prob.lln.limitations",
+      "title": "Ограничения"
+    },
+    {
+      "old_id": "draft.prob.joint.s01",
+      "new_id": "prob.joint.joint_table",
+      "title": "Совместная таблица"
+    },
+    {
+      "old_id": "draft.prob.joint.s03",
+      "new_id": "prob.joint.variable_independence",
+      "title": "Независимость величин"
+    },
+    {
+      "old_id": "draft.prob.cov.s01",
+      "new_id": "prob.cov.dependence",
+      "title": "Связь величин"
+    },
+    {
+      "old_id": "draft.prob.cov.s02",
+      "new_id": "prob.cov.correlation_coefficient",
+      "title": "Коэффициент корреляции"
+    },
+    {
+      "old_id": "draft.logic.well_ordering.s01",
+      "new_id": "logic.well_ordering.least_element_principle",
+      "title": "Применение принципа наименьшего элемента"
+    },
+    {
+      "old_id": "draft.set.russell_paradox.s01",
+      "new_id": "set.russell_paradox.contradiction_explanation",
+      "title": "Объяснение противоречия"
+    }
+  ]
+}
