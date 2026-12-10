@@ -88,8 +88,14 @@ def validate_report(d,catalog,s=None):
     return {'outcomes':len(d['outcomes']),'prerequisites':len(d['prerequisites']),'proposals':len(proposals),'rubrics':len(seen)}
 def validate_section(idx,catalog):
     require(idx.get('package_type')=='knowledge_cartography_section_index' and idx.get('schema_version')==1,'wrong section index')
-    require(idx['catalog_version']==catalog['catalog_version'],'section version mismatch')
+    revision=catalog['map'].get('revision',{})
+    current=idx['catalog_version']==catalog['catalog_version']
+    historical=revision.get('report_skill_ids',{}).get(idx['catalog_version'])
+    require(current or historical is not None,'section version mismatch')
     parents={c['id']:n['id'] for n in catalog['map']['canonical_skills'] for c in n['children']}
+    if not current:
+        parents.update({sid:r['canonical_id'] for sid,r in revision.get('historical_skills',{}).items()})
+        parents={sid:parent for sid,parent in parents.items() if sid in historical}
     for role in ('outcomes','prerequisites'):
         seen=set()
         for e in idx[role]:

@@ -2,7 +2,7 @@
   "package_type": "knowledge_cartography_book_analysis",
   "task": "Выполни инструкции из этого JSON для анализа приложенного учебника. Сформируй паспорт книги и структурированный отчёт. Отдельно укажи отсутствующие на карте навыки и необходимые дополнения. Если PDF не приложен или недоступен, сообщи об этом и не выдумывай анализ.",
   "protocol_version": "0.1-pilot",
-  "catalog_version": "mathematics-school-draft-0.1.6-dev.4",
+  "catalog_version": "mathematics-school-draft-0.1.6-dev.5",
   "catalog_source_commit": null,
   "catalog_status": "working",
   "language": "ru",
@@ -277,11 +277,11 @@
       "canonical_count": 140,
       "school_foundation_count": 80,
       "cross_branch_count": 60,
-      "elementary_count": 320,
+      "elementary_count": 322,
       "canonical_edge_count": 241,
       "elementary_edge_count": 54,
       "conditional_edge_count": 11,
-      "level_rubric_count": 320,
+      "level_rubric_count": 322,
       "max_navigation_depth": 14,
       "validated_canonical_count": 0,
       "validated_elementary_count": 0,
@@ -3060,6 +3060,98 @@
               "2": false,
               "3": false
             }
+          },
+          {
+            "id": "alg.ineq.relation_symbolization",
+            "title": "Символизация числовых отношений",
+            "scope_note": "Двунаправленный перевод числовых отношений и точное отрицание, сохранение порядка операндов, строгости и включённости границы. Правила отрицания порядка относятся к действительным числам или другой явно линейно упорядоченной области. Не подменять сравнение чисел, решение неравенства или запись промежутка.",
+            "levels": {
+              "1": "Переводить и отрицать одно простое отношение с проверкой границы.",
+              "2": "Работать с составными ограничениями, отрицаниями и несколькими операндами.",
+              "3": "Обосновывать эквивалентность нетипичных условий и полноту граничных случаев."
+            },
+            "validated": false,
+            "level_validated": {
+              "1": false,
+              "2": false,
+              "3": false
+            },
+            "content_review": {
+              "reviewer": "ИИ-преподаватель GPT-6.2",
+              "reviewed_at": "2026-12-10",
+              "kind": "ai_subject_review",
+              "reference": "KC #9"
+            },
+            "abilities": [
+              {
+                "key": "translate_relation",
+                "criterion": "Двунаправленно переводить =, ≠, <, >, ≤, ≥ и словесные формы.",
+                "levels": {
+                  "1": "Перевести простое отношение и прочитать его.",
+                  "2": "Перевести составные ограничения.",
+                  "3": "Обосновать точность нетипичного перевода."
+                },
+                "level_rubrics_status": "proposed_defined",
+                "validated": false,
+                "level_validated": {
+                  "1": false,
+                  "2": false,
+                  "3": false
+                }
+              },
+              {
+                "key": "negate_relation",
+                "criterion": "Точно отрицать числовые отношения.",
+                "levels": {
+                  "1": "Записать пары > / ≤, < / ≥, = / ≠.",
+                  "2": "Отрицать составные ограничения.",
+                  "3": "Обосновать эквивалентность отрицания."
+                },
+                "level_rubrics_status": "proposed_defined",
+                "validated": false,
+                "level_validated": {
+                  "1": false,
+                  "2": false,
+                  "3": false
+                }
+              },
+              {
+                "key": "check_boundary",
+                "criterion": "Проверять включённость равенства и граничное значение.",
+                "levels": {
+                  "1": "Проверить равенство на границе.",
+                  "2": "Учесть несколько границ.",
+                  "3": "Обосновать полноту граничных случаев."
+                },
+                "level_rubrics_status": "proposed_defined",
+                "validated": false,
+                "level_validated": {
+                  "1": false,
+                  "2": false,
+                  "3": false
+                }
+              },
+              {
+                "key": "preserve_operands",
+                "criterion": "Сохранять порядок операндов или эквивалентно переставлять их.",
+                "levels": {
+                  "1": "Сохранить порядок двух операндов.",
+                  "2": "Согласовать порядок в составном условии.",
+                  "3": "Обосновать эквивалентную перестановку."
+                },
+                "level_rubrics_status": "proposed_defined",
+                "validated": false,
+                "level_validated": {
+                  "1": false,
+                  "2": false,
+                  "3": false
+                }
+              }
+            ],
+            "assessment_notes": [
+              "Проверять граничное равенство на конкретном допустимом значении; отличать отрицание от перестановки операндов.",
+              "Сначала проверять отношение без квантора, затем в составном или кванторном контексте; ошибка не доказывает причину без адресной проверки."
+            ]
           }
         ],
         "prerequisites": [
@@ -7390,7 +7482,8 @@
             ],
             "assessment_notes": [
               "Перечисление по условию не подтверждает обратный переход; различать построение предиката и владение синтаксисом записи множества условием. До первой самостоятельной попытки не предоставлять готовый образец.",
-              "При верно сформулированном предикате и неполном перечислении отдельно проверить перебор области и полноту результата; не приписывать ошибку вычисления без свидетельства."
+              "При верно сформулированном предикате и неполном перечислении отдельно проверить перебор области и полноту результата; не приписывать ошибку вычисления без свидетельства.",
+              "Предикат принадлежности — контекстное применение logic.props.predicate; запись множества, отбор и принадлежность остаются собственными критериями."
             ]
           },
           {
@@ -8201,7 +8294,8 @@
             },
             "educational_scope": "extension",
             "assessment_notes": [
-              "Раздельно проверять построение формулы, её чтение и сохранение группировки. Уточнять помехи интерфейса ввода или пропуск ответа до вывода о пробеле."
+              "Раздельно проверять построение формулы, её чтение и сохранение группировки. Уточнять помехи интерфейса ввода или пропуск ответа до вывода о пробеле.",
+              "Перевод высказываний и группировка отличаются от построения открытых атомов; совместное наблюдение только при различимых выполненных действиях."
             ]
           },
           {
@@ -8512,7 +8606,8 @@
             ],
             "assessment_notes": [
               "Разделять вычисление истинности, объяснение семантики и применение правила вывода; не считать истинность Q истинностью всей импликации.",
-              "Не считать угадывание установленным фактом только по последующим ошибкам; фиксировать самоотчёт и проверять в новом контексте."
+              "Не считать угадывание установленным фактом только по последующим ошибкам; фиксировать самоотчёт и проверять в новом контексте.",
+              "При проверке identify_parts, evaluate и semantic_check менять порядок столбцов и имена атомов; явно выделять условие и следствие. Ошибка при обратной таблице сама по себе не доказывает неспособность построить обратное утверждение."
             ]
           },
           {
@@ -8598,7 +8693,8 @@
               }
             ],
             "assessment_notes": [
-              "Выделение мотивировано структурой карты; отдельный пробел ученика в бикондиционале не установлен."
+              "Выделение мотивировано структурой карты; отдельный пробел ученика в бикондиционале не установлен.",
+              "При interpret, evaluate, formalize и distinguish отдельно проверять локальную истинность, обе импликации и всеобщность; один истинный набор не подтверждает универсального двустороннего условия."
             ]
           },
           {
@@ -8684,7 +8780,8 @@
               }
             ],
             "assessment_notes": [
-              "Промежуточный столбец может помочь локализовать затруднение, но исправление после него не устанавливает причину первоначальной ошибки."
+              "Промежуточный столбец может помочь локализовать затруднение, но исправление после него не устанавливает причину первоначальной ошибки.",
+              "Различать вычисление по заданным истинностям атомов и вычисление открытых атомов по подстановкам (logic.props.predicate). Готовые столбцы позволяют проверить сравнение, но не самостоятельное построение таблицы."
             ]
           },
           {
@@ -8738,7 +8835,116 @@
               }
             ],
             "assessment_notes": [
-              "Проверять значение истинности по заданным фактам отдельно от понимания логической связки."
+              "Проверять значение истинности по заданным фактам отдельно от понимания логической связки.",
+              "Подробное построение, выбор области и вычисление открытого условия проверять в logic.props.predicate; различение открытого и замкнутого высказывания остаётся здесь."
+            ]
+          },
+          {
+            "id": "logic.props.predicate",
+            "title": "Предикаты и открытые предложения",
+            "scope_note": "Распознавать, читать, строить и вычислять открытые условия относительно явно заданной или допустимой области; различать свободные аргументы и фиксированные параметры. Связывание кванторами, законы логики, решение неравенств, доказательство и систематический отбор элементов — отдельные действия.",
+            "levels": {
+              "1": "Распознать и прочитать простой предикат одной переменной, выделить переменную и данную область, построить по короткому условию, вычислить истинность при допустимой подстановке, отличить от числового выражения и замкнутого высказывания.",
+              "2": "Построить и вычислить составной или многоместный предикат, различить свободные переменные и фиксированные параметры, задать допустимую область с простыми ограничениями и отличить её от множества истинности.",
+              "3": "Проанализировать нетипичные открытые условия, обосновать роли и допустимость подстановок, точность формализации при смене параметра или области; объяснить, когда условие становится замкнутым."
+            },
+            "validated": false,
+            "level_validated": {
+              "1": false,
+              "2": false,
+              "3": false
+            },
+            "content_review": {
+              "reviewer": "ИИ-преподаватель GPT-6.2",
+              "reviewed_at": "2026-12-10",
+              "kind": "ai_subject_review",
+              "reference": "KC #9"
+            },
+            "abilities": [
+              {
+                "key": "recognize",
+                "criterion": "Отличать открытое условие от выражения и высказывания.",
+                "levels": {
+                  "1": "Распознать простой предикат.",
+                  "2": "Объяснить отличие в неоднозначном контексте.",
+                  "3": "Обосновать классификацию при смене контекста."
+                },
+                "level_rubrics_status": "proposed_defined",
+                "validated": false,
+                "level_validated": {
+                  "1": false,
+                  "2": false,
+                  "3": false
+                }
+              },
+              {
+                "key": "identify_variables",
+                "criterion": "Определять свободные аргументы и роли.",
+                "levels": {
+                  "1": "Выделить одну переменную.",
+                  "2": "Различить несколько аргументов и фиксированный параметр.",
+                  "3": "Объяснить зависимость ролей от контекста и фиксации."
+                },
+                "level_rubrics_status": "proposed_defined",
+                "validated": false,
+                "level_validated": {
+                  "1": false,
+                  "2": false,
+                  "3": false
+                }
+              },
+              {
+                "key": "identify_domain",
+                "criterion": "Указывать допустимые подстановки.",
+                "levels": {
+                  "1": "Прочитать данную область.",
+                  "2": "Задать простые ограничения.",
+                  "3": "Обосновать совместные ограничения области, не смешивать её с множеством истинности."
+                },
+                "level_rubrics_status": "proposed_defined",
+                "validated": false,
+                "level_validated": {
+                  "1": false,
+                  "2": false,
+                  "3": false
+                }
+              },
+              {
+                "key": "evaluate",
+                "criterion": "Определять истинность при допустимой подстановке.",
+                "levels": {
+                  "1": "Вычислить истинность простого предиката.",
+                  "2": "Вычислить составной или многоместный предикат.",
+                  "3": "Обосновать результат в нетипичном контексте и допустимость подстановки."
+                },
+                "level_rubrics_status": "proposed_defined",
+                "validated": false,
+                "level_validated": {
+                  "1": false,
+                  "2": false,
+                  "3": false
+                }
+              },
+              {
+                "key": "construct",
+                "criterion": "Записывать открытое условие по смыслу.",
+                "levels": {
+                  "1": "Записать простое словесное условие.",
+                  "2": "Записать составное или многоместное условие.",
+                  "3": "Точно формализовать сложное условие с параметрами и областью."
+                },
+                "level_rubrics_status": "proposed_defined",
+                "validated": false,
+                "level_validated": {
+                  "1": false,
+                  "2": false,
+                  "3": false
+                }
+              }
+            ],
+            "assessment_notes": [
+              "Не считать знание термина достаточным свидетельством практического умения и наоборот.",
+              "При вычислении составного предиката отдельно наблюдать подстановку и вычисление связок; не удваивать независимые наблюдения."
             ]
           }
         ],
@@ -9080,7 +9286,8 @@
               }
             ],
             "assessment_notes": [
-              "Не дублировать одну проверку по равносильности и предметному контрпримеру как независимые наблюдения."
+              "Не дублировать одну проверку по равносильности и предметному контрпримеру как независимые наблюдения.",
+              "Сравнение готовых столбцов проверяет распознавание равносильности, не самостоятельное построение таблицы. Бикондиционал — один возможный способ проверки, не универсальная предпосылка."
             ]
           }
         ],
@@ -9398,7 +9605,8 @@
             ],
             "assessment_notes": [
               "Правильное чтение или верная оценка истинности не подтверждают самостоятельную формализацию. Проверять обоснование истинности и зависимость свидетелей отдельно; не считать одну формулу несколькими независимыми наблюдениями.",
-              "Разделение элементарного ID рассматривать только после повторяемых независимых различий между формализацией и интерпретацией в разных контекстах."
+              "Разделение элементарного ID рассматривать только после повторяемых независимых различий между формализацией и интерпретацией в разных контекстах.",
+              "Различать построение открытого ядра (logic.props.predicate) и связывание, область действия, порядок кванторов и зависимость свидетеля; не переносить оценку автоматически."
             ]
           },
           {
@@ -9451,7 +9659,8 @@
             ],
             "assessment_notes": [
               "Правильное словесное отрицание не подтверждает преобразование формулы. Отрицание только предиката при прежнем кванторе — конкретный диагностический признак; при отсутствии формулы уточнять причину, а не приписывать ошибку замены квантора.",
-              "Раздельно проверять словесный смысл, замену квантора, сохранение области и отрицание предиката. Не удваивать независимые свидетельства."
+              "Раздельно проверять словесный смысл, замену квантора, сохранение области и отрицание предиката. Не удваивать независимые свидетельства.",
+              "Разделять корректность внешнего отрицания, замены кванторов и отрицания ядра; если ядро — числовое отношение, адресно проверить alg.ineq.relation_symbolization."
             ]
           }
         ],
@@ -13518,7 +13727,7 @@
     ],
     "revision": {
       "kind": "live_additive_split",
-      "previous_version": "mathematics-school-draft-0.1.6-dev.3",
+      "previous_version": "mathematics-school-draft-0.1.6-dev.4",
       "superseded": {
         "draft.logic.implies.s01": [
           "logic.implies.direct",
@@ -13552,8 +13761,9 @@
       },
       "legacy_ids_retained": true,
       "coverage_policy": "legacy_scope_union_distinct_tasks",
-      "note": "dev.4: декомпозиция логических операций, разделение критериев и перенос импликации. Заменённые карточки только в revision.historical_skills, не canonical children. Старые отчёты принимаются с точной версией/хешем и исходными ID. Граф миграции транзитивный; оценки не переносятся. Двукратное покрытие прежнего индекса справочное; завершение главы по chapter_completion. Уровни abilities проектные.",
+      "note": "dev.4: декомпозиция логических операций, разделение критериев и перенос импликации. Заменённые карточки только в revision.historical_skills, не canonical children. Старые отчёты принимаются с точной версией/хешем и исходными ID. Граф миграции транзитивный; оценки не переносятся. Двукратное покрытие прежнего индекса справочное; завершение главы по chapter_completion. Уровни abilities проектные. dev.5: добавлены два предметно утверждённых ИИ-преподавателем навыка без переноса оценок; старые рубрики не изменены, уточнения в assessment_notes; исторический индекс не переоценён.",
       "compatible_previous_versions": [
+        "mathematics-school-draft-0.1.6-dev.3",
         "mathematics-school-draft-0.1.6-dev.2",
         "mathematics-school-draft-0.1.6-dev.1",
         "mathematics-school-draft-0.1.5"
@@ -13562,7 +13772,8 @@
         "mathematics-school-draft-0.1.6-dev.1": "df37ac18edb4ec2a6d3712ce155255ddeee17f2dab4d34dbd398b373db581bc5",
         "mathematics-school-draft-0.1.6-dev.2": "f2cdff5b62ec8d06b7a684bc237d97700d1d2025e6ae8534a6c159440a42c2f7",
         "mathematics-school-draft-0.1.6-dev.3": "5fffc58572e78c25ed8c53dcd95ab87fa4f3d13cf40d2f17c7b51f2f04419341",
-        "mathematics-school-draft-0.1.5": "a0af0b634a8b374eaafbe95baf8880c08e2fed40366e38c28aca7bfb254e4e49"
+        "mathematics-school-draft-0.1.5": "a0af0b634a8b374eaafbe95baf8880c08e2fed40366e38c28aca7bfb254e4e49",
+        "mathematics-school-draft-0.1.6-dev.4": "ffb44c60b6b0f9f5d0d9b1fe3e2164c42672c25137217e5448bed77ff6758b2d"
       },
       "historical_skills": {
         "draft.logic.implies.s01": {
@@ -15058,104 +15269,333 @@
           "logic.implies.direct",
           "logic.implies.equivalence",
           "logic.implies.inverse"
+        ],
+        "mathematics-school-draft-0.1.6-dev.4": [
+          "draft.num.natural.s01",
+          "draft.num.natural.s02",
+          "draft.num.natural.s03",
+          "draft.num.natural.s04",
+          "draft.num.numeral_systems.s01",
+          "draft.num.numeral_systems.s02",
+          "draft.num.numeral_systems.s03",
+          "draft.num.add_sub.s01",
+          "draft.num.add_sub.s02",
+          "draft.num.add_sub.s03",
+          "draft.num.measure.s01",
+          "draft.num.measure.s02",
+          "draft.num.mul_div.s01",
+          "draft.num.mul_div.s02",
+          "draft.num.mul_div.s03",
+          "draft.num.order_ops.s01",
+          "draft.num.order_ops.s02",
+          "draft.num.fractions.s01",
+          "draft.num.fractions.s02",
+          "draft.num.fractions.s03",
+          "draft.num.fractions.s04",
+          "draft.num.divisibility.s01",
+          "draft.num.divisibility.s02",
+          "draft.num.divisibility.s03",
+          "draft.num.divisibility.s04",
+          "draft.num.powers.s01",
+          "draft.num.powers.s02",
+          "draft.num.powers.s03",
+          "draft.num.decimals.s01",
+          "draft.num.decimals.s02",
+          "draft.num.decimals.s03",
+          "draft.num.ratios.s01",
+          "draft.num.ratios.s02",
+          "draft.num.signed.s01",
+          "draft.num.signed.s02",
+          "draft.num.round.s01",
+          "draft.num.round.s02",
+          "draft.num.percent.s01",
+          "draft.num.percent.s02",
+          "draft.num.abs.s01",
+          "draft.num.abs.s02",
+          "draft.num.rational.s01",
+          "draft.num.rational.s02",
+          "draft.num.modular.s01",
+          "draft.num.modular.s02",
+          "draft.num.intervals.s01",
+          "draft.num.intervals.s02",
+          "draft.num.roots.s01",
+          "draft.num.roots.s02",
+          "draft.num.roots.s03",
+          "draft.num.real.s01",
+          "draft.num.real.s02",
+          "draft.alg.expr.s01",
+          "draft.alg.expr.s02",
+          "draft.alg.expand.s01",
+          "draft.alg.expand.s02",
+          "draft.alg.linear.s01",
+          "draft.alg.linear.s02",
+          "draft.alg.linear.s03",
+          "draft.alg.polynomial.s01",
+          "draft.alg.polynomial.s02",
+          "draft.alg.polynomial.s03",
+          "draft.alg.equivalence.s01",
+          "draft.alg.equivalence.s02",
+          "draft.alg.factor.s01",
+          "draft.alg.factor.s02",
+          "draft.alg.systems.s01",
+          "draft.alg.systems.s02",
+          "draft.alg.systems.s03",
+          "draft.alg.identities.s01",
+          "draft.alg.identities.s02",
+          "draft.alg.abs_eq.s01",
+          "draft.alg.abs_eq.s02",
+          "draft.alg.radicals.s01",
+          "draft.alg.radicals.s02",
+          "draft.alg.ineq.s01",
+          "draft.alg.ineq.s02",
+          "draft.alg.rational.s01",
+          "draft.alg.rational.s02",
+          "draft.alg.quadratic.s01",
+          "draft.alg.quadratic.s02",
+          "draft.alg.quadratic.s03",
+          "draft.alg.rational_eq.s01",
+          "draft.alg.rational_eq.s02",
+          "draft.alg.sequences.s01",
+          "draft.alg.sequences.s02",
+          "draft.alg.geom_progression.s01",
+          "draft.alg.geom_progression.s02",
+          "draft.alg.geom_progression.s03",
+          "draft.alg.sigma.s01",
+          "draft.alg.sigma.s02",
+          "draft.alg.arith_progression.s01",
+          "draft.alg.arith_progression.s02",
+          "draft.alg.sign_chart.s01",
+          "draft.alg.sign_chart.s02",
+          "draft.alg.poly_eq.s01",
+          "draft.alg.poly_eq.s02",
+          "draft.alg.param.s01",
+          "draft.alg.param.s02",
+          "draft.alg.logarithm.s01",
+          "draft.alg.logarithm.s02",
+          "draft.alg.logarithm.s03",
+          "draft.alg.logarithm.s04",
+          "draft.alg.exp_eq.s01",
+          "draft.alg.exp_eq.s02",
+          "draft.alg.exp_eq.s03",
+          "draft.alg.radical_eq.s01",
+          "draft.alg.radical_eq.s02",
+          "draft.alg.log_eq.s01",
+          "draft.alg.log_eq.s02",
+          "draft.alg.log_eq.s03",
+          "draft.alg.complex.s01",
+          "draft.alg.complex.s02",
+          "draft.fun.graph.s01",
+          "draft.fun.graph.s02",
+          "draft.fun.definition.s01",
+          "draft.fun.definition.s02",
+          "draft.fun.piecewise.s01",
+          "draft.fun.piecewise.s02",
+          "draft.fun.linear.s01",
+          "draft.fun.linear.s02",
+          "draft.fun.rational.s01",
+          "draft.fun.rational.s02",
+          "draft.fun.range.s01",
+          "draft.fun.range.s02",
+          "draft.fun.domain.s01",
+          "draft.fun.domain.s02",
+          "draft.fun.properties.s01",
+          "draft.fun.properties.s02",
+          "draft.fun.properties.s03",
+          "draft.fun.power.s01",
+          "draft.fun.power.s02",
+          "draft.fun.quadratic.s01",
+          "draft.fun.quadratic.s02",
+          "draft.fun.transform.s01",
+          "draft.fun.transform.s02",
+          "draft.fun.composition.s01",
+          "draft.fun.composition.s02",
+          "draft.fun.exponential.s01",
+          "draft.fun.exponential.s02",
+          "draft.fun.logarithmic.s01",
+          "draft.fun.logarithmic.s02",
+          "draft.fun.logarithmic.s03",
+          "draft.fun.inverse.s01",
+          "draft.fun.inverse.s02",
+          "draft.geo.area.s01",
+          "draft.geo.area.s02",
+          "draft.geo.basics.s01",
+          "draft.geo.basics.s02",
+          "draft.geo.parallel.s01",
+          "draft.geo.parallel.s02",
+          "draft.geo.triangles.s01",
+          "draft.geo.triangles.s02",
+          "draft.geo.triangles.s03",
+          "draft.geo.circle.s01",
+          "draft.geo.circle.s02",
+          "draft.geo.circle.s03",
+          "draft.geo.construction.s01",
+          "draft.geo.construction.s02",
+          "draft.geo.similarity.s01",
+          "draft.geo.similarity.s02",
+          "draft.geo.pythagoras.s01",
+          "draft.geo.pythagoras.s02",
+          "draft.geo.quadrilaterals.s01",
+          "draft.geo.quadrilaterals.s02",
+          "draft.geo.quadrilaterals.s03",
+          "draft.geo.trig_triangle.s01",
+          "draft.geo.trig_triangle.s02",
+          "draft.geo.trig_triangle.s03",
+          "draft.geo.transforms.s01",
+          "draft.geo.transforms.s02",
+          "draft.geo.coord.s01",
+          "draft.geo.coord.s02",
+          "draft.geo.solid_rel.s01",
+          "draft.geo.solid_rel.s02",
+          "draft.geo.solid_rel.s03",
+          "draft.geo.polyhedra.s01",
+          "draft.geo.polyhedra.s02",
+          "draft.geo.polyhedra.s03",
+          "draft.geo.trig.s01",
+          "draft.geo.trig.s02",
+          "draft.geo.trig.s03",
+          "draft.geo.trig_id.s01",
+          "draft.geo.trig_id.s02",
+          "draft.geo.spatial_coord.s01",
+          "draft.geo.spatial_coord.s02",
+          "draft.geo.trig_eq.s01",
+          "draft.geo.trig_eq.s02",
+          "draft.geo.trig_eq.s03",
+          "draft.geo.solids_round.s01",
+          "draft.geo.solids_round.s02",
+          "draft.geo.solids_round.s03",
+          "draft.set.definition.s01",
+          "draft.set.definition.s02",
+          "draft.set.membership.s01",
+          "draft.set.membership.s02",
+          "draft.set.cardinality.s01",
+          "draft.set.cardinality.s02",
+          "draft.set.operations.s01",
+          "draft.set.operations.s02",
+          "draft.set.operations.s03",
+          "draft.set.subset.s01",
+          "draft.set.subset.s02",
+          "draft.set.cartesian.s01",
+          "draft.set.cartesian.s02",
+          "draft.set.complement.s01",
+          "draft.set.complement.s02",
+          "draft.set.power.s01",
+          "draft.set.power.s02",
+          "draft.set.demorgan.s01",
+          "draft.set.demorgan.s02",
+          "draft.logic.props.s03",
+          "logic.props.conjunction",
+          "logic.props.disjunction",
+          "logic.props.negation",
+          "logic.props.implication",
+          "logic.props.biconditional",
+          "logic.props.compound_evaluation",
+          "logic.props.proposition",
+          "logic.implies.converse",
+          "logic.implies.inverse",
+          "logic.implies.contrapositive",
+          "logic.implies.conditions",
+          "logic.implies.formula_equivalence",
+          "draft.logic.proof.s01",
+          "draft.logic.proof.s02",
+          "draft.logic.proof.s03",
+          "draft.logic.contradiction.s01",
+          "draft.logic.contradiction.s02",
+          "draft.logic.quantifiers.s01",
+          "draft.logic.quantifiers.s02",
+          "draft.logic.induction.s01",
+          "draft.logic.induction.s02",
+          "draft.comb.graphs.s01",
+          "draft.comb.graphs.s02",
+          "draft.comb.inclusion.s01",
+          "draft.comb.inclusion.s02",
+          "draft.comb.rules.s01",
+          "draft.comb.rules.s02",
+          "draft.comb.permutations.s01",
+          "draft.comb.permutations.s02",
+          "draft.comb.combinations.s01",
+          "draft.comb.combinations.s02",
+          "draft.comb.binomial.s01",
+          "draft.comb.binomial.s02",
+          "draft.la.vector.s01",
+          "draft.la.vector.s02",
+          "draft.la.dot.s01",
+          "draft.la.dot.s02",
+          "draft.la.matrix.s01",
+          "draft.la.det.s01",
+          "draft.la.det.s02",
+          "draft.calc.seq_limit.s01",
+          "draft.calc.seq_limit.s02",
+          "draft.calc.limit.s01",
+          "draft.calc.limit.s02",
+          "draft.calc.continuity.s01",
+          "draft.calc.continuity.s02",
+          "draft.calc.derivative.s01",
+          "draft.calc.derivative.s02",
+          "draft.calc.diff_rules.s01",
+          "draft.calc.diff_rules.s02",
+          "draft.calc.diff_rules.s03",
+          "draft.calc.higher.s01",
+          "draft.calc.higher.s02",
+          "draft.calc.extrema.s01",
+          "draft.calc.extrema.s02",
+          "draft.calc.chain.s01",
+          "draft.calc.chain.s02",
+          "draft.calc.antiderivative.s01",
+          "draft.calc.antiderivative.s02",
+          "draft.calc.def_integral.s01",
+          "draft.calc.def_integral.s02",
+          "draft.stat.data.s01",
+          "draft.stat.data.s02",
+          "draft.stat.summary.s01",
+          "draft.stat.summary.s02",
+          "draft.stat.summary.s03",
+          "draft.stat.sample.s01",
+          "draft.stat.sample.s02",
+          "draft.prob.space.s01",
+          "draft.prob.space.s02",
+          "draft.prob.axioms.s01",
+          "draft.prob.axioms.s02",
+          "draft.prob.count.s01",
+          "draft.prob.count.s02",
+          "draft.prob.conditional.s01",
+          "draft.prob.conditional.s02",
+          "draft.prob.independence.s01",
+          "draft.prob.independence.s02",
+          "draft.prob.geometric.s01",
+          "draft.prob.geometric.s02",
+          "draft.prob.total.s01",
+          "draft.prob.total.s02",
+          "draft.prob.bayes.s01",
+          "draft.prob.bayes.s02",
+          "draft.prob.rv.s01",
+          "draft.prob.rv.s02",
+          "draft.prob.expectation.s01",
+          "draft.prob.expectation.s02",
+          "draft.prob.variance.s01",
+          "draft.prob.variance.s02",
+          "draft.prob.bernoulli.s01",
+          "draft.prob.binomial.s01",
+          "draft.prob.binomial.s02",
+          "draft.prob.geometric_dist.s01",
+          "draft.prob.geometric_dist.s02",
+          "draft.prob.continuous.s01",
+          "draft.prob.gaussian.s01",
+          "draft.prob.gaussian.s02",
+          "draft.prob.exponential_dist.s01",
+          "draft.prob.exponential_dist.s02",
+          "draft.prob.lln.s01",
+          "draft.prob.lln.s02",
+          "draft.prob.joint.s01",
+          "draft.prob.joint.s03",
+          "draft.prob.cov.s01",
+          "draft.prob.cov.s02",
+          "draft.logic.well_ordering.s01",
+          "draft.set.russell_paradox.s01"
         ]
       },
       "completion_policy": "chapter-content-v1"
     },
     "review_candidates": [
-      {
-        "key": "numeric_relation_symbolization",
-        "kind": "skill",
-        "status": "candidate",
-        "title": "Символизация числовых отношений",
-        "proposed_parent_id": "alg.ineq",
-        "alternative_parent_ids": [
-          "num.real"
-        ],
-        "related_elementary_ids": [
-          "draft.num.real.s02",
-          "draft.num.intervals.s01",
-          "draft.alg.ineq.s01",
-          "draft.alg.ineq.s02",
-          "draft.alg.expr.s02",
-          "draft.logic.props.s03"
-        ],
-        "criterion": "Двунаправленный перевод числовых отношений и точное отрицание, сохранение порядка операндов, строгости и включённости границы.",
-        "proposed_levels": {
-          "1": "Переводить и отрицать одно простое отношение с проверкой границы.",
-          "2": "Работать с составными ограничениями, отрицаниями и несколькими операндами.",
-          "3": "Обосновывать эквивалентность нетипичных условий и полноту граничных случаев."
-        },
-        "reason": "В текущих карточках языковая формализация числового отношения явно не выделена; ошибка в записи не доказывает самостоятельную компетенцию. Сначала проверить возможность уточнения существующего узла. Ошибка в отрицании квантора может быть связана с отношением, но причина не доказана.",
-        "next_check": "Естественный контекст главы с равенством на границе, отрицанием и обратным чтением, без заранее предполагаемой ошибки.",
-        "source": "Рекомендации по развитию Knowledge Cartography, задачи 4–5 главы 2 Хаммака",
-        "proposed_abilities": [
-          {
-            "key": "translate_relation",
-            "criterion": "Двунаправленно переводить =, ≠, <, >, ≤, ≥ и словесные формы.",
-            "levels": {
-              "1": "Перевести простое отношение и прочитать его.",
-              "2": "Перевести составные ограничения.",
-              "3": "Обосновать точность нетипичного перевода."
-            },
-            "level_rubrics_status": "proposed_defined",
-            "validated": false,
-            "level_validated": {
-              "1": false,
-              "2": false,
-              "3": false
-            }
-          },
-          {
-            "key": "negate_relation",
-            "criterion": "Точно отрицать числовые отношения.",
-            "levels": {
-              "1": "Записать пары > / ≤, < / ≥, = / ≠.",
-              "2": "Отрицать составные ограничения.",
-              "3": "Обосновать эквивалентность отрицания."
-            },
-            "level_rubrics_status": "proposed_defined",
-            "validated": false,
-            "level_validated": {
-              "1": false,
-              "2": false,
-              "3": false
-            }
-          },
-          {
-            "key": "check_boundary",
-            "criterion": "Проверять включённость равенства и граничное значение.",
-            "levels": {
-              "1": "Проверить равенство на границе.",
-              "2": "Учесть несколько границ.",
-              "3": "Обосновать полноту граничных случаев."
-            },
-            "level_rubrics_status": "proposed_defined",
-            "validated": false,
-            "level_validated": {
-              "1": false,
-              "2": false,
-              "3": false
-            }
-          },
-          {
-            "key": "preserve_operands",
-            "criterion": "Сохранять порядок операндов или эквивалентно переставлять их.",
-            "levels": {
-              "1": "Сохранить порядок двух операндов.",
-              "2": "Согласовать порядок в составном условии.",
-              "3": "Обосновать эквивалентную перестановку."
-            },
-            "level_rubrics_status": "proposed_defined",
-            "validated": false,
-            "level_validated": {
-              "1": false,
-              "2": false,
-              "3": false
-            }
-          }
-        ]
-      },
       {
         "key": "distance_component_of_model",
         "kind": "dependency",
@@ -15736,6 +16176,123 @@
         "condition": "Отрицание формулы с ⇔.",
         "reason": "Нужна семантика конкретной связки в этом преобразовании; не глобальная предпосылка простого отрицания.",
         "source": "Рекомендации задач 6–7 главы 2 Хаммака, R-K4–R-K9; ручное принятие 10.12.2026. Проект, не экспертная валидация."
+      },
+      {
+        "key": "proposition_predicate_distinction",
+        "kind": "dependency",
+        "status": "candidate",
+        "prerequisite_id": "logic.props.proposition",
+        "dependent_id": "logic.props.predicate",
+        "relation": "helpful",
+        "prerequisite_level": null,
+        "dependent_level": null,
+        "condition": "При различении открытого и замкнутого условия.",
+        "reason": "Могут изучаться совместно; не универсальный допуск.",
+        "source": "KC #9, ревью задач 8–10 главы 2 Хаммака"
+      },
+      {
+        "key": "predicate_quantification",
+        "kind": "dependency",
+        "status": "candidate",
+        "prerequisite_id": "logic.props.predicate",
+        "dependent_id": "draft.logic.quantifiers.s01",
+        "relation": "helpful",
+        "prerequisite_level": null,
+        "dependent_level": null,
+        "condition": "При формализации кванторного утверждения.",
+        "reason": "Понимание открытого ядра полезно для связывания.",
+        "source": "KC #9, ревью задач 8–10 главы 2 Хаммака"
+      },
+      {
+        "key": "predicate_set_builder",
+        "kind": "dependency",
+        "status": "candidate",
+        "prerequisite_id": "logic.props.predicate",
+        "dependent_id": "draft.set.definition.s01",
+        "relation": "conditional",
+        "prerequisite_level": null,
+        "dependent_level": null,
+        "condition": "Множество задано условием принадлежности.",
+        "reason": "Не требуется при простом перечислении.",
+        "source": "KC #9, ревью задач 8–10 главы 2 Хаммака"
+      },
+      {
+        "key": "parameter_role_predicate",
+        "kind": "dependency",
+        "status": "candidate",
+        "prerequisite_id": "draft.alg.expr.s01",
+        "dependent_id": "logic.props.predicate",
+        "relation": "conditional",
+        "prerequisite_level": null,
+        "dependent_level": null,
+        "condition": "Открытое условие содержит алгебраический параметр.",
+        "reason": "Различение фиксированных и свободных символов.",
+        "source": "KC #9, ревью задач 8–10 главы 2 Хаммака"
+      },
+      {
+        "key": "substitution_predicate",
+        "kind": "dependency",
+        "status": "candidate",
+        "prerequisite_id": "draft.alg.expr.s02",
+        "dependent_id": "logic.props.predicate",
+        "relation": "conditional",
+        "prerequisite_level": null,
+        "dependent_level": null,
+        "condition": "Открытое условие содержит вычисляемое числовое выражение.",
+        "reason": "Подстановка в числовую часть, не для всех предикатов.",
+        "source": "KC #9, ревью задач 8–10 главы 2 Хаммака"
+      },
+      {
+        "key": "predicate_uses_conjunction",
+        "kind": "dependency",
+        "status": "candidate",
+        "prerequisite_id": "logic.props.conjunction",
+        "dependent_id": "logic.props.predicate",
+        "relation": "conditional",
+        "prerequisite_level": null,
+        "dependent_level": null,
+        "condition": "Составной предикат использует данную связку.",
+        "reason": "Требуется соответствующее действие, не все связки для L1.",
+        "source": "KC #9, ревью задач 8–10 главы 2 Хаммака"
+      },
+      {
+        "key": "predicate_uses_disjunction",
+        "kind": "dependency",
+        "status": "candidate",
+        "prerequisite_id": "logic.props.disjunction",
+        "dependent_id": "logic.props.predicate",
+        "relation": "conditional",
+        "prerequisite_level": null,
+        "dependent_level": null,
+        "condition": "Составной предикат использует данную связку.",
+        "reason": "Требуется соответствующее действие, не все связки для L1.",
+        "source": "KC #9, ревью задач 8–10 главы 2 Хаммака"
+      },
+      {
+        "key": "predicate_uses_negation",
+        "kind": "dependency",
+        "status": "candidate",
+        "prerequisite_id": "logic.props.negation",
+        "dependent_id": "logic.props.predicate",
+        "relation": "conditional",
+        "prerequisite_level": null,
+        "dependent_level": null,
+        "condition": "Составной предикат использует данную связку.",
+        "reason": "Требуется соответствующее действие, не все связки для L1.",
+        "source": "KC #9, ревью задач 8–10 главы 2 Хаммака"
+      },
+      {
+        "key": "relation_quantifier_negation",
+        "kind": "dependency",
+        "status": "candidate",
+        "prerequisite_id": "alg.ineq.relation_symbolization",
+        "dependent_id": "draft.logic.quantifiers.s02",
+        "relation": "conditional",
+        "prerequisite_level": null,
+        "dependent_level": null,
+        "condition": "Ядро отрицания содержит числовое отношение.",
+        "reason": "Проверка точного отрицания границы; не обязательный пререквизит любого квантора.",
+        "source": "KC #9, ревью задач 8–10 главы 2 Хаммака"
       }
     ]
   },
@@ -15935,5 +16492,5 @@
       }
     }
   },
-  "catalog_digest": "ffb44c60b6b0f9f5d0d9b1fe3e2164c42672c25137217e5448bed77ff6758b2d"
+  "catalog_digest": "0c2da82b29b47d48e35f724696d1997429296bf8de053506db55eb2b60494316"
 }
