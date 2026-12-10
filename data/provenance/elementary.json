@@ -158,6 +158,38 @@
     "draft.num.numeral_systems.s03": {
       "origin": "AI generated",
       "origin_note": "Согласованный новый узел; идеи из Mathua (arith.place.binary, arith.place.base_five); собственная декомпозиция, не точное соответствие. https://github.com/chuma-beep/mathua/tree/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts"
+    },
+    "logic.props.conjunction": {
+      "origin": "AI generated",
+      "origin_note": "Рекомендации задач 6–7 главы 2 Хаммака, R-K4–R-K9; ручное принятие 10.12.2026. Проект, не экспертная валидация."
+    },
+    "logic.props.disjunction": {
+      "origin": "AI generated",
+      "origin_note": "Рекомендации задач 6–7 главы 2 Хаммака, R-K4–R-K9; ручное принятие 10.12.2026. Проект, не экспертная валидация."
+    },
+    "logic.props.negation": {
+      "origin": "AI generated",
+      "origin_note": "Рекомендации задач 6–7 главы 2 Хаммака, R-K4–R-K9; ручное принятие 10.12.2026. Проект, не экспертная валидация."
+    },
+    "logic.props.implication": {
+      "origin": "AI generated",
+      "origin_note": "Рекомендации задач 6–7 главы 2 Хаммака, R-K4–R-K9; ручное принятие 10.12.2026. Проект, не экспертная валидация."
+    },
+    "logic.props.biconditional": {
+      "origin": "AI generated",
+      "origin_note": "Рекомендации задач 6–7 главы 2 Хаммака, R-K4–R-K9; ручное принятие 10.12.2026. Проект, не экспертная валидация."
+    },
+    "logic.props.compound_evaluation": {
+      "origin": "AI generated",
+      "origin_note": "Рекомендации задач 6–7 главы 2 Хаммака, R-K4–R-K9; ручное принятие 10.12.2026. Проект, не экспертная валидация."
+    },
+    "logic.props.proposition": {
+      "origin": "AI generated",
+      "origin_note": "Рекомендации задач 6–7 главы 2 Хаммака, R-K4–R-K9; ручное принятие 10.12.2026. Проект, не экспертная валидация."
+    },
+    "logic.implies.formula_equivalence": {
+      "origin": "AI generated",
+      "origin_note": "Рекомендации задач 6–7 главы 2 Хаммака, R-K4–R-K9; ручное принятие 10.12.2026. Проект, не экспертная валидация."
     }
   }
 }
