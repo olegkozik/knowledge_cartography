@@ -13,7 +13,7 @@ class CatalogTest(unittest.TestCase):
         from validate_provenance import validate_provenance
         p=json.loads((Path(__file__).resolve().parents[1]/'data/provenance/elementary.json').read_text(encoding='utf-8'))
         self.assertTrue(validate_provenance(self.d,p))
-        p['entries']['draft.num.fractions.s01']['references'][0]['external_ids']=['unknown']
+        p['entries']['num.fractions.fraction_meaning']['references'][0]['external_ids']=['unknown']
         with self.assertRaises(ValueError):validate_provenance(self.d,p)
     def test_valid(self):
         self.assertEqual(validate(self.d,self.m)['canonical_count'],len(self.d['canonical_skills']))

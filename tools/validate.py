@@ -114,6 +114,17 @@ def validate(d, manifest):
         for version,source_ids in revision['report_skill_ids'].items():
             require(version in revision['compatible_report_digests'] and len(source_ids)==len(set(source_ids)) and set(source_ids)<=eids|set(archived),'Invalid source snapshot ID set')
         require(set(revision['report_skill_ids'])==set(revision['compatible_report_digests']),'Missing historical source ID set')
+    if revision.get('kind')=='live_semantic_rename':
+        import re
+        require(all(not i.startswith('draft.') and not re.search(r'\.[sc]\d+$',i) for i in ids|eids),'Invalid active semantic ID')
+        require(all('status' not in n for n in nodes+kids),'Active skill status must not exist')
+        renames=revision['pure_renames']
+        require(isinstance(renames,dict) and len(renames)==len(set(renames.values())) and set(renames)<=set(archived) and set(renames.values())<=eids,'Invalid pure renames')
+        active={c['id']:(n['id'],c) for n in nodes for c in n['children']}
+        for old,new in renames.items():
+            record=archived[old];parent,leaf=active[new]
+            require(replacements[old]==[new] and record['canonical_id']==parent,'Invalid rename successor')
+            require(all(record['skill'].get(k)==leaf.get(k) for k in ('title','scope_note','levels')),'Pure rename changes criterion')
     candidates=d.get('review_candidates',[])
     unique(candidates,'review candidate',key='key')
     for p in candidates:

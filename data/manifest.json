@@ -2,7 +2,6 @@
   "schema_version": 1,
   "project_version": "0.1.0-alpha",
   "title": "Knowledge Cartography",
-  "status": "draft",
   "domains": [
     {
       "id": "mathematics",
