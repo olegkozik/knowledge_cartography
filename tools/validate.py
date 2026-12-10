@@ -92,6 +92,35 @@ def validate(d, manifest):
     stats={'canonical_count':len(nodes),'school_foundation_count':sum(n['scope']=='school_foundation' for n in nodes),'cross_branch_count':sum(n['scope']!='school_foundation' for n in nodes),'elementary_count':len(kids),'canonical_edge_count':sum(map(len,graph.values())),'elementary_edge_count':len(d['elementary_dependency_candidates']),'conditional_edge_count':len(d['conditional_dependency_candidates']),'level_rubric_count':sum(c['levels'] is not None for c in kids)}
     stats.update(validated_canonical_count=sum(n['validated'] for n in nodes),validated_elementary_count=sum(c['validated'] for c in kids),validated_level_count=sum(sum(c['level_validated'].values()) for c in kids))
     require(all(d['statistics'][k]==v for k,v in stats.items()),'Stale statistics')
+    for c in kids:
+        abilities=c.get('abilities',[])
+        require(isinstance(abilities,list),'Invalid abilities')
+        unique(abilities,'ability in '+c['id'],key='key')
+        for a in abilities:
+            require(isinstance(a.get('criterion'),str) and bool(a['criterion'].strip()) and type(a.get('validated')) is bool,'Invalid ability criterion')
+            if 'levels' in a:
+                require(set(a['levels'])=={'1','2','3'} and all(isinstance(v,str) and v.strip() for v in a['levels'].values()),'Invalid ability rubrics')
+                require(a.get('level_validated')=={'1':False,'2':False,'3':False},'Ability level review not implemented')
+    revision=d.get('revision',{})
+    archived=revision.get('historical_skills',{})
+    if archived:
+        require(not set(archived)&(ids|eids),'Historical IDs overlap active catalogue')
+        replacements=revision['superseded']
+        require(set(archived)==set(replacements),'Historical migration mismatch')
+        for sid,record in archived.items():
+            require(record['canonical_id'] in ids and record['skill']['id']==sid,'Invalid historical definition')
+            require(replacements[sid] and len(replacements[sid])==len(set(replacements[sid])) and set(replacements[sid])<=eids|set(archived),'Invalid historical successors')
+        acyclic({i:[j for j in replacements.get(i,[]) if j in archived] for i in archived},'historical migration')
+        for version,source_ids in revision['report_skill_ids'].items():
+            require(version in revision['compatible_report_digests'] and len(source_ids)==len(set(source_ids)) and set(source_ids)<=eids|set(archived),'Invalid source snapshot ID set')
+        require(set(revision['report_skill_ids'])==set(revision['compatible_report_digests']),'Missing historical source ID set')
+    candidates=d.get('review_candidates',[])
+    unique(candidates,'review candidate',key='key')
+    for p in candidates:
+        if p['kind']=='dependency':
+            require(p['prerequisite_id'] in eids and p['dependent_id'] in eids and p['prerequisite_id']!=p['dependent_id'],'Invalid dependency review candidate')
+        elif p['kind']=='skill':
+            require(p['proposed_parent_id'] in ids and set(p.get('related_elementary_ids',[]))<=eids,'Invalid skill review candidate')
     return stats
 
 def load():
