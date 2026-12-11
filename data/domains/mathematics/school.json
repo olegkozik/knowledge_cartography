@@ -1,7 +1,7 @@
 {
   "package_type": "knowledge_cartography_catalog",
   "schema_version": 1,
-  "catalog_version": "mathematics-school-0.1.7",
+  "catalog_version": "mathematics-0.1.8",
   "as_of": "2026-12-11",
   "importable_into_current_app": false,
   "status": "review_only",
@@ -11,7 +11,7 @@
     "elementary_unit": "Наблюдаемое самостоятельное умение, единица оценки и потенциальной ротации.",
     "aspect": "Часть критерия без отдельной оценки; не превращать каждое правило или упражнение в новый ID.",
     "dependencies": "Канонические связи — предварительная навигация, не обязательные допуски для всех детей. Точные связи задаются на уровне критериев/уровней. Обратные ссылки выводятся из прямых.",
-    "education": "Классы и профили — экспертные диапазоны введения и повторения, не подтвержденная построчная разметка программ и не сложность.",
+    "education": "Предметная иерархия независима от образовательных маршрутов. Прежние классы и профили сохранены как исторические метаданные, не используются для навигации. Ядерность определяется относительно раздела; разметка ядра ещё не выполнена.",
     "targets": "Предложение долгосрочной цели 3, экзаменационные уровни оставлены null до сверки действующей базы. Нет оценок, допуска или изменения ротации.",
     "migration": "Смысловые ID стабильны. При чистом переименовании использовать revision.pure_renames для переноса личных ссылок; при разделении или объединении сохранить историю, сверить критерии и фактические ответы без автоматического переноса оценок. Предложения новых навыков не являются активными ID.",
     "limitations": "Источники просмотрены выборочно; нет полного построчного аудита, локальная SQLite недоступна, граф не является доказанным минимальным графом. Все уровни сложности заполнены; полная предметная проверка не завершена. Отсутствие независимой человеческой валидации не означает черновой статус. ФМЛ №239 — ссылка для дальнейшей работы.",
@@ -34,83 +34,378 @@
   "branches": [
     {
       "id": "numbers",
-      "title": "Числа и вычисления",
-      "scope": "school_foundation"
+      "title": "Натуральные и целые числа",
+      "scope": "subject_section"
+    },
+    {
+      "id": "arithmetic_operations",
+      "title": "Арифметические операции",
+      "scope": "subject_section"
+    },
+    {
+      "id": "fractions",
+      "title": "Дроби и рациональные числа",
+      "scope": "subject_section"
+    },
+    {
+      "id": "powers_roots",
+      "title": "Степени и корни",
+      "scope": "subject_section"
+    },
+    {
+      "id": "ratios_percent",
+      "title": "Отношения, пропорции и проценты",
+      "scope": "subject_section"
     },
     {
       "id": "algebra",
-      "title": "Элементарная алгебра",
-      "scope": "school_foundation"
+      "title": "Алгебраические выражения",
+      "scope": "subject_section"
+    },
+    {
+      "id": "equations",
+      "title": "Уравнения и неравенства",
+      "scope": "subject_section"
+    },
+    {
+      "id": "polynomials",
+      "title": "Многочлены",
+      "scope": "subject_section"
     },
     {
       "id": "functions",
       "title": "Функции и графики",
-      "scope": "school_foundation"
+      "scope": "subject_section"
+    },
+    {
+      "id": "complex",
+      "title": "Комплексные числа",
+      "scope": "subject_section"
     },
     {
       "id": "geometry",
-      "title": "Геометрия и тригонометрия",
-      "scope": "school_foundation"
+      "title": "Планиметрия",
+      "scope": "subject_section"
+    },
+    {
+      "id": "solid_geometry",
+      "title": "Стереометрия",
+      "scope": "subject_section"
+    },
+    {
+      "id": "analytic_geometry",
+      "title": "Аналитическая геометрия",
+      "scope": "subject_section"
+    },
+    {
+      "id": "trigonometry",
+      "title": "Тригонометрия",
+      "scope": "subject_section"
     },
     {
       "id": "sets",
-      "title": "Теория множеств",
-      "scope": "school_curriculum_cross_branch"
+      "title": "Множества и операции",
+      "scope": "subject_section"
+    },
+    {
+      "id": "set_relations",
+      "title": "Отношения",
+      "scope": "subject_section"
+    },
+    {
+      "id": "mappings",
+      "title": "Отображения",
+      "scope": "subject_section"
+    },
+    {
+      "id": "cardinality",
+      "title": "Мощность множеств",
+      "scope": "subject_section"
     },
     {
       "id": "logic",
-      "title": "Логика и доказательства",
-      "scope": "school_curriculum_cross_branch"
+      "title": "Логика высказываний",
+      "scope": "subject_section"
+    },
+    {
+      "id": "predicate_logic",
+      "title": "Логика предикатов",
+      "scope": "subject_section"
+    },
+    {
+      "id": "quantifiers",
+      "title": "Кванторы",
+      "scope": "subject_section"
+    },
+    {
+      "id": "proof_methods",
+      "title": "Методы доказательства",
+      "scope": "subject_section"
     },
     {
       "id": "counting",
-      "title": "Комбинаторика и графы",
-      "scope": "school_curriculum_cross_branch"
+      "title": "Основные принципы подсчёта",
+      "scope": "subject_section"
+    },
+    {
+      "id": "permutations",
+      "title": "Перестановки и размещения",
+      "scope": "subject_section"
+    },
+    {
+      "id": "combinations",
+      "title": "Сочетания",
+      "scope": "subject_section"
+    },
+    {
+      "id": "binomial",
+      "title": "Биномиальные коэффициенты",
+      "scope": "subject_section"
+    },
+    {
+      "id": "combinatorial_proofs",
+      "title": "Комбинаторные доказательства",
+      "scope": "subject_section"
+    },
+    {
+      "id": "recurrences",
+      "title": "Рекуррентные соотношения",
+      "scope": "subject_section"
+    },
+    {
+      "id": "boolean_algebra",
+      "title": "Булевы алгебры",
+      "scope": "subject_section"
+    },
+    {
+      "id": "discrete_structures",
+      "title": "Дискретные структуры",
+      "scope": "subject_section"
+    },
+    {
+      "id": "graphs",
+      "title": "Графы и деревья",
+      "scope": "subject_section"
+    },
+    {
+      "id": "graph_paths",
+      "title": "Пути и связность",
+      "scope": "subject_section"
+    },
+    {
+      "id": "graph_coloring",
+      "title": "Раскраски",
+      "scope": "subject_section"
+    },
+    {
+      "id": "networks",
+      "title": "Сети",
+      "scope": "subject_section"
+    },
+    {
+      "id": "divisibility",
+      "title": "Делимость",
+      "scope": "subject_section"
+    },
+    {
+      "id": "primes",
+      "title": "Простые числа",
+      "scope": "subject_section"
+    },
+    {
+      "id": "modular",
+      "title": "Модульная арифметика",
+      "scope": "subject_section"
+    },
+    {
+      "id": "diophantine",
+      "title": "Диофантовы уравнения",
+      "scope": "subject_section"
     },
     {
       "id": "vectors",
-      "title": "Векторы",
-      "scope": "school_curriculum_cross_branch"
+      "title": "Векторы и векторные пространства",
+      "scope": "subject_section"
     },
     {
       "id": "matrices",
       "title": "Матрицы и определители",
-      "scope": "school_curriculum_cross_branch"
+      "scope": "subject_section"
+    },
+    {
+      "id": "linear_transforms",
+      "title": "Линейные преобразования",
+      "scope": "subject_section"
+    },
+    {
+      "id": "eigen",
+      "title": "Собственные значения и векторы",
+      "scope": "subject_section"
     },
     {
       "id": "limits",
-      "title": "Пределы и непрерывность",
-      "scope": "school_curriculum_cross_branch"
+      "title": "Последовательности и пределы",
+      "scope": "subject_section"
+    },
+    {
+      "id": "continuity",
+      "title": "Непрерывность",
+      "scope": "subject_section"
     },
     {
       "id": "derivatives",
       "title": "Дифференциальное исчисление",
-      "scope": "school_curriculum_cross_branch"
+      "scope": "subject_section"
     },
     {
       "id": "integrals",
-      "title": "Интегралы",
-      "scope": "school_curriculum_cross_branch"
+      "title": "Интегральное исчисление",
+      "scope": "subject_section"
+    },
+    {
+      "id": "series",
+      "title": "Ряды",
+      "scope": "subject_section"
+    },
+    {
+      "id": "multivariate",
+      "title": "Многомерный анализ",
+      "scope": "subject_section"
+    },
+    {
+      "id": "real_analysis",
+      "title": "Вещественный анализ",
+      "scope": "subject_section"
+    },
+    {
+      "id": "events",
+      "title": "Вероятностные пространства",
+      "scope": "subject_section"
+    },
+    {
+      "id": "conditional_probability",
+      "title": "Условная вероятность",
+      "scope": "subject_section"
+    },
+    {
+      "id": "random_variables",
+      "title": "Случайные величины",
+      "scope": "subject_section"
+    },
+    {
+      "id": "distributions",
+      "title": "Распределения",
+      "scope": "subject_section"
+    },
+    {
+      "id": "joint",
+      "title": "Предельные теоремы",
+      "scope": "subject_section"
     },
     {
       "id": "descriptive",
       "title": "Описательная статистика",
-      "scope": "school_curriculum_cross_branch"
+      "scope": "subject_section"
     },
     {
-      "id": "events",
-      "title": "События и вероятность",
-      "scope": "school_curriculum_cross_branch"
+      "id": "estimation",
+      "title": "Оценивание параметров",
+      "scope": "subject_section"
     },
     {
-      "id": "random_variables",
-      "title": "Случайные величины и распределения",
-      "scope": "school_curriculum_cross_branch"
+      "id": "hypothesis_tests",
+      "title": "Проверка гипотез",
+      "scope": "subject_section"
     },
     {
-      "id": "joint",
-      "title": "Совместные распределения и предельные законы",
-      "scope": "school_curriculum_cross_branch"
+      "id": "regression",
+      "title": "Регрессия",
+      "scope": "subject_section"
+    },
+    {
+      "id": "ode",
+      "title": "Обыкновенные дифференциальные уравнения",
+      "scope": "subject_section"
+    },
+    {
+      "id": "ode_systems",
+      "title": "Системы уравнений",
+      "scope": "subject_section"
+    },
+    {
+      "id": "pde",
+      "title": "Уравнения в частных производных",
+      "scope": "subject_section"
+    },
+    {
+      "id": "groups",
+      "title": "Группы",
+      "scope": "subject_section"
+    },
+    {
+      "id": "rings",
+      "title": "Кольца",
+      "scope": "subject_section"
+    },
+    {
+      "id": "fields",
+      "title": "Поля",
+      "scope": "subject_section"
+    },
+    {
+      "id": "metric_spaces",
+      "title": "Метрические пространства",
+      "scope": "subject_section"
+    },
+    {
+      "id": "topological_spaces",
+      "title": "Топологические пространства",
+      "scope": "subject_section"
+    },
+    {
+      "id": "connected_compact",
+      "title": "Связность и компактность",
+      "scope": "subject_section"
+    },
+    {
+      "id": "numerical_equations",
+      "title": "Численное решение уравнений",
+      "scope": "subject_section"
+    },
+    {
+      "id": "approximation",
+      "title": "Аппроксимация",
+      "scope": "subject_section"
+    },
+    {
+      "id": "numerical_integration",
+      "title": "Численное интегрирование",
+      "scope": "subject_section"
+    },
+    {
+      "id": "numerical_linear_algebra",
+      "title": "Численная линейная алгебра",
+      "scope": "subject_section"
+    },
+    {
+      "id": "unconstrained",
+      "title": "Безусловная оптимизация",
+      "scope": "subject_section"
+    },
+    {
+      "id": "constrained",
+      "title": "Условная оптимизация",
+      "scope": "subject_section"
+    },
+    {
+      "id": "convex",
+      "title": "Выпуклая оптимизация",
+      "scope": "subject_section"
+    },
+    {
+      "id": "gradient_methods",
+      "title": "Градиентные методы",
+      "scope": "subject_section"
     }
   ],
   "sources": {
@@ -367,7 +662,7 @@
       "id": "num.add_sub",
       "kind": "canonical",
       "title": "Сложение и вычитание",
-      "branch_id": "numbers",
+      "branch_id": "arithmetic_operations",
       "scope": "school_foundation",
       "grade_band_estimate": [
         1,
@@ -455,7 +750,7 @@
       "id": "num.measure",
       "kind": "canonical",
       "title": "Величины и единицы измерения",
-      "branch_id": "numbers",
+      "branch_id": "arithmetic_operations",
       "scope": "school_foundation",
       "grade_band_estimate": [
         1,
@@ -528,7 +823,7 @@
       "id": "num.mul_div",
       "kind": "canonical",
       "title": "Умножение и деление",
-      "branch_id": "numbers",
+      "branch_id": "arithmetic_operations",
       "scope": "school_foundation",
       "grade_band_estimate": [
         2,
@@ -624,7 +919,7 @@
       "id": "num.order_ops",
       "kind": "canonical",
       "title": "Числовые выражения",
-      "branch_id": "numbers",
+      "branch_id": "arithmetic_operations",
       "scope": "school_foundation",
       "grade_band_estimate": [
         2,
@@ -698,7 +993,7 @@
       "id": "num.fractions",
       "kind": "canonical",
       "title": "Обыкновенные дроби",
-      "branch_id": "numbers",
+      "branch_id": "fractions",
       "scope": "school_foundation",
       "grade_band_estimate": [
         4,
@@ -807,7 +1102,7 @@
       "id": "num.divisibility",
       "kind": "canonical",
       "title": "Делимость целых чисел",
-      "branch_id": "numbers",
+      "branch_id": "divisibility",
       "scope": "school_foundation",
       "grade_band_estimate": [
         5,
@@ -949,7 +1244,7 @@
       "id": "num.powers",
       "kind": "canonical",
       "title": "Степени",
-      "branch_id": "numbers",
+      "branch_id": "powers_roots",
       "scope": "school_foundation",
       "grade_band_estimate": [
         5,
@@ -1119,7 +1414,7 @@
       "id": "num.decimals",
       "kind": "canonical",
       "title": "Десятичные дроби",
-      "branch_id": "numbers",
+      "branch_id": "fractions",
       "scope": "school_foundation",
       "grade_band_estimate": [
         5,
@@ -1208,7 +1503,7 @@
       "id": "num.ratios",
       "kind": "canonical",
       "title": "Отношения и пропорции",
-      "branch_id": "numbers",
+      "branch_id": "ratios_percent",
       "scope": "school_foundation",
       "grade_band_estimate": [
         5,
@@ -1365,7 +1660,7 @@
       "id": "num.round",
       "kind": "canonical",
       "title": "Приближения и порядок величины",
-      "branch_id": "numbers",
+      "branch_id": "arithmetic_operations",
       "scope": "school_foundation",
       "grade_band_estimate": [
         5,
@@ -1547,7 +1842,7 @@
       "id": "num.percent",
       "kind": "canonical",
       "title": "Проценты",
-      "branch_id": "numbers",
+      "branch_id": "ratios_percent",
       "scope": "school_foundation",
       "grade_band_estimate": [
         5,
@@ -1703,7 +1998,7 @@
       "id": "num.rational",
       "kind": "canonical",
       "title": "Рациональные числа",
-      "branch_id": "numbers",
+      "branch_id": "fractions",
       "scope": "school_foundation",
       "grade_band_estimate": [
         6,
@@ -1786,7 +2081,7 @@
       "id": "num.modular",
       "kind": "canonical",
       "title": "Остатки и сравнения по модулю",
-      "branch_id": "numbers",
+      "branch_id": "modular",
       "scope": "school_foundation",
       "grade_band_estimate": [
         7,
@@ -1941,7 +2236,7 @@
       "id": "num.roots",
       "kind": "canonical",
       "title": "Корни",
-      "branch_id": "numbers",
+      "branch_id": "powers_roots",
       "scope": "school_foundation",
       "grade_band_estimate": [
         8,
@@ -2055,7 +2350,7 @@
       "id": "num.real",
       "kind": "canonical",
       "title": "Действительные числа",
-      "branch_id": "numbers",
+      "branch_id": "real_analysis",
       "scope": "school_foundation",
       "grade_band_estimate": [
         8,
@@ -2343,7 +2638,7 @@
       "id": "alg.linear",
       "kind": "canonical",
       "title": "Линейные уравнения",
-      "branch_id": "algebra",
+      "branch_id": "equations",
       "scope": "school_foundation",
       "grade_band_estimate": [
         6,
@@ -2445,7 +2740,7 @@
       "id": "alg.polynomial",
       "kind": "canonical",
       "title": "Одночлены и многочлены",
-      "branch_id": "algebra",
+      "branch_id": "polynomials",
       "scope": "school_foundation",
       "grade_band_estimate": [
         7,
@@ -2634,7 +2929,7 @@
       "id": "alg.factor",
       "kind": "canonical",
       "title": "Разложение на множители",
-      "branch_id": "algebra",
+      "branch_id": "polynomials",
       "scope": "school_foundation",
       "grade_band_estimate": [
         7,
@@ -2710,7 +3005,7 @@
       "id": "alg.systems",
       "kind": "canonical",
       "title": "Системы линейных уравнений",
-      "branch_id": "algebra",
+      "branch_id": "equations",
       "scope": "school_foundation",
       "grade_band_estimate": [
         7,
@@ -2876,7 +3171,7 @@
       "id": "alg.abs_eq",
       "kind": "canonical",
       "title": "Уравнения и неравенства с модулем",
-      "branch_id": "algebra",
+      "branch_id": "equations",
       "scope": "school_foundation",
       "grade_band_estimate": [
         7,
@@ -3041,7 +3336,7 @@
       "id": "alg.ineq",
       "kind": "canonical",
       "title": "Линейные неравенства",
-      "branch_id": "algebra",
+      "branch_id": "equations",
       "scope": "school_foundation",
       "grade_band_estimate": [
         8,
@@ -3299,7 +3594,7 @@
       "id": "alg.quadratic",
       "kind": "canonical",
       "title": "Квадратные уравнения",
-      "branch_id": "algebra",
+      "branch_id": "equations",
       "scope": "school_foundation",
       "grade_band_estimate": [
         8,
@@ -3408,7 +3703,7 @@
       "id": "alg.rational_eq",
       "kind": "canonical",
       "title": "Дробно-рациональные уравнения",
-      "branch_id": "algebra",
+      "branch_id": "equations",
       "scope": "school_foundation",
       "grade_band_estimate": [
         8,
@@ -3490,7 +3785,7 @@
       "id": "alg.sequences",
       "kind": "canonical",
       "title": "Последовательности",
-      "branch_id": "algebra",
+      "branch_id": "limits",
       "scope": "school_foundation",
       "grade_band_estimate": [
         9,
@@ -3570,7 +3865,7 @@
       "id": "alg.geom_progression",
       "kind": "canonical",
       "title": "Геометрическая прогрессия",
-      "branch_id": "algebra",
+      "branch_id": "limits",
       "scope": "school_foundation",
       "grade_band_estimate": [
         9,
@@ -3739,7 +4034,7 @@
       "id": "alg.arith_progression",
       "kind": "canonical",
       "title": "Арифметическая прогрессия",
-      "branch_id": "algebra",
+      "branch_id": "limits",
       "scope": "school_foundation",
       "grade_band_estimate": [
         9,
@@ -3818,7 +4113,7 @@
       "id": "alg.sign_chart",
       "kind": "canonical",
       "title": "Метод интервалов",
-      "branch_id": "algebra",
+      "branch_id": "equations",
       "scope": "school_foundation",
       "grade_band_estimate": [
         9,
@@ -3906,7 +4201,7 @@
       "id": "alg.poly_eq",
       "kind": "canonical",
       "title": "Уравнения высших степеней",
-      "branch_id": "algebra",
+      "branch_id": "equations",
       "scope": "school_foundation",
       "grade_band_estimate": [
         9,
@@ -3986,7 +4281,7 @@
       "id": "alg.param",
       "kind": "canonical",
       "title": "Уравнения и неравенства с параметрами",
-      "branch_id": "algebra",
+      "branch_id": "equations",
       "scope": "school_foundation",
       "grade_band_estimate": [
         9,
@@ -4215,7 +4510,7 @@
       "id": "alg.exp_eq",
       "kind": "canonical",
       "title": "Показательные уравнения и неравенства",
-      "branch_id": "algebra",
+      "branch_id": "equations",
       "scope": "school_foundation",
       "grade_band_estimate": [
         10,
@@ -4316,7 +4611,7 @@
       "id": "alg.radical_eq",
       "kind": "canonical",
       "title": "Иррациональные уравнения",
-      "branch_id": "algebra",
+      "branch_id": "equations",
       "scope": "school_foundation",
       "grade_band_estimate": [
         10,
@@ -4400,7 +4695,7 @@
       "id": "alg.log_eq",
       "kind": "canonical",
       "title": "Логарифмические уравнения и неравенства",
-      "branch_id": "algebra",
+      "branch_id": "equations",
       "scope": "school_foundation",
       "grade_band_estimate": [
         10,
@@ -4513,7 +4808,7 @@
       "id": "alg.complex",
       "kind": "canonical",
       "title": "Комплексные числа",
-      "branch_id": "algebra",
+      "branch_id": "complex",
       "scope": "school_foundation",
       "grade_band_estimate": [
         11,
@@ -6631,7 +6926,7 @@
       "id": "geo.trig_triangle",
       "kind": "canonical",
       "title": "Тригонометрия треугольника",
-      "branch_id": "geometry",
+      "branch_id": "trigonometry",
       "scope": "school_foundation",
       "grade_band_estimate": [
         8,
@@ -6808,7 +7103,7 @@
       "id": "geo.coord",
       "kind": "canonical",
       "title": "Координатная геометрия",
-      "branch_id": "geometry",
+      "branch_id": "analytic_geometry",
       "scope": "school_foundation",
       "grade_band_estimate": [
         8,
@@ -6892,7 +7187,7 @@
       "id": "geo.solid_rel",
       "kind": "canonical",
       "title": "Прямые и плоскости в пространстве",
-      "branch_id": "geometry",
+      "branch_id": "solid_geometry",
       "scope": "school_foundation",
       "grade_band_estimate": [
         10,
@@ -6990,7 +7285,7 @@
       "id": "geo.polyhedra",
       "kind": "canonical",
       "title": "Многогранники",
-      "branch_id": "geometry",
+      "branch_id": "solid_geometry",
       "scope": "school_foundation",
       "grade_band_estimate": [
         10,
@@ -7084,7 +7379,7 @@
       "id": "geo.trig",
       "kind": "canonical",
       "title": "Тригонометрические функции",
-      "branch_id": "geometry",
+      "branch_id": "trigonometry",
       "scope": "school_foundation",
       "grade_band_estimate": [
         10,
@@ -7180,7 +7475,7 @@
       "id": "geo.trig_id",
       "kind": "canonical",
       "title": "Тригонометрические тождества",
-      "branch_id": "geometry",
+      "branch_id": "trigonometry",
       "scope": "school_foundation",
       "grade_band_estimate": [
         10,
@@ -7260,7 +7555,7 @@
       "id": "geo.spatial_coord",
       "kind": "canonical",
       "title": "Координаты в пространстве",
-      "branch_id": "geometry",
+      "branch_id": "analytic_geometry",
       "scope": "school_foundation",
       "grade_band_estimate": [
         10,
@@ -7339,7 +7634,7 @@
       "id": "geo.trig_eq",
       "kind": "canonical",
       "title": "Тригонометрические уравнения и неравенства",
-      "branch_id": "geometry",
+      "branch_id": "trigonometry",
       "scope": "school_foundation",
       "grade_band_estimate": [
         10,
@@ -7433,7 +7728,7 @@
       "id": "geo.solids_round",
       "kind": "canonical",
       "title": "Тела вращения",
-      "branch_id": "geometry",
+      "branch_id": "solid_geometry",
       "scope": "school_foundation",
       "grade_band_estimate": [
         11,
@@ -7711,7 +8006,7 @@
       "id": "set.cardinality",
       "kind": "canonical",
       "title": "Мощность конечного множества",
-      "branch_id": "sets",
+      "branch_id": "cardinality",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": [
         7,
@@ -8063,7 +8358,7 @@
       "id": "set.cartesian",
       "kind": "canonical",
       "title": "Декартово произведение",
-      "branch_id": "sets",
+      "branch_id": "set_relations",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": [
         8,
@@ -9377,7 +9672,7 @@
       "id": "logic.proof",
       "kind": "canonical",
       "title": "Доказательство и контрпример",
-      "branch_id": "logic",
+      "branch_id": "proof_methods",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": [
         7,
@@ -9526,7 +9821,7 @@
       "id": "logic.contradiction",
       "kind": "canonical",
       "title": "Доказательство от противного",
-      "branch_id": "logic",
+      "branch_id": "proof_methods",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": [
         7,
@@ -9598,7 +9893,7 @@
       "id": "logic.quantifiers",
       "kind": "canonical",
       "title": "Кванторы",
-      "branch_id": "logic",
+      "branch_id": "quantifiers",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": [
         8,
@@ -9736,7 +10031,7 @@
       "id": "logic.induction",
       "kind": "canonical",
       "title": "Математическая индукция",
-      "branch_id": "logic",
+      "branch_id": "proof_methods",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": [
         10,
@@ -9813,7 +10108,7 @@
       "id": "comb.graphs",
       "kind": "canonical",
       "title": "Графы и деревья",
-      "branch_id": "counting",
+      "branch_id": "graphs",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": [
         7,
@@ -10056,7 +10351,7 @@
       "id": "comb.permutations",
       "kind": "canonical",
       "title": "Перестановки и размещения",
-      "branch_id": "counting",
+      "branch_id": "permutations",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": [
         9,
@@ -10246,7 +10541,7 @@
       "id": "comb.combinations",
       "kind": "canonical",
       "title": "Сочетания",
-      "branch_id": "counting",
+      "branch_id": "combinations",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": [
         9,
@@ -10456,7 +10751,7 @@
       "id": "comb.binomial",
       "kind": "canonical",
       "title": "Бином Ньютона",
-      "branch_id": "counting",
+      "branch_id": "binomial",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": [
         9,
@@ -10986,7 +11281,7 @@
       "id": "calc.continuity",
       "kind": "canonical",
       "title": "Непрерывность",
-      "branch_id": "limits",
+      "branch_id": "continuity",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": [
         10,
@@ -12124,7 +12419,7 @@
       "id": "prob.conditional",
       "kind": "canonical",
       "title": "Условная вероятность",
-      "branch_id": "events",
+      "branch_id": "conditional_probability",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": [
         8,
@@ -12200,7 +12495,7 @@
       "id": "prob.independence",
       "kind": "canonical",
       "title": "Независимость событий",
-      "branch_id": "events",
+      "branch_id": "conditional_probability",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": [
         8,
@@ -12352,7 +12647,7 @@
       "id": "prob.total",
       "kind": "canonical",
       "title": "Формула полной вероятности",
-      "branch_id": "events",
+      "branch_id": "conditional_probability",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": [
         10,
@@ -12431,7 +12726,7 @@
       "id": "prob.bayes",
       "kind": "canonical",
       "title": "Теорема Байеса",
-      "branch_id": "events",
+      "branch_id": "conditional_probability",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": [
         10,
@@ -12771,7 +13066,7 @@
       "id": "prob.bernoulli",
       "kind": "canonical",
       "title": "Испытания Бернулли",
-      "branch_id": "random_variables",
+      "branch_id": "distributions",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": [
         9,
@@ -12835,7 +13130,7 @@
     },
     {
       "kind": "canonical",
-      "branch_id": "random_variables",
+      "branch_id": "distributions",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": [
         9,
@@ -12914,7 +13209,7 @@
     },
     {
       "kind": "canonical",
-      "branch_id": "random_variables",
+      "branch_id": "distributions",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": [
         9,
@@ -12995,7 +13290,7 @@
       "id": "prob.continuous",
       "kind": "canonical",
       "title": "Непрерывные распределения",
-      "branch_id": "random_variables",
+      "branch_id": "distributions",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": [
         11,
@@ -13056,7 +13351,7 @@
     },
     {
       "kind": "canonical",
-      "branch_id": "random_variables",
+      "branch_id": "distributions",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": [
         11,
@@ -13132,7 +13427,7 @@
     },
     {
       "kind": "canonical",
-      "branch_id": "random_variables",
+      "branch_id": "distributions",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": [
         11,
@@ -13288,7 +13583,7 @@
       "id": "prob.joint",
       "kind": "canonical",
       "title": "Совместное распределение",
-      "branch_id": "joint",
+      "branch_id": "random_variables",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": [
         10,
@@ -13364,7 +13659,7 @@
     },
     {
       "kind": "canonical",
-      "branch_id": "joint",
+      "branch_id": "random_variables",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": [
         10,
@@ -13442,7 +13737,7 @@
       "id": "logic.well_ordering",
       "kind": "canonical",
       "title": "Принцип хорошей упорядоченности",
-      "branch_id": "logic",
+      "branch_id": "proof_methods",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": null,
       "profile_estimate": "extension",
@@ -13914,7 +14209,7 @@
       "id": "comb.proofs",
       "kind": "canonical",
       "title": "Комбинаторные доказательства",
-      "branch_id": "counting",
+      "branch_id": "combinatorial_proofs",
       "scope": "school_curriculum_cross_branch",
       "grade_band_estimate": null,
       "profile_estimate": "extension",
@@ -15683,7 +15978,7 @@
     },
     "legacy_ids_retained": true,
     "coverage_policy": "legacy_scope_union_distinct_tasks",
-    "note": "dev.4: декомпозиция логических операций, разделение критериев и перенос импликации. Заменённые карточки только в revision.historical_skills, не canonical children. Старые отчёты принимаются с точной версией/хешем и исходными ID. Граф миграции транзитивный; оценки не переносятся. Двукратное покрытие прежнего индекса справочное; завершение главы по chapter_completion. Уровни abilities проектные. dev.5: добавлены два предметно утверждённых ИИ-преподавателем навыка без переноса оценок; старые рубрики не изменены, уточнения в assessment_notes; исторический индекс не переоценён. Смысловые ID: чистые переименования перечислены в pure_renames; личные ссылки переносятся только для них, не для разделённых критериев. Старые определения, версии и хеши сохраняются. В активных карточках статус черновика отсутствует. 11.12: шесть принятых навыков главы 3 и три родителя; прежние ID и оцениваемые критерии неизменны. Минимальные метаданные перехода label.1 необходимы существующему kc_upgrade.py/валидатору до согласованного упрощения; новый архив снимка не создан.",
+    "note": "dev.4: декомпозиция логических операций, разделение критериев и перенос импликации. Заменённые карточки только в revision.historical_skills, не canonical children. Старые отчёты принимаются с точной версией/хешем и исходными ID. Граф миграции транзитивный; оценки не переносятся. Двукратное покрытие прежнего индекса справочное; завершение главы по chapter_completion. Уровни abilities проектные. dev.5: добавлены два предметно утверждённых ИИ-преподавателем навыка без переноса оценок; старые рубрики не изменены, уточнения в assessment_notes; исторический индекс не переоценён. Смысловые ID: чистые переименования перечислены в pure_renames; личные ссылки переносятся только для них, не для разделённых критериев. Старые определения, версии и хеши сохраняются. В активных карточках статус черновика отсутствует. 11.12: шесть принятых навыков главы 3 и три родителя; прежние ID и оцениваемые критерии неизменны. Минимальные метаданные перехода label.1 необходимы существующему kc_upgrade.py/валидатору до согласованного упрощения; новый архив снимка не создан. Предметная реорганизация 0.1.8: только размещение канонических узлов; действующие ID, критерии, зависимости и личные оценки не изменяются.",
     "compatible_previous_versions": [
       "mathematics-school-draft-0.1.6-dev.4",
       "mathematics-school-draft-0.1.6-dev.3",
@@ -15691,7 +15986,8 @@
       "mathematics-school-draft-0.1.6-dev.1",
       "mathematics-school-draft-0.1.5",
       "mathematics-school-0.1.6",
-      "mathematics-school-0.1.6-label.1"
+      "mathematics-school-0.1.6-label.1",
+      "mathematics-school-0.1.7"
     ],
     "compatible_report_digests": {
       "mathematics-school-draft-0.1.6-dev.1": "df37ac18edb4ec2a6d3712ce155255ddeee17f2dab4d34dbd398b373db581bc5",
@@ -15701,7 +15997,8 @@
       "mathematics-school-draft-0.1.6-dev.4": "ffb44c60b6b0f9f5d0d9b1fe3e2164c42672c25137217e5448bed77ff6758b2d",
       "mathematics-school-draft-0.1.6-dev.5": "0c2da82b29b47d48e35f724696d1997429296bf8de053506db55eb2b60494316",
       "mathematics-school-0.1.6": "06c26b42fac92c74224b68c9700b76197f15a572fb2be252c0298e834b088565",
-      "mathematics-school-0.1.6-label.1": "c30af48d9e0b61d321623eaefe0d75f27ee150709cd2ae3b8c044e83757ceb4e"
+      "mathematics-school-0.1.6-label.1": "c30af48d9e0b61d321623eaefe0d75f27ee150709cd2ae3b8c044e83757ceb4e",
+      "mathematics-school-0.1.7": "dc81e7681ac98ddf338446fa70ce40fcafb14b4d2f0bdc483ac5b2cb21b725bd"
     },
     "historical_skills": {
       "draft.logic.implies.s01": {
@@ -25459,6 +25756,336 @@
         "stat.summary.central_tendency",
         "stat.summary.dispersion",
         "stat.summary.quantiles"
+      ],
+      "mathematics-school-0.1.7": [
+        "num.natural.place_value",
+        "num.natural.comparison",
+        "num.natural.counting",
+        "num.natural.number_line",
+        "num.numeral_systems.positional_notation",
+        "num.numeral_systems.conversion",
+        "num.numeral_systems.arithmetic",
+        "num.add_sub.meaning_inverse",
+        "num.add_sub.computation",
+        "num.add_sub.addition_properties",
+        "num.measure.unit_conversion",
+        "num.measure.dimensions_modeling",
+        "num.mul_div.meaning_inverse",
+        "num.mul_div.computation",
+        "num.mul_div.multiplication_properties",
+        "num.order_ops.precedence",
+        "num.order_ops.efficient_calculation",
+        "num.fractions.fraction_meaning",
+        "num.fractions.equivalence_comparison",
+        "num.fractions.addition_subtraction",
+        "num.fractions.multiplication_division",
+        "num.divisibility.divisibility_remainder",
+        "num.divisibility.prime_factorization",
+        "num.divisibility.gcd_lcm",
+        "num.divisibility.division_algorithm_proof",
+        "num.powers.integer_exponents",
+        "num.powers.exponent_rules",
+        "num.powers.rational_exponents",
+        "num.decimals.notation_conversion",
+        "num.decimals.decimal_operations",
+        "num.decimals.repeating_decimals",
+        "num.ratios.ratios_scale",
+        "num.ratios.proportions",
+        "num.signed.number_line",
+        "num.signed.signed_operations",
+        "num.round.rounding_error",
+        "num.round.scientific_notation",
+        "num.round.floor_ceiling",
+        "num.percent.percentage_of_number",
+        "num.percent.percentage_change",
+        "num.abs.absolute_value",
+        "num.abs.distance",
+        "num.rational.classification",
+        "num.rational.mixed_computation",
+        "num.modular.residue_arithmetic",
+        "num.modular.euclidean_algorithm_integer_problems",
+        "num.intervals.notation",
+        "num.intervals.operations",
+        "num.roots.principal_root",
+        "num.roots.radical_simplification",
+        "num.roots.root_power",
+        "num.real.number_sets",
+        "num.real.comparison",
+        "alg.expr.variable_parameter",
+        "alg.expr.modeling_substitution",
+        "alg.expand.distributive_expansion",
+        "alg.expand.like_terms",
+        "alg.linear.isolate_unknown",
+        "alg.linear.solution_count",
+        "alg.linear.equation_modeling",
+        "alg.polynomial.standard_form_degree",
+        "alg.polynomial.operations",
+        "alg.polynomial.roots_division",
+        "alg.equivalence.identity_equation",
+        "alg.equivalence.equivalent_transformations",
+        "alg.factor.common_factor_grouping",
+        "alg.factor.factor_by_identities",
+        "alg.systems.substitution",
+        "alg.systems.elimination",
+        "alg.systems.consistency",
+        "alg.identities.quadratic_identities",
+        "alg.identities.cubic_identities",
+        "alg.abs_eq.case_split",
+        "alg.abs_eq.geometric_interpretation",
+        "alg.radicals.domain",
+        "alg.radicals.expression_transformations",
+        "alg.ineq.solving",
+        "alg.ineq.systems_unions",
+        "alg.ineq.relation_symbolization",
+        "alg.rational.denominator_domain",
+        "alg.rational.fraction_transformations",
+        "alg.quadratic.roots_discriminant",
+        "alg.quadratic.vieta",
+        "alg.quadratic.reducible_equations",
+        "alg.rational_eq.solving_on_domain",
+        "alg.rational_eq.transformation_choice",
+        "alg.sequences.representation",
+        "alg.sequences.properties",
+        "alg.geom_progression.general_term",
+        "alg.geom_progression.finite_sum",
+        "alg.geom_progression.infinite_sum",
+        "alg.sigma.indexing",
+        "alg.sigma.sum_transformations",
+        "alg.arith_progression.general_term",
+        "alg.arith_progression.finite_sum",
+        "alg.sign_chart.factor_signs",
+        "alg.sign_chart.boundaries_multiplicity",
+        "alg.poly_eq.factoring_substitution",
+        "alg.poly_eq.integer_roots_multiplicity",
+        "alg.param.case_partition",
+        "alg.param.graphical_algebraic_method",
+        "alg.logarithm.definition_domain",
+        "alg.logarithm.evaluation",
+        "alg.logarithm.properties_change",
+        "alg.logarithm.special_bases_conversion",
+        "alg.exp_eq.equations",
+        "alg.exp_eq.inequalities",
+        "alg.exp_eq.substitution",
+        "alg.radical_eq.exponentiation",
+        "alg.radical_eq.condition_systems",
+        "alg.log_eq.equations",
+        "alg.log_eq.inequalities",
+        "alg.log_eq.combined_methods",
+        "alg.complex.algebraic_form",
+        "alg.complex.polar_form",
+        "fun.graph.coordinate_reading",
+        "fun.graph.plotting_interpretation",
+        "fun.definition.single_valuedness",
+        "fun.definition.argument_value",
+        "fun.piecewise.branch_selection",
+        "fun.piecewise.graph",
+        "fun.linear.coefficients",
+        "fun.linear.line_plotting",
+        "fun.rational.hyperbola",
+        "fun.rational.linear_fractional",
+        "fun.range.range_from_graph",
+        "fun.range.range_from_formula",
+        "fun.domain.domain_from_representation",
+        "fun.domain.domain_from_formula",
+        "fun.properties.monotonicity_extrema",
+        "fun.properties.sign_symmetry",
+        "fun.properties.periodicity_behavior",
+        "fun.power.power_graphs",
+        "fun.power.root_graphs",
+        "fun.quadratic.parabola",
+        "fun.quadratic.analysis",
+        "fun.transform.shifts_reflections",
+        "fun.transform.scaling",
+        "fun.composition.order_evaluation",
+        "fun.composition.composition_domain",
+        "fun.exponential.family_properties",
+        "fun.exponential.graphs_models",
+        "fun.logarithmic.graph_properties",
+        "fun.logarithmic.inverse_exponential",
+        "fun.logarithmic.composite_relationships",
+        "fun.inverse.invertibility",
+        "fun.inverse.formula_graph",
+        "geo.area.basic_formulas",
+        "geo.area.composite_figures",
+        "geo.basics.objects",
+        "geo.basics.measurements_properties",
+        "geo.parallel.parallelism",
+        "geo.parallel.perpendicularity",
+        "geo.triangles.angles_sides",
+        "geo.triangles.congruence",
+        "geo.triangles.special_lines",
+        "geo.circle.elements_tangents",
+        "geo.circle.inscribed_angles_figures",
+        "geo.circle.length_area",
+        "geo.construction.compass_straightedge",
+        "geo.construction.loci",
+        "geo.similarity.similarity_criteria",
+        "geo.similarity.scale_proportions",
+        "geo.pythagoras.right_triangle",
+        "geo.pythagoras.converse",
+        "geo.quadrilaterals.parallelogram_types",
+        "geo.quadrilaterals.trapezoid_midlines",
+        "geo.quadrilaterals.polygon_angles",
+        "geo.trig_triangle.side_ratios",
+        "geo.trig_triangle.triangle_solving",
+        "geo.trig_triangle.trigonometric_areas",
+        "geo.transforms.symmetry_translation",
+        "geo.transforms.invariants",
+        "geo.coord.distance_midpoint",
+        "geo.coord.line_circle",
+        "geo.solid_rel.relative_positions",
+        "geo.solid_rel.perpendicular_projections",
+        "geo.solid_rel.sections",
+        "geo.polyhedra.structure",
+        "geo.polyhedra.surface_area",
+        "geo.polyhedra.volume",
+        "geo.trig.radians_unit_circle",
+        "geo.trig.function_graphs",
+        "geo.trig.inverse_functions",
+        "geo.trig_id.basic_identities",
+        "geo.trig_id.addition_reduction_formulas",
+        "geo.spatial_coord.distance_3d",
+        "geo.spatial_coord.angles_planes",
+        "geo.trig_eq.basic_equations",
+        "geo.trig_eq.composite_equations",
+        "geo.trig_eq.inequalities",
+        "geo.solids_round.cylinder_cone",
+        "geo.solids_round.sphere_ball",
+        "geo.solids_round.composite_solids",
+        "set.definition.representations",
+        "set.definition.sets_as_objects",
+        "set.membership.membership",
+        "set.membership.nested_elements",
+        "set.cardinality.element_count",
+        "set.cardinality.count_by_description",
+        "set.operations.union_intersection",
+        "set.operations.difference",
+        "set.operations.indexed_family_operations",
+        "set.subset.inclusion",
+        "set.subset.counterexample",
+        "set.cartesian.ordered_pairs",
+        "set.cartesian.product_cardinality",
+        "set.complement.complement",
+        "set.complement.complex_universes",
+        "set.power.construction",
+        "set.power.cardinality",
+        "set.demorgan.transformations",
+        "set.demorgan.justification",
+        "logic.props.symbolization",
+        "logic.props.conjunction",
+        "logic.props.disjunction",
+        "logic.props.negation",
+        "logic.props.implication",
+        "logic.props.biconditional",
+        "logic.props.compound_evaluation",
+        "logic.props.proposition",
+        "logic.props.predicate",
+        "logic.implies.converse",
+        "logic.implies.inverse",
+        "logic.implies.contrapositive",
+        "logic.implies.conditions",
+        "logic.implies.formula_equivalence",
+        "logic.proof.direct_inference",
+        "logic.proof.counterexample",
+        "logic.proof.valid_inference",
+        "logic.contradiction.negating_goal",
+        "logic.contradiction.contrapositive_proof",
+        "logic.quantifiers.quantification",
+        "logic.quantifiers.negation",
+        "logic.induction.base_step",
+        "logic.induction.proposition_choice",
+        "comb.graphs.graphs_paths",
+        "comb.graphs.trees",
+        "comb.inclusion.two_three_sets",
+        "comb.inclusion.partition_choice",
+        "comb.rules.sum_rule",
+        "comb.rules.product_rule",
+        "comb.permutations.factorial_permutations",
+        "comb.permutations.arrangements",
+        "comb.permutations.multiset_permutations",
+        "comb.combinations.unordered_selection",
+        "comb.combinations.properties",
+        "comb.combinations.multiset_selection",
+        "comb.binomial.expansion",
+        "comb.binomial.binomial_sums",
+        "la.vector.coordinates",
+        "la.vector.operations",
+        "la.dot.computation",
+        "la.dot.geometric_meaning",
+        "la.matrix.system_matrix",
+        "la.det.determinant_2x2",
+        "la.det.system_application",
+        "calc.seq_limit.convergence",
+        "calc.seq_limit.standard_limits",
+        "calc.limit.limit_meaning",
+        "calc.limit.basic_evaluation",
+        "calc.continuity.continuity_discontinuities",
+        "calc.continuity.interval_properties",
+        "calc.derivative.meaning",
+        "calc.derivative.definition_tangent",
+        "calc.diff_rules.basic_derivatives",
+        "calc.diff_rules.product_quotient",
+        "calc.diff_rules.exp_log_trig_derivatives",
+        "calc.higher.second_derivative",
+        "calc.higher.interpretation",
+        "calc.extrema.monotonicity_critical_points",
+        "calc.extrema.extrema_optimization",
+        "calc.chain.nesting",
+        "calc.chain.multilayer_composition",
+        "calc.antiderivative.meaning",
+        "calc.antiderivative.standard_antiderivatives",
+        "calc.def_integral.integral_evaluation",
+        "calc.def_integral.area_accumulation",
+        "stat.data.representation",
+        "stat.data.interpretation",
+        "stat.summary.central_tendency",
+        "stat.summary.dispersion",
+        "stat.summary.quantiles",
+        "stat.sample.sample",
+        "stat.sample.random_selection",
+        "prob.space.experiment_model",
+        "prob.space.event_operations",
+        "prob.axioms.probability_frequency",
+        "prob.axioms.addition_complement",
+        "prob.count.equiprobable_model",
+        "prob.count.combinatorial_probability",
+        "prob.conditional.conditional_space",
+        "prob.conditional.multiplication_rule",
+        "prob.independence.independence_check",
+        "prob.independence.disjointness_independence",
+        "prob.geometric.uniform_model",
+        "prob.geometric.measure_ratio",
+        "prob.total.partition",
+        "prob.total.marginalization",
+        "prob.bayes.reverse_condition",
+        "prob.bayes.formula_application",
+        "prob.rv.random_variable",
+        "prob.rv.discrete_distribution",
+        "prob.expectation.weighted_mean",
+        "prob.expectation.interpretation",
+        "prob.variance.computation",
+        "prob.variance.transformations",
+        "prob.bernoulli.trial_model",
+        "prob.binomial.success_count_probabilities",
+        "prob.binomial.distribution_properties",
+        "prob.geometric_dist.waiting_for_success",
+        "prob.geometric_dist.tail_properties",
+        "prob.continuous.continuous_model",
+        "prob.gaussian.shape_parameters",
+        "prob.gaussian.graphical_probabilities",
+        "prob.exponential_dist.waiting_time_model",
+        "prob.exponential_dist.interval_probabilities",
+        "prob.lln.frequency_mean",
+        "prob.lln.limitations",
+        "prob.joint.joint_table",
+        "prob.joint.variable_independence",
+        "prob.cov.dependence",
+        "prob.cov.correlation_coefficient",
+        "logic.well_ordering.least_element_principle",
+        "set.russell_paradox.contradiction_explanation",
+        "set.multisets.representation",
+        "comb.existence.pigeonhole",
+        "comb.proofs.double_counting"
       ]
     },
     "completion_policy": "chapter-content-v1",

@@ -10,74 +10,205 @@
       "catalog": "data/domains/mathematics/school.json",
       "areas": [
         {
-          "id": "math.school",
-          "title": "Школьный фундамент",
+          "id": "math.arithmetic",
+          "title": "Арифметика",
           "branches": [
             "numbers",
-            "algebra",
-            "functions",
-            "geometry"
+            "arithmetic_operations",
+            "fractions",
+            "powers_roots",
+            "ratios_percent"
           ],
-          "note": "Числа, арифметика, алгебра, функции, геометрия; основной пилот."
+          "note": "Предметный раздел; существующие навыки распределены без изменения критериев."
+        },
+        {
+          "id": "math.algebra",
+          "title": "Алгебра",
+          "branches": [
+            "algebra",
+            "equations",
+            "polynomials",
+            "functions",
+            "complex"
+          ],
+          "note": "Предметный раздел; существующие навыки распределены без изменения критериев."
+        },
+        {
+          "id": "math.geometry",
+          "title": "Геометрия",
+          "branches": [
+            "geometry",
+            "solid_geometry",
+            "analytic_geometry",
+            "trigonometry"
+          ],
+          "note": "Предметный раздел; существующие навыки распределены без изменения критериев."
+        },
+        {
+          "id": "math.sets",
+          "title": "Множества",
+          "branches": [
+            "sets",
+            "set_relations",
+            "mappings",
+            "cardinality"
+          ],
+          "note": "Предметный раздел; существующие навыки распределены без изменения критериев."
+        },
+        {
+          "id": "math.logic",
+          "title": "Логика",
+          "branches": [
+            "logic",
+            "predicate_logic",
+            "quantifiers",
+            "proof_methods"
+          ],
+          "note": "Предметный раздел; существующие навыки распределены без изменения критериев."
+        },
+        {
+          "id": "math.combinatorics",
+          "title": "Комбинаторика",
+          "branches": [
+            "counting",
+            "permutations",
+            "combinations",
+            "binomial",
+            "combinatorial_proofs"
+          ],
+          "note": "Предметный раздел; существующие навыки распределены без изменения критериев."
         },
         {
           "id": "math.discrete",
-          "title": "Множества, логика и дискретная математика",
+          "title": "Дискретная математика",
           "branches": [
-            "sets",
-            "logic",
-            "counting"
+            "recurrences",
+            "boolean_algebra",
+            "discrete_structures"
           ],
-          "note": "Школьные и вводные темы; Хаммак — кандидат на последующую индексацию."
+          "note": "Раздел согласован; навыки пока не добавлены."
         },
         {
-          "id": "math.probability",
-          "title": "Теория вероятностей",
+          "id": "math.graph_theory",
+          "title": "Теория графов",
           "branches": [
-            "events",
-            "random_variables",
-            "joint"
+            "graphs",
+            "graph_paths",
+            "graph_coloring",
+            "networks"
           ],
-          "note": "Вводный слой; Блицстайн и Ширяев — будущие источники."
+          "note": "Предметный раздел; существующие навыки распределены без изменения критериев."
         },
         {
-          "id": "math.statistics",
-          "title": "Статистика",
+          "id": "math.number_theory",
+          "title": "Теория чисел",
           "branches": [
-            "descriptive"
+            "divisibility",
+            "primes",
+            "modular",
+            "diophantine"
           ],
-          "note": "Начальные понятия; дальнейшая математическая статистика не размечена."
+          "note": "Предметный раздел; существующие навыки распределены без изменения критериев."
         },
         {
           "id": "math.linear_algebra",
           "title": "Линейная алгебра",
           "branches": [
             "vectors",
-            "matrices"
+            "matrices",
+            "linear_transforms",
+            "eigen"
           ],
-          "note": "Вводный слой; векторные пространства и спектральная теория предстоит добавить."
+          "note": "Предметный раздел; существующие навыки распределены без изменения критериев."
         },
         {
           "id": "math.analysis",
           "title": "Математический анализ",
           "branches": [
             "limits",
+            "continuity",
             "derivatives",
-            "integrals"
+            "integrals",
+            "series",
+            "multivariate",
+            "real_analysis"
           ],
-          "note": "Начала анализа; университетский курс предстоит проработать."
+          "note": "Предметный раздел; существующие навыки распределены без изменения критериев."
+        },
+        {
+          "id": "math.probability",
+          "title": "Теория вероятностей",
+          "branches": [
+            "events",
+            "conditional_probability",
+            "random_variables",
+            "distributions",
+            "joint"
+          ],
+          "note": "Предметный раздел; существующие навыки распределены без изменения критериев."
+        },
+        {
+          "id": "math.statistics",
+          "title": "Статистика",
+          "branches": [
+            "descriptive",
+            "estimation",
+            "hypothesis_tests",
+            "regression"
+          ],
+          "note": "Предметный раздел; существующие навыки распределены без изменения критериев."
+        },
+        {
+          "id": "math.differential_equations",
+          "title": "Дифференциальные уравнения",
+          "branches": [
+            "ode",
+            "ode_systems",
+            "pde"
+          ],
+          "note": "Раздел согласован; навыки пока не добавлены."
+        },
+        {
+          "id": "math.abstract_algebra",
+          "title": "Абстрактная алгебра",
+          "branches": [
+            "groups",
+            "rings",
+            "fields"
+          ],
+          "note": "Раздел согласован; навыки пока не добавлены."
+        },
+        {
+          "id": "math.topology",
+          "title": "Топология",
+          "branches": [
+            "metric_spaces",
+            "topological_spaces",
+            "connected_compact"
+          ],
+          "note": "Раздел согласован; навыки пока не добавлены."
+        },
+        {
+          "id": "math.numerical_analysis",
+          "title": "Численные методы",
+          "branches": [
+            "numerical_equations",
+            "approximation",
+            "numerical_integration",
+            "numerical_linear_algebra"
+          ],
+          "note": "Раздел согласован; навыки пока не добавлены."
         },
         {
           "id": "math.optimization",
           "title": "Оптимизация",
-          "branches": [],
-          "note": "Будущий модуль: методы оптимизации, в том числе градиентный спуск."
-        },
-        {
-          "id": "math.other",
-          "title": "Другие разделы математики",
-          "branches": [],
-          "note": "Высшая алгебра, теория чисел, топология, дифференциальные уравнения и др. Структура не утверждена."
+          "branches": [
+            "unconstrained",
+            "constrained",
+            "convex",
+            "gradient_methods"
+          ],
+          "note": "Раздел согласован; навыки пока не добавлены."
         }
       ]
     },
