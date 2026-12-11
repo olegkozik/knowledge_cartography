@@ -1,0 +1,2386 @@
+{
+  "package_type": "knowledge_cartography_section_index",
+  "schema_version": 1,
+  "catalog_version": "mathematics-school-0.1.7",
+  "source_id": "hammack.book-of-proof.3.4.ru",
+  "book": {
+    "title": "Книга доказательств",
+    "author": "Richard Hammack",
+    "edition": "3, версия 3.4, русский перевод"
+  },
+  "chapter": 3,
+  "chapter_title": "Комбинаторика",
+  "approval": "approved_for_pilot",
+  "coverage": "complete",
+  "outcomes": [
+    {
+      "elementary_id": "comb.rules.product_rule",
+      "canonical_id": "comb.rules",
+      "match": "exact",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "3.2"
+      ],
+      "pages": [
+        71,
+        73,
+        74,
+        75
+      ],
+      "criterion": "Разбить процесс на шаги, определить число вариантов каждого шага (для всех допустимых префиксов), умножить; при непостоянном числе вариантов разбить на случаи.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.2",
+          "printed_page": 71,
+          "pdf_page": 71,
+          "reason": "Факт 3.1, примеры 3.1–3.2."
+        },
+        {
+          "chapter": 3,
+          "section": "3.2",
+          "printed_page": 73,
+          "pdf_page": 73,
+          "reason": "Пример 3.4: ограничения позиций."
+        },
+        {
+          "chapter": 3,
+          "section": "3.2",
+          "printed_page": 74,
+          "pdf_page": 74,
+          "reason": "Упр. 1–6."
+        },
+        {
+          "chapter": 3,
+          "section": "3.2",
+          "printed_page": 75,
+          "pdf_page": 75,
+          "reason": "Упр. 7–10."
+        }
+      ]
+    },
+    {
+      "elementary_id": "comb.graphs.trees",
+      "canonical_id": "comb.graphs",
+      "match": "partial",
+      "level": null,
+      "learning_mode": "explained",
+      "sections": [
+        "3.2"
+      ],
+      "pages": [
+        70,
+        71
+      ],
+      "criterion": "Изобразить допустимые ветви и листья для маленького примера; без утверждения о свойствах графов.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.2",
+          "printed_page": 70,
+          "pdf_page": 70,
+          "reason": "Рисунок 3.1: разветвления для списков."
+        },
+        {
+          "chapter": 3,
+          "section": "3.2",
+          "printed_page": 71,
+          "pdf_page": 71,
+          "reason": "Рисунок 3.2: дерево выбора без повторений."
+        }
+      ],
+      "coverage_note": "Только указанное действие; не подтверждает полную рубрику."
+    },
+    {
+      "elementary_id": "comb.permutations.arrangements",
+      "canonical_id": "comb.permutations",
+      "match": "exact",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "3.2",
+        "3.4"
+      ],
+      "pages": [
+        72,
+        74,
+        82,
+        84
+      ],
+      "criterion": "Распознать роль порядка и возвращения, выбрать n^k или P(n,k) либо произведение этапов; учесть k=0 и k>n без возвращения.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.2",
+          "printed_page": 72,
+          "pdf_page": 72,
+          "reason": "Пример 3.3: повторения и позиционные условия."
+        },
+        {
+          "chapter": 3,
+          "section": "3.2",
+          "printed_page": 74,
+          "pdf_page": 74,
+          "reason": "Упр. 1–3, 5."
+        },
+        {
+          "chapter": 3,
+          "section": "3.4",
+          "printed_page": 82,
+          "pdf_page": 82,
+          "reason": "Формулы P(n,k), крайние случаи."
+        },
+        {
+          "chapter": 3,
+          "section": "3.4",
+          "printed_page": 84,
+          "pdf_page": 84,
+          "reason": "Упр. 13–17."
+        }
+      ]
+    },
+    {
+      "elementary_id": "set.cartesian.product_cardinality",
+      "canonical_id": "set.cartesian",
+      "match": "exact",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "3.2"
+      ],
+      "pages": [
+        71,
+        74
+      ],
+      "criterion": "Установить независимые множества вариантов по позициям и получить произведение мощностей.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.2",
+          "printed_page": 71,
+          "pdf_page": 71,
+          "reason": "Пример 3.2: три категории выбора кофе."
+        },
+        {
+          "chapter": 3,
+          "section": "3.2",
+          "printed_page": 74,
+          "pdf_page": 74,
+          "reason": "Упр. 4, 6."
+        }
+      ]
+    },
+    {
+      "elementary_id": "comb.rules.sum_rule",
+      "canonical_id": "comb.rules",
+      "match": "exact",
+      "level": 3,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "3.2",
+        "3.3",
+        "3.10"
+      ],
+      "pages": [
+        73,
+        75,
+        76,
+        78,
+        107
+      ],
+      "criterion": "Выбрать исчерпывающие и попарно непересекающиеся классы, посчитать каждый и объяснить, почему сумма считает каждый объект ровно один раз.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.2",
+          "printed_page": 73,
+          "pdf_page": 73,
+          "reason": "Пример 3.3(c): четыре непересекающихся типа."
+        },
+        {
+          "chapter": 3,
+          "section": "3.3",
+          "printed_page": 75,
+          "pdf_page": 75,
+          "reason": "Факт 3.2 и пример 3.5."
+        },
+        {
+          "chapter": 3,
+          "section": "3.3",
+          "printed_page": 76,
+          "pdf_page": 76,
+          "reason": "Пример 3.6: разбиение по последней цифре."
+        },
+        {
+          "chapter": 3,
+          "section": "3.3",
+          "printed_page": 78,
+          "pdf_page": 78,
+          "reason": "Упр. 5–10."
+        },
+        {
+          "chapter": 3,
+          "section": "3.10",
+          "printed_page": 107,
+          "pdf_page": 107,
+          "reason": "Пример 3.28: разбиение по k."
+        }
+      ]
+    },
+    {
+      "elementary_id": "set.cardinality.count_by_description",
+      "canonical_id": "set.cardinality",
+      "match": "exact",
+      "level": 3,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.7",
+        "3.8"
+      ],
+      "pages": [
+        73,
+        77,
+        78,
+        80,
+        88,
+        95,
+        102
+      ],
+      "criterion": "Определить универсум U и исключаемый класс X⊆U, найти |U|−|X|, правильно отрицать «хотя бы один» и «не все». / Перевести условие в конечный класс, выбрать способ подсчёта и обосновать полноту; не дублировать специальные формулы как новый ID.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.2",
+          "printed_page": 73,
+          "pdf_page": 73,
+          "reason": "Пример 3.3(d): вычитание списков без E."
+        },
+        {
+          "chapter": 3,
+          "section": "3.3",
+          "printed_page": 77,
+          "pdf_page": 77,
+          "reason": "Факт 3.3 и пример 3.7."
+        },
+        {
+          "chapter": 3,
+          "section": "3.3",
+          "printed_page": 78,
+          "pdf_page": 78,
+          "reason": "Упр. 5–11."
+        },
+        {
+          "chapter": 3,
+          "section": "3.4",
+          "printed_page": 80,
+          "pdf_page": 80,
+          "reason": "Пример 3.8(c): хотя бы один повтор."
+        },
+        {
+          "chapter": 3,
+          "section": "3.5",
+          "printed_page": 88,
+          "pdf_page": 88,
+          "reason": "Упр. 3–4: обратная задача о мощности."
+        },
+        {
+          "chapter": 3,
+          "section": "3.7",
+          "printed_page": 95,
+          "pdf_page": 95,
+          "reason": "Упр. 10–15: несколько условий."
+        },
+        {
+          "chapter": 3,
+          "section": "3.8",
+          "printed_page": 102,
+          "pdf_page": 102,
+          "reason": "Упр. 21: несколько типов цифр."
+        }
+      ]
+    },
+    {
+      "elementary_id": "set.operations.difference",
+      "canonical_id": "set.operations",
+      "match": "partial",
+      "level": null,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "3.3",
+        "3.5"
+      ],
+      "pages": [
+        77,
+        89
+      ],
+      "criterion": "Описать исключаемые объекты и разность, а затем передать подсчёт соответствующему комбинаторному методу.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.3",
+          "printed_page": 77,
+          "pdf_page": 77,
+          "reason": "Правило вычитания."
+        },
+        {
+          "chapter": 3,
+          "section": "3.5",
+          "printed_page": 89,
+          "pdf_page": 89,
+          "reason": "Упр. 15–17: дополнение к числу единиц."
+        }
+      ],
+      "coverage_note": "Только указанное действие; не подтверждает полную рубрику."
+    },
+    {
+      "elementary_id": "comb.permutations.factorial_permutations",
+      "canonical_id": "comb.permutations",
+      "match": "exact",
+      "level": 3,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "3.4",
+        "3.5",
+        "3.8"
+      ],
+      "pages": [
+        79,
+        80,
+        83,
+        84,
+        85,
+        86,
+        100,
+        101
+      ],
+      "criterion": "Обосновать n! произведением убывающего числа вариантов, объяснить 0!=1, считать перестановки с блоками, чередованием и ограничением порядка.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.4",
+          "printed_page": 79,
+          "pdf_page": 79,
+          "reason": "Определение 3.1, таблица 0!–6!, рекурсия."
+        },
+        {
+          "chapter": 3,
+          "section": "3.4",
+          "printed_page": 80,
+          "pdf_page": 80,
+          "reason": "Пример 3.8."
+        },
+        {
+          "chapter": 3,
+          "section": "3.4",
+          "printed_page": 83,
+          "pdf_page": 83,
+          "reason": "Упр. 1–5."
+        },
+        {
+          "chapter": 3,
+          "section": "3.4",
+          "printed_page": 84,
+          "pdf_page": 84,
+          "reason": "Упр. 7–10: блоки и чередование."
+        },
+        {
+          "chapter": 3,
+          "section": "3.5",
+          "printed_page": 85,
+          "pdf_page": 85,
+          "reason": "Группировка списков по подмножеству."
+        },
+        {
+          "chapter": 3,
+          "section": "3.5",
+          "printed_page": 86,
+          "pdf_page": 86,
+          "reason": "Деление P(n,k) на k!."
+        },
+        {
+          "chapter": 3,
+          "section": "3.8",
+          "printed_page": 100,
+          "pdf_page": 100,
+          "reason": "BOOK: маркировка и группы эквивалентных порядков."
+        },
+        {
+          "chapter": 3,
+          "section": "3.8",
+          "printed_page": 101,
+          "pdf_page": 101,
+          "reason": "Формула перестановок мультимножества."
+        }
+      ],
+      "coverage_note": "Только указанное действие; не подтверждает полную рубрику."
+    },
+    {
+      "elementary_id": "comb.combinations.unordered_selection",
+      "canonical_id": "comb.combinations",
+      "match": "exact",
+      "level": 3,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "3.5",
+        "3.8"
+      ],
+      "pages": [
+        85,
+        86,
+        87,
+        88,
+        89,
+        100,
+        101
+      ],
+      "criterion": "Выбрать C(n,k), объяснить устранение порядка; считать комитеты, руки, позиции единиц и сочетать ограничения; учитывать k=0 и k вне диапазона.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.5",
+          "printed_page": 85,
+          "pdf_page": 85,
+          "reason": "Группировка списков по подмножеству."
+        },
+        {
+          "chapter": 3,
+          "section": "3.5",
+          "printed_page": 86,
+          "pdf_page": 86,
+          "reason": "Деление P(n,k) на k!."
+        },
+        {
+          "chapter": 3,
+          "section": "3.8",
+          "printed_page": 100,
+          "pdf_page": 100,
+          "reason": "BOOK: маркировка и группы эквивалентных порядков."
+        },
+        {
+          "chapter": 3,
+          "section": "3.8",
+          "printed_page": 101,
+          "pdf_page": 101,
+          "reason": "Формула перестановок мультимножества."
+        },
+        {
+          "chapter": 3,
+          "section": "3.5",
+          "printed_page": 85,
+          "pdf_page": 85,
+          "reason": "Определение 3.2 и отличие от размещений."
+        },
+        {
+          "chapter": 3,
+          "section": "3.5",
+          "printed_page": 86,
+          "pdf_page": 86,
+          "reason": "Факт 3.5."
+        },
+        {
+          "chapter": 3,
+          "section": "3.5",
+          "printed_page": 87,
+          "pdf_page": 87,
+          "reason": "Примеры 3.12–3.15."
+        },
+        {
+          "chapter": 3,
+          "section": "3.5",
+          "printed_page": 88,
+          "pdf_page": 88,
+          "reason": "Пример 3.16, упр. 1–8."
+        },
+        {
+          "chapter": 3,
+          "section": "3.5",
+          "printed_page": 89,
+          "pdf_page": 89,
+          "reason": "Упр. 9–19."
+        }
+      ],
+      "coverage_note": "Только указанное действие; не подтверждает полную рубрику."
+    },
+    {
+      "elementary_id": "comb.combinations.properties",
+      "canonical_id": "comb.combinations",
+      "match": "exact",
+      "level": 3,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "3.5",
+        "3.6",
+        "3.10"
+      ],
+      "pages": [
+        89,
+        90,
+        92,
+        106,
+        107,
+        108
+      ],
+      "criterion": "Доказать симметрию и рекурсию алгебраически или комбинаторно по требованию задачи, построить строку Паскаля с правильными границами.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.5",
+          "printed_page": 89,
+          "pdf_page": 89,
+          "reason": "Упр. 13–14: симметрия двумя способами."
+        },
+        {
+          "chapter": 3,
+          "section": "3.6",
+          "printed_page": 90,
+          "pdf_page": 90,
+          "reason": "Рекурсия Паскаля и треугольник."
+        },
+        {
+          "chapter": 3,
+          "section": "3.6",
+          "printed_page": 92,
+          "pdf_page": 92,
+          "reason": "Упр. 1, 8, 10, 12–13."
+        },
+        {
+          "chapter": 3,
+          "section": "3.10",
+          "printed_page": 106,
+          "pdf_page": 106,
+          "reason": "Пример 3.27: дополнение."
+        },
+        {
+          "chapter": 3,
+          "section": "3.10",
+          "printed_page": 106,
+          "pdf_page": 106,
+          "reason": "Метод, пример 3.27: соответствие дополнений."
+        },
+        {
+          "chapter": 3,
+          "section": "3.10",
+          "printed_page": 107,
+          "pdf_page": 107,
+          "reason": "Пример 3.28: сумма квадратов коэффициентов."
+        },
+        {
+          "chapter": 3,
+          "section": "3.10",
+          "printed_page": 108,
+          "pdf_page": 108,
+          "reason": "Упр. 4, 7–12: общие и взвешенные тождества."
+        }
+      ],
+      "coverage_note": "Только указанное действие; не подтверждает полную рубрику."
+    },
+    {
+      "elementary_id": "set.power.cardinality",
+      "canonical_id": "set.power",
+      "match": "partial",
+      "level": null,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "3.6"
+      ],
+      "pages": [
+        92
+      ],
+      "criterion": "Разбить булеан по мощности, применить известное |P(A)|=2^n; не считать это первым введением формулы.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.6",
+          "printed_page": 92,
+          "pdf_page": 92,
+          "reason": "Упр. 6: из определения сочетания и факта главы 1 вывести сумму 2^n."
+        }
+      ],
+      "coverage_note": "Только указанное действие; не подтверждает полную рубрику."
+    },
+    {
+      "elementary_id": "comb.binomial.expansion",
+      "canonical_id": "comb.binomial",
+      "match": "exact",
+      "level": 3,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "3.6"
+      ],
+      "pages": [
+        90,
+        91,
+        92
+      ],
+      "criterion": "Связать член с выбором k множителей, правильно определить степень и индекс, учесть числовые множители и знак; объяснить вывод общего члена.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.6",
+          "printed_page": 90,
+          "pdf_page": 90,
+          "reason": "Рисунок 3.3: строки Паскаля."
+        },
+        {
+          "chapter": 3,
+          "section": "3.6",
+          "printed_page": 91,
+          "pdf_page": 91,
+          "reason": "Рисунок 3.4: связь строк и коэффициентов."
+        },
+        {
+          "chapter": 3,
+          "section": "3.6",
+          "printed_page": 91,
+          "pdf_page": 91,
+          "reason": "Теорема 3.1 и объяснение выбора множителей."
+        },
+        {
+          "chapter": 3,
+          "section": "3.6",
+          "printed_page": 92,
+          "pdf_page": 92,
+          "reason": "Упр. 1–4, 14."
+        }
+      ]
+    },
+    {
+      "elementary_id": "comb.binomial.binomial_sums",
+      "canonical_id": "comb.binomial",
+      "match": "exact",
+      "level": 3,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "3.6",
+        "3.10"
+      ],
+      "pages": [
+        92,
+        108
+      ],
+      "criterion": "Выбрать подстановку или комбинаторную интерпретацию, установить пределы индекса и знаки, обосновать тождество.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.6",
+          "printed_page": 92,
+          "pdf_page": 92,
+          "reason": "Упр. 5, 7, 9, 11: суммы, веса и знакопеременность."
+        },
+        {
+          "chapter": 3,
+          "section": "3.10",
+          "printed_page": 108,
+          "pdf_page": 108,
+          "reason": "Упр. 10–12: комбинаторные доказательства взвешенных сумм."
+        }
+      ]
+    },
+    {
+      "elementary_id": "comb.inclusion.two_three_sets",
+      "canonical_id": "comb.inclusion",
+      "match": "exact",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "3.7"
+      ],
+      "pages": [
+        93,
+        94,
+        95
+      ],
+      "criterion": "Построить классы, найти мощности попарных и тройного пересечений, применить знаки +,−,+, проверить отсутствие переучёта.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.7",
+          "printed_page": 93,
+          "pdf_page": 93,
+          "reason": "Факт 3.6: формула для двух множеств."
+        },
+        {
+          "chapter": 3,
+          "section": "3.7",
+          "printed_page": 94,
+          "pdf_page": 94,
+          "reason": "Формула (3.5) для трёх множеств, примеры 3.17–3.18 и упр. 1."
+        },
+        {
+          "chapter": 3,
+          "section": "3.7",
+          "printed_page": 95,
+          "pdf_page": 95,
+          "reason": "Упр. 2–15."
+        }
+      ]
+    },
+    {
+      "elementary_id": "comb.inclusion.partition_choice",
+      "canonical_id": "comb.inclusion",
+      "match": "exact",
+      "level": 3,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "3.7"
+      ],
+      "pages": [
+        93,
+        94,
+        95
+      ],
+      "criterion": "Проверить перекрытие случаев, выбрать пересечения или непересекающееся разбиение, объяснить корректность схемы.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.7",
+          "printed_page": 93,
+          "pdf_page": 93,
+          "reason": "Перекрывающиеся условия в примере 3.17."
+        },
+        {
+          "chapter": 3,
+          "section": "3.7",
+          "printed_page": 94,
+          "pdf_page": 94,
+          "reason": "Пример 3.18: дополнение к объединению."
+        },
+        {
+          "chapter": 3,
+          "section": "3.7",
+          "printed_page": 95,
+          "pdf_page": 95,
+          "reason": "Упр. 4, 6, 9–15."
+        }
+      ]
+    },
+    {
+      "elementary_id": "set.multisets.representation",
+      "canonical_id": "set.multisets",
+      "match": "exact",
+      "level": 1,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "3.8"
+      ],
+      "pages": [
+        96,
+        101
+      ],
+      "criterion": "Читать вектор кратностей, игнорировать порядок, но не повторы; считать мощность с кратностями.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.8",
+          "printed_page": 96,
+          "pdf_page": 96,
+          "reason": "Определение, мощность и равенство мультимножеств."
+        },
+        {
+          "chapter": 3,
+          "section": "3.8",
+          "printed_page": 101,
+          "pdf_page": 101,
+          "reason": "Упр. 1–6, 9: выбор по типам."
+        }
+      ],
+      "coverage_note": "Уверенно L1: запись, мощность и кратности; переход к вектору наблюдается, полный L2 не утверждён."
+    },
+    {
+      "elementary_id": "comb.combinations.multiset_selection",
+      "canonical_id": "comb.combinations",
+      "match": "exact",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "3.8"
+      ],
+      "pages": [
+        97,
+        98,
+        99,
+        100,
+        101,
+        102
+      ],
+      "criterion": "Построить обратимую кодировку и применить C(n+k−1,k), обработать ограниченные запасы через случаи. / Свести нижние границы или монотонность к неотрицательным разностям, восстановить исходное решение и сосчитать кодировки.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.8",
+          "printed_page": 97,
+          "pdf_page": 97,
+          "reason": "Звёзды и черты."
+        },
+        {
+          "chapter": 3,
+          "section": "3.8",
+          "printed_page": 98,
+          "pdf_page": 98,
+          "reason": "Факт 3.7, пример 3.19."
+        },
+        {
+          "chapter": 3,
+          "section": "3.8",
+          "printed_page": 101,
+          "pdf_page": 101,
+          "reason": "Упр. 1–7, 9."
+        },
+        {
+          "chapter": 3,
+          "section": "3.8",
+          "printed_page": 102,
+          "pdf_page": 102,
+          "reason": "Упр. 19–20."
+        },
+        {
+          "chapter": 3,
+          "section": "3.8",
+          "printed_page": 99,
+          "pdf_page": 99,
+          "reason": "Примеры 3.20–3.21."
+        },
+        {
+          "chapter": 3,
+          "section": "3.8",
+          "printed_page": 100,
+          "pdf_page": 100,
+          "reason": "Число кодировок."
+        },
+        {
+          "chapter": 3,
+          "section": "3.8",
+          "printed_page": 101,
+          "pdf_page": 101,
+          "reason": "Упр. 8, 10."
+        },
+        {
+          "chapter": 3,
+          "section": "3.8",
+          "printed_page": 102,
+          "pdf_page": 102,
+          "reason": "Упр. 11–13."
+        }
+      ],
+      "coverage_note": "L2: распределения, сдвиг нижних границ, простые ограничения запаса. L3 отдельные элементы, не вся рубрика."
+    },
+    {
+      "elementary_id": "comb.permutations.multiset_permutations",
+      "canonical_id": "comb.permutations",
+      "match": "exact",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "3.8"
+      ],
+      "pages": [
+        100,
+        101,
+        102
+      ],
+      "criterion": "Извлечь кратности и вычислить n!/∏mᵢ!, обосновать деление или выбор позиций; проверить фиксированные количества.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.8",
+          "printed_page": 100,
+          "pdf_page": 100,
+          "reason": "Различение двух O в BOOK."
+        },
+        {
+          "chapter": 3,
+          "section": "3.8",
+          "printed_page": 101,
+          "pdf_page": 101,
+          "reason": "Факт 3.8, примеры 3.22–3.23."
+        },
+        {
+          "chapter": 3,
+          "section": "3.8",
+          "printed_page": 102,
+          "pdf_page": 102,
+          "reason": "Упр. 14–18, 21."
+        }
+      ],
+      "coverage_note": "L2: самостоятельное выделение кратностей и объяснение деления/выбор позиций; полная L3 не утверждена."
+    },
+    {
+      "elementary_id": "num.round.floor_ceiling",
+      "canonical_id": "num.round",
+      "match": "partial",
+      "level": 1,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "3.9"
+      ],
+      "pages": [
+        102,
+        103,
+        104,
+        105
+      ],
+      "criterion": "Вычислить точную целую границу и перевести ceil(n/k)≥r в условие n>k(r−1) при k>0.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.9",
+          "printed_page": 102,
+          "pdf_page": 102,
+          "reason": "Ввод обеих функций."
+        },
+        {
+          "chapter": 3,
+          "section": "3.9",
+          "printed_page": 103,
+          "pdf_page": 103,
+          "reason": "Факт 3.9."
+        },
+        {
+          "chapter": 3,
+          "section": "3.9",
+          "printed_page": 104,
+          "pdf_page": 104,
+          "reason": "Порог покупки шариков."
+        },
+        {
+          "chapter": 3,
+          "section": "3.9",
+          "printed_page": 105,
+          "pdf_page": 105,
+          "reason": "Упр. 2–3."
+        }
+      ],
+      "coverage_note": "L1: положительные аргументы; порог ceil(n/k)≥r частично покрывает L2, отрицательные аргументы не подтверждены."
+    },
+    {
+      "elementary_id": "comb.existence.pigeonhole",
+      "canonical_id": "comb.existence",
+      "match": "exact",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "3.9"
+      ],
+      "pages": [
+        103,
+        104,
+        105
+      ],
+      "criterion": "Выбрать ящики, обосновать распределение, получить гарантированный минимум/максимум занятости или пустой класс; доказать точность порога, если требуется.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.9",
+          "printed_page": 103,
+          "pdf_page": 103,
+          "reason": "Факты 3.9–3.10 и пример 3.24."
+        },
+        {
+          "chapter": 3,
+          "section": "3.9",
+          "printed_page": 104,
+          "pdf_page": 104,
+          "reason": "Порог 49 и контрпример для 48."
+        },
+        {
+          "chapter": 3,
+          "section": "3.9",
+          "printed_page": 105,
+          "pdf_page": 105,
+          "reason": "Геометрическая модель и упр. 1–6."
+        }
+      ],
+      "coverage_note": "L2: выбор классификации и точность порога; нетривиальные модели имеются, L3 целиком не утверждена."
+    },
+    {
+      "elementary_id": "logic.proof.direct_inference",
+      "canonical_id": "logic.proof",
+      "match": "partial",
+      "level": null,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "3.10"
+      ],
+      "pages": [
+        106,
+        107,
+        108
+      ],
+      "criterion": "Интерпретировать обе части, предъявить полное непересекающееся разбиение или обратимую кодировку, обосновать равенство.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.10",
+          "printed_page": 106,
+          "pdf_page": 106,
+          "reason": "Метод, пример 3.27: соответствие дополнений."
+        },
+        {
+          "chapter": 3,
+          "section": "3.10",
+          "printed_page": 107,
+          "pdf_page": 107,
+          "reason": "Пример 3.28: сумма квадратов коэффициентов."
+        },
+        {
+          "chapter": 3,
+          "section": "3.10",
+          "printed_page": 108,
+          "pdf_page": 108,
+          "reason": "Упр. 4, 7–12: общие и взвешенные тождества."
+        }
+      ],
+      "coverage_note": "Только указанное действие; не подтверждает полную рубрику."
+    },
+    {
+      "elementary_id": "comb.proofs.double_counting",
+      "canonical_id": "comb.proofs",
+      "match": "exact",
+      "level": 2,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "3.10"
+      ],
+      "pages": [
+        106,
+        107,
+        108
+      ],
+      "criterion": "Интерпретировать обе части, предъявить полное непересекающееся разбиение или обратимую кодировку, обосновать равенство.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.10",
+          "printed_page": 106,
+          "pdf_page": 106,
+          "reason": "Метод, пример 3.27: соответствие дополнений."
+        },
+        {
+          "chapter": 3,
+          "section": "3.10",
+          "printed_page": 107,
+          "pdf_page": 107,
+          "reason": "Пример 3.28: сумма квадратов коэффициентов."
+        },
+        {
+          "chapter": 3,
+          "section": "3.10",
+          "printed_page": 108,
+          "pdf_page": 108,
+          "reason": "Упр. 4, 7–12: общие и взвешенные тождества."
+        }
+      ],
+      "coverage_note": "L2: самостоятельная модель двух подсчётов либо соответствие; отдельные элементы L3 не означают полной рубрики."
+    },
+    {
+      "elementary_id": "logic.proof.counterexample",
+      "canonical_id": "logic.proof",
+      "match": "exact",
+      "level": 1,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "3.7",
+        "3.9"
+      ],
+      "pages": [
+        95,
+        104
+      ],
+      "criterion": "Предъявить допустимый набор, нарушающий заявленную гарантию или утверждение; отличить один пример от общего доказательства.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.7",
+          "printed_page": 95,
+          "pdf_page": 95,
+          "reason": "Упр. 6: истинность утверждения о тройном пересечении."
+        },
+        {
+          "chapter": 3,
+          "section": "3.9",
+          "printed_page": 104,
+          "pdf_page": 104,
+          "reason": "Примеры 3.24–3.25: недостаточное число объектов."
+        }
+      ]
+    },
+    {
+      "elementary_id": "prob.space.experiment_model",
+      "canonical_id": "prob.space",
+      "match": "partial",
+      "level": null,
+      "learning_mode": "taught_practiced",
+      "sections": [
+        "3.1",
+        "3.2",
+        "3.4"
+      ],
+      "pages": [
+        69,
+        74,
+        83
+      ],
+      "criterion": "Задать исход как список или неупорядоченный набор в зависимости от вопроса; вероятность не вычисляется.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.1",
+          "printed_page": 69,
+          "pdf_page": 69,
+          "reason": "Монеты и кости как строки и списки."
+        },
+        {
+          "chapter": 3,
+          "section": "3.2",
+          "printed_page": 74,
+          "pdf_page": 74,
+          "reason": "Упр. 5–6."
+        },
+        {
+          "chapter": 3,
+          "section": "3.4",
+          "printed_page": 83,
+          "pdf_page": 83,
+          "reason": "Пример 3.10: порядок карт."
+        }
+      ],
+      "coverage_note": "Только указанное действие; не подтверждает полную рубрику."
+    },
+    {
+      "elementary_id": "calc.def_integral.integral_evaluation",
+      "canonical_id": "calc.def_integral",
+      "match": "partial",
+      "level": null,
+      "learning_mode": "mentioned",
+      "sections": [
+        "3.4"
+      ],
+      "pages": [
+        84
+      ],
+      "criterion": "Для x=1,…,4 проверить Γ(x)=(x−1)! при наличии внешней подготовки. Это не обучение несобственному интегралу.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.4",
+          "printed_page": 84,
+          "pdf_page": 84,
+          "reason": "Упр. 18: дополнительное задание с Γ, примечание об области."
+        }
+      ],
+      "coverage_note": "Только указанное действие; не подтверждает полную рубрику."
+    }
+  ],
+  "prerequisites": [
+    {
+      "elementary_id": "num.natural.counting",
+      "canonical_id": "num.natural",
+      "match": "exact",
+      "level": 1,
+      "requirement_type": "external_core",
+      "sections": [
+        "3.1"
+      ],
+      "pages": [
+        68
+      ],
+      "criterion": "Считать позиции и объекты",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.1",
+          "printed_page": 68,
+          "pdf_page": 68,
+          "reason": "Длина списка и сравнение списков по числу позиций."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.1",
+        "printed_page": 68,
+        "pdf_page": 68,
+        "reason": "Длина списка и сравнение списков по числу позиций."
+      },
+      "min_level": 1,
+      "reason": "Нужен обычный счёт, включая ноль; сложные способы подсчёта вводятся в главе.",
+      "coverage_note": "Нужен обычный счёт, включая ноль; сложные способы подсчёта вводятся в главе."
+    },
+    {
+      "elementary_id": "set.definition.representations",
+      "canonical_id": "set.definition",
+      "match": "exact",
+      "level": 1,
+      "requirement_type": "external_core",
+      "sections": [
+        "3.1"
+      ],
+      "pages": [
+        68
+      ],
+      "criterion": "Читать конечное множество и запись условия",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.1",
+          "printed_page": 68,
+          "pdf_page": 68,
+          "reason": "Сопоставление списка и множества букв."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.1",
+        "printed_page": 68,
+        "pdf_page": 68,
+        "reason": "Сопоставление списка и множества букв."
+      },
+      "min_level": 1,
+      "reason": "Множество уже определено в главе 1; умение требуется для выбора из алфавита.",
+      "coverage_note": "Множество уже определено в главе 1; умение требуется для выбора из алфавита."
+    },
+    {
+      "elementary_id": "set.membership.nested_elements",
+      "canonical_id": "set.membership",
+      "match": "partial",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "3.1"
+      ],
+      "pages": [
+        68
+      ],
+      "criterion": "Различать элемент и вложенную структуру",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.1",
+          "printed_page": 68,
+          "pdf_page": 68,
+          "reason": "Список с вложенным списком и различие типов скобок."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.1",
+        "printed_page": 68,
+        "pdf_page": 68,
+        "reason": "Список с вложенным списком и различие типов скобок."
+      },
+      "min_level": 1,
+      "reason": "Контекстуально полезно для вложенных объектов; знание всего навыка множеств не обязательно.",
+      "coverage_note": "Контекстуально полезно для вложенных объектов; знание всего навыка множеств не обязательно."
+    },
+    {
+      "elementary_id": "set.cardinality.element_count",
+      "canonical_id": "set.cardinality",
+      "match": "exact",
+      "level": 1,
+      "requirement_type": "external_core",
+      "sections": [
+        "3.2"
+      ],
+      "pages": [
+        69
+      ],
+      "criterion": "Подсчитывать различные элементы множества",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.2",
+          "printed_page": 69,
+          "pdf_page": 69,
+          "reason": "Число символов для заполнения позиции списка."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.2",
+        "printed_page": 69,
+        "pdf_page": 69,
+        "reason": "Число символов для заполнения позиции списка."
+      },
+      "min_level": 1,
+      "reason": "Для числа вариантов; формулы подсчёта по описанию обучаются далее.",
+      "coverage_note": "Для числа вариантов; формулы подсчёта по описанию обучаются далее."
+    },
+    {
+      "elementary_id": "num.mul_div.computation",
+      "canonical_id": "num.mul_div",
+      "match": "exact",
+      "level": 1,
+      "requirement_type": "external_core",
+      "sections": [
+        "3.2"
+      ],
+      "pages": [
+        70
+      ],
+      "criterion": "Вычислять произведения и частные",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.2",
+          "printed_page": 70,
+          "pdf_page": 70,
+          "reason": "Произведение числа ветвей; далее факториальные отношения, с. 82, 86."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.2",
+        "printed_page": 70,
+        "pdf_page": 70,
+        "reason": "Произведение числа ветвей; далее факториальные отношения, с. 82, 86."
+      },
+      "min_level": 1,
+      "reason": "Для числового результата; не требует предварительного знания формул комбинаторики.",
+      "coverage_note": "Для числового результата; не требует предварительного знания формул комбинаторики."
+    },
+    {
+      "elementary_id": "num.powers.integer_exponents",
+      "canonical_id": "num.powers",
+      "match": "exact",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "3.2"
+      ],
+      "pages": [
+        71
+      ],
+      "criterion": "Вычислять натуральные степени",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.2",
+          "printed_page": 71,
+          "pdf_page": 71,
+          "reason": "Пример 3.1: подсчёт номеров как повторяющегося произведения."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.2",
+        "printed_page": 71,
+        "pdf_page": 71,
+        "reason": "Пример 3.1: подсчёт номеров как повторяющегося произведения."
+      },
+      "min_level": 1,
+      "reason": "Для компактной записи и вычисления; произведение допустимо вместо степени.",
+      "coverage_note": "Для компактной записи и вычисления; произведение допустимо вместо степени."
+    },
+    {
+      "elementary_id": "num.add_sub.computation",
+      "canonical_id": "num.add_sub",
+      "match": "exact",
+      "level": 1,
+      "requirement_type": "external_core",
+      "sections": [
+        "3.2",
+        "3.3"
+      ],
+      "pages": [
+        73,
+        75,
+        77
+      ],
+      "criterion": "Складывать и вычитать целые количества",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.2",
+          "printed_page": 73,
+          "pdf_page": 73,
+          "reason": "Пример 3.3(c,d): сложение числа типов и вычитание нежелательных списков."
+        },
+        {
+          "chapter": 3,
+          "section": "3.3",
+          "printed_page": 75,
+          "pdf_page": 75,
+          "reason": "Сумма мощностей непересекающихся случаев."
+        },
+        {
+          "chapter": 3,
+          "section": "3.3",
+          "printed_page": 77,
+          "pdf_page": 77,
+          "reason": "Разность мощностей вложенных множеств."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.2",
+        "printed_page": 73,
+        "pdf_page": 73,
+        "reason": "Пример 3.3(c,d): сложение числа типов и вычитание нежелательных списков."
+      },
+      "min_level": 1,
+      "reason": "Базовые операции; сам выбор комбинаторного правила вводится здесь.",
+      "coverage_note": "Базовые операции; сам выбор комбинаторного правила вводится здесь."
+    },
+    {
+      "elementary_id": "set.subset.inclusion",
+      "canonical_id": "set.subset",
+      "match": "exact",
+      "level": 1,
+      "requirement_type": "external_core",
+      "sections": [
+        "3.3"
+      ],
+      "pages": [
+        77
+      ],
+      "criterion": "Проверять включение",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.3",
+          "printed_page": 77,
+          "pdf_page": 77,
+          "reason": "Условие X ⊆ U в правиле вычитания."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.3",
+        "printed_page": 77,
+        "pdf_page": 77,
+        "reason": "Условие X ⊆ U в правиле вычитания."
+      },
+      "min_level": 1,
+      "reason": "Необходимо понимать вложенность исключаемого класса, не доказывать произвольные включения.",
+      "coverage_note": "Необходимо понимать вложенность исключаемого класса, не доказывать произвольные включения."
+    },
+    {
+      "elementary_id": "set.operations.difference",
+      "canonical_id": "set.operations",
+      "match": "exact",
+      "level": 1,
+      "requirement_type": "external_core",
+      "sections": [
+        "3.3"
+      ],
+      "pages": [
+        77
+      ],
+      "criterion": "Читать разность множеств",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.3",
+          "printed_page": 77,
+          "pdf_page": 77,
+          "reason": "U−X в факте 3.3."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.3",
+        "printed_page": 77,
+        "pdf_page": 77,
+        "reason": "U−X в факте 3.3."
+      },
+      "min_level": 1,
+      "reason": "Разность как множество уже известна; формула для её мощности новая.",
+      "coverage_note": "Разность как множество уже известна; формула для её мощности новая."
+    },
+    {
+      "elementary_id": "set.operations.union_intersection",
+      "canonical_id": "set.operations",
+      "match": "exact",
+      "level": 1,
+      "requirement_type": "external_core",
+      "sections": [
+        "3.3",
+        "3.7"
+      ],
+      "pages": [
+        75,
+        93
+      ],
+      "criterion": "Читать объединение и пересечение",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.3",
+          "printed_page": 75,
+          "pdf_page": 75,
+          "reason": "Объединение непересекающихся классов."
+        },
+        {
+          "chapter": 3,
+          "section": "3.7",
+          "printed_page": 93,
+          "pdf_page": 93,
+          "reason": "Объединение и пересечение в формуле включений-исключений."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.3",
+        "printed_page": 75,
+        "pdf_page": 75,
+        "reason": "Объединение непересекающихся классов."
+      },
+      "min_level": 1,
+      "reason": "Нужно интерпретировать операции, не предварительно знать формулу мощностей.",
+      "coverage_note": "Нужно интерпретировать операции, не предварительно знать формулу мощностей."
+    },
+    {
+      "elementary_id": "logic.props.disjunction",
+      "canonical_id": "logic.props",
+      "match": "partial",
+      "level": null,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "3.2"
+      ],
+      "pages": [
+        74
+      ],
+      "criterion": "Понимать условие «и», «или», «не»",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.2",
+          "printed_page": 74,
+          "pdf_page": 74,
+          "reason": "Упр. 5(d): условие на вторую или четвёртую позицию."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.2",
+        "printed_page": 74,
+        "pdf_page": 74,
+        "reason": "Упр. 5(d): условие на вторую или четвёртую позицию."
+      },
+      "min_level": null,
+      "reason": "Нужно включающее чтение «или»; таблица истинности не требуется.",
+      "coverage_note": "Нужно включающее чтение «или»; таблица истинности не требуется."
+    },
+    {
+      "elementary_id": "logic.props.conjunction",
+      "canonical_id": "logic.props",
+      "match": "partial",
+      "level": null,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "3.2"
+      ],
+      "pages": [
+        74
+      ],
+      "criterion": "Читать одновременные ограничения",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.2",
+          "printed_page": 74,
+          "pdf_page": 74,
+          "reason": "Упр. 5(c), 6: одновременные ограничения на позиции и исходы."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.2",
+        "printed_page": 74,
+        "pdf_page": 74,
+        "reason": "Упр. 5(c), 6: одновременные ограничения на позиции и исходы."
+      },
+      "min_level": null,
+      "reason": "Составное условие нужно правильно прочитать; символическая формализация необязательна.",
+      "coverage_note": "Составное условие нужно правильно прочитать; символическая формализация необязательна."
+    },
+    {
+      "elementary_id": "logic.props.negation",
+      "canonical_id": "logic.props",
+      "match": "partial",
+      "level": null,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "3.2",
+        "3.3"
+      ],
+      "pages": [
+        73,
+        77
+      ],
+      "criterion": "Читать отрицание условия",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.2",
+          "printed_page": 73,
+          "pdf_page": 73,
+          "reason": "Пример 3.3(d): списки с E и без E."
+        },
+        {
+          "chapter": 3,
+          "section": "3.3",
+          "printed_page": 77,
+          "pdf_page": 77,
+          "reason": "Выбор всех случаев за вычетом нежелательных."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.2",
+        "printed_page": 73,
+        "pdf_page": 73,
+        "reason": "Пример 3.3(d): списки с E и без E."
+      },
+      "min_level": null,
+      "reason": "Нужен смысл противоположного условия, а не все законы логики.",
+      "coverage_note": "Нужен смысл противоположного условия, а не все законы логики."
+    },
+    {
+      "elementary_id": "num.natural.place_value",
+      "canonical_id": "num.natural",
+      "match": "partial",
+      "level": null,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "3.3"
+      ],
+      "pages": [
+        76
+      ],
+      "criterion": "Читать десятичную запись числа",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.3",
+          "printed_page": 76,
+          "pdf_page": 76,
+          "reason": "Пример 3.6: пятизначное чётное число, первая цифра ненулевая."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.3",
+        "printed_page": 76,
+        "pdf_page": 76,
+        "reason": "Пример 3.6: пятизначное чётное число, первая цифра ненулевая."
+      },
+      "min_level": null,
+      "reason": "Только задачи о числах, в отличие от строк с ведущим нулём.",
+      "coverage_note": "Только задачи о числах, в отличие от строк с ведущим нулём."
+    },
+    {
+      "elementary_id": "num.divisibility.divisibility_remainder",
+      "canonical_id": "num.divisibility",
+      "match": "exact",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "3.2",
+        "3.3",
+        "3.9"
+      ],
+      "pages": [
+        74,
+        76,
+        105
+      ],
+      "criterion": "Использовать чётность, делимость и остатки",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.2",
+          "printed_page": 74,
+          "pdf_page": 74,
+          "reason": "Упр. 6: нечётное число на кости."
+        },
+        {
+          "chapter": 3,
+          "section": "3.3",
+          "printed_page": 76,
+          "pdf_page": 76,
+          "reason": "Пример 3.6: чётная последняя цифра."
+        },
+        {
+          "chapter": 3,
+          "section": "3.9",
+          "printed_page": 105,
+          "pdf_page": 105,
+          "reason": "Упр. 1: пять классов остатков."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.2",
+        "printed_page": 74,
+        "pdf_page": 74,
+        "reason": "Упр. 6: нечётное число на кости."
+      },
+      "min_level": 1,
+      "reason": "Для задач о цифрах и классах остатков; не для всех разделов.",
+      "coverage_note": "Для задач о цифрах и классах остатков; не для всех разделов."
+    },
+    {
+      "elementary_id": "num.fractions.equivalence_comparison",
+      "canonical_id": "num.fractions",
+      "match": "exact",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "3.4"
+      ],
+      "pages": [
+        82
+      ],
+      "criterion": "Сокращать числовые дроби",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.4",
+          "printed_page": 82,
+          "pdf_page": 82,
+          "reason": "Вывод P(n,k) через сокращение факториальных произведений."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.4",
+        "printed_page": 82,
+        "pdf_page": 82,
+        "reason": "Вывод P(n,k) через сокращение факториальных произведений."
+      },
+      "min_level": 1,
+      "reason": "Для факториальной записи; прямое перемножение является альтернативой.",
+      "coverage_note": "Для факториальной записи; прямое перемножение является альтернативой."
+    },
+    {
+      "elementary_id": "alg.rational.fraction_transformations",
+      "canonical_id": "alg.rational",
+      "match": "partial",
+      "level": null,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "3.4",
+        "3.6"
+      ],
+      "pages": [
+        82,
+        92
+      ],
+      "criterion": "Сокращать символические дроби",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.4",
+          "printed_page": 82,
+          "pdf_page": 82,
+          "reason": "Факториальное отношение и сокращение общих множителей."
+        },
+        {
+          "chapter": 3,
+          "section": "3.6",
+          "printed_page": 92,
+          "pdf_page": 92,
+          "reason": "Упр. 8, 10, 12: тождества коэффициентов."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.4",
+        "printed_page": 82,
+        "pdf_page": 82,
+        "reason": "Факториальное отношение и сокращение общих множителей."
+      },
+      "min_level": null,
+      "reason": "Для алгебраического пути; комбинаторное доказательство допустимо, кроме задания с явно требуемой формулой.",
+      "coverage_note": "Для алгебраического пути; комбинаторное доказательство допустимо, кроме задания с явно требуемой формулой."
+    },
+    {
+      "elementary_id": "set.power.construction",
+      "canonical_id": "set.power",
+      "match": "exact",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "3.5"
+      ],
+      "pages": [
+        88
+      ],
+      "criterion": "Читать булеан",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.5",
+          "printed_page": 88,
+          "pdf_page": 88,
+          "reason": "Упр. 4, 6, 7: обозначение P(B), семейства подмножеств."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.5",
+        "printed_page": 88,
+        "pdf_page": 88,
+        "reason": "Упр. 4, 6, 7: обозначение P(B), семейства подмножеств."
+      },
+      "min_level": 1,
+      "reason": "Для задач в обозначениях главы 1; не требуется перечислять все подмножества для формулы сочетаний.",
+      "coverage_note": "Для задач в обозначениях главы 1; не требуется перечислять все подмножества для формулы сочетаний."
+    },
+    {
+      "elementary_id": "alg.expand.distributive_expansion",
+      "canonical_id": "alg.expand",
+      "match": "exact",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "3.6"
+      ],
+      "pages": [
+        91
+      ],
+      "criterion": "Раскрывать скобки и собирать подобные",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.6",
+          "printed_page": 91,
+          "pdf_page": 91,
+          "reason": "Раскрытие произведения одинаковых двучленов."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.6",
+        "printed_page": 91,
+        "pdf_page": 91,
+        "reason": "Раскрытие произведения одинаковых двучленов."
+      },
+      "min_level": 1,
+      "reason": "Для понимания вывода бинома; вычисление отдельного коэффициента возможно напрямую.",
+      "coverage_note": "Для понимания вывода бинома; вычисление отдельного коэффициента возможно напрямую."
+    },
+    {
+      "elementary_id": "alg.polynomial.standard_form_degree",
+      "canonical_id": "alg.polynomial",
+      "match": "exact",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "3.6"
+      ],
+      "pages": [
+        91
+      ],
+      "criterion": "Распознавать коэффициент и степень",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.6",
+          "printed_page": 91,
+          "pdf_page": 91,
+          "reason": "Связь строки Паскаля с коэффициентами степеней двучлена."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.6",
+        "printed_page": 91,
+        "pdf_page": 91,
+        "reason": "Связь строки Паскаля с коэффициентами степеней двучлена."
+      },
+      "min_level": 1,
+      "reason": "Нужно читать одночлен и степень при поиске коэффициента.",
+      "coverage_note": "Нужно читать одночлен и степень при поиске коэффициента."
+    },
+    {
+      "elementary_id": "alg.sigma.indexing",
+      "canonical_id": "alg.sigma",
+      "match": "exact",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "3.6",
+        "3.10"
+      ],
+      "pages": [
+        91,
+        107
+      ],
+      "criterion": "Читать индексированную сумму",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.6",
+          "printed_page": 91,
+          "pdf_page": 91,
+          "reason": "Теорема 3.1 в записи суммы."
+        },
+        {
+          "chapter": 3,
+          "section": "3.10",
+          "printed_page": 107,
+          "pdf_page": 107,
+          "reason": "Двойной подсчёт суммы квадратов коэффициентов."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.6",
+        "printed_page": 91,
+        "pdf_page": 91,
+        "reason": "Теорема 3.1 в записи суммы."
+      },
+      "min_level": 1,
+      "reason": "Для компактной записи; развёрнутая сумма допустима.",
+      "coverage_note": "Для компактной записи; развёрнутая сумма допустима."
+    },
+    {
+      "elementary_id": "set.complement.complement",
+      "canonical_id": "set.complement",
+      "match": "exact",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "3.3",
+        "3.10"
+      ],
+      "pages": [
+        77,
+        106
+      ],
+      "criterion": "Выбирать дополнение подмножества",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.3",
+          "printed_page": 77,
+          "pdf_page": 77,
+          "reason": "Правило вычитания: дополнение X относительно U."
+        },
+        {
+          "chapter": 3,
+          "section": "3.10",
+          "printed_page": 106,
+          "pdf_page": 106,
+          "reason": "Пример 3.27: соответствие X и S−X."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.3",
+        "printed_page": 77,
+        "pdf_page": 77,
+        "reason": "Правило вычитания: дополнение X относительно U."
+      },
+      "min_level": 1,
+      "reason": "Для доказательства симметрии через дополнение; альтернативный путь — факториалы.",
+      "coverage_note": "Для доказательства симметрии через дополнение; альтернативный путь — факториалы."
+    },
+    {
+      "elementary_id": "num.divisibility.prime_factorization",
+      "canonical_id": "num.divisibility",
+      "match": "partial",
+      "level": null,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "3.4"
+      ],
+      "pages": [
+        83
+      ],
+      "criterion": "Разлагать на простые множители",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.4",
+          "printed_page": 83,
+          "pdf_page": 83,
+          "reason": "Упр. 6: число конечных нулей 100!."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.4",
+        "printed_page": 83,
+        "pdf_page": 83,
+        "reason": "Упр. 6: число конечных нулей 100!."
+      },
+      "min_level": null,
+      "reason": "Для эффективного подсчёта множителей 5 и 2; конкретная техника не обязательна, можно считать кратности напрямую.",
+      "coverage_note": "Для эффективного подсчёта множителей 5 и 2; конкретная техника не обязательна, можно считать кратности напрямую."
+    },
+    {
+      "elementary_id": "alg.ineq.relation_symbolization",
+      "canonical_id": "alg.ineq",
+      "match": "exact",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "3.4",
+        "3.9"
+      ],
+      "pages": [
+        81,
+        104
+      ],
+      "criterion": "Читать и преобразовывать числовые границы",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.4",
+          "printed_page": 81,
+          "pdf_page": 81,
+          "reason": "Условие k ≤ |X|."
+        },
+        {
+          "chapter": 3,
+          "section": "3.9",
+          "printed_page": 104,
+          "pdf_page": 104,
+          "reason": "Порог n/4 > 12."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.4",
+        "printed_page": 81,
+        "pdf_page": 81,
+        "reason": "Условие k ≤ |X|."
+      },
+      "min_level": 1,
+      "reason": "Граничные условия существенны в параметрических задачах; полное решение систем не требуется.",
+      "coverage_note": "Граничные условия существенны в параметрических задачах; полное решение систем не требуется."
+    },
+    {
+      "elementary_id": "geo.area.basic_formulas",
+      "canonical_id": "geo.area",
+      "match": "exact",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "3.9"
+      ],
+      "pages": [
+        105
+      ],
+      "criterion": "Площадь треугольника",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.9",
+          "printed_page": 105,
+          "pdf_page": 105,
+          "reason": "Пример 3.26: площадь четырёх малых треугольников."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.9",
+        "printed_page": 105,
+        "pdf_page": 105,
+        "reason": "Пример 3.26: площадь четырёх малых треугольников."
+      },
+      "min_level": 1,
+      "reason": "Только геометрическое применение; нужен вывод верхней границы площади.",
+      "coverage_note": "Только геометрическое применение; нужен вывод верхней границы площади."
+    },
+    {
+      "elementary_id": "geo.pythagoras.right_triangle",
+      "canonical_id": "geo.pythagoras",
+      "match": "exact",
+      "level": 1,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "3.9"
+      ],
+      "pages": [
+        105
+      ],
+      "criterion": "Теорема Пифагора для диагонали",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.9",
+          "printed_page": 105,
+          "pdf_page": 105,
+          "reason": "Упр. 4: пять точек в единичном квадрате, расстояние ≤ √2/2."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.9",
+        "printed_page": 105,
+        "pdf_page": 105,
+        "reason": "Упр. 4: пять точек в единичном квадрате, расстояние ≤ √2/2."
+      },
+      "min_level": 1,
+      "reason": "Для одного геометрического решения; можно использовать уже известную диагональ квадрата.",
+      "coverage_note": "Для одного геометрического решения; можно использовать уже известную диагональ квадрата."
+    },
+    {
+      "elementary_id": "calc.def_integral.integral_evaluation",
+      "canonical_id": "calc.def_integral",
+      "match": "partial",
+      "level": null,
+      "requirement_type": "external_contextual",
+      "sections": [
+        "3.4"
+      ],
+      "pages": [
+        84
+      ],
+      "criterion": "Несобственный интеграл и интегрирование по частям",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.4",
+          "printed_page": 84,
+          "pdf_page": 84,
+          "reason": "Упр. 18: Γ(x), вычисления для x=1,2,3,4."
+        }
+      ],
+      "first_use": {
+        "chapter": 3,
+        "section": "3.4",
+        "printed_page": 84,
+        "pdf_page": 84,
+        "reason": "Упр. 18: Γ(x), вычисления для x=1,2,3,4."
+      },
+      "min_level": null,
+      "reason": "Локальное дополнительное задание: обычный определённый интеграл покрывает лишь часть; необходимы также несобственные интегралы, предел и интегрирование по частям либо иной корректный способ.",
+      "coverage_note": "Локальное дополнительное задание: обычный определённый интеграл покрывает лишь часть; необходимы также несобственные интегралы, предел и интегрирование по частям либо иной корректный способ."
+    }
+  ],
+  "internal_transitions": [
+    {
+      "from_id": "comb.rules.product_rule",
+      "to_id": "comb.permutations.factorial_permutations",
+      "reason": "n! выводится перемножением числа вариантов.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.4",
+          "printed_page": 79,
+          "pdf_page": 79,
+          "reason": "n! выводится перемножением числа вариантов."
+        }
+      ]
+    },
+    {
+      "from_id": "comb.rules.product_rule",
+      "to_id": "comb.permutations.arrangements",
+      "reason": "P(n,k) выводится из числа вариантов позиций.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.4",
+          "printed_page": 82,
+          "pdf_page": 82,
+          "reason": "P(n,k) выводится из числа вариантов позиций."
+        }
+      ]
+    },
+    {
+      "from_id": "comb.rules.sum_rule",
+      "to_id": "comb.inclusion.partition_choice",
+      "reason": "Непересекающиеся случаи противопоставляются перекрывающимся.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.7",
+          "printed_page": 93,
+          "pdf_page": 93,
+          "reason": "Непересекающиеся случаи противопоставляются перекрывающимся."
+        }
+      ]
+    },
+    {
+      "from_id": "comb.permutations.arrangements",
+      "to_id": "comb.combinations.unordered_selection",
+      "reason": "Списки группируются по подмножествам.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.5",
+          "printed_page": 85,
+          "pdf_page": 85,
+          "reason": "Списки группируются по подмножествам."
+        }
+      ]
+    },
+    {
+      "from_id": "comb.combinations.unordered_selection",
+      "to_id": "comb.combinations.properties",
+      "reason": "Смысл коэффициента используется в рекурсии.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.6",
+          "printed_page": 90,
+          "pdf_page": 90,
+          "reason": "Смысл коэффициента используется в рекурсии."
+        }
+      ]
+    },
+    {
+      "from_id": "comb.combinations.properties",
+      "to_id": "comb.binomial.expansion",
+      "reason": "Строки треугольника дают коэффициенты; альтернативно прямой выбор множителей.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.6",
+          "printed_page": 91,
+          "pdf_page": 91,
+          "reason": "Строки треугольника дают коэффициенты; альтернативно прямой выбор множителей."
+        }
+      ]
+    },
+    {
+      "from_id": "comb.binomial.expansion",
+      "to_id": "comb.binomial.binomial_sums",
+      "reason": "Подстановка в тождество даёт суммы.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.6",
+          "printed_page": 92,
+          "pdf_page": 92,
+          "reason": "Подстановка в тождество даёт суммы."
+        }
+      ]
+    },
+    {
+      "from_id": "comb.combinations.unordered_selection",
+      "to_id": "comb.combinations.multiset_selection",
+      "reason": "Выбор позиций разделителей.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.8",
+          "printed_page": 98,
+          "pdf_page": 98,
+          "reason": "Выбор позиций разделителей."
+        }
+      ]
+    },
+    {
+      "from_id": "set.multisets.representation",
+      "to_id": "comb.combinations.multiset_selection",
+      "reason": "Мультимножество кодируется кратностями.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.8",
+          "printed_page": 97,
+          "pdf_page": 97,
+          "reason": "Мультимножество кодируется кратностями."
+        }
+      ]
+    },
+    {
+      "from_id": "set.multisets.representation",
+      "to_id": "comb.permutations.multiset_permutations",
+      "reason": "Фиксированные кратности определяют одинаковые элементы.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.8",
+          "printed_page": 100,
+          "pdf_page": 100,
+          "reason": "Фиксированные кратности определяют одинаковые элементы."
+        }
+      ]
+    },
+    {
+      "from_id": "comb.permutations.factorial_permutations",
+      "to_id": "comb.permutations.multiset_permutations",
+      "reason": "Маркированные элементы переставляются факториалом.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.8",
+          "printed_page": 101,
+          "pdf_page": 101,
+          "reason": "Маркированные элементы переставляются факториалом."
+        }
+      ]
+    },
+    {
+      "from_id": "num.round.floor_ceiling",
+      "to_id": "comb.existence.pigeonhole",
+      "reason": "Округление границы для усиленного принципа.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.9",
+          "printed_page": 103,
+          "pdf_page": 103,
+          "reason": "Округление границы для усиленного принципа."
+        }
+      ]
+    },
+    {
+      "from_id": "comb.combinations.properties",
+      "to_id": "comb.proofs.double_counting",
+      "reason": "Симметрия и рекурсия как образцы доказательств.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.10",
+          "printed_page": 106,
+          "pdf_page": 106,
+          "reason": "Симметрия и рекурсия как образцы доказательств."
+        }
+      ]
+    },
+    {
+      "from_id": "comb.rules.sum_rule",
+      "to_id": "comb.proofs.double_counting",
+      "reason": "Суммирование по k в двойном подсчёте.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.10",
+          "printed_page": 107,
+          "pdf_page": 107,
+          "reason": "Суммирование по k в двойном подсчёте."
+        }
+      ]
+    },
+    {
+      "from_id": "comb.rules.product_rule",
+      "to_id": "comb.proofs.double_counting",
+      "reason": "Произведение двух выборов в каждом случае.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "section": "3.10",
+          "printed_page": 107,
+          "pdf_page": 107,
+          "reason": "Произведение двух выборов в каждом случае."
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Индексация только главы 3; остальные главы, раздел ответов и решения каждого упражнения не проверялись.",
+    "Страницы PDF и печатная нумерация совпадают (68–108). Текстовый слой местами искажает дроби, символы карт/костей и индексы; использованы контекст и контрольные изображения страниц 90 и 105; не выполнена посимвольная визуальная сверка всех страниц.",
+    "Уровень означает ориентир глубины конкретного действия по черновой рубрике, не личную оценку, не гарантию покрытия всех компонентов L1–L3. Для новых proposal уровень null, рубрики проектные.",
+    "Карта содержит 140 канонических и 322 элементарных ID, все рубрики заполнены; экспертная валидация не зафиксирована. Исторические ID, abilities и review_candidates не считаются действующими элементарными ID.",
+    "Проверка дубликатов ограничена полным снимком карты данной версии; возможны иные модели декомпозиции. Предложения и рёбра не утверждены.",
+    "Задание 3.4.18 о Γ факультативно; область x>0 уточнена переводчиком. В 3.6.10 граница k=0 требует соглашения, n=0 отдельной оговорки; не расширять факториалы отрицательных чисел.",
+    "В геометрическом задании 3.9.6 необходим отдельный геометрический аргумент; глава не вводит теорию сфер. Формальная теория биекций/графов/вероятностей не является заявленным результатом.",
+    "Индекс утверждён для пилота по предоставленному отчёту и содержательному ревью; независимой сверки всех страниц не проводилось.",
+    "complete означает просмотр всех разделов, а не полное покрытие действующими карточками. Списки и общий подсчёт по равной кратности отложены; их частные действия отражены там, где есть соответствие.",
+    "Уровни новых карточек консервативно сопоставлены с текущими рубриками; floor/ceil покрыт частично (положительные аргументы). Уровень индекса не личная оценка.",
+    "Контекстные и упомянутые действия не являются обязательными предпосылками; внутренние переходы относятся к этой главе, не автоматически к глобальному графу."
+  ]
+}

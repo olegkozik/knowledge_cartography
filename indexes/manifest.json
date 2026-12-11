@@ -22,6 +22,12 @@
           "title": "Логика",
           "path": "indexes/hammack.book-of-proof.3.4.ru/ch02.json",
           "catalog_version": "mathematics-school-draft-0.1.5"
+        },
+        {
+          "number": 3,
+          "title": "Комбинаторика",
+          "path": "indexes/hammack.book-of-proof.3.4.ru/ch03.json",
+          "catalog_version": "mathematics-school-0.1.7"
         }
       ]
     }
