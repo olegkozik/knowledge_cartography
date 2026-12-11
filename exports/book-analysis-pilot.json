@@ -2,7 +2,7 @@
   "package_type": "knowledge_cartography_book_analysis",
   "task": "Выполни инструкции из этого JSON для анализа приложенного учебника. Сформируй паспорт книги и структурированный отчёт. Отдельно укажи отсутствующие на карте навыки и необходимые дополнения. Если PDF не приложен или недоступен, сообщи об этом и не выдумывай анализ.",
   "protocol_version": "0.1-pilot",
-  "catalog_version": "mathematics-school-0.1.6-label.1",
+  "catalog_version": "mathematics-school-0.1.7",
   "catalog_source_commit": null,
   "catalog_status": "working",
   "language": "ru",
@@ -274,14 +274,14 @@
       }
     ],
     "statistics": {
-      "canonical_count": 140,
+      "canonical_count": 143,
       "school_foundation_count": 80,
-      "cross_branch_count": 60,
-      "elementary_count": 322,
-      "canonical_edge_count": 241,
+      "cross_branch_count": 63,
+      "elementary_count": 328,
+      "canonical_edge_count": 245,
       "elementary_edge_count": 54,
       "conditional_edge_count": 11,
-      "level_rubric_count": 322,
+      "level_rubric_count": 328,
       "max_navigation_depth": 14,
       "validated_canonical_count": 0,
       "validated_elementary_count": 0,
@@ -373,12 +373,14 @@
         "source_mapping_status": "section_candidate_not_line_audited",
         "navigation_depth": 1,
         "applications_in_catalog": [
+          "num.numeral_systems",
           "num.add_sub",
           "num.signed",
           "set.cardinality",
           "stat.data",
           "logic.well_ordering",
-          "num.numeral_systems"
+          "set.multisets",
+          "comb.existence"
         ],
         "domain_id": "mathematics",
         "validated": false
@@ -554,8 +556,8 @@
         "source_mapping_status": "section_candidate_not_line_audited",
         "navigation_depth": 2,
         "applications_in_catalog": [
-          "num.mul_div",
-          "num.numeral_systems"
+          "num.numeral_systems",
+          "num.mul_div"
         ],
         "domain_id": "mathematics",
         "validated": false
@@ -709,14 +711,14 @@
         "source_mapping_status": "section_candidate_not_line_audited",
         "navigation_depth": 3,
         "applications_in_catalog": [
+          "num.numeral_systems",
           "num.measure",
           "num.order_ops",
           "num.fractions",
           "num.divisibility",
           "num.powers",
           "alg.expand",
-          "comb.rules",
-          "num.numeral_systems"
+          "comb.rules"
         ],
         "domain_id": "mathematics",
         "validated": false
@@ -936,7 +938,10 @@
               "1": false,
               "2": false,
               "3": false
-            }
+            },
+            "assessment_notes": [
+              "Число конечных нулей факториала требует показателей простых множителей и основания записи; не зачитывать автоматически из навыка перестановок. Общий навык подсчёта показателя в произведении — кандидат на отдельный аудит."
+            ]
           },
           {
             "id": "num.divisibility.gcd_lcm",
@@ -1466,6 +1471,110 @@
               "2": false,
               "3": false
             }
+          },
+          {
+            "id": "num.round.floor_ceiling",
+            "title": "Целая часть (floor) и округление вверх (ceil)",
+            "scope_note": "Точные функции floor и ceil: целые границы числа, в том числе отрицательные аргументы; не приближённое округление до разряда и не погрешность.",
+            "levels": {
+              "1": "Вычислять floor и ceil для положительных дробей, нуля и целых аргументов.",
+              "2": "Вычислять floor и ceil для отрицательных нецелых аргументов, переводить условия на floor/ceil в эквивалентные неравенства, проверять строгие границы.",
+              "3": "Решать составные параметрические условия с целочисленными границами и обосновывать эквивалентность."
+            },
+            "validated": false,
+            "level_validated": {
+              "1": false,
+              "2": false,
+              "3": false
+            },
+            "abilities": [
+              {
+                "key": "evaluate",
+                "criterion": "Вычислять floor и ceil, в том числе для отрицательных и целых аргументов.",
+                "validated": false
+              },
+              {
+                "key": "integer_boundary",
+                "criterion": "Различать целый и нецелый аргумент и проверять границы.",
+                "validated": false
+              },
+              {
+                "key": "translate",
+                "criterion": "Переводить условия на floor/ceil в эквивалентные строгие или нестрогие неравенства.",
+                "validated": false
+              },
+              {
+                "key": "minimum_integer",
+                "criterion": "Выбирать минимальное или максимальное допустимое целое с проверкой граничного значения.",
+                "validated": false
+              }
+            ],
+            "assessment_notes": [
+              "Для целого m: ceil(x)≥m ⇔ x>m−1; floor(x)≤m ⇔ x<m+1. Для отрицательных аргументов floor округляет вниз, не к нулю. Отрицательные аргументы расширяют материал главы."
+            ],
+            "content_review": {
+              "reviewer": "ИИ-преподаватель GPT-6.2",
+              "reviewed_at": "2026-12-11",
+              "kind": "ai_subject_review",
+              "reference": "Ревью индекса главы 3 Хаммака; решение владельца №6"
+            },
+            "proposal_source": {
+              "proposal_id": "proposal.num.floor_ceiling",
+              "book": {
+                "title": "Книга доказательств",
+                "authors": [
+                  "Ричард Хаммак (Richard Hammack)"
+                ],
+                "edition": "Третье издание, версия 3.4; русский перевод",
+                "language": "ru"
+              },
+              "evidence": [
+                {
+                  "chapter": 3,
+                  "section": "3.9",
+                  "printed_page": 102,
+                  "pdf_page": 102,
+                  "reason": "Ввод floor/ceil и примеры."
+                },
+                {
+                  "chapter": 3,
+                  "section": "3.9",
+                  "printed_page": 103,
+                  "pdf_page": 103,
+                  "reason": "Факт 3.9."
+                },
+                {
+                  "chapter": 3,
+                  "section": "3.9",
+                  "printed_page": 104,
+                  "pdf_page": 104,
+                  "reason": "Пример 3.25: ceil(n/4)≥13."
+                }
+              ],
+              "scope": "Точные функции floor и ceil: целые границы числа, в том числе отрицательные аргументы; не приближённое округление до разряда и не погрешность.",
+              "action": "Вычислять floor/ceil и переводить их условия в целочисленные границы.",
+              "report_catalog_version": "mathematics-school-0.1.6-label.1"
+            },
+            "prerequisite_proposals": [
+              {
+                "original_id": "num.natural.comparison",
+                "id": "num.natural.comparison",
+                "reason": "Сравнение целых границ в положительном случае.",
+                "basis": "inferred",
+                "confidence": "high",
+                "at_level": null,
+                "min_level": null
+              },
+              {
+                "original_id": "alg.ineq.relation_symbolization",
+                "id": "alg.ineq.relation_symbolization",
+                "reason": "Условие на границы.",
+                "basis": "inferred",
+                "confidence": "high",
+                "at_level": null,
+                "min_level": null
+              }
+            ]
           }
         ],
         "prerequisites": [
@@ -7226,7 +7335,8 @@
           "set.membership",
           "set.cartesian",
           "comb.graphs",
-          "set.russell_paradox"
+          "set.russell_paradox",
+          "set.multisets"
         ],
         "domain_id": "mathematics",
         "validated": false
@@ -7349,7 +7459,10 @@
               "1": false,
               "2": false,
               "3": false
-            }
+            },
+            "assessment_notes": [
+              "При подсчёте вычитанием определить универсум U и исключаемый класс X⊆U, проверить вложенность и вычислить |U|−|X|. Отдельно диагностировать саму операцию над множествами; не удваивать свидетельства."
+            ]
           }
         ],
         "prerequisites": [
@@ -7381,7 +7494,8 @@
         "applications_in_catalog": [
           "set.cartesian",
           "comb.inclusion",
-          "comb.rules"
+          "comb.rules",
+          "comb.proofs"
         ],
         "domain_id": "mathematics",
         "validated": false
@@ -9382,7 +9496,10 @@
               "1": false,
               "2": false,
               "3": false
-            }
+            },
+            "assessment_notes": [
+              "Построение дерева последовательного выбора само по себе не подтверждает связность, единственность пути и формулу числа рёбер; для диагностики выбора использовать comb.rules.product_rule."
+            ]
           }
         ],
         "prerequisites": [
@@ -9434,7 +9551,10 @@
               "1": false,
               "2": false,
               "3": false
-            }
+            },
+            "assessment_notes": [
+              "Глава 3 учит двум и трём классам. Проверять знаки, пересечения и кратность; не считать общий принцип для произвольного числа классов проверенным только по этим задачам."
+            ]
           },
           {
             "id": "comb.inclusion.partition_choice",
@@ -9524,7 +9644,11 @@
               "1": false,
               "2": false,
               "3": false
-            }
+            },
+            "assessment_notes": [
+              "Для одного произведения число допустимых продолжений на каждом шаге должно быть одинаковым для всех допустимых префиксов этой длины (независимость самих выборов не требуется). При неоднородном ветвлении использовать сумму по ветвям или разбиение.",
+              "L2–L3: проверять выделение шагов, постоянство числа продолжений, контроль повторов, полноту и уникальность кодирования. Дерево выбора — способ моделирования, не доказательство свойств графовых деревьев."
+            ]
           }
         ],
         "prerequisites": [
@@ -9584,7 +9708,10 @@
               "1": false,
               "2": false,
               "3": false
-            }
+            },
+            "assessment_notes": [
+              "Учитывать 0!=1 и пустую перестановку, различать вычисление факториала и выбор модели; блоки, чередование и ограничения требуют обоснования. Большое число не повышает уровень само по себе; конечные нули факториала — отдельное действие делимости."
+            ]
           },
           {
             "id": "comb.permutations.arrangements",
@@ -9600,7 +9727,119 @@
               "1": false,
               "2": false,
               "3": false
-            }
+            },
+            "assessment_notes": [
+              "Различать произвольное возвращение, выбор без возвращения и фиксированные кратности (новый отдельный навык). k>n даёт ноль только без возвращения; порядок результата не равен порядку физических действий."
+            ]
+          },
+          {
+            "id": "comb.permutations.multiset_permutations",
+            "title": "Перестановки с повторяющимися элементами",
+            "scope_note": "Упорядочивания полного мультимножества с заданными кратностями; не произвольные размещения с возвращением.",
+            "levels": {
+              "1": "Вычислить число перестановок при известных кратностях.",
+              "2": "Самостоятельно извлечь кратности из условия и объяснить деление на перестановки одинаковых элементов либо последовательный выбор позиций.",
+              "3": "Обосновать общий подсчёт, учитывать нулевые кратности и дополнительные условия разбиением на случаи."
+            },
+            "validated": false,
+            "level_validated": {
+              "1": false,
+              "2": false,
+              "3": false
+            },
+            "abilities": [
+              {
+                "key": "multiplicities",
+                "criterion": "Выделять фиксированные кратности и сверять их сумму.",
+                "validated": false
+              },
+              {
+                "key": "label_objects",
+                "criterion": "Маркировать одинаковые объекты для подсчёта маркированных перестановок.",
+                "validated": false
+              },
+              {
+                "key": "class_size",
+                "criterion": "Обосновывать одинаковую кратность маркировок результата либо последовательно выбирать позиции.",
+                "validated": false
+              },
+              {
+                "key": "compute",
+                "criterion": "Вычислять отношение факториалов, учитывать 0! и пустой случай.",
+                "validated": false
+              },
+              {
+                "key": "constraints",
+                "criterion": "Контролировать фиксированные кратности при дополнительных ограничениях и разбиении.",
+                "validated": false
+              }
+            ],
+            "assessment_notes": [
+              "При n=Σmᵢ и mᵢ≥0 число порядков равно n!/(∏mᵢ!). При n=0 — один пустой порядок. Общий навык равной кратности не обязателен: частная модель входит в карточку."
+            ],
+            "content_review": {
+              "reviewer": "ИИ-преподаватель GPT-6.2",
+              "reviewed_at": "2026-12-11",
+              "kind": "ai_subject_review",
+              "reference": "Ревью индекса главы 3 Хаммака; решение владельца №4"
+            },
+            "proposal_source": {
+              "proposal_id": "proposal.comb.multiset_permutations",
+              "book": {
+                "title": "Книга доказательств",
+                "authors": [
+                  "Ричард Хаммак (Richard Hammack)"
+                ],
+                "edition": "Третье издание, версия 3.4; русский перевод",
+                "language": "ru"
+              },
+              "evidence": [
+                {
+                  "chapter": 3,
+                  "section": "3.8",
+                  "printed_page": 100,
+                  "pdf_page": 100,
+                  "reason": "Маркировка двух одинаковых букв BOOK."
+                },
+                {
+                  "chapter": 3,
+                  "section": "3.8",
+                  "printed_page": 101,
+                  "pdf_page": 101,
+                  "reason": "Факт 3.8 и примеры 3.22–3.23."
+                },
+                {
+                  "chapter": 3,
+                  "section": "3.8",
+                  "printed_page": 102,
+                  "pdf_page": 102,
+                  "reason": "Упр. 14–18, 21."
+                }
+              ],
+              "scope": "Упорядочивания полного мультимножества с заданными кратностями; не произвольные размещения с возвращением.",
+              "action": "Подсчитывать различные порядки при фиксированных кратностях.",
+              "report_catalog_version": "mathematics-school-0.1.6-label.1"
+            },
+            "prerequisite_proposals": [
+              {
+                "original_id": "proposal.set.multiset_representation",
+                "id": "set.multisets.representation",
+                "reason": "Смысл кратности.",
+                "basis": "inferred",
+                "confidence": "high",
+                "at_level": null,
+                "min_level": null
+              },
+              {
+                "original_id": "comb.permutations.factorial_permutations",
+                "id": "comb.permutations.factorial_permutations",
+                "reason": "Факториал и перестановки маркированных объектов.",
+                "basis": "inferred",
+                "confidence": "high",
+                "at_level": null,
+                "min_level": null
+              }
+            ]
           }
         ],
         "prerequisites": [
@@ -9654,7 +9893,10 @@
               "1": false,
               "2": false,
               "3": false
-            }
+            },
+            "assessment_notes": [
+              "Сохранять область без повторений. При подсчёте строк с фиксированными единицами выделять выбор позиций; в обратных задачах обосновывать смысл коэффициента и допустимую область. Не зачитывать сочетания с повторениями автоматически."
+            ]
           },
           {
             "id": "comb.combinations.properties",
@@ -9670,7 +9912,138 @@
               "1": false,
               "2": false,
               "3": false
-            }
+            },
+            "assessment_notes": [
+              "Различать вычисление симметрии/краевых коэффициентов, построение строки Паскаля, алгебраический и комбинаторный вывод. Проверять индексы, границы параметров и метод, требуемый условием; общее доказательство вне специальных тождеств относится к comb.proofs.double_counting. Предложенная расширенная рубрика требует сопоставления прежних свидетельств; прежние L1–L3 сохранены."
+            ]
+          },
+          {
+            "id": "comb.combinations.multiset_selection",
+            "title": "Сочетания с повторениями: звёзды и черты",
+            "scope_note": "Неупорядоченный выбор с повторениями, распределения одинаковых объектов по различимым ящикам, целочисленная сумма и неубывающие списки; верхние ограничения через разбиение/включения-исключения. Не перестановки фиксированного мультимножества.",
+            "levels": {
+              "1": "Посчитать k-элементные мультимножества n типов при n≥1, объяснить число звёзд и черт.",
+              "2": "Самостоятельно свести распределение или сумму с нижними границами к неотрицательным компонентам; обработать простые ограничения запаса.",
+              "3": "Обосновать кодировку для неубывающих списков или параметрических ограничений, проверить граничные случаи и полноту сложного разбиения."
+            },
+            "validated": false,
+            "level_validated": {
+              "1": false,
+              "2": false,
+              "3": false
+            },
+            "abilities": [
+              {
+                "key": "recognize_model",
+                "criterion": "Распознавать неупорядоченный выбор с повторениями, задавать типы и общее число объектов.",
+                "validated": false
+              },
+              {
+                "key": "encode_decode",
+                "criterion": "Строить и обращать кодировку звёздами и чертами; обосновывать число позиций.",
+                "validated": false
+              },
+              {
+                "key": "empty_groups",
+                "criterion": "Учитывать нулевые компоненты, k=0 и n=1.",
+                "validated": false
+              },
+              {
+                "key": "lower_bounds",
+                "criterion": "Сдвигать нижние границы и проверять остаток.",
+                "validated": false
+              },
+              {
+                "key": "upper_bounds",
+                "criterion": "Обрабатывать ограничения запаса корректным разбиением или включениями-исключениями.",
+                "validated": false
+              },
+              {
+                "key": "nondecreasing",
+                "criterion": "Сопоставлять неубывающие списки с векторами кратностей или разностей и обосновывать обратимость.",
+                "validated": false
+              }
+            ],
+            "assessment_notes": [
+              "При n≥1, k≥0 число неотрицательных векторов кратностей равно C(n+k−1,k). При n=0 отдельно: один пустой выбор при k=0, иначе ноль. Верхние границы требуют отдельного обоснования."
+            ],
+            "content_review": {
+              "reviewer": "ИИ-преподаватель GPT-6.2",
+              "reviewed_at": "2026-12-11",
+              "kind": "ai_subject_review",
+              "reference": "Ревью индекса главы 3 Хаммака; решение владельца №3"
+            },
+            "proposal_source": {
+              "proposal_id": "proposal.comb.multiset_selection",
+              "book": {
+                "title": "Книга доказательств",
+                "authors": [
+                  "Ричард Хаммак (Richard Hammack)"
+                ],
+                "edition": "Третье издание, версия 3.4; русский перевод",
+                "language": "ru"
+              },
+              "evidence": [
+                {
+                  "chapter": 3,
+                  "section": "3.8",
+                  "printed_page": 97,
+                  "pdf_page": 97,
+                  "reason": "Кодирование мультимножеств разделителями."
+                },
+                {
+                  "chapter": 3,
+                  "section": "3.8",
+                  "printed_page": 98,
+                  "pdf_page": 98,
+                  "reason": "Факт 3.7 и пример 3.19."
+                },
+                {
+                  "chapter": 3,
+                  "section": "3.8",
+                  "printed_page": 99,
+                  "pdf_page": 99,
+                  "reason": "Примеры 3.20–3.21: сумма и неубывающий список."
+                },
+                {
+                  "chapter": 3,
+                  "section": "3.8",
+                  "printed_page": 101,
+                  "pdf_page": 101,
+                  "reason": "Упр. 1–10."
+                },
+                {
+                  "chapter": 3,
+                  "section": "3.8",
+                  "printed_page": 102,
+                  "pdf_page": 102,
+                  "reason": "Упр. 11–13, 19–20."
+                }
+              ],
+              "scope": "Неупорядоченный выбор с повторениями, распределения одинаковых объектов по различимым ящикам, целочисленная сумма и неубывающие списки; верхние ограничения через разбиение/включения-исключения. Не перестановки фиксированного мультимножества.",
+              "action": "Кодировать допустимые векторы кратностей звёздами и чертами и считать их сочетаниями.",
+              "report_catalog_version": "mathematics-school-0.1.6-label.1"
+            },
+            "prerequisite_proposals": [
+              {
+                "original_id": "proposal.set.multiset_representation",
+                "id": "set.multisets.representation",
+                "reason": "Типы и кратности для модели выбора.",
+                "basis": "inferred",
+                "confidence": "high",
+                "at_level": null,
+                "min_level": null
+              },
+              {
+                "original_id": "comb.combinations.unordered_selection",
+                "id": "comb.combinations.unordered_selection",
+                "reason": "Выбор позиций разделителей.",
+                "basis": "inferred",
+                "confidence": "high",
+                "at_level": null,
+                "min_level": null
+              }
+            ]
           }
         ],
         "prerequisites": [
@@ -9725,7 +10098,10 @@
               "1": false,
               "2": false,
               "3": false
-            }
+            },
+            "assessment_notes": [
+              "Отдельно проверять вывод общего члена, выбор индекса, степень, числовые множители и знак; вычисление C(n,k) не подтверждает остальную модель. Не переносить балл на общий навык многочленов."
+            ]
           },
           {
             "id": "comb.binomial.binomial_sums",
@@ -9741,7 +10117,10 @@
               "1": false,
               "2": false,
               "3": false
-            }
+            },
+            "assessment_notes": [
+              "Различать подстановку в бином и комбинаторный вывод взвешенных сумм. Проверять границы индекса и знак; совпадение результата не подтверждает требуемый метод."
+            ]
           }
         ],
         "prerequisites": [
@@ -10748,7 +11127,10 @@
               "1": false,
               "2": false,
               "3": false
-            }
+            },
+            "assessment_notes": [
+              "Факультативное задание о Γ не подтверждает владение несобственными интегралами; не вводить карточку гамма-функции без соответствующего источника."
+            ]
           },
           {
             "id": "calc.def_integral.area_accumulation",
@@ -11052,7 +11434,10 @@
               "1": false,
               "2": false,
               "3": false
-            }
+            },
+            "assessment_notes": [
+              "Конечное кодирование исходов монет, костей и карт не подтверждает освоение вероятностной меры, равновозможности и независимости; оценивать только наблюдаемое моделирование."
+            ]
           },
           {
             "id": "prob.space.event_operations",
@@ -12660,6 +13045,437 @@
         "navigation_depth": 3,
         "applications_in_catalog": [],
         "domain_id": "mathematics"
+      },
+      {
+        "id": "set.multisets",
+        "kind": "canonical",
+        "title": "Мультимножества",
+        "branch_id": "sets",
+        "scope": "school_curriculum_cross_branch",
+        "grade_band_estimate": null,
+        "profile_estimate": "extension",
+        "validated": false,
+        "children": [
+          {
+            "id": "set.multisets.representation",
+            "title": "Мультимножества: запись и кратности",
+            "scope_note": "Конечные мультимножества и их равенство по кратностям, мощность с повторениями. Не подсчёт семейства мультимножеств.",
+            "levels": {
+              "1": "Читать и записывать небольшое мультимножество, определять кратность и мощность.",
+              "2": "Переходить между мультимножеством и вектором кратностей, проверять равенство и отсутствие типов.",
+              "3": "Моделировать составную ситуацию, выбирать список, множество или мультимножество и обосновывать равенство, включая нулевые кратности."
+            },
+            "validated": false,
+            "level_validated": {
+              "1": false,
+              "2": false,
+              "3": false
+            },
+            "abilities": [
+              {
+                "key": "identify_types",
+                "criterion": "Определять типы объектов и отличать тип от вхождения.",
+                "validated": false
+              },
+              {
+                "key": "multiplicities",
+                "criterion": "Считать кратности каждого типа, включая нулевые в фиксированном алфавите.",
+                "validated": false
+              },
+              {
+                "key": "total_size",
+                "criterion": "Суммировать кратности, отличать мощность мультимножества от числа различных типов.",
+                "validated": false
+              },
+              {
+                "key": "representation",
+                "criterion": "Переходить между записью и вектором кратностей.",
+                "validated": false
+              },
+              {
+                "key": "equality",
+                "criterion": "Проверять равенство по кратностям независимо от порядка.",
+                "validated": false
+              }
+            ],
+            "assessment_notes": [
+              "Нулевая кратность соответствует отсутствию типа; равенство определяется кратностями по общей области типов, а не порядком перечисления."
+            ],
+            "content_review": {
+              "reviewer": "ИИ-преподаватель GPT-6.2",
+              "reviewed_at": "2026-12-11",
+              "kind": "ai_subject_review",
+              "reference": "Ревью индекса главы 3 Хаммака; решение владельца №2"
+            },
+            "proposal_source": {
+              "proposal_id": "proposal.set.multiset_representation",
+              "book": {
+                "title": "Книга доказательств",
+                "authors": [
+                  "Ричард Хаммак (Richard Hammack)"
+                ],
+                "edition": "Третье издание, версия 3.4; русский перевод",
+                "language": "ru"
+              },
+              "evidence": [
+                {
+                  "chapter": 3,
+                  "section": "3.8",
+                  "printed_page": 96,
+                  "pdf_page": 96,
+                  "reason": "Определение мультимножества, равенство, кратность, мощность и примеры перечисления."
+                }
+              ],
+              "scope": "Конечные мультимножества и их равенство по кратностям, мощность с повторениями. Не подсчёт семейства мультимножеств.",
+              "action": "Представлять объекты в виде мультимножества и восстанавливать вектор кратностей.",
+              "report_catalog_version": "mathematics-school-0.1.6-label.1"
+            },
+            "prerequisite_proposals": [
+              {
+                "original_id": "set.definition.representations",
+                "id": "set.definition.representations",
+                "reason": "Нужно отличать обычное множество.",
+                "basis": "inferred",
+                "confidence": "high",
+                "at_level": null,
+                "min_level": null
+              },
+              {
+                "original_id": "num.natural.counting",
+                "id": "num.natural.counting",
+                "reason": "Подсчёт вхождений.",
+                "basis": "inferred",
+                "confidence": "high",
+                "at_level": null,
+                "min_level": null
+              }
+            ]
+          }
+        ],
+        "prerequisites": [
+          {
+            "id": "set.definition",
+            "at_level": null,
+            "min_level": null,
+            "relation": "candidate",
+            "reason": "Навигационный кандидат по предметному ревью главы 3 Хаммака; обязательность и порог не утверждены."
+          },
+          {
+            "id": "num.natural",
+            "at_level": null,
+            "min_level": null,
+            "relation": "candidate",
+            "reason": "Навигационный кандидат по предметному ревью главы 3 Хаммака; обязательность и порог не утверждены."
+          }
+        ],
+        "applications_external": [],
+        "source_candidates": [],
+        "source_mapping_status": "book_report_candidate",
+        "navigation_depth": 2,
+        "applications_in_catalog": [],
+        "domain_id": "mathematics"
+      },
+      {
+        "id": "comb.existence",
+        "kind": "canonical",
+        "title": "Принципы существования в конечных моделях",
+        "branch_id": "counting",
+        "scope": "school_curriculum_cross_branch",
+        "grade_band_estimate": null,
+        "profile_estimate": "extension",
+        "validated": false,
+        "children": [
+          {
+            "id": "comb.existence.pigeonhole",
+            "title": "Принцип Дирихле и его усиление",
+            "scope_note": "Конечное распределение объектов по k≥1 классам, гарантированная занятость, пустые классы, порог гарантии и его точность. Не вероятностное ожидание и не равная кратность представлений.",
+            "levels": {
+              "1": "Применить простой или усиленный принцип к явно заданным объектам и ящикам, включая случай пустого ящика.",
+              "2": "Самостоятельно выбрать классификацию, найти гарантированный порог; для задачи о минимальности проверить его точность допустимым распределением.",
+              "3": "Построить нетривиальное разбиение (остатки, пары, геометрические области), учесть границы, обосновать существование или оптимальность."
+            },
+            "validated": false,
+            "level_validated": {
+              "1": false,
+              "2": false,
+              "3": false
+            },
+            "abilities": [
+              {
+                "key": "objects",
+                "criterion": "Выделять объекты и число классов k≥1.",
+                "validated": false
+              },
+              {
+                "key": "classify",
+                "criterion": "Задавать однозначное распределение по классам.",
+                "validated": false
+              },
+              {
+                "key": "bound",
+                "criterion": "Доказывать существование класса размера не меньше ceil(n/k) или не больше floor(n/k), не смешивать кванторы.",
+                "validated": false
+              },
+              {
+                "key": "threshold",
+                "criterion": "Определять минимальный порог гарантии и проверять точность контрпримером при необходимости.",
+                "validated": false
+              },
+              {
+                "key": "interpret",
+                "criterion": "Переводить вывод о классе в утверждение задачи и проверять ограничения.",
+                "validated": false
+              }
+            ],
+            "assessment_notes": [
+              "Для n≥0, k≥1: есть класс размера ≥ceil(n/k), и есть класс размера ≤floor(n/k). Для гарантии хотя бы r≥1 объектов в одном классе универсальный порог k(r−1)+1; точность зависит от допустимости распределения. floor/ceil — условная предпосылка усиленной формы."
+            ],
+            "content_review": {
+              "reviewer": "ИИ-преподаватель GPT-6.2",
+              "reviewed_at": "2026-12-11",
+              "kind": "ai_subject_review",
+              "reference": "Ревью индекса главы 3 Хаммака; решение владельца №7"
+            },
+            "proposal_source": {
+              "proposal_id": "proposal.comb.pigeonhole",
+              "book": {
+                "title": "Книга доказательств",
+                "authors": [
+                  "Ричард Хаммак (Richard Hammack)"
+                ],
+                "edition": "Третье издание, версия 3.4; русский перевод",
+                "language": "ru"
+              },
+              "evidence": [
+                {
+                  "chapter": 3,
+                  "section": "3.9",
+                  "printed_page": 102,
+                  "pdf_page": 102,
+                  "reason": "Вывод из среднего."
+                },
+                {
+                  "chapter": 3,
+                  "section": "3.9",
+                  "printed_page": 103,
+                  "pdf_page": 103,
+                  "reason": "Факты 3.9–3.10, пример 3.24."
+                },
+                {
+                  "chapter": 3,
+                  "section": "3.9",
+                  "printed_page": 104,
+                  "pdf_page": 104,
+                  "reason": "Пример 3.25 и проверка минимальности."
+                },
+                {
+                  "chapter": 3,
+                  "section": "3.9",
+                  "printed_page": 105,
+                  "pdf_page": 105,
+                  "reason": "Пример 3.26 и упр. 1–6."
+                }
+              ],
+              "scope": "Конечное распределение объектов по k≥1 классам, гарантированная занятость, пустые классы, порог гарантии и его точность. Не вероятностное ожидание и не равная кратность представлений.",
+              "action": "Строить классификацию и доказывать существование класса заданного размера с помощью принципа Дирихле.",
+              "report_catalog_version": "mathematics-school-0.1.6-label.1"
+            },
+            "prerequisite_proposals": [
+              {
+                "original_id": "num.mul_div.meaning_inverse",
+                "id": "num.mul_div.meaning_inverse",
+                "reason": "Отношение n/k.",
+                "basis": "inferred",
+                "confidence": "high",
+                "at_level": null,
+                "min_level": null
+              },
+              {
+                "original_id": "num.natural.counting",
+                "id": "num.natural.counting",
+                "reason": "Количество объектов и классов.",
+                "basis": "inferred",
+                "confidence": "high",
+                "at_level": null,
+                "min_level": null
+              },
+              {
+                "original_id": "proposal.num.floor_ceiling",
+                "id": "num.round.floor_ceiling",
+                "reason": "Для усиленной формы, не обязательно для простой n>k.",
+                "basis": "inferred",
+                "confidence": "high",
+                "at_level": null,
+                "min_level": null
+              }
+            ]
+          }
+        ],
+        "prerequisites": [
+          {
+            "id": "num.natural",
+            "at_level": null,
+            "min_level": null,
+            "relation": "candidate",
+            "reason": "Навигационный кандидат по предметному ревью главы 3 Хаммака; обязательность и порог не утверждены."
+          }
+        ],
+        "applications_external": [],
+        "source_candidates": [],
+        "source_mapping_status": "book_report_candidate",
+        "navigation_depth": 2,
+        "applications_in_catalog": [],
+        "domain_id": "mathematics"
+      },
+      {
+        "id": "comb.proofs",
+        "kind": "canonical",
+        "title": "Комбинаторные доказательства",
+        "branch_id": "counting",
+        "scope": "school_curriculum_cross_branch",
+        "grade_band_estimate": null,
+        "profile_estimate": "extension",
+        "validated": false,
+        "children": [
+          {
+            "id": "comb.proofs.double_counting",
+            "title": "Комбинаторное доказательство: двойной подсчёт и соответствие",
+            "scope_note": "Доказывать тождества интерпретацией обеих частей как мощности одного класса или через явное взаимно однозначное соответствие. Не всякое доказательство равенства и не только сочетания.",
+            "levels": {
+              "1": "В готовой модели объяснить, что считают обе части простого равенства, или проверить явную биекцию.",
+              "2": "Самостоятельно выбрать общую конечную модель и два подсчёта либо построить биекцию; обосновать соответствие и полноту.",
+              "3": "Построить доказательство нетипичного тождества с параметрами, вложенным выбором или взвешенной суммой; проверить границы и обратимость."
+            },
+            "validated": false,
+            "level_validated": {
+              "1": false,
+              "2": false,
+              "3": false
+            },
+            "abilities": [
+              {
+                "key": "interpret_sides",
+                "criterion": "Интерпретировать обе части равенства как конечные мощности.",
+                "validated": false
+              },
+              {
+                "key": "model",
+                "criterion": "Выбирать общий класс или строить биекцию.",
+                "validated": false
+              },
+              {
+                "key": "direct_count",
+                "criterion": "Подсчитывать общий класс одним способом.",
+                "validated": false
+              },
+              {
+                "key": "partition",
+                "criterion": "Разбивать на непересекающиеся исчерпывающие случаи, если выбран такой метод.",
+                "validated": false
+              },
+              {
+                "key": "verify",
+                "criterion": "Проверять отсутствие переучёта или явно задавать обратное соответствие.",
+                "validated": false
+              },
+              {
+                "key": "parameters",
+                "criterion": "Учитывать область параметров, индексы и веса через конечную модель.",
+                "validated": false
+              }
+            ],
+            "assessment_notes": [
+              "Двойной подсчёт одного класса и биекция двух классов — альтернативы; не требовать обе сразу. Симметрия и Паскаль как специальные тождества остаются в comb.combinations.properties; новый ID измеряет перенос метода на другие конечные модели. Самостоятельная эмпирическая проверка переноса ещё нужна."
+            ],
+            "content_review": {
+              "reviewer": "ИИ-преподаватель GPT-6.2",
+              "reviewed_at": "2026-12-11",
+              "kind": "ai_subject_review",
+              "reference": "Ревью индекса главы 3 Хаммака; решение владельца №8"
+            },
+            "proposal_source": {
+              "proposal_id": "proposal.comb.double_counting_proof",
+              "book": {
+                "title": "Книга доказательств",
+                "authors": [
+                  "Ричард Хаммак (Richard Hammack)"
+                ],
+                "edition": "Третье издание, версия 3.4; русский перевод",
+                "language": "ru"
+              },
+              "evidence": [
+                {
+                  "chapter": 3,
+                  "section": "3.10",
+                  "printed_page": 106,
+                  "pdf_page": 106,
+                  "reason": "Определение комбинаторного доказательства; пример 3.27."
+                },
+                {
+                  "chapter": 3,
+                  "section": "3.10",
+                  "printed_page": 107,
+                  "pdf_page": 107,
+                  "reason": "Пример 3.28: два подсчёта n-подмножеств."
+                },
+                {
+                  "chapter": 3,
+                  "section": "3.10",
+                  "printed_page": 108,
+                  "pdf_page": 108,
+                  "reason": "Упр. 4, 7–12: размещения, свёртки и взвешенные суммы."
+                }
+              ],
+              "scope": "Доказывать тождества интерпретацией обеих частей как мощности одного класса или через явное взаимно однозначное соответствие. Не всякое доказательство равенства и не только сочетания.",
+              "action": "Выбирать конечную модель для равенства, доказывать совпадение подсчитываемых объектов двумя методами.",
+              "report_catalog_version": "mathematics-school-0.1.6-label.1"
+            },
+            "prerequisite_proposals": [
+              {
+                "original_id": "comb.rules.sum_rule",
+                "id": "comb.rules.sum_rule",
+                "reason": "Для пути через разбиение.",
+                "basis": "inferred",
+                "confidence": "medium",
+                "at_level": null,
+                "min_level": null
+              },
+              {
+                "original_id": "comb.rules.product_rule",
+                "id": "comb.rules.product_rule",
+                "reason": "Для составных выборов; не для каждой биекции.",
+                "basis": "inferred",
+                "confidence": "medium",
+                "at_level": null,
+                "min_level": null
+              },
+              {
+                "original_id": "set.cardinality.element_count",
+                "id": "set.cardinality.element_count",
+                "reason": "Смысл равенства мощностей.",
+                "basis": "inferred",
+                "confidence": "medium",
+                "at_level": null,
+                "min_level": null
+              }
+            ]
+          }
+        ],
+        "prerequisites": [
+          {
+            "id": "set.cardinality",
+            "at_level": null,
+            "min_level": null,
+            "relation": "candidate",
+            "reason": "Навигационный кандидат по предметному ревью главы 3 Хаммака; обязательность и порог не утверждены."
+          }
+        ],
+        "applications_external": [],
+        "source_candidates": [],
+        "source_mapping_status": "book_report_candidate",
+        "navigation_depth": 4,
+        "applications_in_catalog": [],
+        "domain_id": "mathematics"
       }
     ],
     "elementary_dependency_candidates": [
@@ -14135,14 +14951,15 @@
       },
       "legacy_ids_retained": true,
       "coverage_policy": "legacy_scope_union_distinct_tasks",
-      "note": "dev.4: декомпозиция логических операций, разделение критериев и перенос импликации. Заменённые карточки только в revision.historical_skills, не canonical children. Старые отчёты принимаются с точной версией/хешем и исходными ID. Граф миграции транзитивный; оценки не переносятся. Двукратное покрытие прежнего индекса справочное; завершение главы по chapter_completion. Уровни abilities проектные. dev.5: добавлены два предметно утверждённых ИИ-преподавателем навыка без переноса оценок; старые рубрики не изменены, уточнения в assessment_notes; исторический индекс не переоценён. Смысловые ID: чистые переименования перечислены в pure_renames; личные ссылки переносятся только для них, не для разделённых критериев. Старые определения, версии и хеши сохраняются. В активных карточках статус черновика отсутствует.",
+      "note": "dev.4: декомпозиция логических операций, разделение критериев и перенос импликации. Заменённые карточки только в revision.historical_skills, не canonical children. Старые отчёты принимаются с точной версией/хешем и исходными ID. Граф миграции транзитивный; оценки не переносятся. Двукратное покрытие прежнего индекса справочное; завершение главы по chapter_completion. Уровни abilities проектные. dev.5: добавлены два предметно утверждённых ИИ-преподавателем навыка без переноса оценок; старые рубрики не изменены, уточнения в assessment_notes; исторический индекс не переоценён. Смысловые ID: чистые переименования перечислены в pure_renames; личные ссылки переносятся только для них, не для разделённых критериев. Старые определения, версии и хеши сохраняются. В активных карточках статус черновика отсутствует. 11.12: шесть принятых навыков главы 3 и три родителя; прежние ID и оцениваемые критерии неизменны. Минимальные метаданные перехода label.1 необходимы существующему kc_upgrade.py/валидатору до согласованного упрощения; новый архив снимка не создан.",
       "compatible_previous_versions": [
         "mathematics-school-draft-0.1.6-dev.4",
         "mathematics-school-draft-0.1.6-dev.3",
         "mathematics-school-draft-0.1.6-dev.2",
         "mathematics-school-draft-0.1.6-dev.1",
         "mathematics-school-draft-0.1.5",
-        "mathematics-school-0.1.6"
+        "mathematics-school-0.1.6",
+        "mathematics-school-0.1.6-label.1"
       ],
       "compatible_report_digests": {
         "mathematics-school-draft-0.1.6-dev.1": "df37ac18edb4ec2a6d3712ce155255ddeee17f2dab4d34dbd398b373db581bc5",
@@ -14151,7 +14968,8 @@
         "mathematics-school-draft-0.1.5": "a0af0b634a8b374eaafbe95baf8880c08e2fed40366e38c28aca7bfb254e4e49",
         "mathematics-school-draft-0.1.6-dev.4": "ffb44c60b6b0f9f5d0d9b1fe3e2164c42672c25137217e5448bed77ff6758b2d",
         "mathematics-school-draft-0.1.6-dev.5": "0c2da82b29b47d48e35f724696d1997429296bf8de053506db55eb2b60494316",
-        "mathematics-school-0.1.6": "06c26b42fac92c74224b68c9700b76197f15a572fb2be252c0298e834b088565"
+        "mathematics-school-0.1.6": "06c26b42fac92c74224b68c9700b76197f15a572fb2be252c0298e834b088565",
+        "mathematics-school-0.1.6-label.1": "c30af48d9e0b61d321623eaefe0d75f27ee150709cd2ae3b8c044e83757ceb4e"
       },
       "historical_skills": {
         "draft.logic.implies.s01": {
@@ -23585,6 +24403,330 @@
           "stat.summary.central_tendency",
           "stat.summary.dispersion",
           "stat.summary.quantiles"
+        ],
+        "mathematics-school-0.1.6-label.1": [
+          "alg.abs_eq.case_split",
+          "alg.abs_eq.geometric_interpretation",
+          "alg.arith_progression.finite_sum",
+          "alg.arith_progression.general_term",
+          "alg.complex.algebraic_form",
+          "alg.complex.polar_form",
+          "alg.equivalence.equivalent_transformations",
+          "alg.equivalence.identity_equation",
+          "alg.exp_eq.equations",
+          "alg.exp_eq.inequalities",
+          "alg.exp_eq.substitution",
+          "alg.expand.distributive_expansion",
+          "alg.expand.like_terms",
+          "alg.expr.modeling_substitution",
+          "alg.expr.variable_parameter",
+          "alg.factor.common_factor_grouping",
+          "alg.factor.factor_by_identities",
+          "alg.geom_progression.finite_sum",
+          "alg.geom_progression.general_term",
+          "alg.geom_progression.infinite_sum",
+          "alg.identities.cubic_identities",
+          "alg.identities.quadratic_identities",
+          "alg.ineq.relation_symbolization",
+          "alg.ineq.solving",
+          "alg.ineq.systems_unions",
+          "alg.linear.equation_modeling",
+          "alg.linear.isolate_unknown",
+          "alg.linear.solution_count",
+          "alg.log_eq.combined_methods",
+          "alg.log_eq.equations",
+          "alg.log_eq.inequalities",
+          "alg.logarithm.definition_domain",
+          "alg.logarithm.evaluation",
+          "alg.logarithm.properties_change",
+          "alg.logarithm.special_bases_conversion",
+          "alg.param.case_partition",
+          "alg.param.graphical_algebraic_method",
+          "alg.poly_eq.factoring_substitution",
+          "alg.poly_eq.integer_roots_multiplicity",
+          "alg.polynomial.operations",
+          "alg.polynomial.roots_division",
+          "alg.polynomial.standard_form_degree",
+          "alg.quadratic.reducible_equations",
+          "alg.quadratic.roots_discriminant",
+          "alg.quadratic.vieta",
+          "alg.radical_eq.condition_systems",
+          "alg.radical_eq.exponentiation",
+          "alg.radicals.domain",
+          "alg.radicals.expression_transformations",
+          "alg.rational.denominator_domain",
+          "alg.rational.fraction_transformations",
+          "alg.rational_eq.solving_on_domain",
+          "alg.rational_eq.transformation_choice",
+          "alg.sequences.properties",
+          "alg.sequences.representation",
+          "alg.sigma.indexing",
+          "alg.sigma.sum_transformations",
+          "alg.sign_chart.boundaries_multiplicity",
+          "alg.sign_chart.factor_signs",
+          "alg.systems.consistency",
+          "alg.systems.elimination",
+          "alg.systems.substitution",
+          "calc.antiderivative.meaning",
+          "calc.antiderivative.standard_antiderivatives",
+          "calc.chain.multilayer_composition",
+          "calc.chain.nesting",
+          "calc.continuity.continuity_discontinuities",
+          "calc.continuity.interval_properties",
+          "calc.def_integral.area_accumulation",
+          "calc.def_integral.integral_evaluation",
+          "calc.derivative.definition_tangent",
+          "calc.derivative.meaning",
+          "calc.diff_rules.basic_derivatives",
+          "calc.diff_rules.exp_log_trig_derivatives",
+          "calc.diff_rules.product_quotient",
+          "calc.extrema.extrema_optimization",
+          "calc.extrema.monotonicity_critical_points",
+          "calc.higher.interpretation",
+          "calc.higher.second_derivative",
+          "calc.limit.basic_evaluation",
+          "calc.limit.limit_meaning",
+          "calc.seq_limit.convergence",
+          "calc.seq_limit.standard_limits",
+          "comb.binomial.binomial_sums",
+          "comb.binomial.expansion",
+          "comb.combinations.properties",
+          "comb.combinations.unordered_selection",
+          "comb.graphs.graphs_paths",
+          "comb.graphs.trees",
+          "comb.inclusion.partition_choice",
+          "comb.inclusion.two_three_sets",
+          "comb.permutations.arrangements",
+          "comb.permutations.factorial_permutations",
+          "comb.rules.product_rule",
+          "comb.rules.sum_rule",
+          "fun.composition.composition_domain",
+          "fun.composition.order_evaluation",
+          "fun.definition.argument_value",
+          "fun.definition.single_valuedness",
+          "fun.domain.domain_from_formula",
+          "fun.domain.domain_from_representation",
+          "fun.exponential.family_properties",
+          "fun.exponential.graphs_models",
+          "fun.graph.coordinate_reading",
+          "fun.graph.plotting_interpretation",
+          "fun.inverse.formula_graph",
+          "fun.inverse.invertibility",
+          "fun.linear.coefficients",
+          "fun.linear.line_plotting",
+          "fun.logarithmic.composite_relationships",
+          "fun.logarithmic.graph_properties",
+          "fun.logarithmic.inverse_exponential",
+          "fun.piecewise.branch_selection",
+          "fun.piecewise.graph",
+          "fun.power.power_graphs",
+          "fun.power.root_graphs",
+          "fun.properties.monotonicity_extrema",
+          "fun.properties.periodicity_behavior",
+          "fun.properties.sign_symmetry",
+          "fun.quadratic.analysis",
+          "fun.quadratic.parabola",
+          "fun.range.range_from_formula",
+          "fun.range.range_from_graph",
+          "fun.rational.hyperbola",
+          "fun.rational.linear_fractional",
+          "fun.transform.scaling",
+          "fun.transform.shifts_reflections",
+          "geo.area.basic_formulas",
+          "geo.area.composite_figures",
+          "geo.basics.measurements_properties",
+          "geo.basics.objects",
+          "geo.circle.elements_tangents",
+          "geo.circle.inscribed_angles_figures",
+          "geo.circle.length_area",
+          "geo.construction.compass_straightedge",
+          "geo.construction.loci",
+          "geo.coord.distance_midpoint",
+          "geo.coord.line_circle",
+          "geo.parallel.parallelism",
+          "geo.parallel.perpendicularity",
+          "geo.polyhedra.structure",
+          "geo.polyhedra.surface_area",
+          "geo.polyhedra.volume",
+          "geo.pythagoras.converse",
+          "geo.pythagoras.right_triangle",
+          "geo.quadrilaterals.parallelogram_types",
+          "geo.quadrilaterals.polygon_angles",
+          "geo.quadrilaterals.trapezoid_midlines",
+          "geo.similarity.scale_proportions",
+          "geo.similarity.similarity_criteria",
+          "geo.solid_rel.perpendicular_projections",
+          "geo.solid_rel.relative_positions",
+          "geo.solid_rel.sections",
+          "geo.solids_round.composite_solids",
+          "geo.solids_round.cylinder_cone",
+          "geo.solids_round.sphere_ball",
+          "geo.spatial_coord.angles_planes",
+          "geo.spatial_coord.distance_3d",
+          "geo.transforms.invariants",
+          "geo.transforms.symmetry_translation",
+          "geo.triangles.angles_sides",
+          "geo.triangles.congruence",
+          "geo.triangles.special_lines",
+          "geo.trig.function_graphs",
+          "geo.trig.inverse_functions",
+          "geo.trig.radians_unit_circle",
+          "geo.trig_eq.basic_equations",
+          "geo.trig_eq.composite_equations",
+          "geo.trig_eq.inequalities",
+          "geo.trig_id.addition_reduction_formulas",
+          "geo.trig_id.basic_identities",
+          "geo.trig_triangle.side_ratios",
+          "geo.trig_triangle.triangle_solving",
+          "geo.trig_triangle.trigonometric_areas",
+          "la.det.determinant_2x2",
+          "la.det.system_application",
+          "la.dot.computation",
+          "la.dot.geometric_meaning",
+          "la.matrix.system_matrix",
+          "la.vector.coordinates",
+          "la.vector.operations",
+          "logic.contradiction.contrapositive_proof",
+          "logic.contradiction.negating_goal",
+          "logic.implies.conditions",
+          "logic.implies.contrapositive",
+          "logic.implies.converse",
+          "logic.implies.formula_equivalence",
+          "logic.implies.inverse",
+          "logic.induction.base_step",
+          "logic.induction.proposition_choice",
+          "logic.proof.counterexample",
+          "logic.proof.direct_inference",
+          "logic.proof.valid_inference",
+          "logic.props.biconditional",
+          "logic.props.compound_evaluation",
+          "logic.props.conjunction",
+          "logic.props.disjunction",
+          "logic.props.implication",
+          "logic.props.negation",
+          "logic.props.predicate",
+          "logic.props.proposition",
+          "logic.props.symbolization",
+          "logic.quantifiers.negation",
+          "logic.quantifiers.quantification",
+          "logic.well_ordering.least_element_principle",
+          "num.abs.absolute_value",
+          "num.abs.distance",
+          "num.add_sub.addition_properties",
+          "num.add_sub.computation",
+          "num.add_sub.meaning_inverse",
+          "num.decimals.decimal_operations",
+          "num.decimals.notation_conversion",
+          "num.decimals.repeating_decimals",
+          "num.divisibility.divisibility_remainder",
+          "num.divisibility.division_algorithm_proof",
+          "num.divisibility.gcd_lcm",
+          "num.divisibility.prime_factorization",
+          "num.fractions.addition_subtraction",
+          "num.fractions.equivalence_comparison",
+          "num.fractions.fraction_meaning",
+          "num.fractions.multiplication_division",
+          "num.intervals.notation",
+          "num.intervals.operations",
+          "num.measure.dimensions_modeling",
+          "num.measure.unit_conversion",
+          "num.modular.euclidean_algorithm_integer_problems",
+          "num.modular.residue_arithmetic",
+          "num.mul_div.computation",
+          "num.mul_div.meaning_inverse",
+          "num.mul_div.multiplication_properties",
+          "num.natural.comparison",
+          "num.natural.counting",
+          "num.natural.number_line",
+          "num.natural.place_value",
+          "num.numeral_systems.arithmetic",
+          "num.numeral_systems.conversion",
+          "num.numeral_systems.positional_notation",
+          "num.order_ops.efficient_calculation",
+          "num.order_ops.precedence",
+          "num.percent.percentage_change",
+          "num.percent.percentage_of_number",
+          "num.powers.exponent_rules",
+          "num.powers.integer_exponents",
+          "num.powers.rational_exponents",
+          "num.rational.classification",
+          "num.rational.mixed_computation",
+          "num.ratios.proportions",
+          "num.ratios.ratios_scale",
+          "num.real.comparison",
+          "num.real.number_sets",
+          "num.roots.principal_root",
+          "num.roots.radical_simplification",
+          "num.roots.root_power",
+          "num.round.rounding_error",
+          "num.round.scientific_notation",
+          "num.signed.number_line",
+          "num.signed.signed_operations",
+          "prob.axioms.addition_complement",
+          "prob.axioms.probability_frequency",
+          "prob.bayes.formula_application",
+          "prob.bayes.reverse_condition",
+          "prob.bernoulli.trial_model",
+          "prob.binomial.distribution_properties",
+          "prob.binomial.success_count_probabilities",
+          "prob.conditional.conditional_space",
+          "prob.conditional.multiplication_rule",
+          "prob.continuous.continuous_model",
+          "prob.count.combinatorial_probability",
+          "prob.count.equiprobable_model",
+          "prob.cov.correlation_coefficient",
+          "prob.cov.dependence",
+          "prob.expectation.interpretation",
+          "prob.expectation.weighted_mean",
+          "prob.exponential_dist.interval_probabilities",
+          "prob.exponential_dist.waiting_time_model",
+          "prob.gaussian.graphical_probabilities",
+          "prob.gaussian.shape_parameters",
+          "prob.geometric.measure_ratio",
+          "prob.geometric.uniform_model",
+          "prob.geometric_dist.tail_properties",
+          "prob.geometric_dist.waiting_for_success",
+          "prob.independence.disjointness_independence",
+          "prob.independence.independence_check",
+          "prob.joint.joint_table",
+          "prob.joint.variable_independence",
+          "prob.lln.frequency_mean",
+          "prob.lln.limitations",
+          "prob.rv.discrete_distribution",
+          "prob.rv.random_variable",
+          "prob.space.event_operations",
+          "prob.space.experiment_model",
+          "prob.total.marginalization",
+          "prob.total.partition",
+          "prob.variance.computation",
+          "prob.variance.transformations",
+          "set.cardinality.count_by_description",
+          "set.cardinality.element_count",
+          "set.cartesian.ordered_pairs",
+          "set.cartesian.product_cardinality",
+          "set.complement.complement",
+          "set.complement.complex_universes",
+          "set.definition.representations",
+          "set.definition.sets_as_objects",
+          "set.demorgan.justification",
+          "set.demorgan.transformations",
+          "set.membership.membership",
+          "set.membership.nested_elements",
+          "set.operations.difference",
+          "set.operations.indexed_family_operations",
+          "set.operations.union_intersection",
+          "set.power.cardinality",
+          "set.power.construction",
+          "set.russell_paradox.contradiction_explanation",
+          "set.subset.counterexample",
+          "set.subset.inclusion",
+          "stat.data.interpretation",
+          "stat.data.representation",
+          "stat.sample.random_selection",
+          "stat.sample.sample",
+          "stat.summary.central_tendency",
+          "stat.summary.dispersion",
+          "stat.summary.quantiles"
         ]
       },
       "completion_policy": "chapter-content-v1",
@@ -24597,6 +25739,232 @@
         "condition": "Ядро отрицания содержит числовое отношение.",
         "reason": "Проверка точного отрицания границы; не обязательный пререквизит любого квантора.",
         "source": "KC #9, ревью задач 8–10 главы 2 Хаммака"
+      },
+      {
+        "key": "hammack_ch3_2_set_definition_representations",
+        "kind": "dependency",
+        "status": "candidate",
+        "prerequisite_id": "set.definition.representations",
+        "dependent_id": "set.multisets.representation",
+        "relation": "helpful",
+        "prerequisite_level": null,
+        "dependent_level": null,
+        "condition": null,
+        "reason": "Нужно отличать обычное множество.; проверить необходимость и достаточность на независимых заданиях.",
+        "source": "Хаммак, глава 3; ревью 11.12.2026"
+      },
+      {
+        "key": "hammack_ch3_2_num_natural_counting",
+        "kind": "dependency",
+        "status": "candidate",
+        "prerequisite_id": "num.natural.counting",
+        "dependent_id": "set.multisets.representation",
+        "relation": "helpful",
+        "prerequisite_level": null,
+        "dependent_level": null,
+        "condition": null,
+        "reason": "Подсчёт вхождений.; проверить необходимость и достаточность на независимых заданиях.",
+        "source": "Хаммак, глава 3; ревью 11.12.2026"
+      },
+      {
+        "key": "hammack_ch3_3_set_multisets_representation",
+        "kind": "dependency",
+        "status": "candidate",
+        "prerequisite_id": "set.multisets.representation",
+        "dependent_id": "comb.combinations.multiset_selection",
+        "relation": "helpful",
+        "prerequisite_level": null,
+        "dependent_level": null,
+        "condition": null,
+        "reason": "Типы и кратности для модели выбора.; проверить необходимость и достаточность на независимых заданиях.",
+        "source": "Хаммак, глава 3; ревью 11.12.2026"
+      },
+      {
+        "key": "hammack_ch3_3_comb_combinations_unordered_selection",
+        "kind": "dependency",
+        "status": "candidate",
+        "prerequisite_id": "comb.combinations.unordered_selection",
+        "dependent_id": "comb.combinations.multiset_selection",
+        "relation": "helpful",
+        "prerequisite_level": null,
+        "dependent_level": null,
+        "condition": null,
+        "reason": "Выбор позиций разделителей.; проверить необходимость и достаточность на независимых заданиях.",
+        "source": "Хаммак, глава 3; ревью 11.12.2026"
+      },
+      {
+        "key": "hammack_ch3_4_set_multisets_representation",
+        "kind": "dependency",
+        "status": "candidate",
+        "prerequisite_id": "set.multisets.representation",
+        "dependent_id": "comb.permutations.multiset_permutations",
+        "relation": "helpful",
+        "prerequisite_level": null,
+        "dependent_level": null,
+        "condition": null,
+        "reason": "Смысл кратности.; проверить необходимость и достаточность на независимых заданиях.",
+        "source": "Хаммак, глава 3; ревью 11.12.2026"
+      },
+      {
+        "key": "hammack_ch3_4_comb_permutations_factorial_permutations",
+        "kind": "dependency",
+        "status": "candidate",
+        "prerequisite_id": "comb.permutations.factorial_permutations",
+        "dependent_id": "comb.permutations.multiset_permutations",
+        "relation": "conditional",
+        "prerequisite_level": null,
+        "dependent_level": null,
+        "condition": "Факториал и перестановки маркированных объектов.",
+        "reason": "Факториал и перестановки маркированных объектов.; проверить необходимость и достаточность на независимых заданиях.",
+        "source": "Хаммак, глава 3; ревью 11.12.2026"
+      },
+      {
+        "key": "hammack_ch3_6_num_natural_comparison",
+        "kind": "dependency",
+        "status": "candidate",
+        "prerequisite_id": "num.natural.comparison",
+        "dependent_id": "num.round.floor_ceiling",
+        "relation": "helpful",
+        "prerequisite_level": null,
+        "dependent_level": null,
+        "condition": null,
+        "reason": "Сравнение целых границ в положительном случае.; проверить необходимость и достаточность на независимых заданиях.",
+        "source": "Хаммак, глава 3; ревью 11.12.2026"
+      },
+      {
+        "key": "hammack_ch3_6_alg_ineq_relation_symbolization",
+        "kind": "dependency",
+        "status": "candidate",
+        "prerequisite_id": "alg.ineq.relation_symbolization",
+        "dependent_id": "num.round.floor_ceiling",
+        "relation": "conditional",
+        "prerequisite_level": null,
+        "dependent_level": null,
+        "condition": "Условие на границы.",
+        "reason": "Условие на границы.; проверить необходимость и достаточность на независимых заданиях.",
+        "source": "Хаммак, глава 3; ревью 11.12.2026"
+      },
+      {
+        "key": "hammack_ch3_7_num_mul_div_meaning_inverse",
+        "kind": "dependency",
+        "status": "candidate",
+        "prerequisite_id": "num.mul_div.meaning_inverse",
+        "dependent_id": "comb.existence.pigeonhole",
+        "relation": "helpful",
+        "prerequisite_level": null,
+        "dependent_level": null,
+        "condition": null,
+        "reason": "Отношение n/k.; проверить необходимость и достаточность на независимых заданиях.",
+        "source": "Хаммак, глава 3; ревью 11.12.2026"
+      },
+      {
+        "key": "hammack_ch3_7_num_natural_counting",
+        "kind": "dependency",
+        "status": "candidate",
+        "prerequisite_id": "num.natural.counting",
+        "dependent_id": "comb.existence.pigeonhole",
+        "relation": "helpful",
+        "prerequisite_level": null,
+        "dependent_level": null,
+        "condition": null,
+        "reason": "Количество объектов и классов.; проверить необходимость и достаточность на независимых заданиях.",
+        "source": "Хаммак, глава 3; ревью 11.12.2026"
+      },
+      {
+        "key": "hammack_ch3_7_num_round_floor_ceiling",
+        "kind": "dependency",
+        "status": "candidate",
+        "prerequisite_id": "num.round.floor_ceiling",
+        "dependent_id": "comb.existence.pigeonhole",
+        "relation": "conditional",
+        "prerequisite_level": null,
+        "dependent_level": null,
+        "condition": "Для усиленной формы, не обязательно для простой n>k.",
+        "reason": "Для усиленной формы, не обязательно для простой n>k.; проверить необходимость и достаточность на независимых заданиях.",
+        "source": "Хаммак, глава 3; ревью 11.12.2026"
+      },
+      {
+        "key": "hammack_ch3_8_comb_rules_sum_rule",
+        "kind": "dependency",
+        "status": "candidate",
+        "prerequisite_id": "comb.rules.sum_rule",
+        "dependent_id": "comb.proofs.double_counting",
+        "relation": "conditional",
+        "prerequisite_level": null,
+        "dependent_level": null,
+        "condition": "Для пути через разбиение.",
+        "reason": "Для пути через разбиение.; проверить необходимость и достаточность на независимых заданиях.",
+        "source": "Хаммак, глава 3; ревью 11.12.2026"
+      },
+      {
+        "key": "hammack_ch3_8_comb_rules_product_rule",
+        "kind": "dependency",
+        "status": "candidate",
+        "prerequisite_id": "comb.rules.product_rule",
+        "dependent_id": "comb.proofs.double_counting",
+        "relation": "conditional",
+        "prerequisite_level": null,
+        "dependent_level": null,
+        "condition": "Для составных выборов; не для каждой биекции.",
+        "reason": "Для составных выборов; не для каждой биекции.; проверить необходимость и достаточность на независимых заданиях.",
+        "source": "Хаммак, глава 3; ревью 11.12.2026"
+      },
+      {
+        "key": "hammack_ch3_8_set_cardinality_element_count",
+        "kind": "dependency",
+        "status": "candidate",
+        "prerequisite_id": "set.cardinality.element_count",
+        "dependent_id": "comb.proofs.double_counting",
+        "relation": "helpful",
+        "prerequisite_level": null,
+        "dependent_level": null,
+        "condition": null,
+        "reason": "Смысл равенства мощностей.; проверить необходимость и достаточность на независимых заданиях.",
+        "source": "Хаммак, глава 3; ревью 11.12.2026"
+      },
+      {
+        "key": "hammack_ch3_list_representation",
+        "kind": "skill",
+        "status": "candidate",
+        "title": "Конечные списки и строки",
+        "proposed_parent_id": "comb.permutations",
+        "related_elementary_ids": [
+          "set.cartesian.ordered_pairs",
+          "alg.sequences.representation",
+          "comb.permutations.arrangements",
+          "set.definition.representations"
+        ],
+        "criterion": "Верно различить список/множество, учесть повторения, длину и вложенность; закодировать исход без неоднозначности.",
+        "proposed_levels": {
+          "1": "Читать и сравнивать короткие списки, указывать длину и пустой список.",
+          "2": "Строить списки по ограничениям, различать повтор и совпадение позиций, читать вложенные элементы.",
+          "3": "Выбирать однозначную кодировку для составных объектов, обосновывать равенство и различия представлений, включая пустые случаи."
+        },
+        "reason": "Упорядоченная пара — частный случай; последовательности в алгебре описываются формулами, а размещения считают, но не диагностируют равенство произвольных списков.",
+        "next_check": "Проверить самостоятельную диагностику чтения/построения произвольных списков вне размещений.",
+        "source": "Хаммак, глава 3; отложено владельцем 11.12.2026."
+      },
+      {
+        "key": "hammack_ch3_uniform_multiplicity",
+        "kind": "skill",
+        "status": "candidate",
+        "title": "Подсчёт по равной кратности представлений",
+        "proposed_parent_id": "comb.rules",
+        "related_elementary_ids": [
+          "num.mul_div.meaning_inverse",
+          "comb.combinations.unordered_selection",
+          "comb.permutations.factorial_permutations",
+          "comb.inclusion.partition_choice"
+        ],
+        "criterion": "Определить целевой объект и представление; доказать полноту и одинаковую кратность; при неодинаковой кратности не применять деление без разбиения.",
+        "proposed_levels": {
+          "1": "При заданном соответствии и постоянной кратности вычислить число объектов.",
+          "2": "Самостоятельно найти и обосновать постоянную кратность в задаче с упорядочиванием или маркировкой.",
+          "3": "Выявить неоднородные классы, выбрать корректное разбиение или иной метод, обосновать формулу и граничные случаи."
+        },
+        "reason": "Частные действия с устранением порядка уже покрыты сочетаниями. Отдельная карточка только для общего переносимого метода и проверки постоянства кратности; объединение с abilities соседних навыков остаётся вариантом ревью.",
+        "next_check": "Проверить перенос на неизвестные классы с постоянной кратностью вне сочетаний и перестановок.",
+        "source": "Хаммак, глава 3; отложено владельцем 11.12.2026."
       }
     ]
   },
@@ -24793,8 +26161,26 @@
       "logic.implies.formula_equivalence": {
         "origin": "AI generated",
         "origin_note": "Рекомендации задач 6–7 главы 2 Хаммака, R-K4–R-K9; ручное принятие 10.12.2026. Проект, не экспертная валидация."
+      },
+      "set.multisets.representation": {
+        "origin": "AI generated"
+      },
+      "comb.combinations.multiset_selection": {
+        "origin": "AI generated"
+      },
+      "comb.permutations.multiset_permutations": {
+        "origin": "AI generated"
+      },
+      "num.round.floor_ceiling": {
+        "origin": "AI generated"
+      },
+      "comb.existence.pigeonhole": {
+        "origin": "AI generated"
+      },
+      "comb.proofs.double_counting": {
+        "origin": "AI generated"
       }
     }
   },
-  "catalog_digest": "c30af48d9e0b61d321623eaefe0d75f27ee150709cd2ae3b8c044e83757ceb4e"
+  "catalog_digest": "dc81e7681ac98ddf338446fa70ce40fcafb14b4d2f0bdc483ac5b2cb21b725bd"
 }

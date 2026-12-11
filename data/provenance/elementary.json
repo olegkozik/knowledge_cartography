@@ -190,6 +190,24 @@
     "logic.implies.formula_equivalence": {
       "origin": "AI generated",
       "origin_note": "Рекомендации задач 6–7 главы 2 Хаммака, R-K4–R-K9; ручное принятие 10.12.2026. Проект, не экспертная валидация."
+    },
+    "set.multisets.representation": {
+      "origin": "AI generated"
+    },
+    "comb.combinations.multiset_selection": {
+      "origin": "AI generated"
+    },
+    "comb.permutations.multiset_permutations": {
+      "origin": "AI generated"
+    },
+    "num.round.floor_ceiling": {
+      "origin": "AI generated"
+    },
+    "comb.existence.pigeonhole": {
+      "origin": "AI generated"
+    },
+    "comb.proofs.double_counting": {
+      "origin": "AI generated"
     }
   }
 }
