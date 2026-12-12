@@ -1,8 +1,8 @@
 {
   "package_type": "knowledge_cartography_catalog",
   "schema_version": 1,
-  "catalog_version": "mathematics-0.1.10",
-  "as_of": "2026-12-11",
+  "catalog_version": "mathematics-0.1.11",
+  "as_of": "2026-12-12",
   "importable_into_current_app": false,
   "status": "review_only",
   "purpose": "Предметный модуль математики: школьный фундамент и школьные темы в смежных разделах. Для навигации и учебной диагностики; личные оценки хранятся отдельно.",
@@ -18,14 +18,14 @@
     "atomicity": "Атомарность означает независимо проверяемое умение на выбранном уровне детализации, а не математическую неделимость. Проверить фундаментальные умения счета, включая перечисление и взаимно-однозначное соответствие; не дублировать подсчет мощности множества без содержательного основания."
   },
   "statistics": {
-    "canonical_count": 143,
+    "canonical_count": 145,
     "school_foundation_count": 80,
-    "cross_branch_count": 63,
-    "elementary_count": 328,
-    "canonical_edge_count": 245,
-    "elementary_edge_count": 54,
+    "cross_branch_count": 65,
+    "elementary_count": 331,
+    "canonical_edge_count": 249,
+    "elementary_edge_count": 61,
     "conditional_edge_count": 11,
-    "level_rubric_count": 328,
+    "level_rubric_count": 331,
     "max_navigation_depth": 14,
     "validated_canonical_count": 0,
     "validated_elementary_count": 0,
@@ -1107,7 +1107,8 @@
         "num.ratios",
         "num.rational",
         "alg.rational",
-        "prob.axioms"
+        "prob.axioms",
+        "prob.simulation"
       ],
       "domain_id": "mathematics",
       "validated": false
@@ -10227,12 +10228,12 @@
       "children": [
         {
           "id": "comb.inclusion.two_three_sets",
-          "title": "Два и три множества",
-          "scope_note": "Считать мощность объединения с учетом пересечений",
+          "title": "Включения–исключения для конечного семейства",
+          "scope_note": "Считать мощность объединения конечного семейства множеств через пересечения, контролируя знаки, кратность и полноту.",
           "levels": {
             "1": "Считать объединение двух конечных множеств с учётом пересечения.",
-            "2": "Применять формулу включений и исключений к трём множествам.",
-            "3": "Обосновывать знаки и кратность учёта в общей схеме подсчёта."
+            "2": "Применять формулу включений–исключений к конечному семейству множеств, задавать пересечения, допустимые индексы и знаки.",
+            "3": "Обосновывать знаки и кратность учёта в общей схеме подсчёта; строить и проверять её в нетипичном параметрическом случае."
           },
           "validated": false,
           "level_validated": {
@@ -10241,8 +10242,16 @@
             "3": false
           },
           "assessment_notes": [
-            "Глава 3 учит двум и трём классам. Проверять знаки, пересечения и кратность; не считать общий принцип для произвольного числа классов проверенным только по этим задачам."
-          ]
+            "Глава 3 учит двум и трём классам. Проверять знаки, пересечения и кратность; не считать общий принцип для произвольного числа классов проверенным только по этим задачам.",
+            "Общая формула для вероятностей с неравными весами относится к prob.axioms.addition_complement; здесь мощности множеств.",
+            "Расширение mathematics-0.1.11: прежние оценки относятся к прежней рубрике; проверять новые действия отдельно."
+          ],
+          "content_review": {
+            "reviewer": "ИИ-преподаватель GPT-6.2",
+            "reviewed_at": "2026-12-12",
+            "kind": "ai_subject_review",
+            "reference": "Согласованное владельцем ревью главы 1 Blitzstein–Hwang, повторный аудит v3"
+          }
         },
         {
           "id": "comb.inclusion.partition_choice",
@@ -10361,6 +10370,79 @@
               "validated": false
             }
           ]
+        },
+        {
+          "id": "comb.rules.uniform_multiplicity",
+          "title": "Подсчёт по равнократным представлениям",
+          "scope_note": "Общий конечный подсчёт через сюръективное кодирование и одинаковое число представлений одного результата; при неодинаковых кратностях требуется разбиение или иной метод. Не просто формула сочетаний.",
+          "levels": {
+            "1": "По заданному явному кодированию проверить равнократность и выполнить деление.",
+            "2": "Самостоятельно выбрать более подробные представления и обосновать их равнократность; выявить ошибочный делитель.",
+            "3": "Построить подсчёт с параметрами или несколькими симметриями; при неоднородной кратности разбить на корректные классы и обосновать полноту."
+          },
+          "validated": false,
+          "level_validated": {
+            "1": false,
+            "2": false,
+            "3": false
+          },
+          "content_review": {
+            "reviewer": "ИИ-преподаватель GPT-6.2",
+            "reviewed_at": "2026-12-12",
+            "kind": "ai_subject_review",
+            "reference": "Согласованное владельцем ревью главы 1 Blitzstein–Hwang, повторный аудит v3"
+          },
+          "proposal_source": {
+            "proposal_id": "proposal.count.uniform_multiplicity",
+            "book": {
+              "title": "Introduction to Probability",
+              "authors": [
+                "Joseph K. Blitzstein",
+                "Jessica Hwang"
+              ],
+              "edition": "First edition, 2015",
+              "language": "en"
+            },
+            "evidence": [
+              {
+                "chapter": 1,
+                "section": "1.4.2",
+                "printed_page": 13,
+                "pdf_page": 31,
+                "reason": "Устранение переучёта."
+              },
+              {
+                "chapter": 1,
+                "section": "1.9",
+                "printed_page": 32,
+                "pdf_page": 50,
+                "reason": "№8, 10: перестановки групп и неодинаковая кратность."
+              }
+            ],
+            "scope": "Общий конечный подсчёт через сюръективное кодирование и одинаковое число представлений одного результата; при неодинаковых кратностях требуется разбиение или иной метод. Не просто формула сочетаний.",
+            "action": "Подсчёт по равнократным представлениям",
+            "report_catalog_version": "mathematics-0.1.10"
+          },
+          "prerequisite_proposals": [
+            {
+              "id": "comb.rules.product_rule",
+              "original_id": "comb.rules.product_rule",
+              "reason": "Подсчитать подробные представления при последовательном выборе.",
+              "basis": "inferred",
+              "confidence": "medium",
+              "at_level": null,
+              "min_level": null
+            },
+            {
+              "id": "set.cardinality.element_count",
+              "original_id": "set.cardinality.element_count",
+              "reason": "Различать число результатов и представлений.",
+              "basis": "inferred",
+              "confidence": "medium",
+              "at_level": null,
+              "min_level": null
+            }
+          ]
         }
       ],
       "prerequisites": [
@@ -10389,7 +10471,8 @@
       "navigation_depth": 4,
       "applications_in_catalog": [
         "comb.permutations",
-        "prob.count"
+        "prob.count",
+        "comb.partitions"
       ],
       "domain_id": "mathematics",
       "validated": false
@@ -10825,7 +10908,8 @@
       "navigation_depth": 6,
       "applications_in_catalog": [
         "comb.binomial",
-        "prob.binomial"
+        "prob.binomial",
+        "comb.partitions"
       ],
       "domain_id": "mathematics",
       "validated": false
@@ -12290,6 +12374,13 @@
           },
           "assessment_notes": [
             "Конечное кодирование исходов монет, костей и карт не подтверждает освоение вероятностной меры, равновозможности и независимости; оценивать только наблюдаемое моделирование."
+          ],
+          "abilities": [
+            {
+              "key": "probability_preserving_symmetry",
+              "criterion": "Обосновывать симметрию вероятностной модели: задавать преобразование исходов или переходов, проверять сохранение вероятностей и соответствие событий; не считать все траектории равновозможными без основания.",
+              "validated": false
+            }
           ]
         },
         {
@@ -12329,7 +12420,8 @@
       "navigation_depth": 4,
       "applications_in_catalog": [
         "prob.axioms",
-        "prob.rv"
+        "prob.rv",
+        "prob.simulation"
       ],
       "domain_id": "mathematics",
       "validated": false
@@ -12353,34 +12445,54 @@
       "children": [
         {
           "id": "prob.axioms.probability_frequency",
-          "title": "Вероятность и частота",
-          "scope_note": "Различать вероятность и наблюдаемую частоту, использовать границы 0 и 1",
+          "title": "Аксиомы вероятности и частота",
+          "scope_note": "Различать вероятность и наблюдаемую частоту; формулировать и применять неотрицательность, нормировку и аддитивность вероятностной меры.",
           "levels": {
-            "1": "Распознавать допустимые значения вероятности и отличать вероятность от частоты.",
-            "2": "Использовать нормировку и неотрицательность при проверке модели.",
-            "3": "Выводить простые следствия аксиом и объяснять ограничения частотной интерпретации."
+            "1": "Распознавать допустимые значения вероятности, отличать вероятность от частоты, читать аксиомы нормировки, неотрицательности и аддитивности.",
+            "2": "Проверять неотрицательность, нормировку и конечную аддитивность заданной модели; различать частоту и вероятность.",
+            "3": "Обосновывать или опровергать согласованность вероятностной модели по аксиомам, включая счётную аддитивность в явно заданном семействе; объяснять ограничения частотной интерпретации и несогласованность ставок."
           },
           "validated": false,
           "level_validated": {
             "1": false,
             "2": false,
             "3": false
+          },
+          "assessment_notes": [
+            "Не требовать доказательства счётной аддитивности произвольной меры; проверять конкретное семейство.",
+            "Расширение mathematics-0.1.11: прежние оценки относятся к прежней рубрике; проверять новые действия отдельно."
+          ],
+          "content_review": {
+            "reviewer": "ИИ-преподаватель GPT-6.2",
+            "reviewed_at": "2026-12-12",
+            "kind": "ai_subject_review",
+            "reference": "Согласованное владельцем ревью главы 1 Blitzstein–Hwang, повторный аудит v3"
           }
         },
         {
           "id": "prob.axioms.addition_complement",
           "title": "Сложение и дополнение",
-          "scope_note": "Вычислять вероятности противоположных и объединенных событий, учитывать пересечения",
+          "scope_note": "Вычислять вероятности дополнений, разностей и конечных объединений с учётом пересечений; выводить границы и условия равенства из аксиом.",
           "levels": {
             "1": "Вычислять вероятность дополнения или объединения несовместных событий.",
-            "2": "Учитывать пересечение при объединении и применять монотонность.",
-            "3": "Выводить формулы и границы составных событий из аксиом."
+            "2": "Вычислять вероятности объединений двух-трёх событий с учётом пересечений и дополнений; применять монотонность и разность.",
+            "3": "Выводить вероятностные границы и условия равенства из аксиом; применять общие включения–исключения к конечному семейству, включая группировку равных вероятностей пересечений; различать нулевую вероятность и невозможность."
           },
           "validated": false,
           "level_validated": {
             "1": false,
             "2": false,
             "3": false
+          },
+          "assessment_notes": [
+            "Для объединения конечного семейства применение готовой общей формулы не означает её самостоятельного доказательства. P(A)=0 не влечёт A=∅.",
+            "Расширение mathematics-0.1.11: прежние оценки относятся к прежней рубрике; проверять новые действия отдельно."
+          ],
+          "content_review": {
+            "reviewer": "ИИ-преподаватель GPT-6.2",
+            "reviewed_at": "2026-12-12",
+            "kind": "ai_subject_review",
+            "reference": "Согласованное владельцем ревью главы 1 Blitzstein–Hwang, повторный аудит v3"
           }
         }
       ],
@@ -12605,7 +12717,14 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "finite_weighted_product",
+              "criterion": "При явно заданной совместной независимости конечных выборов с заданными нормированными весами вычислять вес кортежа произведением вероятностей и суммировать по событию; не выводить совместную независимость из попарной.",
+              "validated": false
+            }
+          ]
         },
         {
           "id": "prob.independence.disjointness_independence",
@@ -12746,17 +12865,27 @@
         {
           "id": "prob.total.partition",
           "title": "Разбиение",
-          "scope_note": "Выбирать полную группу несовместных событий",
+          "scope_note": "Строить исчерпывающие попарно несовместные части события или пространства; нулевая вероятность допустима для аддитивности, положительность требуется для условных вероятностей.",
           "levels": {
-            "1": "Распознавать полную группу попарно несовместных событий.",
-            "2": "Строить разбиение с положительными вероятностями используемых условий.",
-            "3": "Обосновывать полноту разбиения и выбирать удобные условные случаи."
+            "1": "Распознавать исчерпывающее попарно несовместное семейство событий, включая части нулевой вероятности.",
+            "2": "Строить разбиение события или пространства и проверять отсутствие пересечений; для использования в качестве условий проверять положительность вероятностей.",
+            "3": "Обосновывать полноту и несовместность сложного разбиения, выбирать условные случаи и объяснять различие условий обычной аддитивности и условных вероятностей."
           },
           "validated": false,
           "level_validated": {
             "1": false,
             "2": false,
             "3": false
+          },
+          "assessment_notes": [
+            "Пустые части можно оставить в индексированном семействе несовместных событий для суммы; при строгом множественном определении разбиения пустые блоки исключают.",
+            "Расширение mathematics-0.1.11: прежние оценки относятся к прежней рубрике; проверять новые действия отдельно."
+          ],
+          "content_review": {
+            "reviewer": "ИИ-преподаватель GPT-6.2",
+            "reviewed_at": "2026-12-12",
+            "kind": "ai_subject_review",
+            "reference": "Согласованное владельцем ревью главы 1 Blitzstein–Hwang, повторный аудит v3"
           }
         },
         {
@@ -14440,6 +14569,242 @@
       "navigation_depth": 4,
       "applications_in_catalog": [],
       "domain_id": "mathematics"
+    },
+    {
+      "id": "comb.partitions",
+      "kind": "canonical",
+      "title": "Разбиения и распределения различимых объектов",
+      "branch_id": "combinations",
+      "scope": "school_curriculum_cross_branch",
+      "grade_band_estimate": null,
+      "profile_estimate": "extension",
+      "existing_canonical_candidates": [],
+      "long_term_target_proposal": null,
+      "exam_target": null,
+      "validated": false,
+      "children": [
+        {
+          "id": "comb.partitions.block_partitions",
+          "title": "Подсчёт разбиений на блоки",
+          "scope_note": "Разбиения конечного множества различимых элементов на непустые непересекающиеся блоки, с заданными размерами или числом блоков; именованные и неименованные блоки различаются. Не распределения одинаковых объектов.",
+          "levels": {
+            "1": "Посчитать разбиения малого множества на блоки заданных размеров, различить метки блоков.",
+            "2": "Вывести формулу при заданном профиле размеров или сосчитать число разбиений по рекурсии с начальным условием.",
+            "3": "Обосновать рекуррентное или суммарное тождество для разбиений с параметрами, включая пустые/невозможные случаи и симметрию."
+          },
+          "validated": false,
+          "level_validated": {
+            "1": false,
+            "2": false,
+            "3": false
+          },
+          "content_review": {
+            "reviewer": "ИИ-преподаватель GPT-6.2",
+            "reviewed_at": "2026-12-12",
+            "kind": "ai_subject_review",
+            "reference": "Согласованное владельцем ревью главы 1 Blitzstein–Hwang, повторный аудит v3"
+          },
+          "proposal_source": {
+            "proposal_id": "proposal.count.set_partitions",
+            "book": {
+              "title": "Introduction to Probability",
+              "authors": [
+                "Joseph K. Blitzstein",
+                "Jessica Hwang"
+              ],
+              "edition": "First edition, 2015",
+              "language": "en"
+            },
+            "evidence": [
+              {
+                "chapter": 1,
+                "section": "1.9",
+                "printed_page": 31,
+                "pdf_page": 49,
+                "reason": "№6: пары с различимыми ролями."
+              },
+              {
+                "chapter": 1,
+                "section": "1.9",
+                "printed_page": 32,
+                "pdf_page": 50,
+                "reason": "№8, 12: группы заданных размеров."
+              },
+              {
+                "chapter": 1,
+                "section": "1.9",
+                "printed_page": 33,
+                "pdf_page": 51,
+                "reason": "№19: рекурсия разбиений."
+              }
+            ],
+            "scope": "Разбиения конечного множества различимых элементов на непустые непересекающиеся блоки, с заданными размерами или числом блоков; именованные и неименованные блоки различаются. Не распределения одинаковых объектов.",
+            "action": "Подсчёт разбиений на блоки",
+            "report_catalog_version": "mathematics-0.1.10"
+          },
+          "prerequisite_proposals": [
+            {
+              "id": "comb.combinations.unordered_selection",
+              "original_id": "comb.combinations.unordered_selection",
+              "reason": "Выбрать состав блока.",
+              "basis": "inferred",
+              "confidence": "medium",
+              "at_level": null,
+              "min_level": null
+            },
+            {
+              "id": "comb.rules.uniform_multiplicity",
+              "original_id": "comb.rules.uniform_multiplicity",
+              "reason": "Устранять перестановки неименованных блоков.",
+              "basis": "inferred",
+              "confidence": "medium",
+              "at_level": null,
+              "min_level": null
+            },
+            {
+              "id": "comb.rules.sum_rule",
+              "original_id": "comb.rules.sum_rule",
+              "reason": "Различать профили и случаи рекурсии.",
+              "basis": "inferred",
+              "confidence": "medium",
+              "at_level": null,
+              "min_level": null
+            }
+          ]
+        }
+      ],
+      "prerequisites": [
+        {
+          "id": "comb.combinations",
+          "at_level": null,
+          "min_level": null,
+          "relation": "candidate",
+          "reason": "Согласованное ревью главы 1; зависимости — кандидаты, не обязательные пороги."
+        },
+        {
+          "id": "comb.rules",
+          "at_level": null,
+          "min_level": null,
+          "relation": "candidate",
+          "reason": "Согласованное ревью главы 1; зависимости — кандидаты, не обязательные пороги."
+        }
+      ],
+      "applications_external": [],
+      "source_candidates": [],
+      "source_mapping_status": "book_report_candidate",
+      "navigation_depth": 7,
+      "applications_in_catalog": [],
+      "domain_id": "mathematics"
+    },
+    {
+      "id": "prob.simulation",
+      "kind": "canonical",
+      "title": "Имитационное вероятностное моделирование",
+      "branch_id": "events",
+      "scope": "school_curriculum_cross_branch",
+      "grade_band_estimate": null,
+      "profile_estimate": "extension",
+      "existing_canonical_candidates": [],
+      "long_term_target_proposal": null,
+      "exam_target": null,
+      "validated": false,
+      "children": [
+        {
+          "id": "prob.simulation.event_frequency",
+          "title": "Имитационная оценка вероятности события",
+          "scope_note": "Имитация повторяемого случайного опыта с заданным механизмом; оценка частотой события. Не синтаксис R, не доказательство сходимости и не статистический доверительный интервал.",
+          "levels": {
+            "1": "По готовой схеме выполнить повторения и получить относительную частоту события.",
+            "2": "Самостоятельно описать генерацию с/без возвращения и индикатор события, выполнить серию и сравнить с точным значением.",
+            "3": "Изменить модель, включая неодинаковые вероятности или составное событие; проверить корректность симуляции, чувствительность к числу повторений и отсутствие гарантии точного совпадения."
+          },
+          "validated": false,
+          "level_validated": {
+            "1": false,
+            "2": false,
+            "3": false
+          },
+          "content_review": {
+            "reviewer": "ИИ-преподаватель GPT-6.2",
+            "reviewed_at": "2026-12-12",
+            "kind": "ai_subject_review",
+            "reference": "Согласованное владельцем ревью главы 1 Blitzstein–Hwang, повторный аудит v3"
+          },
+          "proposal_source": {
+            "proposal_id": "proposal.prob.simulate_event_frequency",
+            "book": {
+              "title": "Introduction to Probability",
+              "authors": [
+                "Joseph K. Blitzstein",
+                "Jessica Hwang"
+              ],
+              "edition": "First edition, 2015",
+              "language": "en"
+            },
+            "evidence": [
+              {
+                "chapter": 1,
+                "section": "1.8 R",
+                "printed_page": 29,
+                "pdf_page": 47,
+                "reason": "Повторение эксперимента и оценка частотой."
+              },
+              {
+                "chapter": 1,
+                "section": "1.8 R",
+                "printed_page": 30,
+                "pdf_page": 48,
+                "reason": "Неравномерная модель дней рождения."
+              }
+            ],
+            "scope": "Имитация повторяемого случайного опыта с заданным механизмом; оценка частотой события. Не синтаксис R, не доказательство сходимости и не статистический доверительный интервал.",
+            "action": "Имитационная оценка вероятности события",
+            "report_catalog_version": "mathematics-0.1.10"
+          },
+          "prerequisite_proposals": [
+            {
+              "id": "prob.space.experiment_model",
+              "original_id": "prob.space.experiment_model",
+              "reason": "Задать эксперимент и исходы.",
+              "basis": "inferred",
+              "confidence": "medium",
+              "at_level": null,
+              "min_level": null
+            },
+            {
+              "id": "num.fractions.fraction_meaning",
+              "original_id": "num.fractions.fraction_meaning",
+              "reason": "Вычислить относительную частоту.",
+              "basis": "inferred",
+              "confidence": "medium",
+              "at_level": null,
+              "min_level": null
+            }
+          ]
+        }
+      ],
+      "prerequisites": [
+        {
+          "id": "prob.space",
+          "at_level": null,
+          "min_level": null,
+          "relation": "candidate",
+          "reason": "Согласованное ревью главы 1; зависимости — кандидаты, не обязательные пороги."
+        },
+        {
+          "id": "num.fractions",
+          "at_level": null,
+          "min_level": null,
+          "relation": "candidate",
+          "reason": "Согласованное ревью главы 1; зависимости — кандидаты, не обязательные пороги."
+        }
+      ],
+      "applications_external": [],
+      "source_candidates": [],
+      "source_mapping_status": "book_report_candidate",
+      "navigation_depth": 5,
+      "applications_in_catalog": [],
+      "domain_id": "mathematics"
     }
   ],
   "elementary_dependency_candidates": [
@@ -14874,6 +15239,62 @@
       "min_level": null,
       "relation": "candidate",
       "reason": "Распознавание высказывания и значения истинности — кандидат на конкретную базовую предпосылку; уровень и необходимость всего навыка не установлены."
+    },
+    {
+      "target_id": "comb.rules.uniform_multiplicity",
+      "prerequisite_id": "comb.rules.product_rule",
+      "at_level": null,
+      "min_level": null,
+      "relation": "candidate",
+      "reason": "Подсчитать подробные представления при последовательном выборе. Согласованное ревью главы 1; зависимости — кандидаты, не обязательные пороги."
+    },
+    {
+      "target_id": "comb.rules.uniform_multiplicity",
+      "prerequisite_id": "set.cardinality.element_count",
+      "at_level": null,
+      "min_level": null,
+      "relation": "candidate",
+      "reason": "Различать число результатов и представлений. Согласованное ревью главы 1; зависимости — кандидаты, не обязательные пороги."
+    },
+    {
+      "target_id": "comb.partitions.block_partitions",
+      "prerequisite_id": "comb.combinations.unordered_selection",
+      "at_level": null,
+      "min_level": null,
+      "relation": "candidate",
+      "reason": "Выбрать состав блока. Согласованное ревью главы 1; зависимости — кандидаты, не обязательные пороги."
+    },
+    {
+      "target_id": "comb.partitions.block_partitions",
+      "prerequisite_id": "comb.rules.uniform_multiplicity",
+      "at_level": null,
+      "min_level": null,
+      "relation": "candidate",
+      "reason": "Устранять перестановки неименованных блоков. Согласованное ревью главы 1; зависимости — кандидаты, не обязательные пороги."
+    },
+    {
+      "target_id": "comb.partitions.block_partitions",
+      "prerequisite_id": "comb.rules.sum_rule",
+      "at_level": null,
+      "min_level": null,
+      "relation": "candidate",
+      "reason": "Различать профили и случаи рекурсии. Согласованное ревью главы 1; зависимости — кандидаты, не обязательные пороги."
+    },
+    {
+      "target_id": "prob.simulation.event_frequency",
+      "prerequisite_id": "prob.space.experiment_model",
+      "at_level": null,
+      "min_level": null,
+      "relation": "candidate",
+      "reason": "Задать эксперимент и исходы. Согласованное ревью главы 1; зависимости — кандидаты, не обязательные пороги."
+    },
+    {
+      "target_id": "prob.simulation.event_frequency",
+      "prerequisite_id": "num.fractions.fraction_meaning",
+      "at_level": null,
+      "min_level": null,
+      "relation": "candidate",
+      "reason": "Вычислить относительную частоту. Согласованное ревью главы 1; зависимости — кандидаты, не обязательные пороги."
     }
   ],
   "conditional_dependency_candidates": [
@@ -15098,7 +15519,9 @@
     "set.russell_paradox",
     "set.multisets",
     "comb.existence",
-    "comb.proofs"
+    "comb.proofs",
+    "comb.partitions",
+    "prob.simulation"
   ],
   "domain_id": "mathematics",
   "revision": {
@@ -16061,7 +16484,7 @@
     },
     "legacy_ids_retained": true,
     "coverage_policy": "legacy_scope_union_distinct_tasks",
-    "note": "dev.4: декомпозиция логических операций, разделение критериев и перенос импликации. Заменённые карточки только в revision.historical_skills, не canonical children. Старые отчёты принимаются с точной версией/хешем и исходными ID. Граф миграции транзитивный; оценки не переносятся. Двукратное покрытие прежнего индекса справочное; завершение главы по chapter_completion. Уровни abilities проектные. dev.5: добавлены два предметно утверждённых ИИ-преподавателем навыка без переноса оценок; старые рубрики не изменены, уточнения в assessment_notes; исторический индекс не переоценён. Смысловые ID: чистые переименования перечислены в pure_renames; личные ссылки переносятся только для них, не для разделённых критериев. Старые определения, версии и хеши сохраняются. В активных карточках статус черновика отсутствует. 11.12: шесть принятых навыков главы 3 и три родителя; прежние ID и оцениваемые критерии неизменны. Минимальные метаданные перехода label.1 необходимы существующему kc_upgrade.py/валидатору до согласованного упрощения; новый архив снимка не создан. Предметная реорганизация 0.1.8: только размещение канонических узлов; действующие ID, критерии, зависимости и личные оценки не изменяются. 11.12: 0.1.9 — шесть согласованных наблюдаемых умений в существующих карточках по эмпирическому ревью; прежние ID, границы, levels и связи неизменны. Уровни отдельных умений ещё не определены. 11.12: 0.1.10 — семь согласованных наблюдаемых умений в существующих карточках; прежние ID, границы, levels и связи неизменны. Уровни отдельных умений ещё не определены.",
+    "note": "dev.4: декомпозиция логических операций, разделение критериев и перенос импликации. Заменённые карточки только в revision.historical_skills, не canonical children. Старые отчёты принимаются с точной версией/хешем и исходными ID. Граф миграции транзитивный; оценки не переносятся. Двукратное покрытие прежнего индекса справочное; завершение главы по chapter_completion. Уровни abilities проектные. dev.5: добавлены два предметно утверждённых ИИ-преподавателем навыка без переноса оценок; старые рубрики не изменены, уточнения в assessment_notes; исторический индекс не переоценён. Смысловые ID: чистые переименования перечислены в pure_renames; личные ссылки переносятся только для них, не для разделённых критериев. Старые определения, версии и хеши сохраняются. В активных карточках статус черновика отсутствует. 11.12: шесть принятых навыков главы 3 и три родителя; прежние ID и оцениваемые критерии неизменны. Минимальные метаданные перехода label.1 необходимы существующему kc_upgrade.py/валидатору до согласованного упрощения; новый архив снимка не создан. Предметная реорганизация 0.1.8: только размещение канонических узлов; действующие ID, критерии, зависимости и личные оценки не изменяются. 11.12: 0.1.9 — шесть согласованных наблюдаемых умений в существующих карточках по эмпирическому ревью; прежние ID, границы, levels и связи неизменны. Уровни отдельных умений ещё не определены. 11.12: 0.1.10 — семь согласованных наблюдаемых умений в существующих карточках; прежние ID, границы, levels и связи неизменны. Уровни отдельных умений ещё не определены. 12.12: 0.1.11 — ревью главы 1 Blitzstein–Hwang: три новых навыка, два родителя, четыре расширенных рубрики, два новых умения. Исходные критерии изменённых ID в criterion_changes; исторические оценки не являются подтверждением новых критериев. Переход старой базы требует сохранения фактов; никаких личных данных в KC.",
     "compatible_previous_versions": [
       "mathematics-school-draft-0.1.6-dev.4",
       "mathematics-school-draft-0.1.6-dev.3",
@@ -16072,7 +16495,8 @@
       "mathematics-school-0.1.6-label.1",
       "mathematics-school-0.1.7",
       "mathematics-0.1.8",
-      "mathematics-0.1.9"
+      "mathematics-0.1.9",
+      "mathematics-0.1.10"
     ],
     "compatible_report_digests": {
       "mathematics-school-draft-0.1.6-dev.1": "df37ac18edb4ec2a6d3712ce155255ddeee17f2dab4d34dbd398b373db581bc5",
@@ -16085,7 +16509,8 @@
       "mathematics-school-0.1.6-label.1": "c30af48d9e0b61d321623eaefe0d75f27ee150709cd2ae3b8c044e83757ceb4e",
       "mathematics-school-0.1.7": "dc81e7681ac98ddf338446fa70ce40fcafb14b4d2f0bdc483ac5b2cb21b725bd",
       "mathematics-0.1.8": "df83b2a66eb06196ab3f254c3806228199a2859f9abcefd5cd6412f44ec354fa",
-      "mathematics-0.1.9": "719a036576a738a5b35334d2431002f75697ba7f8371edbed55bd51b81b56053"
+      "mathematics-0.1.9": "719a036576a738a5b35334d2431002f75697ba7f8371edbed55bd51b81b56053",
+      "mathematics-0.1.10": "f30b726fa6baafb6844ce145b565928bfb10b80575ff046996f8398b29b47bc7"
     },
     "historical_skills": {
       "draft.logic.implies.s01": {
@@ -26833,6 +27258,336 @@
         "stat.summary.central_tendency",
         "stat.summary.dispersion",
         "stat.summary.quantiles"
+      ],
+      "mathematics-0.1.10": [
+        "num.natural.place_value",
+        "num.natural.comparison",
+        "num.natural.counting",
+        "num.natural.number_line",
+        "num.numeral_systems.positional_notation",
+        "num.numeral_systems.conversion",
+        "num.numeral_systems.arithmetic",
+        "num.add_sub.meaning_inverse",
+        "num.add_sub.computation",
+        "num.add_sub.addition_properties",
+        "num.measure.unit_conversion",
+        "num.measure.dimensions_modeling",
+        "num.mul_div.meaning_inverse",
+        "num.mul_div.computation",
+        "num.mul_div.multiplication_properties",
+        "num.order_ops.precedence",
+        "num.order_ops.efficient_calculation",
+        "num.fractions.fraction_meaning",
+        "num.fractions.equivalence_comparison",
+        "num.fractions.addition_subtraction",
+        "num.fractions.multiplication_division",
+        "num.divisibility.divisibility_remainder",
+        "num.divisibility.prime_factorization",
+        "num.divisibility.gcd_lcm",
+        "num.divisibility.division_algorithm_proof",
+        "num.powers.integer_exponents",
+        "num.powers.exponent_rules",
+        "num.powers.rational_exponents",
+        "num.decimals.notation_conversion",
+        "num.decimals.decimal_operations",
+        "num.decimals.repeating_decimals",
+        "num.ratios.ratios_scale",
+        "num.ratios.proportions",
+        "num.signed.number_line",
+        "num.signed.signed_operations",
+        "num.round.rounding_error",
+        "num.round.scientific_notation",
+        "num.round.floor_ceiling",
+        "num.percent.percentage_of_number",
+        "num.percent.percentage_change",
+        "num.abs.absolute_value",
+        "num.abs.distance",
+        "num.rational.classification",
+        "num.rational.mixed_computation",
+        "num.modular.residue_arithmetic",
+        "num.modular.euclidean_algorithm_integer_problems",
+        "num.intervals.notation",
+        "num.intervals.operations",
+        "num.roots.principal_root",
+        "num.roots.radical_simplification",
+        "num.roots.root_power",
+        "num.real.number_sets",
+        "num.real.comparison",
+        "alg.expr.variable_parameter",
+        "alg.expr.modeling_substitution",
+        "alg.expand.distributive_expansion",
+        "alg.expand.like_terms",
+        "alg.linear.isolate_unknown",
+        "alg.linear.solution_count",
+        "alg.linear.equation_modeling",
+        "alg.polynomial.standard_form_degree",
+        "alg.polynomial.operations",
+        "alg.polynomial.roots_division",
+        "alg.equivalence.identity_equation",
+        "alg.equivalence.equivalent_transformations",
+        "alg.factor.common_factor_grouping",
+        "alg.factor.factor_by_identities",
+        "alg.systems.substitution",
+        "alg.systems.elimination",
+        "alg.systems.consistency",
+        "alg.identities.quadratic_identities",
+        "alg.identities.cubic_identities",
+        "alg.abs_eq.case_split",
+        "alg.abs_eq.geometric_interpretation",
+        "alg.radicals.domain",
+        "alg.radicals.expression_transformations",
+        "alg.ineq.solving",
+        "alg.ineq.systems_unions",
+        "alg.ineq.relation_symbolization",
+        "alg.rational.denominator_domain",
+        "alg.rational.fraction_transformations",
+        "alg.quadratic.roots_discriminant",
+        "alg.quadratic.vieta",
+        "alg.quadratic.reducible_equations",
+        "alg.rational_eq.solving_on_domain",
+        "alg.rational_eq.transformation_choice",
+        "alg.sequences.representation",
+        "alg.sequences.properties",
+        "alg.geom_progression.general_term",
+        "alg.geom_progression.finite_sum",
+        "alg.geom_progression.infinite_sum",
+        "alg.sigma.indexing",
+        "alg.sigma.sum_transformations",
+        "alg.arith_progression.general_term",
+        "alg.arith_progression.finite_sum",
+        "alg.sign_chart.factor_signs",
+        "alg.sign_chart.boundaries_multiplicity",
+        "alg.poly_eq.factoring_substitution",
+        "alg.poly_eq.integer_roots_multiplicity",
+        "alg.param.case_partition",
+        "alg.param.graphical_algebraic_method",
+        "alg.logarithm.definition_domain",
+        "alg.logarithm.evaluation",
+        "alg.logarithm.properties_change",
+        "alg.logarithm.special_bases_conversion",
+        "alg.exp_eq.equations",
+        "alg.exp_eq.inequalities",
+        "alg.exp_eq.substitution",
+        "alg.radical_eq.exponentiation",
+        "alg.radical_eq.condition_systems",
+        "alg.log_eq.equations",
+        "alg.log_eq.inequalities",
+        "alg.log_eq.combined_methods",
+        "alg.complex.algebraic_form",
+        "alg.complex.polar_form",
+        "fun.graph.coordinate_reading",
+        "fun.graph.plotting_interpretation",
+        "fun.definition.single_valuedness",
+        "fun.definition.argument_value",
+        "fun.piecewise.branch_selection",
+        "fun.piecewise.graph",
+        "fun.linear.coefficients",
+        "fun.linear.line_plotting",
+        "fun.rational.hyperbola",
+        "fun.rational.linear_fractional",
+        "fun.range.range_from_graph",
+        "fun.range.range_from_formula",
+        "fun.domain.domain_from_representation",
+        "fun.domain.domain_from_formula",
+        "fun.properties.monotonicity_extrema",
+        "fun.properties.sign_symmetry",
+        "fun.properties.periodicity_behavior",
+        "fun.power.power_graphs",
+        "fun.power.root_graphs",
+        "fun.quadratic.parabola",
+        "fun.quadratic.analysis",
+        "fun.transform.shifts_reflections",
+        "fun.transform.scaling",
+        "fun.composition.order_evaluation",
+        "fun.composition.composition_domain",
+        "fun.exponential.family_properties",
+        "fun.exponential.graphs_models",
+        "fun.logarithmic.graph_properties",
+        "fun.logarithmic.inverse_exponential",
+        "fun.logarithmic.composite_relationships",
+        "fun.inverse.invertibility",
+        "fun.inverse.formula_graph",
+        "geo.area.basic_formulas",
+        "geo.area.composite_figures",
+        "geo.basics.objects",
+        "geo.basics.measurements_properties",
+        "geo.parallel.parallelism",
+        "geo.parallel.perpendicularity",
+        "geo.triangles.angles_sides",
+        "geo.triangles.congruence",
+        "geo.triangles.special_lines",
+        "geo.circle.elements_tangents",
+        "geo.circle.inscribed_angles_figures",
+        "geo.circle.length_area",
+        "geo.construction.compass_straightedge",
+        "geo.construction.loci",
+        "geo.similarity.similarity_criteria",
+        "geo.similarity.scale_proportions",
+        "geo.pythagoras.right_triangle",
+        "geo.pythagoras.converse",
+        "geo.quadrilaterals.parallelogram_types",
+        "geo.quadrilaterals.trapezoid_midlines",
+        "geo.quadrilaterals.polygon_angles",
+        "geo.trig_triangle.side_ratios",
+        "geo.trig_triangle.triangle_solving",
+        "geo.trig_triangle.trigonometric_areas",
+        "geo.transforms.symmetry_translation",
+        "geo.transforms.invariants",
+        "geo.coord.distance_midpoint",
+        "geo.coord.line_circle",
+        "geo.solid_rel.relative_positions",
+        "geo.solid_rel.perpendicular_projections",
+        "geo.solid_rel.sections",
+        "geo.polyhedra.structure",
+        "geo.polyhedra.surface_area",
+        "geo.polyhedra.volume",
+        "geo.trig.radians_unit_circle",
+        "geo.trig.function_graphs",
+        "geo.trig.inverse_functions",
+        "geo.trig_id.basic_identities",
+        "geo.trig_id.addition_reduction_formulas",
+        "geo.spatial_coord.distance_3d",
+        "geo.spatial_coord.angles_planes",
+        "geo.trig_eq.basic_equations",
+        "geo.trig_eq.composite_equations",
+        "geo.trig_eq.inequalities",
+        "geo.solids_round.cylinder_cone",
+        "geo.solids_round.sphere_ball",
+        "geo.solids_round.composite_solids",
+        "set.definition.representations",
+        "set.definition.sets_as_objects",
+        "set.membership.membership",
+        "set.membership.nested_elements",
+        "set.cardinality.element_count",
+        "set.cardinality.count_by_description",
+        "set.operations.union_intersection",
+        "set.operations.difference",
+        "set.operations.indexed_family_operations",
+        "set.subset.inclusion",
+        "set.subset.counterexample",
+        "set.cartesian.ordered_pairs",
+        "set.cartesian.product_cardinality",
+        "set.complement.complement",
+        "set.complement.complex_universes",
+        "set.power.construction",
+        "set.power.cardinality",
+        "set.demorgan.transformations",
+        "set.demorgan.justification",
+        "logic.props.symbolization",
+        "logic.props.conjunction",
+        "logic.props.disjunction",
+        "logic.props.negation",
+        "logic.props.implication",
+        "logic.props.biconditional",
+        "logic.props.compound_evaluation",
+        "logic.props.proposition",
+        "logic.props.predicate",
+        "logic.implies.converse",
+        "logic.implies.inverse",
+        "logic.implies.contrapositive",
+        "logic.implies.conditions",
+        "logic.implies.formula_equivalence",
+        "logic.proof.direct_inference",
+        "logic.proof.counterexample",
+        "logic.proof.valid_inference",
+        "logic.contradiction.negating_goal",
+        "logic.contradiction.contrapositive_proof",
+        "logic.quantifiers.quantification",
+        "logic.quantifiers.negation",
+        "logic.induction.base_step",
+        "logic.induction.proposition_choice",
+        "comb.graphs.graphs_paths",
+        "comb.graphs.trees",
+        "comb.inclusion.two_three_sets",
+        "comb.inclusion.partition_choice",
+        "comb.rules.sum_rule",
+        "comb.rules.product_rule",
+        "comb.permutations.factorial_permutations",
+        "comb.permutations.arrangements",
+        "comb.permutations.multiset_permutations",
+        "comb.combinations.unordered_selection",
+        "comb.combinations.properties",
+        "comb.combinations.multiset_selection",
+        "comb.binomial.expansion",
+        "comb.binomial.binomial_sums",
+        "la.vector.coordinates",
+        "la.vector.operations",
+        "la.dot.computation",
+        "la.dot.geometric_meaning",
+        "la.matrix.system_matrix",
+        "la.det.determinant_2x2",
+        "la.det.system_application",
+        "calc.seq_limit.convergence",
+        "calc.seq_limit.standard_limits",
+        "calc.limit.limit_meaning",
+        "calc.limit.basic_evaluation",
+        "calc.continuity.continuity_discontinuities",
+        "calc.continuity.interval_properties",
+        "calc.derivative.meaning",
+        "calc.derivative.definition_tangent",
+        "calc.diff_rules.basic_derivatives",
+        "calc.diff_rules.product_quotient",
+        "calc.diff_rules.exp_log_trig_derivatives",
+        "calc.higher.second_derivative",
+        "calc.higher.interpretation",
+        "calc.extrema.monotonicity_critical_points",
+        "calc.extrema.extrema_optimization",
+        "calc.chain.nesting",
+        "calc.chain.multilayer_composition",
+        "calc.antiderivative.meaning",
+        "calc.antiderivative.standard_antiderivatives",
+        "calc.def_integral.integral_evaluation",
+        "calc.def_integral.area_accumulation",
+        "stat.data.representation",
+        "stat.data.interpretation",
+        "stat.summary.central_tendency",
+        "stat.summary.dispersion",
+        "stat.summary.quantiles",
+        "stat.sample.sample",
+        "stat.sample.random_selection",
+        "prob.space.experiment_model",
+        "prob.space.event_operations",
+        "prob.axioms.probability_frequency",
+        "prob.axioms.addition_complement",
+        "prob.count.equiprobable_model",
+        "prob.count.combinatorial_probability",
+        "prob.conditional.conditional_space",
+        "prob.conditional.multiplication_rule",
+        "prob.independence.independence_check",
+        "prob.independence.disjointness_independence",
+        "prob.geometric.uniform_model",
+        "prob.geometric.measure_ratio",
+        "prob.total.partition",
+        "prob.total.marginalization",
+        "prob.bayes.reverse_condition",
+        "prob.bayes.formula_application",
+        "prob.rv.random_variable",
+        "prob.rv.discrete_distribution",
+        "prob.expectation.weighted_mean",
+        "prob.expectation.interpretation",
+        "prob.variance.computation",
+        "prob.variance.transformations",
+        "prob.bernoulli.trial_model",
+        "prob.binomial.success_count_probabilities",
+        "prob.binomial.distribution_properties",
+        "prob.geometric_dist.waiting_for_success",
+        "prob.geometric_dist.tail_properties",
+        "prob.continuous.continuous_model",
+        "prob.gaussian.shape_parameters",
+        "prob.gaussian.graphical_probabilities",
+        "prob.exponential_dist.waiting_time_model",
+        "prob.exponential_dist.interval_probabilities",
+        "prob.lln.frequency_mean",
+        "prob.lln.limitations",
+        "prob.joint.joint_table",
+        "prob.joint.variable_independence",
+        "prob.cov.dependence",
+        "prob.cov.correlation_coefficient",
+        "logic.well_ordering.least_element_principle",
+        "set.russell_paradox.contradiction_explanation",
+        "set.multisets.representation",
+        "comb.existence.pigeonhole",
+        "comb.proofs.double_counting"
       ]
     },
     "completion_policy": "chapter-content-v1",
@@ -27145,6 +27900,70 @@
       "draft.prob.cov.s02": "prob.cov.correlation_coefficient",
       "draft.logic.well_ordering.s01": "logic.well_ordering.least_element_principle",
       "draft.set.russell_paradox.s01": "set.russell_paradox.contradiction_explanation"
+    },
+    "criterion_changes": {
+      "mathematics-0.1.11": {
+        "previous_version": "mathematics-0.1.10",
+        "skills": {
+          "prob.total.partition": {
+            "previous": {
+              "title": "Разбиение",
+              "scope_note": "Выбирать полную группу несовместных событий",
+              "levels": {
+                "1": "Распознавать полную группу попарно несовместных событий.",
+                "2": "Строить разбиение с положительными вероятностями используемых условий.",
+                "3": "Обосновывать полноту разбиения и выбирать удобные условные случаи."
+              }
+            },
+            "relation": "criterion_extended",
+            "assessment_policy": "Сохранить прежние факты и оценку в исходном контексте; дополнительный критерий требует новых свидетельств. Не переносить оценку автоматически.",
+            "applicable_evidence": "Только явно наблюдавшиеся действия, соответствующие неизменной части критерия."
+          },
+          "prob.axioms.probability_frequency": {
+            "previous": {
+              "title": "Вероятность и частота",
+              "scope_note": "Различать вероятность и наблюдаемую частоту, использовать границы 0 и 1",
+              "levels": {
+                "1": "Распознавать допустимые значения вероятности и отличать вероятность от частоты.",
+                "2": "Использовать нормировку и неотрицательность при проверке модели.",
+                "3": "Выводить простые следствия аксиом и объяснять ограничения частотной интерпретации."
+              }
+            },
+            "relation": "criterion_extended",
+            "assessment_policy": "Сохранить прежние факты и оценку в исходном контексте; дополнительный критерий требует новых свидетельств. Не переносить оценку автоматически.",
+            "applicable_evidence": "Только явно наблюдавшиеся действия, соответствующие неизменной части критерия."
+          },
+          "prob.axioms.addition_complement": {
+            "previous": {
+              "title": "Сложение и дополнение",
+              "scope_note": "Вычислять вероятности противоположных и объединенных событий, учитывать пересечения",
+              "levels": {
+                "1": "Вычислять вероятность дополнения или объединения несовместных событий.",
+                "2": "Учитывать пересечение при объединении и применять монотонность.",
+                "3": "Выводить формулы и границы составных событий из аксиом."
+              }
+            },
+            "relation": "criterion_extended",
+            "assessment_policy": "Сохранить прежние факты и оценку в исходном контексте; дополнительный критерий требует новых свидетельств. Не переносить оценку автоматически.",
+            "applicable_evidence": "Только явно наблюдавшиеся действия, соответствующие неизменной части критерия."
+          },
+          "comb.inclusion.two_three_sets": {
+            "previous": {
+              "title": "Два и три множества",
+              "scope_note": "Считать мощность объединения с учетом пересечений",
+              "levels": {
+                "1": "Считать объединение двух конечных множеств с учётом пересечения.",
+                "2": "Применять формулу включений и исключений к трём множествам.",
+                "3": "Обосновывать знаки и кратность учёта в общей схеме подсчёта."
+              }
+            },
+            "relation": "criterion_extended",
+            "assessment_policy": "Сохранить прежние факты и оценку в исходном контексте; дополнительный критерий требует новых свидетельств. Не переносить оценку автоматически.",
+            "applicable_evidence": "Только явно наблюдавшиеся действия, соответствующие неизменной части критерия."
+          }
+        },
+        "policy": "ID сохранены, оценки не переносятся на новый критерий без новых наблюдений."
+      }
     }
   },
   "review_candidates": [
