@@ -6,8 +6,8 @@
   "catalog_version": "mathematics-0.1.11",
   "catalog_digest": "40dd49a26cf0289ac5d8e15f211a9b8b86217370b8bb50b826c8cf65b7d93fa8",
   "content_language": "en",
-  "content_policy": "metadata_only",
-  "notation": "Original locators refer to the first edition; no protected text in public bank.",
+  "content_policy": "full",
+  "notation": "C(n,k) denotes binomial coefficients (zero for infeasible k); factorials and sums use standard mathematical conventions. Independently phrased mathematical specifications and solutions; consult the original for exact wording.",
   "sources": [
     {
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
@@ -17,16 +17,22 @@
       "source_language": "en",
       "source_url": null,
       "pdf_url": null,
-      "license": "Copyright 2015, Chapman & Hall/CRC; permission to redistribute full text not established.",
-      "content_policy": "metadata_only",
-      "id_note": "Preserved the source and exercise IDs from the reviewed local report."
+      "license": "The original textbook and author solutions remain copyrighted by their respective rights holders. This project publishes independently phrased mathematical specifications and independently written explanations, with author benchmarks identified when available, at the repository owner's direction. No claim is made that the original textbook or author solutions are openly licensed.",
+      "content_policy": "full",
+      "id_note": "Stable IDs from reviewed public metadata and the supplied study report."
     }
   ],
   "coverage": "complete",
   "limitations": [
-    "First-edition chapter 1 only: 60 original exercises, printed pp.31–40 / PDF pp.49–58. Public records contain metadata and skill links only; no conditions, solutions, answers, or parts. Full study content stays in a private local package.",
-    "Difficulty and skill mappings are draft expert judgments, not verified or personal assessments. Cross-area skill links preserved; node_ids list only parents belonging to this area.",
-    "Exercise 44 is underdetermined as printed; 60(c) strictness requires an extra condition. Consult the supplied edition. Full independent verification of all 60 solutions and links was not performed."
+    "Original chapter 1 exercises, §1.9, printed pp.31–40 / PDF pp.49–58; 60 entries; examples and separate course assignments excluded.",
+    "C(n,k) denotes binomial coefficients (zero for infeasible k); factorials and sums use standard mathematical conventions.",
+    "Statements restated, not verbatim transcriptions. Exercise 45(a) uses a textual pebble diagram; exercise 46 certificate conditions represented in text. See source for original typography and figures.",
+    "Exercise 44 underdetermined as printed; 60(c) strictness requires an extra condition. Independent solutions give mathematical counterexamples and corrected claims without changing the printed task.",
+    "Assumptions clarified for #14, #31, #34, #38, #47, #49, #50, #54, #56, #60 when implicit in the standard model; no independent personal assessment.",
+    "All 60 exercises remain draft, revision=null. 17 Selected Solutions matches plus #49 exact Stat 110 match; course sheets provide additional exact corroboration for the same 18 exercises. 42 remain independently solved without an exact author benchmark; #50 has a 100-student variant only. No answer-only source located.",
+    "For #60(c) a finite mass-transfer argument replaces the optional compactness proof; strictness counterexample retained. For #44 boundary cases noted.",
+    "2026-12-12: merged supplied mathematical content with the 499 skill links published for mathematics-0.1.11; exercise 28 now states the independent uniform 26-letter model directly. No independent re-verification of all mathematical solutions performed.",
+    "Audit coverage: 101 units (31 unlettered exercises and 70 lettered subparts). Exercise-level links use the agreed published mapping; part-level links are not represented in this schema."
   ],
   "exercises": [
     {
@@ -39,6 +45,11 @@
       "difficulty": 1,
       "difficulty_basis": "L1: прямой стандартный подсчёт фиксированного мультимножества; выделение кратностей отражено отдельным действием.",
       "review_status": "draft",
+      "statement": "Count the distinct arrangements of the letters in MISSISSIPPI.",
+      "answer": "11!/(4!4!2!) = 34650.",
+      "solution": "There are 11 positions: four I, four S, two P, and one M. Start with 11! labeled permutations; each visible word has 4!4!2! labelings.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "set.multisets.representation",
@@ -76,11 +87,6 @@
           "level": null
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -99,6 +105,26 @@
       "difficulty": 2,
       "difficulty_basis": "a: ограничения первой позиции; b: исключить запрещённый префикс.",
       "review_status": "draft",
+      "statement": "Consider seven-digit telephone numbers.\n(a) The first digit is neither 0 nor 1. Count the numbers.\n(b) Additionally exclude the prefix 911. Count the remaining numbers.",
+      "answer": "(a) 8·10^6.\n(b) 8·10^6 − 10^4 = 7,990,000.",
+      "solution": "(a) Choose the first digit in 8 ways, each remaining digit in 10 ways.\n(b) All 10^4 numbers with that prefix were included in (a); subtract them.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "The first digit is neither 0 nor 1. Count the numbers.",
+          "answer": "8·10^6.",
+          "solution": "Choose the first digit in 8 ways, each remaining digit in 10 ways.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "b",
+          "statement": "Additionally exclude the prefix 911. Count the remaining numbers.",
+          "answer": "8·10^6 − 10^4 = 7,990,000.",
+          "solution": "All 10^4 numbers with that prefix were included in (a); subtract them.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "comb.permutations.arrangements",
@@ -136,11 +162,6 @@
           "level": 1
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -159,6 +180,26 @@
       "difficulty": 2,
       "difficulty_basis": "a: без повторов; b: запрет только соседнего повтора, одинаковое число продолжений.",
       "review_status": "draft",
+      "statement": "Fred chooses one of ten restaurants for each dinner from Monday to Friday.\n(a) Count schedules without any repeated restaurant.\n(b) Count schedules allowing repeats except on adjacent nights.",
+      "answer": "(a) 10·9·8·7·6 = 30240.\n(b) 10·9^4 = 65610.",
+      "solution": "(a) There are five ordered choices, with one fewer option at each step.\n(b) The first night has 10 choices; each later night excludes only the previous restaurant.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Count schedules without any repeated restaurant.",
+          "answer": "10·9·8·7·6 = 30240.",
+          "solution": "There are five ordered choices, with one fewer option at each step.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "b",
+          "statement": "Count schedules allowing repeats except on adjacent nights.",
+          "answer": "10·9^4 = 65610.",
+          "solution": "The first night has 10 choices; each later night excludes only the previous restaurant.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "comb.permutations.arrangements",
@@ -181,11 +222,6 @@
           "level": 1
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -204,6 +240,26 @@
       "difficulty": 2,
       "difficulty_basis": "a: двоичный результат каждой пары; b: число неупорядоченных пар.",
       "review_status": "draft",
+      "statement": "In a round-robin tennis competition of n players, each pair plays exactly once and each match has a winner.\n(a) Count possible lists of match winners and losers.\n(b) Count the matches.",
+      "answer": "(a) 2^{C(n,2)}.\n(b) C(n,2) = n(n−1)/2.",
+      "solution": "(a) Fix an ordering of the C(n,2) matches. Independently as a counting choice, either member of each pair can win.\n(b) Every match corresponds to one unordered pair of players.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Count possible lists of match winners and losers.",
+          "answer": "2^{C(n,2)}.",
+          "solution": "Fix an ordering of the C(n,2) matches. Independently as a counting choice, either member of each pair can win.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "b",
+          "statement": "Count the matches.",
+          "answer": "C(n,2) = n(n−1)/2.",
+          "solution": "Every match corresponds to one unordered pair of players.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "comb.combinations.unordered_selection",
@@ -236,11 +292,6 @@
           "level": 1
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -259,6 +310,33 @@
       "difficulty": 2,
       "difficulty_basis": "a: число раундов; b: конечная геометрическая сумма; c: биекция игр и выбывших.",
       "review_status": "draft",
+      "statement": "A single-elimination tennis tournament starts with 2^n players; each round pairs all survivors, and the losers leave until one remains.\n(a) How many rounds occur?\n(b) Sum the numbers of matches by round.\n(c) Obtain the same total directly by counting eliminations.",
+      "answer": "(a) n.\n(b) 2^{n−1}+...+1 = 2^n−1.\n(c) 2^n−1.",
+      "solution": "(a) After r rounds 2^{n−r} players remain, so r=n.\n(b) The round sizes form a finite geometric sum.\n(c) Each match eliminates exactly one player; all but the champion must be eliminated.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "How many rounds occur?",
+          "answer": "n.",
+          "solution": "After r rounds 2^{n−r} players remain, so r=n.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "b",
+          "statement": "Sum the numbers of matches by round.",
+          "answer": "2^{n−1}+...+1 = 2^n−1.",
+          "solution": "The round sizes form a finite geometric sum.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "c",
+          "statement": "Obtain the same total directly by counting eliminations.",
+          "answer": "2^n−1.",
+          "solution": "Each match eliminates exactly one player; all but the champion must be eliminated.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "num.powers.integer_exponents",
@@ -296,11 +374,6 @@
           "level": null
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -319,6 +392,11 @@
       "difficulty": 2,
       "difficulty_basis": "Разбиение на пары с различимыми ролями; делить только на перестановки самих пар.",
       "review_status": "draft",
+      "statement": "Twenty chess club members form ten simultaneous games. Count the pairings when the assignment of White and Black within each game matters, but the games are not ordered.",
+      "answer": "20!/10!.",
+      "solution": "Order all players; positions (1,2), (3,4), etc. encode a White–Black pairing. Exactly 10! permutations of the ten games encode any given result.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "comb.permutations.factorial_permutations",
@@ -336,11 +414,6 @@
           "level": 2
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -359,6 +432,33 @@
       "difficulty": 3,
       "difficulty_basis": "a: фиксированные кратности; b: исчерпывающие составы очков; c: условие остановки, разобрать последний результат.",
       "review_status": "draft",
+      "statement": "A and B play chess. A win gives one point, a draw gives each half a point, and a loss gives zero. Game outcomes are ordered.\n(a) For seven games, count sequences with A winning 3, drawing 2 and losing 2.\n(b) For seven games, count sequences ending A 4 points, B 3 points.\n(c) Now stop as soon as either player reaches 4 points. Count sequences lasting exactly seven games and ending A 4, B 3.",
+      "answer": "(a) 7!/(3!2!2!) = 210.\n(b) Σ_{w=1}^4 7!/[w!(8−2w)!(w−1)!] = 357.\n(c) Σ_{w=0}^3 6!/[w!(6−2w)!w!] + Σ_{w=1}^3 6!/[w!(7−2w)!(w−1)!] = 267.",
+      "solution": "(a) Choose the positions of the three wins and the two draws; remaining positions are losses.\n(b) If A wins w times, 2w+d=8 and w+d+l=7, hence d=8−2w, l=w−1. Sum the multinomial counts for w=1,2,3,4.\n(c) A must win or draw game seven. Before a final win A has 3 points and B 3; before a draw A has 3.5 and B 2.5. For six games the two possible score equations give the displayed multinomial sums. Scores are nondecreasing, so neither player reached 4 earlier.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "For seven games, count sequences with A winning 3, drawing 2 and losing 2.",
+          "answer": "7!/(3!2!2!) = 210.",
+          "solution": "Choose the positions of the three wins and the two draws; remaining positions are losses.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "b",
+          "statement": "For seven games, count sequences ending A 4 points, B 3 points.",
+          "answer": "Σ_{w=1}^4 7!/[w!(8−2w)!(w−1)!] = 357.",
+          "solution": "If A wins w times, 2w+d=8 and w+d+l=7, hence d=8−2w, l=w−1. Sum the multinomial counts for w=1,2,3,4.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "c",
+          "statement": "Now stop as soon as either player reaches 4 points. Count sequences lasting exactly seven games and ending A 4, B 3.",
+          "answer": "Σ_{w=0}^3 6!/[w!(6−2w)!w!] + Σ_{w=1}^3 6!/[w!(7−2w)!(w−1)!] = 267.",
+          "solution": "A must win or draw game seven. Before a final win A has 3 points and B 3; before a draw A has 3.5 and B 2.5. For six games the two possible score equations give the displayed multinomial sums. Scores are nondecreasing, so neither player reached 4 earlier.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "comb.permutations.multiset_permutations",
@@ -431,11 +531,6 @@
           "level": 2
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -454,6 +549,26 @@
       "difficulty": 2,
       "difficulty_basis": "a,b: группы заданных размеров, убрать перестановки групп равного размера.",
       "review_status": "draft",
+      "statement": "Partition twelve distinct people into three unlabeled teams.\n(a) One team has size 2 and the other two have size 5.\n(b) All three teams have size 4.",
+      "answer": "(a) 12!/(2!5!5!2!) = 8316.\n(b) 12!/(4!^3·3!) = 5775.",
+      "solution": "(a) Choose the two-person team, then split the other ten into two five-person teams. Swapping the equal-size teams changes no partition.\n(b) An ordering of twelve people gives three successive four-person blocks; remove the within-block order and the order of the three blocks.",
+      "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 8, printed / PDF pp. 1 / 3; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #2, file strategic_practice_and_homework_1.pdf, printed pp. 1, PDF pp. 9; conditions and requested result agree.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "One team has size 2 and the other two have size 5.",
+          "answer": "12!/(2!5!5!2!) = 8316.",
+          "solution": "Choose the two-person team, then split the other ten into two five-person teams. Swapping the equal-size teams changes no partition.",
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 8(a), printed / PDF pp. 1 / 3; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #2(a), file strategic_practice_and_homework_1.pdf, printed pp. 1, PDF pp. 9; conditions and requested result agree."
+        },
+        {
+          "part_id": "b",
+          "statement": "All three teams have size 4.",
+          "answer": "12!/(4!^3·3!) = 5775.",
+          "solution": "An ordering of twelve people gives three successive four-person blocks; remove the within-block order and the order of the three blocks.",
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 8(b), printed / PDF pp. 1 / 3; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #2(b), file strategic_practice_and_homework_1.pdf, printed pp. 1, PDF pp. 9; conditions and requested result agree."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "comb.combinations.unordered_selection",
@@ -481,11 +596,6 @@
           "level": 2
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -504,6 +614,26 @@
       "difficulty": 2,
       "difficulty_basis": "a: кодировать путь позициями шагов; b: произведение путей через фиксированную точку.",
       "review_status": "draft",
+      "statement": "On the integer plane, a path starts at (0,0) and each step is either one unit right or one unit up.\n(a) Count paths ending at (110,111).\n(b) Count paths to (210,211) passing through (110,111).",
+      "answer": "(a) C(221,110).\n(b) C(221,110)·C(200,100).",
+      "solution": "(a) A path is a word of length 221 with exactly 110 right steps.\n(b) Split uniquely at the required point. The second segment has 100 right and 100 up steps.",
+      "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 9, printed / PDF pp. 1 / 3; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Naive Definition Solutions #3, file strategic_practice_and_homework_1.pdf, printed pp. 2, PDF pp. 4; conditions and requested result agree.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Count paths ending at (110,111).",
+          "answer": "C(221,110).",
+          "solution": "A path is a word of length 221 with exactly 110 right steps.",
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 9(a), printed / PDF pp. 1 / 3; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Naive Definition Solutions #3(a), file strategic_practice_and_homework_1.pdf, printed pp. 2, PDF pp. 4; conditions and requested result agree."
+        },
+        {
+          "part_id": "b",
+          "statement": "Count paths to (210,211) passing through (110,111).",
+          "answer": "C(221,110)·C(200,100).",
+          "solution": "Split uniquely at the required point. The second segment has 100 right and 100 up steps.",
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 9(b), printed / PDF pp. 1 / 3; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Naive Definition Solutions #3(b), file strategic_practice_and_homework_1.pdf, printed pp. 2, PDF pp. 4; conditions and requested result agree."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "comb.combinations.unordered_selection",
@@ -541,11 +671,6 @@
           "level": null
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -564,6 +689,26 @@
       "difficulty": 2,
       "difficulty_basis": "a: дополнение; b: неодинаковая кратность при выделении обязательного курса.",
       "review_status": "draft",
+      "statement": "A degree requires selecting seven of twenty courses, five of which are statistics courses; at least one selected course must be statistics.\n(a) Count valid selections.\n(b) Explain why C(5,1)·C(19,6) is not the answer.",
+      "answer": "(a) C(20,7) − C(15,7).\n(b) It counts a selection with t statistics courses t times.",
+      "solution": "(a) Subtract selections drawn entirely from the fifteen other courses.\n(b) Choosing a distinguished statistics course and then six others represents any valid set once for each statistics course it contains; multiplicity is not constant.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Count valid selections.",
+          "answer": "C(20,7) − C(15,7).",
+          "solution": "Subtract selections drawn entirely from the fifteen other courses.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "b",
+          "statement": "Explain why C(5,1)·C(19,6) is not the answer.",
+          "answer": "It counts a selection with t statistics courses t times.",
+          "solution": "Choosing a distinguished statistics course and then six others represents any valid set once for each statistics course it contains; multiplicity is not constant.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "comb.combinations.unordered_selection",
@@ -596,11 +741,6 @@
           "level": 2
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -619,6 +759,26 @@
       "difficulty": 2,
       "difficulty_basis": "a: функции как списки образов; b: инъекции, включая m<n.",
       "review_status": "draft",
+      "statement": "Let A and B be finite sets with |A|=n and |B|=m.\n(a) Count functions A→B.\n(b) Count injective functions A→B.",
+      "answer": "(a) m^n (including one empty function for n=0).\n(b) m!/(m−n)! for n≤m; 0 for n>m.",
+      "solution": "(a) Choose the image of each element of A independently as a counting choice.\n(b) Choose distinct images for the n labeled elements; if n>m there are not enough images.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Count functions A→B.",
+          "answer": "m^n (including one empty function for n=0).",
+          "solution": "Choose the image of each element of A independently as a counting choice.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "b",
+          "statement": "Count injective functions A→B.",
+          "answer": "m!/(m−n)! for n≤m; 0 for n>m.",
+          "solution": "Choose distinct images for the n labeled elements; if n>m there are not enough images.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "fun.definition.single_valuedness",
@@ -666,11 +826,6 @@
           "level": 1
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -689,6 +844,33 @@
       "difficulty": 2,
       "difficulty_basis": "a: одна рука; b: последовательное разбиение на именованные руки; c: не свободные независимые выборы.",
       "review_status": "draft",
+      "statement": "Deal a standard 52-card deck into four 13-card hands for named players A, B, C and D; order inside each hand is irrelevant.\n(a) Count possible hands for A.\n(b) Count full deals.\n(c) Why is the result not C(52,13)^4?",
+      "answer": "(a) C(52,13).\n(b) C(52,13)C(39,13)C(26,13) = 52!/(13!)^4.\n(c) Hands cannot overlap.",
+      "solution": "(a) Select any thirteen distinct cards.\n(b) Choose A’s hand, then B’s from the remaining cards, then C’s; D is forced.\n(c) Four independent choices of 13-card subsets would include deals with the same card assigned to multiple players.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Count possible hands for A.",
+          "answer": "C(52,13).",
+          "solution": "Select any thirteen distinct cards.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "b",
+          "statement": "Count full deals.",
+          "answer": "C(52,13)C(39,13)C(26,13) = 52!/(13!)^4.",
+          "solution": "Choose A’s hand, then B’s from the remaining cards, then C’s; D is forced.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "c",
+          "statement": "Why is the result not C(52,13)^4?",
+          "answer": "Hands cannot overlap.",
+          "solution": "Four independent choices of 13-card subsets would include deals with the same card assigned to multiple players.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "comb.combinations.unordered_selection",
@@ -716,11 +898,6 @@
           "level": 2
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -739,6 +916,11 @@
       "difficulty": 2,
       "difficulty_basis": "Неупорядоченные типы с повторениями; запас 10 не ограничивает руку размера 10.",
       "review_status": "draft",
+      "statement": "A superdeck contains ten copies of each of the 52 ordinary card types. Count distinct 10-card hands, ignoring both the order and which deck a copy came from; express as a binomial coefficient.",
+      "answer": "C(61,10).",
+      "solution": "A hand is a nonnegative vector of 52 multiplicities totaling 10. The availability cap of 10 per type is automatic. Stars and bars gives C(10+52−1,10).",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "set.multisets.representation",
@@ -771,11 +953,6 @@
           "level": null
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -794,6 +971,11 @@
       "difficulty": 2,
       "difficulty_basis": "Выбор размера и подмножества добавок; при естественном понимании две пиццы неупорядочены и могут совпасть; если различимы, модель меняется.",
       "review_status": "draft",
+      "statement": "Order two pizzas. Each can have any of four sizes and any subset of eight toppings, including none or all. Count the possible pairs.",
+      "answer": "C(1025,2) = 524800 if pizzas are unordered; 1024^2 if distinguished.",
+      "solution": "One pizza has 4·2^8=1024 types. An unordered pair may use the same type twice, so use combinations with repetition. If the pizzas are distinguished (for example assigned to two people), the answer instead is 1024², since their types are chosen in order.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise. The wording does not explicitly distinguish the two pizzas; both interpretations are recorded.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "set.power.cardinality",
@@ -826,11 +1008,6 @@
           "level": null
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -849,6 +1026,11 @@
       "difficulty": 2,
       "difficulty_basis": "Два подсчёта всех подмножеств по размеру и по двоичным решениям.",
       "review_status": "draft",
+      "statement": "Give a combinatorial proof that Σ_{k=0}^n C(n,k)=2^n.",
+      "answer": "Identity holds.",
+      "solution": "Count subsets of an n-element set. The size-k subsets contribute C(n,k); alternatively each element is either included or excluded.",
+      "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 15, printed / PDF pp. 1 / 3; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Story Proofs Solutions #5, file strategic_practice_and_homework_1.pdf, printed pp. 3, PDF pp. 5; conditions and requested result agree.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "comb.proofs.double_counting",
@@ -886,11 +1068,6 @@
           "level": 1
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -909,6 +1086,26 @@
       "difficulty": 2,
       "difficulty_basis": "a: факториальное тождество; b: включить/не включить выделенный объект.",
       "review_status": "draft",
+      "statement": "For positive integers n≥k, establish C(n,k)+C(n,k−1)=C(n+1,k).\n(a) Use algebra.\n(b) Use a combinatorial interpretation.",
+      "answer": "(a) Pascal identity.\n(b) Pascal identity.",
+      "solution": "(a) Put both factorial fractions over k!(n+1−k)!; the numerator becomes n![(n+1−k)+k]=(n+1)!.\n(b) Choose k members from n+1 people with one distinguished person. If that person is excluded choose k of n, and if included choose k−1 of n.",
+      "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 16, printed / PDF pp. 2 / 4; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Story Proofs Solutions #7, file strategic_practice_and_homework_1.pdf, printed pp. 4, PDF pp. 6; conditions and requested result agree.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Use algebra.",
+          "answer": "Pascal identity.",
+          "solution": "Put both factorial fractions over k!(n+1−k)!; the numerator becomes n![(n+1−k)+k]=(n+1)!.",
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 16(a), printed / PDF pp. 2 / 4; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Story Proofs Solutions #7(a), file strategic_practice_and_homework_1.pdf, printed pp. 4, PDF pp. 6; conditions and requested result agree."
+        },
+        {
+          "part_id": "b",
+          "statement": "Use a combinatorial interpretation.",
+          "answer": "Pascal identity.",
+          "solution": "Choose k members from n+1 people with one distinguished person. If that person is excluded choose k of n, and if included choose k−1 of n.",
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 16(b), printed / PDF pp. 2 / 4; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Story Proofs Solutions #7(b), file strategic_practice_and_homework_1.pdf, printed pp. 4, PDF pp. 6; conditions and requested result agree."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "alg.rational.fraction_transformations",
@@ -966,11 +1163,6 @@
           "level": null
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -989,6 +1181,11 @@
       "difficulty": 3,
       "difficulty_basis": "Комитет с выделенной ролью; два способа подсчёта взвешенной суммы.",
       "review_status": "draft",
+      "statement": "For every positive integer n, prove combinatorially that Σ_{k=1}^n k·C(n,k)^2 = n·C(2n−1,n−1).",
+      "answer": "Identity holds.",
+      "solution": "From two groups of n, choose an n-person committee with a president from the first group. With k members from that group there are C(n,k)C(n,n−k)k possibilities. Alternatively select the president in n ways and the other n−1 from 2n−1 people.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "comb.proofs.double_counting",
@@ -1031,11 +1228,6 @@
           "level": 2
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -1054,6 +1246,26 @@
       "difficulty": 3,
       "difficulty_basis": "a: классификация по максимальному элементу; b: суммирование по размеру мультимножества.",
       "review_status": "draft",
+      "statement": "Work with binomial coefficient sums and multisets.\n(a) For positive n≥k, prove Σ_{j=k}^n C(j,k)=C(n+1,k+1) by counting.\n(b) A packet contains 30 to 50 gummy bears inclusive, in five flavors. Count possible flavor-count vectors using only a few binomial coefficients.",
+      "answer": "(a) Hockey-stick identity.\n(b) C(55,5)−C(34,5).",
+      "solution": "(a) Choose k+1 indices from 1 through n+1. If the largest is j+1, the other k are chosen among the first j. Sum these disjoint cases.\n(b) For total t there are C(t+4,4) nonnegative count vectors. Sum from t=30 to 50 and use the identity in (a) to subtract the sums through 29 from the sums through 50.",
+      "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 18, printed / PDF pp. 2–3 / 4–5; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #7, file strategic_practice_and_homework_1.pdf, printed pp. 4–5, PDF pp. 12–13; conditions and requested result agree.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "For positive n≥k, prove Σ_{j=k}^n C(j,k)=C(n+1,k+1) by counting.",
+          "answer": "Hockey-stick identity.",
+          "solution": "Choose k+1 indices from 1 through n+1. If the largest is j+1, the other k are chosen among the first j. Sum these disjoint cases.",
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 18(a), printed / PDF pp. 2–3 / 4–5; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #7(a), file strategic_practice_and_homework_1.pdf, printed pp. 4, PDF pp. 12; conditions and requested result agree."
+        },
+        {
+          "part_id": "b",
+          "statement": "A packet contains 30 to 50 gummy bears inclusive, in five flavors. Count possible flavor-count vectors using only a few binomial coefficients.",
+          "answer": "C(55,5)−C(34,5).",
+          "solution": "For total t there are C(t+4,4) nonnegative count vectors. Sum from t=30 to 50 and use the identity in (a) to subtract the sums through 29 from the sums through 50.",
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 18(b), printed / PDF pp. 3 / 5; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #7(b), file strategic_practice_and_homework_1.pdf, printed pp. 4–5, PDF pp. 12–13; conditions and requested result agree."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "comb.proofs.double_counting",
@@ -1111,11 +1323,6 @@
           "level": 3
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -1134,6 +1341,26 @@
       "difficulty": 3,
       "difficulty_basis": "a: рекурсия по одиночной группе или вставке; b: классификация по дополнению выделенной группы.",
       "review_status": "draft",
+      "statement": "Let S(n,k) denote the number of partitions of {1,…,n} into k nonempty unlabeled blocks (Stirling numbers of the second kind). For example S(4,2)=7.\n(a) Prove S(n+1,k)=S(n,k−1)+kS(n,k).\n(b) Prove Σ_{j=k}^n C(n,j)S(j,k)=S(n+1,k+1).",
+      "answer": "(a) Identity holds.\n(b) Identity holds.",
+      "solution": "(a) If the new element n+1 is alone, partition the remaining n into k−1 blocks. Otherwise partition them into k blocks and choose the one containing n+1.\n(b) In a partition into k+1 blocks, let j count the elements outside the block containing n+1. Select those j from n and partition them into k blocks; all other elements belong to the distinguished block.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Prove S(n+1,k)=S(n,k−1)+kS(n,k).",
+          "answer": "Identity holds.",
+          "solution": "If the new element n+1 is alone, partition the remaining n into k−1 blocks. Otherwise partition them into k blocks and choose the one containing n+1.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "b",
+          "statement": "Prove Σ_{j=k}^n C(n,j)S(j,k)=S(n+1,k+1).",
+          "answer": "Identity holds.",
+          "solution": "In a partition into k+1 blocks, let j count the elements outside the block containing n+1. Select those j from n and partition them into k blocks; all other elements belong to the distinguished block.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "comb.proofs.double_counting",
@@ -1181,11 +1408,6 @@
           "level": 3
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -1204,6 +1426,26 @@
       "difficulty": 3,
       "difficulty_basis": "a: подсчёт пар; b: классификация трёх выборов по числу различных значений и выделенному максимуму.",
       "review_status": "draft",
+      "statement": "Seek a counting explanation of 1^3+…+n^3=(1+…+n)^2.\n(a) Prove 1+…+n=C(n+1,2) by counting.\n(b) Prove Σ_{i=1}^n i^3 = 6C(n+1,4)+6C(n+1,3)+C(n+1,2) combinatorially.",
+      "answer": "(a) Identity holds.\n(b) Identity holds.",
+      "solution": "(a) Count unordered pairs from {0,…,n}, grouping by the larger entry i. There are i choices for its smaller partner.\n(b) Count (i,a,b,c) with 1≤i≤n and 0≤a,b,c<i. There are i^3 for fixed i. If the lower entries use 3 distinct values, select four values including maximum i and arrange the three in 6 ways. If they use 2 values, select three including i and assign both lower values to the three slots in 2^3−2=6 ways. If only one value occurs, select two values; the maximum is i. These cases exhaust all choices.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Prove 1+…+n=C(n+1,2) by counting.",
+          "answer": "Identity holds.",
+          "solution": "Count unordered pairs from {0,…,n}, grouping by the larger entry i. There are i choices for its smaller partner.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "b",
+          "statement": "Prove Σ_{i=1}^n i^3 = 6C(n+1,4)+6C(n+1,3)+C(n+1,2) combinatorially.",
+          "answer": "Identity holds.",
+          "solution": "Count (i,a,b,c) with 1≤i≤n and 0≤a,b,c<i. There are i^3 for fixed i. If the lower entries use 3 distinct values, select four values including maximum i and arrange the three in 6 ways. If they use 2 values, select three including i and assign both lower values to the three slots in 2^3−2=6 ways. If only one value occurs, select two values; the maximum is i. These cases exhaust all choices.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "comb.proofs.double_counting",
@@ -1266,11 +1508,6 @@
           "level": 1
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -1289,6 +1526,11 @@
       "difficulty": 2,
       "difficulty_basis": "Маркированные пассажиры; выбрать тройку соседних этажей и порядок назначения.",
       "review_status": "draft",
+      "statement": "Three people enter an elevator on floor 1 of a ten-story building. Their destination floors are independently uniform among floors 2–10. Find the probability that precisely three consecutive floor buttons are pressed.",
+      "answer": "7·3!/9^3 = 14/243.",
+      "solution": "There are 9^3 ordered destinations. Seven consecutive triples are possible, and each can be assigned to the three people in 3! ways.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "prob.space.experiment_model",
@@ -1326,11 +1568,6 @@
           "level": 1
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -1352,6 +1589,11 @@
       "difficulty": 1,
       "difficulty_basis": "Равновозможные позиции девочек; единственный подходящий набор.",
       "review_status": "draft",
+      "statement": "A family has three boys and three girls, with all birth orders equally likely. Find the probability that its oldest three children are girls.",
+      "answer": "1/C(6,3)=1/20.",
+      "solution": "The three positions occupied by girls form a uniform three-element subset of six positions; exactly one such subset is the three oldest.",
+      "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 22, printed / PDF pp. 3 / 5; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #1, file strategic_practice_and_homework_1.pdf, printed pp. 1, PDF pp. 9; conditions and requested result agree.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "prob.count.equiprobable_model",
@@ -1374,11 +1616,6 @@
           "level": null
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -1399,6 +1636,11 @@
       "difficulty": 2,
       "difficulty_basis": "Дополнение к совпадению; биективное распределение по районам.",
       "review_status": "draft",
+      "statement": "Six robberies occur in a city divided into six districts. All assignments of robberies to districts are equally likely. Find the probability that some district has at least two robberies.",
+      "answer": "1−6!/6^6 ≈ 0.98457.",
+      "solution": "The complement is one robbery per district, so the six labeled robberies must be assigned bijectively to the six districts.",
+      "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 23, printed / PDF pp. 3 / 5; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #4, file strategic_practice_and_homework_1.pdf, printed pp. 2, PDF pp. 10; conditions and requested result agree.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "prob.count.equiprobable_model",
@@ -1426,11 +1668,6 @@
           "level": 1
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -1452,6 +1689,26 @@
       "difficulty": 2,
       "difficulty_basis": "a: аналогия дней рождения; b: дополнение к повтору при независимом отборе.",
       "review_status": "draft",
+      "statement": "A city of 1,000,000 residents is surveyed by independently drawing 1000 residents uniformly with replacement.\n(a) Explain how sampling with and without replacement relates to the birthday problem.\n(b) Find the probability of at least one repeated resident.",
+      "answer": "(a) With replacement there can be collisions; without replacement there cannot.\n(b) 1−∏_{i=0}^{999}(1−i/1,000,000).",
+      "solution": "(a) Residents correspond to days in the birthday model and draws to people. Independent uniform draws allow repeat identities; distinct sampling rules them out.\n(b) There are N^1000 ordered samples. Exactly N(N−1)…(N−999) have distinct residents; subtract their probability from one.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Explain how sampling with and without replacement relates to the birthday problem.",
+          "answer": "With replacement there can be collisions; without replacement there cannot.",
+          "solution": "Residents correspond to days in the birthday model and draws to people. Independent uniform draws allow repeat identities; distinct sampling rules them out.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "b",
+          "statement": "Find the probability of at least one repeated resident.",
+          "answer": "1−∏_{i=0}^{999}(1−i/1,000,000).",
+          "solution": "There are N^1000 ordered samples. Exactly N(N−1)…(N−999) have distinct residents; subtract their probability from one.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "prob.space.experiment_model",
@@ -1509,11 +1766,6 @@
           "level": 1
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -1537,6 +1789,11 @@
       "difficulty": 2,
       "difficulty_basis": "Коллизия хеширования; учесть k>n.",
       "review_status": "draft",
+      "statement": "A hash table has n locations. The phone numbers of k distinct people are assigned independently and uniformly to the locations by a random hash model. Find the probability of at least one collision.",
+      "answer": "1−n!/[n^k(n−k)!] for k≤n; 1 for k>n.",
+      "solution": "The complement assigns the k labeled people to distinct locations, giving n(n−1)…(n−k+1) of n^k equally likely assignments. For k>n distinct locations are impossible.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "prob.count.combinatorial_probability",
@@ -1574,11 +1831,6 @@
           "level": 1
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -1601,6 +1853,11 @@
       "difficulty": 2,
       "difficulty_basis": "Конфликт расписания как коллизия в трёх равновозможных назначениях.",
       "review_status": "draft",
+      "statement": "A college randomly and independently assigns courses to ten nonoverlapping time slots. A student takes three distinct courses. Find the probability of a scheduling conflict.",
+      "answer": "1−10·9·8/10^3 = 0.28.",
+      "solution": "With three independent uniform slots, the only conflict-free assignments have three distinct slots.",
+      "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 26, printed / PDF pp. 4 / 6; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #3, file strategic_practice_and_homework_1.pdf, printed pp. 2, PDF pp. 10; conditions and requested result agree.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "prob.count.combinatorial_probability",
@@ -1633,11 +1890,6 @@
           "level": 1
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -1660,6 +1912,26 @@
       "difficulty": 2,
       "difficulty_basis": "a: классификация сумм по кратностям; b: совпадение крайних букв.",
       "review_status": "draft",
+      "statement": "Compare probabilities using <, = or >. Explain each result. A word consists of independent uniform lowercase letters from the 26-letter alphabet; palindromes read identically in either direction.\n(a) Compare total 21 versus total 22 from four fair dice.\n(b) Compare the probability that a two-letter word is a palindrome with that for a three-letter word.",
+      "answer": "(a) P(21)>P(22), specifically 20/6^4 vs 10/6^4.\n(b) Equal: 1/26 in both cases.",
+      "solution": "(a) For 21, the multisets are (6,6,6,3), (6,6,5,4), (6,5,5,5), with 4,12,4 permutations. For 22, they are (6,6,6,4) and (6,6,5,5), with 4,6 permutations.\n(b) In either length the final letter must equal the initial letter, with no restriction on the middle letter if present.",
+      "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 27, printed / PDF pp. 4 / 6; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Naive Definition Solutions #1, file strategic_practice_and_homework_1.pdf, printed pp. 1, PDF pp. 3; conditions and requested result agree.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Compare total 21 versus total 22 from four fair dice.",
+          "answer": "P(21)>P(22), specifically 20/6^4 vs 10/6^4.",
+          "solution": "For 21, the multisets are (6,6,6,3), (6,6,5,4), (6,5,5,5), with 4,12,4 permutations. For 22, they are (6,6,6,4) and (6,6,5,5), with 4,6 permutations.",
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 27(a), printed / PDF pp. 4 / 6; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Naive Definition Solutions #1(a), file strategic_practice_and_homework_1.pdf, printed pp. 1, PDF pp. 3; conditions and requested result agree."
+        },
+        {
+          "part_id": "b",
+          "statement": "Compare the probability that a two-letter word is a palindrome with that for a three-letter word.",
+          "answer": "Equal: 1/26 in both cases.",
+          "solution": "In either length the final letter must equal the initial letter, with no restriction on the middle letter if present.",
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 27(b), printed / PDF pp. 4 / 6; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Naive Definition Solutions #1(b), file strategic_practice_and_homework_1.pdf, printed pp. 1, PDF pp. 3; conditions and requested result agree."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "set.multisets.representation",
@@ -1732,11 +2004,6 @@
           "level": 1
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -1757,6 +2024,11 @@
       "difficulty": 2,
       "difficulty_basis": "Палиндром однозначно задаётся первой половиной с центральной буквой.",
       "review_status": "draft",
+      "statement": "Generate a word of length n by choosing each letter independently and uniformly from the 26 lowercase letters of the English alphabet. A palindrome is a word that reads identically forwards and backwards. Find the probability that the word is a palindrome for n = 7 and for n = 8.",
+      "answer": "n=7: 26^(−3); n=8: 26^(−4).",
+      "solution": "A palindrome of length n is determined by its first ceil(n/2) letters. Thus the probability is 26^{ceil(n/2)−n}.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "comb.rules.product_rule",
@@ -1784,11 +2056,6 @@
           "level": 2
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -1809,6 +2076,11 @@
       "difficulty": 2,
       "difficulty_basis": "Разбить популяцию по метке, выбрать ровно k из помеченных.",
       "review_status": "draft",
+      "statement": "Among N elk, an initial simple random sample of n is tagged and released. A second simple random sample of size m is drawn; prior capture does not affect the sampling probability. Find the chance that exactly k of the second sample were tagged.",
+      "answer": "C(n,k)C(N−n,m−k)/C(N,m), or 0 if k is infeasible.",
+      "solution": "Given the tagged set, all m-subsets are equally likely. Select k among n tagged and m−k among N−n untagged. Feasibility requires 0≤k≤n and 0≤m−k≤N−n.",
+      "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 29, printed / PDF pp. 4 / 6; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #5, file strategic_practice_and_homework_1.pdf, printed pp. 2, PDF pp. 10; conditions and requested result agree.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "prob.count.equiprobable_model",
@@ -1841,11 +2113,6 @@
           "level": 2
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -1866,6 +2133,11 @@
       "difficulty": 2,
       "difficulty_basis": "Подсчёт пересечения двух пар; невозможность нечётного числа верных ответов.",
       "review_status": "draft",
+      "statement": "Four face-down cards contain two red and two black cards in a uniformly random arrangement. Guess two positions as red and the other two as black. Find P(exactly j correct guesses) for j=0,1,2,3,4.",
+      "answer": "j=0: 1/6; j=1: 0; j=2: 4/6; j=3: 0; j=4: 1/6.",
+      "solution": "Fix the two guessed red positions. Of six possible actual red subsets, one is disjoint from the guesses, four intersect in one position, and one coincides. If the intersection has t positions, exactly 2t guesses are correct.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "prob.space.experiment_model",
@@ -1908,11 +2180,6 @@
           "level": 1
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -1934,6 +2201,33 @@
       "difficulty": 3,
       "difficulty_basis": "a,b: симметрия позиций и прямой подсчёт; c (стр.36): уравнения на r,g и все целочисленные решения.",
       "review_status": "draft",
+      "statement": "A jar contains positive integer counts r of red balls and g of green balls. Two balls are randomly drawn in succession. Use sampling without replacement, as confirmed by the author solution.\n(a) Give an intuitive reason why the second draw has the same chance of green as the first.\n(b) Specify a sample space and calculate both probabilities.\n(c) If r+g=16 and equal-color and different-color outcomes have equal probability, list every possible pair (r,g).",
+      "answer": "(a) Both probabilities equal g/(r+g).\n(b) P(G₁)=P(G₂)=g/(r+g).\n(c) (6,10), (10,6).",
+      "solution": "(a) Before seeing any result, the two positions of a uniform random ordering are exchangeable.\n(b) Label all N=r+g balls; outcomes are ordered pairs (a,b) with a≠b, equally likely. Each event has g(N−1) outcomes among N(N−1).\n(c) Different colors have probability 2rg/(16·15). Equating to 1/2 gives rg=60. The roots of t²−16t+60=0 are 6 and 10; both assignments satisfy the constraints.",
+      "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 31, printed / PDF pp. 4–5 / 6–7; agrees with author result. Original statement does not explicitly say without replacement; author solution resolves this ambiguity. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #6, file strategic_practice_and_homework_1.pdf, printed pp. 3–4, PDF pp. 11–12; conditions and requested result agree.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Give an intuitive reason why the second draw has the same chance of green as the first.",
+          "answer": "Both probabilities equal g/(r+g).",
+          "solution": "Before seeing any result, the two positions of a uniform random ordering are exchangeable.",
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 31(a), printed / PDF pp. 5 / 7; agrees with author result. Original statement does not explicitly say without replacement; author solution resolves this ambiguity. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #6(a), file strategic_practice_and_homework_1.pdf, printed pp. 3, PDF pp. 11; conditions and requested result agree."
+        },
+        {
+          "part_id": "b",
+          "statement": "Specify a sample space and calculate both probabilities.",
+          "answer": "P(G₁)=P(G₂)=g/(r+g).",
+          "solution": "Label all N=r+g balls; outcomes are ordered pairs (a,b) with a≠b, equally likely. Each event has g(N−1) outcomes among N(N−1).",
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 31(b), printed / PDF pp. 5 / 7; agrees with author result. Original statement does not explicitly say without replacement; author solution resolves this ambiguity. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #6(b), file strategic_practice_and_homework_1.pdf, printed pp. 3, PDF pp. 11; conditions and requested result agree."
+        },
+        {
+          "part_id": "c",
+          "statement": "If r+g=16 and equal-color and different-color outcomes have equal probability, list every possible pair (r,g).",
+          "answer": "(6,10), (10,6).",
+          "solution": "Different colors have probability 2rg/(16·15). Equating to 1/2 gives rg=60. The roots of t²−16t+60=0 are 6 and 10; both assignments satisfy the constraints.",
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 31(c), printed / PDF pp. 5 / 7; agrees with author result. Original statement does not explicitly say without replacement; author solution resolves this ambiguity. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #6(c), file strategic_practice_and_homework_1.pdf, printed pp. 4, PDF pp. 12; conditions and requested result agree."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "prob.count.equiprobable_model",
@@ -2016,11 +2310,6 @@
           "level": null
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -2043,6 +2332,26 @@
       "difficulty": 2,
       "difficulty_basis": "a: масть и исключение специальной руки; b: ранги пар и оставшаяся карта.",
       "review_status": "draft",
+      "statement": "A five-card hand is drawn uniformly from a standard deck. Express the following probabilities using binomial coefficients.\n(a) All five cards have one suit, excluding royal flushes (10,J,Q,K,A of a suit).\n(b) Exactly two pairs and one card of a third rank.",
+      "answer": "(a) 4[C(13,5)−1]/C(52,5).\n(b) C(13,2)C(4,2)^2·44/C(52,5).",
+      "solution": "(a) Choose the suit, choose five of its thirteen cards, and remove the single royal flush per suit.\n(b) Choose the two distinct pair ranks, select two suits for each rank, and choose one of the 44 cards of the eleven remaining ranks.",
+      "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 32, printed / PDF pp. 6 / 8; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Naive Definition Solutions #2, file strategic_practice_and_homework_1.pdf, printed pp. 1–2, PDF pp. 3–4; conditions and requested result agree.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "All five cards have one suit, excluding royal flushes (10,J,Q,K,A of a suit).",
+          "answer": "4[C(13,5)−1]/C(52,5).",
+          "solution": "Choose the suit, choose five of its thirteen cards, and remove the single royal flush per suit.",
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 32(a), printed / PDF pp. 6 / 8; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Naive Definition Solutions #2(a), file strategic_practice_and_homework_1.pdf, printed pp. 1, PDF pp. 3; conditions and requested result agree."
+        },
+        {
+          "part_id": "b",
+          "statement": "Exactly two pairs and one card of a third rank.",
+          "answer": "C(13,2)C(4,2)^2·44/C(52,5).",
+          "solution": "Choose the two distinct pair ranks, select two suits for each rank, and choose one of the 44 cards of the eleven remaining ranks.",
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 32(b), printed / PDF pp. 6 / 8; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Naive Definition Solutions #2(b), file strategic_practice_and_homework_1.pdf, printed pp. 2, PDF pp. 4; conditions and requested result agree."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "prob.count.equiprobable_model",
@@ -2085,11 +2394,6 @@
           "level": null
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -2110,6 +2414,11 @@
       "difficulty": 2,
       "difficulty_basis": "Распределение 13 карт по четырём мастям с нижней границей 3.",
       "review_status": "draft",
+      "statement": "A uniformly random 13-card hand comes from a standard 52-card deck. Find the probability of having at least three cards in every suit.",
+      "answer": "4·C(13,4)C(13,3)^3/C(52,13).",
+      "solution": "The four suit counts sum to 13 and each is at least 3. Thus exactly one suit has 4 cards and each other suit has 3.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "prob.count.combinatorial_probability",
@@ -2142,11 +2451,6 @@
           "level": 1
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -2167,6 +2471,11 @@
       "difficulty": 1,
       "difficulty_basis": "Число последовательностей с шестью фиксированными кратностями.",
       "review_status": "draft",
+      "statement": "Thirty dice are thrown. In the standard model of independent fair six-sided dice, find the probability that every face 1–6 appears exactly five times.",
+      "answer": "30!/(5!^6·6^30).",
+      "solution": "The ordered outcome vectors are equally likely; their desired multiplicity pattern has six groups of five identical entries.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise. Fairness and independence are standard modeling assumptions, not explicitly stated in the printed exercise.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "prob.count.equiprobable_model",
@@ -2209,11 +2518,6 @@
           "level": 1
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -2235,6 +2539,26 @@
       "difficulty": 3,
       "difficulty_basis": "a: относительный порядок значимых карт; b: ровно по одному представителю трёх рангов перед первым тузом.",
       "review_status": "draft",
+      "statement": "Shuffle a standard deck uniformly, then reveal cards until the first ace.\n(a) Find the chance that no king, queen or jack occurs before that ace.\n(b) Find the chance that exactly one king, one queen and one jack occur, in any order, before the first ace.",
+      "answer": "(a) 1/4.\n(b) 3!·4^4/(16·15·14·13) = 16/455.",
+      "solution": "(a) Delete all cards other than A,K,Q,J. Their relative order is uniform, and the first of these sixteen cards must be one of the four aces.\n(b) In the uniform relative order of the sixteen relevant cards, the first three must be K,Q,J in some order, and the fourth must be an ace. Choose the rank order in 3! ways and one of four cards for each of the four positions.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Find the chance that no king, queen or jack occurs before that ace.",
+          "answer": "1/4.",
+          "solution": "Delete all cards other than A,K,Q,J. Their relative order is uniform, and the first of these sixteen cards must be one of the four aces.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "b",
+          "statement": "Find the chance that exactly one king, one queen and one jack occur, in any order, before the first ace.",
+          "answer": "3!·4^4/(16·15·14·13) = 16/455.",
+          "solution": "In the uniform relative order of the sixteen relevant cards, the first three must be K,Q,J in some order, and the fourth must be an ace. Choose the rank order in 3! ways and one of four cards for each of the four positions.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "prob.space.experiment_model",
@@ -2277,11 +2601,6 @@
           "level": null
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -2303,6 +2622,26 @@
       "difficulty": 2,
       "difficulty_basis": "a: полные линейно помеченные места и соседство по кругу; b: уменьшенная равновозможная модель.",
       "review_status": "draft",
+      "statement": "Tyrion, Cersei and ten other distinct people are assigned seats uniformly around a circular table. Find the probability that the named pair are neighbors using two models.\n(a) Use the 12! assignments to twelve labeled seats.\n(b) Use a smaller sample space focusing only on the two people.",
+      "answer": "(a) 2/11.\n(b) 2/11.",
+      "solution": "(a) Choose Tyrion’s seat in 12 ways and one of the two neighboring seats for Cersei; arrange the remaining ten people in 10! ways. Divide by 12!.\n(b) Conditional on Tyrion’s position, Cersei has eleven equally likely positions, two adjacent.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Use the 12! assignments to twelve labeled seats.",
+          "answer": "2/11.",
+          "solution": "Choose Tyrion’s seat in 12 ways and one of the two neighboring seats for Cersei; arrange the remaining ten people in 10! ways. Divide by 12!.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "b",
+          "statement": "Use a smaller sample space focusing only on the two people.",
+          "answer": "2/11.",
+          "solution": "Conditional on Tyrion’s position, Cersei has eleven equally likely positions, two adjacent.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "prob.count.equiprobable_model",
@@ -2335,11 +2674,6 @@
           "level": null
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -2361,6 +2695,11 @@
       "difficulty": 3,
       "difficulty_basis": "Выбрать полные пары и одиночных участников из оставшихся пар, проверить допустимые j,k.",
       "review_status": "draft",
+      "statement": "An organization consists of n married couples (2n people). A uniformly random k-person committee is formed. Find the probability it includes exactly j complete couples.",
+      "answer": "C(n,j)C(n−j,k−2j)2^{k−2j}/C(2n,k) when feasible, otherwise 0.",
+      "solution": "Select j complete couples. The remaining k−2j people must come from distinct other couples, chosen in C(n−j,k−2j) ways; choose one of two spouses for each. Require 0≤j≤n and 0≤k−2j≤n−j.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "prob.count.combinatorial_probability",
@@ -2398,11 +2737,6 @@
           "level": 1
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -2423,6 +2757,26 @@
       "difficulty": 2,
       "difficulty_basis": "a: строго возрастающий список; b: неубывающий список, биекция с мультимножеством.",
       "review_status": "draft",
+      "statement": "Draw k times with replacement from balls labeled 1,…,n, with each draw uniform. Consider the ordered list of labels.\n(a) Find the chance the list is strictly increasing.\n(b) Find the chance the list is nondecreasing.",
+      "answer": "(a) C(n,k)/n^k for k≤n, otherwise 0.\n(b) C(n+k−1,k)/n^k.",
+      "solution": "(a) Each k-element subset has exactly one increasing ordering.\n(b) Each multiplicity vector of total k corresponds to exactly one sorted list. Count such vectors by stars and bars.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Find the chance the list is strictly increasing.",
+          "answer": "C(n,k)/n^k for k≤n, otherwise 0.",
+          "solution": "Each k-element subset has exactly one increasing ordering.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "b",
+          "statement": "Find the chance the list is nondecreasing.",
+          "answer": "C(n+k−1,k)/n^k.",
+          "solution": "Each multiplicity vector of total k corresponds to exactly one sorted list. Count such vectors by stars and bars.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "comb.proofs.double_counting",
@@ -2480,11 +2834,6 @@
           "level": null
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -2505,6 +2854,11 @@
       "difficulty": 2,
       "difficulty_basis": "Выбрать пустой ящик, ящик с двойной занятостью и распределить различимые объекты.",
       "review_status": "draft",
+      "statement": "Independently assign each of n labeled balls to one of n labeled boxes uniformly. Find the probability that exactly one box is empty.",
+      "answer": "n(n−1)C(n,2)(n−2)!/n^n for n≥2; 0 for n=1.",
+      "solution": "With one empty box, exactly one other box holds two balls and every other box holds one. Choose the empty and double boxes, choose the two balls in the double box, and bijectively assign the rest.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "alg.linear.equation_modeling",
@@ -2547,11 +2901,6 @@
           "level": null
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -2572,6 +2921,11 @@
       "difficulty": 3,
       "difficulty_basis": "Суммировать выборки разных длин и сравнить обратную частичную сумму ряда e.",
       "review_status": "draft",
+      "statement": "A nonempty word is made from the 26 lowercase letters, with no repeated letter; order matters. Choose uniformly among all such words of lengths 1 to 26. Show that the probability of using every letter is close to 1/e.",
+      "answer": "1/(Σ_{j=0}^{25}1/j!) ≈ 1/e.",
+      "solution": "Words of length k number 26!/(26−k)!. Divide the 26! full-length words by the sum of these counts and reindex. The Taylor series e=Σ_{j≥0}1/j! has a tail after j=25 bounded by (1/26!)/(1−1/27), so the approximation is extremely close. The omitted positive tail of exp(1) is at most (1/26!)/(1−1/27), since successive omitted terms have ratio at most 1/27. The error in the reciprocal is bounded by that tail divided by e times the partial sum, so the approximation is extremely close.",
+      "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 40, printed / PDF pp. 6 / 8; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Naive Definition Solutions #4, file strategic_practice_and_homework_1.pdf, printed pp. 2–3, PDF pp. 4–5; conditions and requested result agree.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "comb.permutations.arrangements",
@@ -2609,11 +2963,6 @@
           "level": 2
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -2634,6 +2983,11 @@
       "difficulty": 3,
       "difficulty_basis": "Вывести цепь неравенств; равенства через нулевые вероятности соответствующих частей, не обязательно пустоту.",
       "review_status": "draft",
+      "statement": "For arbitrary events A,B prove P(A)+P(B)−1 ≤ P(A∩B) ≤ P(A∪B) ≤ P(A)+P(B). For each inequality specify exactly when equality holds.",
+      "answer": "Equality in order iff P(A∪B)=1; P(A△B)=0; P(A∩B)=0.",
+      "solution": "Finite additivity gives P(A∪B)=P(A)+P(B)−P(A∩B). Its upper bound 1 yields the first inequality and equality criterion. Inclusion A∩B⊆A∪B gives the middle inequality, with difference equal to P(A△B). Nonnegativity of P(A∩B) gives the final inequality and criterion. Null probability does not require the event to be empty.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "prob.axioms.addition_complement",
@@ -2671,11 +3025,6 @@
           "level": 2
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -2697,6 +3046,11 @@
       "difficulty": 2,
       "difficulty_basis": "Разложить B на A и разность при включении.",
       "review_status": "draft",
+      "statement": "Suppose A⊆B. Using probability axioms directly, prove P(B∖A)=P(B)−P(A).",
+      "answer": "P(B∖A)=P(B)−P(A).",
+      "solution": "The events A and B∖A are disjoint and their union is B. Apply finite additivity and rearrange.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "set.operations.difference",
@@ -2724,11 +3078,6 @@
           "level": 2
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -2749,6 +3098,11 @@
       "difficulty": 2,
       "difficulty_basis": "Симметрическая разность как объединение двух несовместных частей.",
       "review_status": "draft",
+      "statement": "For arbitrary events A,B, let A△B be the event in exactly one of them. Derive P(A△B)=P(A)+P(B)−2P(A∩B) directly from probability axioms.",
+      "answer": "P(A△B)=P(A)+P(B)−2P(A∩B).",
+      "solution": "The events A∖B, B∖A and A∩B are pairwise disjoint. Decomposing A and B gives P(A∖B)=P(A)−P(A∩B) and P(B∖A)=P(B)−P(A∩B). Add the first two disjoint pieces.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "prob.space.event_operations",
@@ -2781,11 +3135,6 @@
           "level": 1
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -2807,6 +3156,11 @@
       "difficulty": 2,
       "difficulty_basis": "L3: вместо невыполнимого в общем виде требования построить контрпример и вывести корректную хвостовую формулу.",
       "review_status": "draft",
+      "statement": "Given events A₁,…,Aₙ, let B_k denote occurrence of at least k events and C_k occurrence of exactly k events (0≤k≤n). The printed task asks for P(B_k) using P(C_k) and P(C_{k+1}) only.",
+      "answer": "Not determined in general by those two probabilities; P(B_k)=Σ_{j=k}^n P(C_j).",
+      "solution": "The C_j are mutually exclusive and B_k is their union for j≥k. For a counterexample take n=3,k=1: a probability space with all events always true has P(C₁)=P(C₂)=0 and P(B₁)=1; a space with all events always false has the same two given probabilities but P(B₁)=0. The correct recursion is P(B_k)=P(C_k)+P(B_{k+1}) with terminal condition P(B_n)=P(C_n). For k=n−1 the two supplied probabilities suffice; for k=0 the answer is always 1; for k=n use P(C_n) (and define C_{n+1}=∅ if needed). No formula using only the two given terms exists for all n,k.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise. Printed prompt is underdetermined in general; this answer explicitly diagnoses it instead of silently correcting it.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "prob.space.event_operations",
@@ -2839,11 +3193,6 @@
           "level": 2
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -2866,6 +3215,33 @@
       "difficulty": 2,
       "difficulty_basis": "a: конечная модель и диаграмма; b: площадь пересечения равна произведению площадей; c: формула объединения и дополнения.",
       "review_status": "draft",
+      "statement": "Events A and B are independent when P(A∩B)=P(A)P(B).\n(a) Give a nontrivial independent pair in a finite sample space and depict it in a Pebble World diagram.\n(b) A point is uniform in R={(x,y):0<x<1,0<y<1}. For two rectangles A₁,B₁ of areas strictly between 0 and 1, describe geometrically when membership events A,B are independent, and give both an independent and a dependent example.\n(c) For independent A,B prove P(A∪B)=P(A)+P(B)−P(A)P(B)=1−P(Aᶜ)P(Bᶜ).",
+      "answer": "(a) S={HH,HT,TH,TT} with probabilities 1/4; A={HH,HT}, B={HH,TH}.\n(b) area(A₁∩B₁)=area(A₁)·area(B₁).\n(c) Both expressions equal P(A∪B).",
+      "solution": "(a) Define a four-element sample space with mass 1/4 at each outcome: [HH HT; TH TT]. Let A be the first row and B the first column. Both have probability 1/2, and their intersection has mass 1/4. This verifies independence from the definition without assuming it in advance.\n(b) A vertical half-strip and a horizontal half-strip intersect in a quarter square, so they are independent. Identical half-strips each have area 1/2 and intersection 1/2, not 1/4, so are dependent. In general the overlapping area must equal the product.\n(c) Use inclusion-exclusion and substitute P(A∩B)=P(A)P(B). Expand 1−(1−P(A))(1−P(B)).",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Give a nontrivial independent pair in a finite sample space and depict it in a Pebble World diagram.",
+          "answer": "S={HH,HT,TH,TT} with probabilities 1/4; A={HH,HT}, B={HH,TH}.",
+          "solution": "Define a four-element sample space with mass 1/4 at each outcome: [HH HT; TH TT]. Let A be the first row and B the first column. Both have probability 1/2, and their intersection has mass 1/4. This verifies independence from the definition without assuming it in advance.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "b",
+          "statement": "A point is uniform in R={(x,y):0<x<1,0<y<1}. For two rectangles A₁,B₁ of areas strictly between 0 and 1, describe geometrically when membership events A,B are independent, and give both an independent and a dependent example.",
+          "answer": "area(A₁∩B₁)=area(A₁)·area(B₁).",
+          "solution": "A vertical half-strip and a horizontal half-strip intersect in a quarter square, so they are independent. Identical half-strips each have area 1/2 and intersection 1/2, not 1/4, so are dependent. In general the overlapping area must equal the product.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "c",
+          "statement": "For independent A,B prove P(A∪B)=P(A)+P(B)−P(A)P(B)=1−P(Aᶜ)P(Bᶜ).",
+          "answer": "Both expressions equal P(A∪B).",
+          "solution": "Use inclusion-exclusion and substitute P(A∩B)=P(A)P(B). Expand 1−(1−P(A))(1−P(B)).",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "prob.space.experiment_model",
@@ -2923,11 +3299,6 @@
           "level": 1
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -2952,6 +3323,11 @@
       "difficulty": 3,
       "difficulty_basis": "Нарушение конечной аддитивности: выбрать направление сделок с одинаковыми выплатами и различными ценами.",
       "review_status": "draft",
+      "statement": "Arby assigns a subjective number q(E) in [0,1] to each event E, and will buy or sell any number of certificates for $1000q(E) each. A certificate pays $1000 if E occurs and otherwise pays nothing. For disjoint A,B assume q(A∪B)≠q(A)+q(B). Give trades guaranteeing Arby a loss, repeatable enough to exhaust finite wealth; event outcomes are known the following day.",
+      "answer": "A guaranteed loss of $1000·|q(A)+q(B)−q(A∪B)| per portfolio.",
+      "solution": "Because A and B are disjoint, an A certificate plus a B certificate has exactly the same terminal payoff as an A∪B certificate. If q(A)+q(B)>q(A∪B), have Arby buy the pair and sell the union certificate; if the inequality is reversed, reverse all trades. Terminal cash flows cancel and the initial net payment is positive from Arby. Repeating the portfolio makes the loss exceed any finite wealth.",
+      "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 46, printed / PDF pp. 6–7 / 8–9; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 2 Solutions #1, file strategic_practice_and_homework_2.pdf, printed pp. 1–2, PDF pp. 13–14; conditions and requested result agree.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "prob.axioms.probability_frequency",
@@ -2984,11 +3360,6 @@
           "level": 2
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -3010,6 +3381,11 @@
       "difficulty": 2,
       "difficulty_basis": "Отсутствующие значения; пересечения задают уменьшенный алфавит.",
       "review_status": "draft",
+      "statement": "Roll a fair six-sided die independently n times. Find the chance that at least one of its six faces never appears.",
+      "answer": "Σ_{j=1}^6 (−1)^{j+1} C(6,j)((6−j)/6)^n (for n≥1; n=0 gives 1).",
+      "solution": "Let E_i mean face i is missing. For any j specified missing faces, every roll must land among 6−j others, with probability ((6−j)/6)^n. Apply inclusion-exclusion to the union of the six events.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "prob.space.event_operations",
@@ -3062,11 +3438,6 @@
           "level": 1
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -3090,6 +3461,11 @@
       "difficulty": 2,
       "difficulty_basis": "Объединение событий отсутствия масти; пересечения и невозможные случаи.",
       "review_status": "draft",
+      "statement": "Draw a uniform 13-card hand from a standard deck. Find the probability that some suit is entirely absent.",
+      "answer": "[4C(39,13)−6C(26,13)+4]/C(52,13).",
+      "solution": "For j particular absent suits, the hand comes from 52−13j cards. Sum intersections with alternating signs; absence of three suits leaves exactly one possible hand and absence of four is impossible.",
+      "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 48, printed / PDF pp. 7–8 / 9–10; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 2 Solutions #2, file strategic_practice_and_homework_2.pdf, printed pp. 2, PDF pp. 14; conditions and requested result agree.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "prob.space.event_operations",
@@ -3122,11 +3498,6 @@
           "level": 2
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -3149,6 +3520,11 @@
       "difficulty": 2,
       "difficulty_basis": "Дополнение к присутствию всех сезонов; симметричные пересечения.",
       "review_status": "draft",
+      "statement": "For seven people, assume independent birthdays with four seasons equally likely. Find the probability that every season appears at least once.",
+      "answer": "1−4(3/4)^7+6(2/4)^7−4(1/4)^7 = 0.5126953125.",
+      "solution": "Apply inclusion-exclusion to the missing-season events. For j fixed absent seasons each of the seven birthdays has 4−j permissible seasons.",
+      "solution_origin": "Independent solution checked against Joseph K. Blitzstein, Stat 110 Strategic Practice 2 Solutions, Fall 2011, Inclusion-Exclusion #1, printed p.1 / PDF p.4; mathematical conditions match under the standard independent-birthday model and result agrees. No corresponding entry in Selected Solutions. Independence is implicit in the book exercise.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "set.demorgan.transformations",
@@ -3201,11 +3577,6 @@
           "level": 1
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -3229,6 +3600,11 @@
       "difficulty": 2,
       "difficulty_basis": "Отсутствие неподвижных точек относительной перестановки.",
       "review_status": "draft",
+      "statement": "Twenty students occupy twenty classroom seats on Monday and Wednesday, independently choosing a uniformly random seating permutation each day. Find the probability no student occupies the same seat on both days.",
+      "answer": "Σ_{j=0}^{20}(−1)^j/j!.",
+      "solution": "Fix Monday’s arrangement and express Wednesday as a relative permutation. If j specified students keep their seats, (20−j)! of 20! arrangements qualify. Inclusion-exclusion for avoiding all fixed points yields the sum.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise. Related but not identical: Stat 110 Strategic Practice 5, Poisson Distribution #2(a), PDF pp.1,4–5 uses 100 students rather than 20. It corroborates the general derangement method, not the numerical answer for #50.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "prob.space.experiment_model",
@@ -3276,11 +3652,6 @@
           "level": 2
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -3303,6 +3674,33 @@
       "difficulty": 2,
       "difficulty_basis": "a: исключить один тип; b,c: включения–исключения по отсутствующим типам.",
       "review_status": "draft",
+      "statement": "A password is an ordered eight-character string from 26 lowercase letters, 26 uppercase letters and ten digits. Repetition is allowed.\n(a) Count passwords containing at least one lowercase letter.\n(b) Count passwords containing both a lowercase and an uppercase letter.\n(c) Count passwords containing lowercase, uppercase and a digit.",
+      "answer": "(a) 62^8−36^8.\n(b) 62^8−2·36^8+10^8.\n(c) 62^8−2·36^8−52^8+10^8+2·26^8.",
+      "solution": "(a) Subtract strings using only the other 36 characters.\n(b) Exclude strings missing either letter type and restore strings missing both (digits only).\n(c) Use inclusion-exclusion over missing character types; the intersections of two missing types leave one type, and missing all types leaves no length-eight strings.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Count passwords containing at least one lowercase letter.",
+          "answer": "62^8−36^8.",
+          "solution": "Subtract strings using only the other 36 characters.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "b",
+          "statement": "Count passwords containing both a lowercase and an uppercase letter.",
+          "answer": "62^8−2·36^8+10^8.",
+          "solution": "Exclude strings missing either letter type and restore strings missing both (digits only).",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "c",
+          "statement": "Count passwords containing lowercase, uppercase and a digit.",
+          "answer": "62^8−2·36^8−52^8+10^8+2·26^8.",
+          "solution": "Use inclusion-exclusion over missing character types; the intersections of two missing types leave one type, and missing all types leaves no length-eight strings.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "comb.permutations.arrangements",
@@ -3345,11 +3743,6 @@
           "level": 2
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -3368,6 +3761,11 @@
       "difficulty": 3,
       "difficulty_basis": "Два метода: пустые дни или разбиение по профилям занятости.",
       "review_status": "draft",
+      "statement": "A college offers six distinct, nonoverlapping courses on each weekday, thirty total; each course meets only once weekly. Alice selects a uniformly random seven-course subset. Find the chance that every weekday has at least one selected course.",
+      "answer": "[C(5,2)C(6,2)^2·6^3+5C(6,3)6^4]/C(30,7)=114/377.",
+      "solution": "If all days occur, the daily counts must be (2,2,1,1,1) or (3,1,1,1,1), in some order. Counting each profile gives the numerator. Alternatively inclusion-exclusion for empty days gives [C(30,7)−5C(24,7)+10C(18,7)−10C(12,7)]/C(30,7).",
+      "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 52, printed / PDF pp. 8 / 10; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 2, Inclusion-Exclusion Solutions #2, file strategic_practice_and_homework_2.pdf, printed pp. 1–2, PDF pp. 4–5; conditions and requested result agree.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "set.demorgan.transformations",
@@ -3425,11 +3823,6 @@
           "level": 3
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -3451,6 +3844,26 @@
       "difficulty": 2,
       "difficulty_basis": "a: ровно заданный класс; b: присутствие каждого класса, дополнение/разбиение.",
       "review_status": "draft",
+      "statement": "A club contains 10 seniors, 12 juniors and 15 sophomores. Select a uniformly random five-person committee.\n(a) Find the probability of exactly three sophomores.\n(b) Find the probability of representation from every class.",
+      "answer": "(a) C(15,3)C(22,2)/C(37,5).\n(b) [C(37,5)−C(27,5)−C(25,5)−C(22,5)+C(15,5)+C(12,5)+C(10,5)]/C(37,5).",
+      "solution": "(a) Choose three sophomores and two people from the remaining 22.\n(b) Subtract committees missing a class, then add committees made entirely of one class, which were subtracted twice.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Find the probability of exactly three sophomores.",
+          "answer": "C(15,3)C(22,2)/C(37,5).",
+          "solution": "Choose three sophomores and two people from the remaining 22.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "b",
+          "statement": "Find the probability of representation from every class.",
+          "answer": "[C(37,5)−C(27,5)−C(25,5)−C(22,5)+C(15,5)+C(12,5)+C(10,5)]/C(37,5).",
+          "solution": "Subtract committees missing a class, then add committees made entirely of one class, which were subtracted twice.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "comb.combinations.unordered_selection",
@@ -3498,11 +3911,6 @@
           "level": 2
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -3525,6 +3933,40 @@
       "difficulty": 3,
       "difficulty_basis": "a,b,c: сравнить подсчёты и симметрии; d (стр.39): свести гонку шаблонов к первым двум броскам; остановка почти наверное не доказывается в главе.",
       "review_status": "draft",
+      "statement": "Compare the following pairs of quantities using <, = or >. Give a justification. Groups are unordered; for birthdays assume independent uniform days; for tosses assume independent fair tosses.\n(a) Choose five of ten people versus choose six of ten.\n(b) Split ten people into two unlabeled teams of five versus a team of six and a team of four.\n(c) Three people all born on January 1 versus exactly one born on each of January 1, 2 and 3.\n(d) Martin wins if HH occurs before TH when a fair coin is repeatedly tossed until either pattern first appears. Compare his winning probability with 1/2.",
+      "answer": "(a) > (252 vs 210).\n(b) < (126 vs 210).\n(c) < (1/365^3 vs 6/365^3).\n(d) <; the winning probability is 1/4.",
+      "solution": "(a) C(10,5)=252 and C(10,6)=210.\n(b) The equal-size split counts each partition twice when selecting the first team, so C(10,5)/2=126. A six-person team uniquely determines the other, giving C(10,6)=210.\n(c) The first event specifies one ordered birthday triple; the second has six permutations.\n(d) HH wins exactly when the first two tosses are HH. Otherwise a T occurs before any HH. If a later H occurs, the first such H creates TH before HH; if no H occurs, Martin never wins. Thus the winning event is precisely the initial HH, which has probability 1/4. Almost-sure termination is not needed to establish this event equality.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Choose five of ten people versus choose six of ten.",
+          "answer": "> (252 vs 210).",
+          "solution": "C(10,5)=252 and C(10,6)=210.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "b",
+          "statement": "Split ten people into two unlabeled teams of five versus a team of six and a team of four.",
+          "answer": "< (126 vs 210).",
+          "solution": "The equal-size split counts each partition twice when selecting the first team, so C(10,5)/2=126. A six-person team uniquely determines the other, giving C(10,6)=210.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "c",
+          "statement": "Three people all born on January 1 versus exactly one born on each of January 1, 2 and 3.",
+          "answer": "< (1/365^3 vs 6/365^3).",
+          "solution": "The first event specifies one ordered birthday triple; the second has six permutations.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "d",
+          "statement": "Martin wins if HH occurs before TH when a fair coin is repeatedly tossed until either pattern first appears. Compare his winning probability with 1/2.",
+          "answer": "<; the winning probability is 1/4.",
+          "solution": "HH wins exactly when the first two tosses are HH. Otherwise a T occurs before any HH. If a later H occurs, the first such H creates TH before HH; if no H occurs, Martin never wins. Thus the winning event is precisely the initial HH, which has probability 1/4. Almost-sure termination is not needed to establish this event equality.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "comb.combinations.unordered_selection",
@@ -3597,11 +4039,6 @@
           "level": 2
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -3624,6 +4061,11 @@
       "difficulty": 3,
       "difficulty_basis": "Вероятность отсутствия попадания при выборке с возвращением; стандартный предел экспоненты.",
       "review_status": "draft",
+      "statement": "In a simplified atmosphere model there are 10^44 molecules, of which 10^22 belong to Caesar’s final breath and are now uniformly mixed. A present breath draws 10^22 molecules independently with replacement. Assume the historical molecules persist. Find the probability of at least one shared molecule and approximate it using e.",
+      "answer": "1−(1−10^(−22))^(10^22) ≈ 1−e^(−1) ≈ 0.63212.",
+      "solution": "A single draw misses the target set with probability 1−10^22/10^44. Raise to the number of draws and take the complement. The limit (1−1/N)^N→e^(−1) explains the approximation for N=10^22.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "num.round.scientific_notation",
@@ -3676,11 +4118,6 @@
           "level": null
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -3703,6 +4140,26 @@
       "difficulty": 2,
       "difficulty_basis": "Позиция последнего дефекта: дополнение к размещению всех дефектов в начальном отрезке.",
       "review_status": "draft",
+      "statement": "Twelve widgets contain exactly three defects. After they are randomly mixed, an inspector tests them sequentially until all three defects have been identified.\n(a) Find the chance that at least nine tests are required.\n(b) Find the chance that at least ten tests are required.",
+      "answer": "(a) 1−C(8,3)/C(12,3)=41/55.\n(b) 1−C(9,3)/C(12,3)=34/55.",
+      "solution": "(a) At least nine tests means the maximum defective position is at least nine. Its complement places all three defects in the first eight positions.\n(b) Use the same argument with the first nine positions.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise. Assumes testing continues until the last defective item is actually tested, consistent with the exercise; the random mixture is modeled as a uniform position subset.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Find the chance that at least nine tests are required.",
+          "answer": "1−C(8,3)/C(12,3)=41/55.",
+          "solution": "At least nine tests means the maximum defective position is at least nine. Its complement places all three defects in the first eight positions.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise. Assumes testing continues until the last defective item is actually tested, consistent with the exercise; the random mixture is modeled as a uniform position subset."
+        },
+        {
+          "part_id": "b",
+          "statement": "Find the chance that at least ten tests are required.",
+          "answer": "1−C(9,3)/C(12,3)=34/55.",
+          "solution": "Use the same argument with the first nine positions.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise. Assumes testing continues until the last defective item is actually tested, consistent with the exercise; the random mixture is modeled as a uniform position subset."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "prob.space.experiment_model",
@@ -3735,11 +4192,6 @@
           "level": 1
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -3762,6 +4214,40 @@
       "difficulty": 3,
       "difficulty_basis": "a,b: одинаковые объекты, нижняя граница; c,d: различимые объекты, сюръективные назначения через включения–исключения.",
       "review_status": "draft",
+      "statement": "Distribute fifteen chocolate bars among ten distinct children.\n(a) The bars are interchangeable; count distributions.\n(b) Interchangeable bars, with every child receiving at least one.\n(c) All fifteen bars are distinguishable; count distributions.\n(d) Distinguishable bars and every child receives at least one.",
+      "answer": "(a) C(24,9).\n(b) C(14,9).\n(c) 10^15.\n(d) Σ_{j=0}^{10}(−1)^j C(10,j)(10−j)^15.",
+      "solution": "(a) The ten nonnegative integer counts sum to fifteen. Stars and bars gives C(15+10−1,10−1).\n(b) Give each child one; distribute the remaining five without restriction.\n(c) Each labeled bar has ten recipient choices.\n(d) Count assignments from bars to children. Exclude missing recipients by inclusion-exclusion over the ten children; intersections of j missing recipients permit (10−j)^15 assignments.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "The bars are interchangeable; count distributions.",
+          "answer": "C(24,9).",
+          "solution": "The ten nonnegative integer counts sum to fifteen. Stars and bars gives C(15+10−1,10−1).",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "b",
+          "statement": "Interchangeable bars, with every child receiving at least one.",
+          "answer": "C(14,9).",
+          "solution": "Give each child one; distribute the remaining five without restriction.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "c",
+          "statement": "All fifteen bars are distinguishable; count distributions.",
+          "answer": "10^15.",
+          "solution": "Each labeled bar has ten recipient choices.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "d",
+          "statement": "Distinguishable bars and every child receives at least one.",
+          "answer": "Σ_{j=0}^{10}(−1)^j C(10,j)(10−j)^15.",
+          "solution": "Count assignments from bars to children. Exclude missing recipients by inclusion-exclusion over the ten children; intersections of j missing recipients permit (10−j)^15 assignments.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "set.multisets.representation",
@@ -3839,11 +4325,6 @@
           "level": 1
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -3862,6 +4343,33 @@
       "difficulty": 3,
       "difficulty_basis": "a,b: списки и мультимножества; c (стр.40): экстремумы кратности, индивидуальная и суммарная вероятности классов.",
       "review_status": "draft",
+      "statement": "From n≥2 distinct values a₁,…,aₙ, form a bootstrap sample by n independent uniform draws with replacement.\n(a) Count possible ordered samples.\n(b) Count samples when only the multiplicities matter.\n(c) Show that unordered samples are not equally likely. Exhibit a most likely sample b₁ and a least likely sample b₂, with probabilities p₁,p₂; find p₁/p₂ and the ratio of total probability mass of all samples with these respective probabilities.",
+      "answer": "(a) n^n.\n(b) C(2n−1,n).\n(c) b₁ uses every value once; b₂ uses one value n times. p₁/p₂=n!; total mass ratio=n!/n=(n−1)!.",
+      "solution": "(a) Each of the n positions has n choices.\n(b) Count nonnegative n-component vectors summing to n.\n(c) For multiplicities m_i the probability is n!/[n^n∏m_i!]. The product of factorials is minimized at 1, possible only when each m_i=1, and maximized at n! when all draws are one value (any split into positive groups gives a strict multinomial factor >1). There is one maximizing multiset and n minimizing multisets. Thus their individual probabilities are n!/n^n and 1/n^n, and their total masses are n!/n^n and n/n^n.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Count possible ordered samples.",
+          "answer": "n^n.",
+          "solution": "Each of the n positions has n choices.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "b",
+          "statement": "Count samples when only the multiplicities matter.",
+          "answer": "C(2n−1,n).",
+          "solution": "Count nonnegative n-component vectors summing to n.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "c",
+          "statement": "Show that unordered samples are not equally likely. Exhibit a most likely sample b₁ and a least likely sample b₂, with probabilities p₁,p₂; find p₁/p₂ and the ratio of total probability mass of all samples with these respective probabilities.",
+          "answer": "b₁ uses every value once; b₂ uses one value n times. p₁/p₂=n!; total mass ratio=n!/n=(n−1)!.",
+          "solution": "For multiplicities m_i the probability is n!/[n^n∏m_i!]. The product of factorials is minimized at 1, possible only when each m_i=1, and maximized at n! when all draws are one value (any split into positive groups gives a strict multinomial factor >1). There is one maximizing multiset and n minimizing multisets. Thus their individual probabilities are n!/n^n and 1/n^n, and their total masses are n!/n^n and n/n^n.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "comb.permutations.arrangements",
@@ -3964,11 +4472,6 @@
           "level": 3
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -3990,6 +4493,11 @@
       "difficulty": 3,
       "difficulty_basis": "L3: доказать инвариантность двух конечных альтернатив при последовательном случайном процессе; не считать траектории равновозможными.",
       "review_status": "draft",
+      "statement": "One hundred airline passengers board in order, each with a distinct assigned seat. Passenger 1 chooses any seat uniformly. Each later passenger uses their assigned seat if free, otherwise chooses uniformly among the available seats. Find the probability the last passenger gets their assigned seat.",
+      "answer": "1/2.",
+      "solution": "Label seats by passenger number. After passenger 99 boards, no seat 2 through 99 can be empty, since its owner would have occupied it if free. The only possible remaining seats are 1 and 100. Until passenger 100 boards, the random rules are invariant under swapping these two seat labels, so each remains with equal probability.",
+      "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 59, printed / PDF pp. 9 / 11; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 5, Seeking Sublime Symmetry Solutions #4, file strategic_practice_and_homework_5.pdf, printed pp. 4–5, PDF pp. 7–8; conditions and requested result agree.",
+      "parts": [],
       "skill_links": [
         {
           "elementary_id": "prob.space.experiment_model",
@@ -4017,11 +4525,6 @@
           "level": null
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -4043,6 +4546,33 @@
       "difficulty": 3,
       "difficulty_basis": "L3: параметрическое доказательство, взвешенная модель, разложение суммы, проверка строгости и конечное выравнивание.",
       "review_status": "draft",
+      "statement": "For independent birthdays on 365 days (no February 29), let p=(p₁,…,p₃₆₅) be a probability vector. For x₁,…,xₙ define e_k(x)=Σ_{1≤j₁<…<j_k≤n}x_{j₁}…x_{j_k}; e₀=1 and e_k=0 for k>n. Let k≥2 people be sampled.\n(a) Express the chance of at least one birthday collision in terms of p and e_k.\n(b) Give intuition for why equal probabilities minimize collisions, including extreme examples.\n(c) Replace p₁,p₂ by their mean, producing r. Verify e_k(x)=x₁x₂e_{k−2}(x₃,…,xₙ)+(x₁+x₂)e_{k−1}(x₃,…,xₙ)+e_k(x₃,…,xₙ). Use AM–GM to prove the collision probability cannot increase; the printed text also claims strict decrease when p≠r. Deduce the minimizing distribution.",
+      "answer": "(a) 1−k!e_k(p).\n(b) Uniform p minimizes the collision probability.\n(c) P_match(p)−P_match(r)=k!·(p₁−p₂)²/4·e_{k−2}(p₃,…,p₃₆₅)≥0. Strictness additionally requires e_{k−2}>0. Uniform is a minimizer; unique for 2≤k≤365. For k>365 every p gives probability 1.",
+      "solution": "(a) For no collision, select k distinct days. Their k! permutations each have probability equal to the product of those daily probabilities. Sum and take the complement.\n(b) Concentrating birthdays on a single day ensures collision for k≥2. For two people the collision probability is Σp_i², smallest at equal weights. Spreading mass reduces repeated choices; the argument in (c) makes the general statement precise.\n(c) Partition k-subsets according to whether they contain both, exactly one, or neither of indices 1 and 2. This gives the stated decomposition, with e_j=0 for j<0 or j larger than the number of variables. Averaging holds the sum fixed and increases the product by (p₁−p₂)²/4, so the exact difference in collision probabilities is k!·(p₁−p₂)² e_{k−2}(p₃,…,p₃₆₅)/4. Strictness additionally requires e_{k−2}>0; for k=3 and p=(1,0,…,0), both vectors have support smaller than three and both collision probabilities are 1. To obtain a global minimum without compactness, let u=1/365. If a nonuniform vector has entries a>u>b, transfer δ=min(a−u,u−b)>0 from a to b. Their sum stays fixed, and their product increases by δ(a−b−δ)>0, since δ≤(a−b)/2. The same decomposition proves e_k cannot decrease; at least one entry becomes u, and already equal entries are untouched. After finitely many transfers the vector is uniform. If k≤365 and the original support has fewer than k positive entries, it has e_k=0, whereas uniform gives e_k>0. Otherwise, the first transfer removes at most two of at least k positive entries, so e_{k−2} of the remaining entries is positive and the improvement is strict. Hence the uniform vector is unique for 2≤k≤365. For k>365 every vector has collision probability 1.",
+      "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise. The printed strictness claim in (c) is false without an additional positive-product condition. The non-strict inequality and minimizer are established, with the k>365 case distinguished.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Express the chance of at least one birthday collision in terms of p and e_k.",
+          "answer": "1−k!e_k(p).",
+          "solution": "For no collision, select k distinct days. Their k! permutations each have probability equal to the product of those daily probabilities. Sum and take the complement.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "b",
+          "statement": "Give intuition for why equal probabilities minimize collisions, including extreme examples.",
+          "answer": "Uniform p minimizes the collision probability.",
+          "solution": "Concentrating birthdays on a single day ensures collision for k≥2. For two people the collision probability is Σp_i², smallest at equal weights. Spreading mass reduces repeated choices; the argument in (c) makes the general statement precise.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+        },
+        {
+          "part_id": "c",
+          "statement": "Replace p₁,p₂ by their mean, producing r. Verify e_k(x)=x₁x₂e_{k−2}(x₃,…,xₙ)+(x₁+x₂)e_{k−1}(x₃,…,xₙ)+e_k(x₃,…,xₙ). Use AM–GM to prove the collision probability cannot increase; the printed text also claims strict decrease when p≠r. Deduce the minimizing distribution.",
+          "answer": "P_match(p)−P_match(r)=k!·(p₁−p₂)²/4·e_{k−2}(p₃,…,p₃₆₅)≥0. Strictness additionally requires e_{k−2}>0. Uniform is a minimizer; unique for 2≤k≤365. For k>365 every p gives probability 1.",
+          "solution": "Partition k-subsets according to whether they contain both, exactly one, or neither of indices 1 and 2. This gives the stated decomposition, with e_j=0 for j<0 or j larger than the number of variables. Averaging holds the sum fixed and increases the product by (p₁−p₂)²/4, so the exact difference in collision probabilities is k!·(p₁−p₂)² e_{k−2}(p₃,…,p₃₆₅)/4. Strictness additionally requires e_{k−2}>0; for k=3 and p=(1,0,…,0), both vectors have support smaller than three and both collision probabilities are 1. To obtain a global minimum without compactness, let u=1/365. If a nonuniform vector has entries a>u>b, transfer δ=min(a−u,u−b)>0 from a to b. Their sum stays fixed, and their product increases by δ(a−b−δ)>0, since δ≤(a−b)/2. The same decomposition proves e_k cannot decrease; at least one entry becomes u, and already equal entries are untouched. After finitely many transfers the vector is uniform. If k≤365 and the original support has fewer than k positive entries, it has e_k=0, whereas uniform gives e_k>0. Otherwise, the first transfer removes at most two of at least k positive entries, so e_{k−2} of the remaining entries is positive and the improvement is strict. Hence the uniform vector is unique for 2≤k≤365. For k>365 every vector has collision probability 1.",
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise. The printed strictness claim in (c) is false without an additional positive-product condition. The non-strict inequality and minimizer are established, with the k>365 case distinguished."
+        }
+      ],
       "skill_links": [
         {
           "elementary_id": "prob.axioms.addition_complement",
@@ -4130,11 +4660,6 @@
           "level": null
         }
       ],
-      "statement": null,
-      "answer": null,
-      "solution": null,
-      "solution_origin": null,
-      "parts": [],
       "source_id": "blitzstein_hwang_introduction_to_probability_2014",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
