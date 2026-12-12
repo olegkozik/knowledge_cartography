@@ -157,7 +157,7 @@ def validate_exercise_registry(catalog):
     ids=set();paths={};areas=set()
     for entry in registry['areas']:
         path=entry['path']
-        require(re.fullmatch(r'exercises/[A-Za-z0-9_-]+/[A-Za-z0-9_-]+\\.json',path) is not None,'invalid area exercise path')
+        require(re.fullmatch(r'exercises/[A-Za-z0-9_-]+/[A-Za-z0-9_-]+\.json',path) is not None,'invalid area exercise path')
         require(path not in paths and entry['area_id'] not in areas,'duplicate bank path or area')
         bank=json.loads((ROOT/path).read_text(encoding='utf-8'))
         require(bank['area_id']==entry['area_id'] and bank['domain_id']==entry['domain_id'],'exercise registry mismatch')
