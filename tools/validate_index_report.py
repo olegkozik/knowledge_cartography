@@ -1,4 +1,4 @@
-"""Validate chapter-index-v2 reports and published source links. No third-party deps."""
+"""Validate chapter-index-v2/v3 reports and published source links. No third-party deps."""
 import hashlib,json,re
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
@@ -33,6 +33,40 @@ def shape(v,s,root,path='$'):
         ck(len(v)>=s.get('minLength',0),'empty string')
         if 'pattern' in s:ck(re.search(s['pattern'],v) is not None,'pattern mismatch')
     elif t=='integer':ck(v>=s.get('minimum',v),'out of range')
+def validate_exercise_bank(bank,catalog,chapter,source_id=None):
+    s=schema();shape(bank,s['$defs']['exercise_bank'],s)
+    require(bank['chapter']==chapter and (source_id is None or bank['source_id']==source_id),'exercise bank source/chapter mismatch')
+    m=catalog.get('map',catalog)
+    actual=hashlib.sha256(json.dumps(m,ensure_ascii=False,indent=2,sort_keys=True).encode()).hexdigest()
+    version=bank['catalog_version']
+    expected=actual if version==catalog['catalog_version'] else m.get('revision',{}).get('compatible_report_digests',{}).get(version)
+    require(expected is not None and bank['catalog_digest']==expected,'exercise bank catalog snapshot mismatch')
+    kids={c['id']:c for n in m['canonical_skills'] for c in n['children']}
+    ids=set();locators=set()
+    for e in bank['exercises']:
+        loc=(e['section'],e['number'])
+        require(e['exercise_id'] not in ids and loc not in locators,'duplicate exercise or locator')
+        ids.add(e['exercise_id']);locators.add(loc)
+        require(e['review_status']!='verified' or e['revision'] is not None,'verified exercise needs revision')
+        if bank['content_policy']=='metadata_only':
+            require(all(e[k] is None for k in ('statement','answer','solution','solution_origin')) and not e['parts'],'metadata-only bank contains content')
+        if bank['content_policy']=='full':
+            require(e['statement'] is not None,'full bank lacks statement')
+        require(len({p['part_id'] for p in e['parts']})==len(e['parts']),'duplicate exercise part')
+        seen=set()
+        for link in e['skill_links']:
+            sid=link['elementary_id'];key=link['ability_key'];level=link['level']
+            require(sid in kids and (sid,key) not in seen,'unknown or duplicate exercise skill link')
+            seen.add((sid,key));skill=kids[sid]
+            if key is not None:
+                ab=next((x for x in skill.get('abilities',[]) if x['key']==key),None)
+                require(ab is not None,'unknown exercise ability: '+sid+'/'+key)
+                require(level is None or str(level) in (ab.get('levels') or {}),'no ability rubric at requested level')
+            else:
+                require(level is None or str(level) in (skill.get('levels') or {}),'no skill rubric at requested level')
+    require(bank['coverage']!='complete' or bool(ids),'complete exercise bank is empty')
+    return len(ids)
+
 def validate_report(d,catalog,s=None):
     s=s or schema();shape(d,s,s)
     m=catalog.get('map',catalog);nodes={n['id']:n for n in m['canonical_skills']};parents={c['id']:n['id'] for n in nodes.values() for c in n['children']};kids={c['id']:c for n in nodes.values() for c in n['children']}
@@ -43,6 +77,8 @@ def validate_report(d,catalog,s=None):
     require(not meta['catalog_digest_verified'] or meta['catalog_digest_sha256']==digest,'verified digest missing')
     require(d['coverage']['status']!='unavailable' and d['coverage']['inspected_sections'],'no inspected chapter')
     require(len(d['chapters'])==1 and d['chapters'][0]['chapter']==chapter and d['chapters'][0]['title']==meta['chapter_title'],'chapter mismatch')
+    require((meta['request_version']=='chapter-index-v3')==('exercise_bank' in d),'v3 requires exercise_bank; v2 does not carry it')
+    if 'exercise_bank' in d:validate_exercise_bank(d['exercise_bank'],catalog,chapter)
     proposals={p['proposal_id']:p for p in d['proposals']};require(len(proposals)==len(d['proposals']),'duplicate proposal ID')
     require(not set(proposals)&all_ids,'proposal collides with existing ID')
     allowed=all_ids|set(proposals)
@@ -100,6 +136,7 @@ def validate_section(idx,catalog):
         seen=set()
         for e in idx[role]:
             sid=e['elementary_id'];require(sid in parents and parents[sid]==e['canonical_id'] and sid not in seen,'invalid/duplicate section reference '+sid);seen.add(sid)
+    if 'exercise_bank' in idx:validate_exercise_bank(idx['exercise_bank'],catalog,idx['chapter'],idx['source_id'])
     return True
 if __name__=='__main__':
     import sys
