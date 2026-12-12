@@ -122,6 +122,60 @@ def validate_report(d,catalog,s=None):
         require(e['id_or_proposal'] in allowed,'unknown catalog issue ID');evidence(e)
     for e in d['next_directions']:require(set(e['supporting_ids'])<=allowed,'unknown next-direction ID')
     return {'outcomes':len(d['outcomes']),'prerequisites':len(d['prerequisites']),'proposals':len(proposals),'rubrics':len(seen)}
+def validate_area_exercise_bank(bank,catalog):
+    require(bank.get('package_type')=='knowledge_cartography_area_exercises' and bank.get('schema_version')==1,'wrong area exercise bank')
+    m=catalog['map']
+    domain=next((d for d in m['domains'] if d['id']==bank.get('domain_id')),None)
+    area=next((a for a in (domain or {}).get('areas',[]) if a['id']==bank.get('area_id')),None)
+    require(area is not None,'unknown exercise area')
+    require(bank.get('content_language')=='en','bank content must use English')
+    nodes={n['id'] for n in m['canonical_skills'] if n['branch_id'] in area['branches']}
+    sources={x['source_id']:x for x in bank['sources']}
+    require(len(sources)==len(bank['sources']),'duplicate exercise source')
+    seen=set();groups={}
+    entry_keys=set(schema()['$defs']['exercise_entry']['properties'])
+    for e in bank['exercises']:
+        require(e['source_id'] in sources and type(e['chapter']) is int and e['chapter']>0,'unknown exercise source or chapter')
+        require(e['exercise_id'] not in seen,'duplicate area exercise ID')
+        seen.add(e['exercise_id'])
+        require(isinstance(e['node_ids'],list) and len(set(e['node_ids']))==len(e['node_ids']) and set(e['node_ids'])<=nodes,'unknown/duplicate area node')
+        require(all(e.get(k)==sources[e['source_id']].get(k) for k in ('author','book','edition')),'source metadata mismatch')
+        require(all(isinstance(e.get(k),str) and e[k].strip() for k in ('source_ref','author','book','edition')),'missing source provenance')
+        require(all(e.get(k) is None or isinstance(e[k],str) for k in ('statement','answer','solution')),'invalid exercise content')
+        groups.setdefault((e['source_id'],e['chapter']),[]).append({k:v for k,v in e.items() if k in entry_keys})
+    for (source,chapter),entries in groups.items():
+        spec={'schema_version':1,'source_id':source,'chapter':chapter,
+              'catalog_version':bank['catalog_version'],'catalog_digest':bank['catalog_digest'],
+              'coverage':'partial','content_policy':'mixed','source_url':sources[source].get('source_url'),
+              'license_note':sources[source]['license'],'limitations':bank['limitations'],'exercises':entries}
+        validate_exercise_bank(spec,catalog,chapter,source)
+    return seen
+
+def validate_exercise_registry(catalog):
+    registry=json.loads((ROOT/'exercises/manifest.json').read_text(encoding='utf-8'))
+    require(registry.get('package_type')=='knowledge_cartography_exercise_registry' and registry.get('schema_version')==1,'wrong exercise registry')
+    ids=set();paths={};areas=set()
+    for entry in registry['areas']:
+        path=entry['path']
+        require(re.fullmatch(r'exercises/[A-Za-z0-9_-]+/[A-Za-z0-9_-]+\\.json',path) is not None,'invalid area exercise path')
+        require(path not in paths and entry['area_id'] not in areas,'duplicate bank path or area')
+        bank=json.loads((ROOT/path).read_text(encoding='utf-8'))
+        require(bank['area_id']==entry['area_id'] and bank['domain_id']==entry['domain_id'],'exercise registry mismatch')
+        new_ids=validate_area_exercise_bank(bank,catalog)
+        require(not ids & new_ids,'duplicate exercise across areas')
+        ids|=new_ids;paths[path]=bank;areas.add(entry['area_id'])
+    return paths
+
+def validate_bank_reference(idx,paths):
+    ref=idx.get('exercise_bank_ref')
+    if ref is None:return
+    require('exercise_bank' not in idx,'duplicate inline and external exercise bank')
+    bank=paths.get(ref['path'])
+    require(bank is not None and bank['area_id']==ref['area_id'],'unknown referenced exercise bank')
+    require(ref['source_id']==idx['source_id'] and ref['chapter']==idx['chapter'],'bank reference scope mismatch')
+    selected=[e for e in bank['exercises'] if e['source_id']==idx['source_id'] and e['chapter']==idx['chapter']]
+    require(type(ref['count']) is int and len(selected)==ref['count'],'bank reference count mismatch')
+
 def validate_section(idx,catalog):
     require(idx.get('package_type')=='knowledge_cartography_section_index' and idx.get('schema_version')==1,'wrong section index')
     revision=catalog['map'].get('revision',{})
@@ -145,9 +199,11 @@ if __name__=='__main__':
         print(json.dumps(validate_report(json.loads(Path(sys.argv[1]).read_text(encoding='utf-8-sig')),catalog),ensure_ascii=False))
     else:
         registry=json.loads((ROOT/'indexes/manifest.json').read_text(encoding='utf-8'))
+        exercise_paths=validate_exercise_registry(catalog)
         for source in registry['sources']:
             for section in source['sections']:
                 idx=json.loads((ROOT/section['path']).read_text(encoding='utf-8'))
                 require(idx['source_id']==source['id'] and idx['chapter']==section['number'],'registry mismatch')
                 validate_section(idx,catalog)
-        print('Section links OK')
+                validate_bank_reference(idx,exercise_paths)
+        print('Section and area exercise links OK')

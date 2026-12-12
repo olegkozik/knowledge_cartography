@@ -1,0 +1,12 @@
+{
+  "package_type": "knowledge_cartography_exercise_registry",
+  "schema_version": 1,
+  "default_language": "en",
+  "areas": [
+    {
+      "domain_id": "mathematics",
+      "area_id": "math.combinatorics",
+      "path": "exercises/mathematics/combinatorics.json"
+    }
+  ]
+}
