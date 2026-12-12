@@ -121,10 +121,25 @@ def validate(d, manifest):
         renames=revision['pure_renames']
         require(isinstance(renames,dict) and len(renames)==len(set(renames.values())) and set(renames)<=set(archived) and set(renames.values())<=eids,'Invalid pure renames')
         active={c['id']:(n['id'],c) for n in nodes for c in n['children']}
+        # A pure rename was exact at its historical transition. A later
+        # reviewed extension must explicitly preserve that earlier criterion.
+        # This is not permission to move an old grade to the extended rubric.
+        original_criteria={}
+        for version,entry in revision.get('criterion_changes',{}).items():
+            require(version==d['catalog_version'] or version in revision['compatible_report_digests'],'Unknown criterion revision')
+            previous=entry.get('previous_version')
+            require(previous in revision['compatible_report_digests'] and isinstance(entry.get('skills'),dict) and bool(entry.get('policy')),'Invalid criterion revision')
+            for sid,change in entry['skills'].items():
+                require(sid in active and sid in revision['report_skill_ids'][previous],'Unknown criterion revision ID')
+                old=change.get('previous',{})
+                require(change.get('relation')=='criterion_extended' and bool(change.get('assessment_policy')) and bool(change.get('applicable_evidence')),'Missing criterion migration policy')
+                require(set(old)=={'title','scope_note','levels'} and all(isinstance(old[k],str) and old[k].strip() for k in ('title','scope_note')) and isinstance(old['levels'],dict) and set(old['levels'])=={'1','2','3'},'Invalid previous criterion')
+                original_criteria.setdefault(sid,old)
         for old,new in renames.items():
             record=archived[old];parent,leaf=active[new]
             require(replacements[old]==[new] and record['canonical_id']==parent,'Invalid rename successor')
-            require(all(record['skill'].get(k)==leaf.get(k) for k in ('title','scope_note','levels')),'Pure rename changes criterion')
+            earlier=original_criteria.get(new,leaf)
+            require(all(record['skill'].get(k)==earlier.get(k) for k in ('title','scope_note','levels')),'Pure rename changes criterion')
     candidates=d.get('review_candidates',[])
     unique(candidates,'review candidate',key='key')
     for p in candidates:

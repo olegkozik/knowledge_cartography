@@ -17,6 +17,22 @@ class CatalogTest(unittest.TestCase):
         with self.assertRaises(ValueError):validate_provenance(self.d,p)
     def test_valid(self):
         self.assertEqual(validate(self.d,self.m)['canonical_count'],len(self.d['canonical_skills']))
+    def test_reviewed_extension_preserves_original_rename_criterion(self):
+        revisions=self.d['revision']['criterion_changes']
+        change=revisions['mathematics-0.1.11']['skills']['prob.axioms.probability_frequency']
+        self.assertEqual(change['relation'],'criterion_extended')
+        self.assertEqual(change['previous']['title'],'Вероятность и частота')
+        self.assertEqual(validate(self.d,self.m)['elementary_count'],331)
+        change['previous']['title']='Incorrect historical criterion'
+        with self.assertRaisesRegex(ValueError,'Pure rename changes criterion'):
+            validate(self.d,self.m)
+    def test_unregistered_criterion_edit_rejected(self):
+        sid=next(v for v in self.d['revision']['pure_renames'].values()
+                 if v not in self.d['revision']['criterion_changes']['mathematics-0.1.11']['skills'])
+        leaf=next(c for n in self.d['canonical_skills'] for c in n['children'] if c['id']==sid)
+        leaf['title']+=' — changed'
+        with self.assertRaisesRegex(ValueError,'Pure rename changes criterion'):
+            validate(self.d,self.m)
     def test_validation_flag(self):
         del self.d['canonical_skills'][0]['validated']
         with self.assertRaises(ValueError): validate(self.d,self.m)
