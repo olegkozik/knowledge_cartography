@@ -30,6 +30,24 @@
           "catalog_version": "mathematics-school-0.1.7"
         }
       ]
+    },
+    {
+      "id": "blitzstein_hwang_introduction_to_probability_2014",
+      "title": "Introduction to Probability",
+      "authors": [
+        "Joseph K. Blitzstein",
+        "Jessica Hwang"
+      ],
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "language": "en",
+      "sections": [
+        {
+          "number": 1,
+          "title": "Probability and counting",
+          "path": "indexes/blitzstein_hwang_introduction_to_probability_2014/ch01.json",
+          "catalog_version": "mathematics-0.1.11"
+        }
+      ]
     }
   ]
 }

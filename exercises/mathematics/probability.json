@@ -1,0 +1,4150 @@
+{
+  "package_type": "knowledge_cartography_area_exercises",
+  "schema_version": 1,
+  "domain_id": "mathematics",
+  "area_id": "math.probability",
+  "catalog_version": "mathematics-0.1.11",
+  "catalog_digest": "40dd49a26cf0289ac5d8e15f211a9b8b86217370b8bb50b826c8cf65b7d93fa8",
+  "content_language": "en",
+  "content_policy": "metadata_only",
+  "notation": "Original locators refer to the first edition; no protected text in public bank.",
+  "sources": [
+    {
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_language": "en",
+      "source_url": null,
+      "pdf_url": null,
+      "license": "Copyright 2015, Chapman & Hall/CRC; permission to redistribute full text not established.",
+      "content_policy": "metadata_only",
+      "id_note": "Preserved the source and exercise IDs from the reviewed local report."
+    }
+  ],
+  "coverage": "complete",
+  "limitations": [
+    "First-edition chapter 1 only: 60 original exercises, printed pp.31–40 / PDF pp.49–58. Public records contain metadata and skill links only; no conditions, solutions, answers, or parts. Full study content stays in a private local package.",
+    "Difficulty and skill mappings are draft expert judgments, not verified or personal assessments. Cross-area skill links preserved; node_ids list only parents belonging to this area.",
+    "Exercise 44 is underdetermined as printed; 60(c) strictness requires an extra condition. Consult the supplied edition. Full independent verification of all 60 solutions and links was not performed."
+  ],
+  "exercises": [
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex01",
+      "revision": null,
+      "section": "1.9 Exercises / Counting",
+      "number": "1",
+      "printed_page": 31,
+      "pdf_page": 49,
+      "difficulty": 1,
+      "difficulty_basis": "L1: прямой стандартный подсчёт фиксированного мультимножества; выделение кратностей отражено отдельным действием.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "set.multisets.representation",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "set.multisets.representation",
+          "ability_key": "multiplicities",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.permutations.multiset_permutations",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.permutations.multiset_permutations",
+          "ability_key": "multiplicities",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.permutations.multiset_permutations",
+          "ability_key": "label_objects",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.permutations.multiset_permutations",
+          "ability_key": "class_size",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.permutations.multiset_permutations",
+          "ability_key": "compute",
+          "level": null
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 1; printed p.31, PDF p.49",
+      "node_ids": []
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex02",
+      "revision": null,
+      "section": "1.9 Exercises / Counting",
+      "number": "2",
+      "printed_page": 31,
+      "pdf_page": 49,
+      "difficulty": 2,
+      "difficulty_basis": "a: ограничения первой позиции; b: исключить запрещённый префикс.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": "check_uniform_continuations",
+          "level": null
+        },
+        {
+          "elementary_id": "num.powers.integer_exponents",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "set.cardinality.count_by_description",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "set.cardinality.count_by_description",
+          "ability_key": "count_by_complement",
+          "level": null
+        },
+        {
+          "elementary_id": "set.subset.inclusion",
+          "ability_key": null,
+          "level": 1
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 2; printed p.31, PDF p.49",
+      "node_ids": []
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex03",
+      "revision": null,
+      "section": "1.9 Exercises / Counting",
+      "number": "3",
+      "printed_page": 31,
+      "pdf_page": 49,
+      "difficulty": 2,
+      "difficulty_basis": "a: без повторов; b: запрет только соседнего повтора, одинаковое число продолжений.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": "check_uniform_continuations",
+          "level": null
+        },
+        {
+          "elementary_id": "num.powers.integer_exponents",
+          "ability_key": null,
+          "level": 1
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 3; printed p.31, PDF p.49",
+      "node_ids": []
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex04",
+      "revision": null,
+      "section": "1.9 Exercises / Counting",
+      "number": "4",
+      "printed_page": 31,
+      "pdf_page": 49,
+      "difficulty": 2,
+      "difficulty_basis": "a: двоичный результат каждой пары; b: число неупорядоченных пар.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": "recognize_unordered_selection",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": "check_uniform_continuations",
+          "level": null
+        },
+        {
+          "elementary_id": "num.powers.integer_exponents",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "alg.expr.variable_parameter",
+          "ability_key": null,
+          "level": 1
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 4; printed p.31, PDF p.49",
+      "node_ids": []
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex05",
+      "revision": null,
+      "section": "1.9 Exercises / Counting",
+      "number": "5",
+      "printed_page": 31,
+      "pdf_page": 49,
+      "difficulty": 2,
+      "difficulty_basis": "a: число раундов; b: конечная геометрическая сумма; c: биекция игр и выбывших.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "num.powers.integer_exponents",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "alg.sequences.representation",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "alg.sigma.indexing",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "alg.geom_progression.finite_sum",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": "model",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": "verify",
+          "level": null
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 5; printed p.31, PDF p.49",
+      "node_ids": []
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex06",
+      "revision": null,
+      "section": "1.9 Exercises / Counting",
+      "number": "6",
+      "printed_page": 31,
+      "pdf_page": 49,
+      "difficulty": 2,
+      "difficulty_basis": "Разбиение на пары с различимыми ролями; делить только на перестановки самих пар.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "comb.permutations.factorial_permutations",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.uniform_multiplicity",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.partitions.block_partitions",
+          "ability_key": null,
+          "level": 2
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 6; printed p.31, PDF p.49",
+      "node_ids": []
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex07",
+      "revision": null,
+      "section": "1.9 Exercises / Counting",
+      "number": "7",
+      "printed_page": 32,
+      "pdf_page": 50,
+      "difficulty": 3,
+      "difficulty_basis": "a: фиксированные кратности; b: исчерпывающие составы очков; c: условие остановки, разобрать последний результат.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "comb.permutations.multiset_permutations",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.permutations.multiset_permutations",
+          "ability_key": "multiplicities",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.permutations.multiset_permutations",
+          "ability_key": "compute",
+          "level": null
+        },
+        {
+          "elementary_id": "set.multisets.representation",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "set.multisets.representation",
+          "ability_key": "multiplicities",
+          "level": null
+        },
+        {
+          "elementary_id": "alg.linear.equation_modeling",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.systems.substitution",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.ineq.relation_symbolization",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "num.natural.comparison",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.permutations.multiset_permutations",
+          "ability_key": "constraints",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.rules.sum_rule",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.rules.sum_rule",
+          "ability_key": "sum_disjoint_case_counts",
+          "level": null
+        },
+        {
+          "elementary_id": "alg.sigma.indexing",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "logic.proof.direct_inference",
+          "ability_key": null,
+          "level": 2
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 7; printed p.32, PDF p.50",
+      "node_ids": []
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex08",
+      "revision": null,
+      "section": "1.9 Exercises / Counting",
+      "number": "8",
+      "printed_page": 32,
+      "pdf_page": 50,
+      "difficulty": 2,
+      "difficulty_basis": "a,b: группы заданных размеров, убрать перестановки групп равного размера.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": "recognize_unordered_selection",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.uniform_multiplicity",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.partitions.block_partitions",
+          "ability_key": null,
+          "level": 2
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 8; printed p.32, PDF p.50",
+      "node_ids": []
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex09",
+      "revision": null,
+      "section": "1.9 Exercises / Counting",
+      "number": "9",
+      "printed_page": 32,
+      "pdf_page": 50,
+      "difficulty": 2,
+      "difficulty_basis": "a: кодировать путь позициями шагов; b: произведение путей через фиксированную точку.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": "recognize_unordered_selection",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": "model",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": "verify",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": "distinguish_sum_and_product",
+          "level": null
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 9; printed p.32, PDF p.50",
+      "node_ids": []
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex10",
+      "revision": null,
+      "section": "1.9 Exercises / Counting",
+      "number": "10",
+      "printed_page": 32,
+      "pdf_page": 50,
+      "difficulty": 2,
+      "difficulty_basis": "a: дополнение; b: неодинаковая кратность при выделении обязательного курса.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": "recognize_unordered_selection",
+          "level": null
+        },
+        {
+          "elementary_id": "set.cardinality.count_by_description",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "set.cardinality.count_by_description",
+          "ability_key": "count_by_complement",
+          "level": null
+        },
+        {
+          "elementary_id": "set.subset.inclusion",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.rules.uniform_multiplicity",
+          "ability_key": null,
+          "level": 2
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 10; printed p.32, PDF p.50",
+      "node_ids": []
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex11",
+      "revision": null,
+      "section": "1.9 Exercises / Counting",
+      "number": "11",
+      "printed_page": 32,
+      "pdf_page": 50,
+      "difficulty": 2,
+      "difficulty_basis": "a: функции как списки образов; b: инъекции, включая m<n.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "fun.definition.single_valuedness",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": "count_with_replacement",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": "check_uniform_continuations",
+          "level": null
+        },
+        {
+          "elementary_id": "num.powers.integer_exponents",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "fun.inverse.invertibility",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "num.natural.comparison",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "alg.ineq.relation_symbolization",
+          "ability_key": null,
+          "level": 1
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 11; printed p.32, PDF p.50",
+      "node_ids": []
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex12",
+      "revision": null,
+      "section": "1.9 Exercises / Counting",
+      "number": "12",
+      "printed_page": 32,
+      "pdf_page": 50,
+      "difficulty": 2,
+      "difficulty_basis": "a: одна рука; b: последовательное разбиение на именованные руки; c: не свободные независимые выборы.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": "recognize_unordered_selection",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": "check_uniform_continuations",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.partitions.block_partitions",
+          "ability_key": null,
+          "level": 2
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 12; printed p.32, PDF p.50",
+      "node_ids": []
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex13",
+      "revision": null,
+      "section": "1.9 Exercises / Counting",
+      "number": "13",
+      "printed_page": 32,
+      "pdf_page": 50,
+      "difficulty": 2,
+      "difficulty_basis": "Неупорядоченные типы с повторениями; запас 10 не ограничивает руку размера 10.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "set.multisets.representation",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "set.multisets.representation",
+          "ability_key": "representation",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.combinations.multiset_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.combinations.multiset_selection",
+          "ability_key": "recognize_model",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.combinations.multiset_selection",
+          "ability_key": "encode_decode",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.combinations.multiset_selection",
+          "ability_key": "upper_bounds",
+          "level": null
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 13; printed p.32, PDF p.50",
+      "node_ids": []
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex14",
+      "revision": null,
+      "section": "1.9 Exercises / Counting",
+      "number": "14",
+      "printed_page": 32,
+      "pdf_page": 50,
+      "difficulty": 2,
+      "difficulty_basis": "Выбор размера и подмножества добавок; при естественном понимании две пиццы неупорядочены и могут совпасть; если различимы, модель меняется.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "set.power.cardinality",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.combinations.multiset_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.combinations.multiset_selection",
+          "ability_key": "recognize_model",
+          "level": null
+        },
+        {
+          "elementary_id": "set.multisets.representation",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "set.multisets.representation",
+          "ability_key": "identify_types",
+          "level": null
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 14; printed p.32, PDF p.50",
+      "node_ids": []
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex15",
+      "revision": null,
+      "section": "1.9 Exercises / Story proofs",
+      "number": "15",
+      "printed_page": 33,
+      "pdf_page": 51,
+      "difficulty": 2,
+      "difficulty_basis": "Два подсчёта всех подмножеств по размеру и по двоичным решениям.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": "interpret_sides",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": "partition",
+          "level": null
+        },
+        {
+          "elementary_id": "set.power.cardinality",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.sum_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.sum_rule",
+          "ability_key": "sum_disjoint_case_counts",
+          "level": null
+        },
+        {
+          "elementary_id": "alg.sigma.indexing",
+          "ability_key": null,
+          "level": 1
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 15; printed p.33, PDF p.51",
+      "node_ids": []
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex16",
+      "revision": null,
+      "section": "1.9 Exercises / Story proofs",
+      "number": "16",
+      "printed_page": 33,
+      "pdf_page": 51,
+      "difficulty": 2,
+      "difficulty_basis": "a: факториальное тождество; b: включить/не включить выделенный объект.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "alg.rational.fraction_transformations",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.rational.denominator_domain",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "alg.expand.distributive_expansion",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "alg.ineq.relation_symbolization",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "alg.factor.common_factor_grouping",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": "partition",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.combinations.properties",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.rules.sum_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.sum_rule",
+          "ability_key": "sum_disjoint_case_counts",
+          "level": null
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 16; printed p.33, PDF p.51",
+      "node_ids": []
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex17",
+      "revision": null,
+      "section": "1.9 Exercises / Story proofs",
+      "number": "17",
+      "printed_page": 33,
+      "pdf_page": 51,
+      "difficulty": 3,
+      "difficulty_basis": "Комитет с выделенной ролью; два способа подсчёта взвешенной суммы.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": "model",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": "parameters",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": "partition",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.sum_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.sigma.indexing",
+          "ability_key": null,
+          "level": 2
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 17; printed p.33, PDF p.51",
+      "node_ids": []
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex18",
+      "revision": null,
+      "section": "1.9 Exercises / Story proofs",
+      "number": "18",
+      "printed_page": 33,
+      "pdf_page": 51,
+      "difficulty": 3,
+      "difficulty_basis": "a: классификация по максимальному элементу; b: суммирование по размеру мультимножества.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": "model",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": "partition",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": "parameters",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.sigma.indexing",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.combinations.multiset_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.combinations.multiset_selection",
+          "ability_key": "encode_decode",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.rules.sum_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.sigma.sum_transformations",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.combinations.properties",
+          "ability_key": null,
+          "level": 3
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 18; printed p.33, PDF p.51",
+      "node_ids": []
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex19",
+      "revision": null,
+      "section": "1.9 Exercises / Story proofs",
+      "number": "19",
+      "printed_page": 33,
+      "pdf_page": 51,
+      "difficulty": 3,
+      "difficulty_basis": "a: рекурсия по одиночной группе или вставке; b: классификация по дополнению выделенной группы.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": "partition",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.sum_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.sequences.representation",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": "model",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.sigma.indexing",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.partitions.block_partitions",
+          "ability_key": null,
+          "level": 3
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 19; printed p.33, PDF p.51",
+      "node_ids": []
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex20",
+      "revision": null,
+      "section": "1.9 Exercises / Story proofs",
+      "number": "20",
+      "printed_page": 34,
+      "pdf_page": 52,
+      "difficulty": 3,
+      "difficulty_basis": "a: подсчёт пар; b: классификация трёх выборов по числу различных значений и выделенному максимуму.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": "model",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": "partition",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.sigma.indexing",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": "parameters",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.rules.sum_rule",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "set.cardinality.count_by_description",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "set.cardinality.count_by_description",
+          "ability_key": "count_by_complement",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.permutations.factorial_permutations",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "num.powers.integer_exponents",
+          "ability_key": null,
+          "level": 1
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 20; printed p.34, PDF p.52",
+      "node_ids": []
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex21",
+      "revision": null,
+      "section": "1.9 Exercises / Naive definition of probability",
+      "number": "21",
+      "printed_page": 34,
+      "pdf_page": 52,
+      "difficulty": 2,
+      "difficulty_basis": "Маркированные пассажиры; выбрать тройку соседних этажей и порядок назначения.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.space.experiment_model",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.count.equiprobable_model",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": "count_with_replacement",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.permutations.factorial_permutations",
+          "ability_key": null,
+          "level": 1
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 21; printed p.34, PDF p.52",
+      "node_ids": [
+        "prob.space",
+        "prob.count"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex22",
+      "revision": null,
+      "section": "1.9 Exercises / Naive definition of probability",
+      "number": "22",
+      "printed_page": 34,
+      "pdf_page": 52,
+      "difficulty": 1,
+      "difficulty_basis": "Равновозможные позиции девочек; единственный подходящий набор.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.count.equiprobable_model",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": "recognize_unordered_selection",
+          "level": null
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 22; printed p.34, PDF p.52",
+      "node_ids": [
+        "prob.count"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex23",
+      "revision": null,
+      "section": "1.9 Exercises / Naive definition of probability",
+      "number": "23",
+      "printed_page": 34,
+      "pdf_page": 52,
+      "difficulty": 2,
+      "difficulty_basis": "Дополнение к совпадению; биективное распределение по районам.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.count.equiprobable_model",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": "count_with_replacement",
+          "level": null
+        },
+        {
+          "elementary_id": "prob.axioms.addition_complement",
+          "ability_key": null,
+          "level": 1
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 23; printed p.34, PDF p.52",
+      "node_ids": [
+        "prob.count",
+        "prob.axioms"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex24",
+      "revision": null,
+      "section": "1.9 Exercises / Naive definition of probability",
+      "number": "24",
+      "printed_page": 34,
+      "pdf_page": 52,
+      "difficulty": 2,
+      "difficulty_basis": "a: аналогия дней рождения; b: дополнение к повтору при независимом отборе.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.space.experiment_model",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": "distinguish_ordered_outcomes",
+          "level": null
+        },
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.count.equiprobable_model",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": "count_with_replacement",
+          "level": null
+        },
+        {
+          "elementary_id": "prob.axioms.addition_complement",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "num.powers.integer_exponents",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "num.powers.exponent_rules",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.sigma.indexing",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "prob.independence.disjointness_independence",
+          "ability_key": null,
+          "level": 1
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 24; printed p.34, PDF p.52",
+      "node_ids": [
+        "prob.space",
+        "prob.count",
+        "prob.axioms",
+        "prob.independence"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex25",
+      "revision": null,
+      "section": "1.9 Exercises / Naive definition of probability",
+      "number": "25",
+      "printed_page": 35,
+      "pdf_page": 53,
+      "difficulty": 2,
+      "difficulty_basis": "Коллизия хеширования; учесть k>n.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": "count_with_replacement",
+          "level": null
+        },
+        {
+          "elementary_id": "prob.axioms.addition_complement",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "alg.ineq.relation_symbolization",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.existence.pigeonhole",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "prob.independence.disjointness_independence",
+          "ability_key": null,
+          "level": 1
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 25; printed p.35, PDF p.53",
+      "node_ids": [
+        "prob.count",
+        "prob.axioms",
+        "prob.independence"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex26",
+      "revision": null,
+      "section": "1.9 Exercises / Naive definition of probability",
+      "number": "26",
+      "printed_page": 35,
+      "pdf_page": 53,
+      "difficulty": 2,
+      "difficulty_basis": "Конфликт расписания как коллизия в трёх равновозможных назначениях.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": "count_with_replacement",
+          "level": null
+        },
+        {
+          "elementary_id": "prob.axioms.addition_complement",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "prob.count.equiprobable_model",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.independence.disjointness_independence",
+          "ability_key": null,
+          "level": 1
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 26; printed p.35, PDF p.53",
+      "node_ids": [
+        "prob.count",
+        "prob.axioms",
+        "prob.independence"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex27",
+      "revision": null,
+      "section": "1.9 Exercises / Naive definition of probability",
+      "number": "27",
+      "printed_page": 35,
+      "pdf_page": 53,
+      "difficulty": 2,
+      "difficulty_basis": "a: классификация сумм по кратностям; b: совпадение крайних букв.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "set.multisets.representation",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "set.multisets.representation",
+          "ability_key": "multiplicities",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.permutations.multiset_permutations",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.permutations.multiset_permutations",
+          "ability_key": "constraints",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.permutations.multiset_permutations",
+          "ability_key": "compute",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.rules.sum_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.sum_rule",
+          "ability_key": "sum_disjoint_case_counts",
+          "level": null
+        },
+        {
+          "elementary_id": "prob.count.equiprobable_model",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "num.natural.comparison",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": "check_uniform_continuations",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "num.fractions.equivalence_comparison",
+          "ability_key": null,
+          "level": 1
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 27; printed p.35, PDF p.53",
+      "node_ids": [
+        "prob.count"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex28",
+      "revision": null,
+      "section": "1.9 Exercises / Naive definition of probability",
+      "number": "28",
+      "printed_page": 35,
+      "pdf_page": 53,
+      "difficulty": 2,
+      "difficulty_basis": "Палиндром однозначно задаётся первой половиной с центральной буквой.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": "check_uniform_continuations",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "num.powers.exponent_rules",
+          "ability_key": null,
+          "level": 2
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 28; printed p.35, PDF p.53",
+      "node_ids": [
+        "prob.count"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex29",
+      "revision": null,
+      "section": "1.9 Exercises / Naive definition of probability",
+      "number": "29",
+      "printed_page": 35,
+      "pdf_page": 53,
+      "difficulty": 2,
+      "difficulty_basis": "Разбить популяцию по метке, выбрать ровно k из помеченных.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.count.equiprobable_model",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": "recognize_unordered_selection",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.ineq.relation_symbolization",
+          "ability_key": null,
+          "level": 2
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 29; printed p.35, PDF p.53",
+      "node_ids": [
+        "prob.count"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex30",
+      "revision": null,
+      "section": "1.9 Exercises / Naive definition of probability",
+      "number": "30",
+      "printed_page": 35,
+      "pdf_page": 53,
+      "difficulty": 2,
+      "difficulty_basis": "Подсчёт пересечения двух пар; невозможность нечётного числа верных ответов.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.space.experiment_model",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.count.equiprobable_model",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.sum_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "set.operations.union_intersection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "set.operations.union_intersection",
+          "ability_key": "translate_membership",
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.linear.equation_modeling",
+          "ability_key": null,
+          "level": 1
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 30; printed p.35, PDF p.53",
+      "node_ids": [
+        "prob.space",
+        "prob.count"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex31",
+      "revision": null,
+      "section": "1.9 Exercises / Naive definition of probability",
+      "number": "31",
+      "printed_page": 35,
+      "pdf_page": 53,
+      "difficulty": 3,
+      "difficulty_basis": "a,b: симметрия позиций и прямой подсчёт; c (стр.36): уравнения на r,g и все целочисленные решения.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.count.equiprobable_model",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.space.experiment_model",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": "distinguish_ordered_outcomes",
+          "level": null
+        },
+        {
+          "elementary_id": "set.cartesian.ordered_pairs",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "alg.rational.fraction_transformations",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.rules.sum_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.axioms.addition_complement",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "alg.linear.equation_modeling",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.systems.substitution",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.quadratic.roots_discriminant",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "num.natural.comparison",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "alg.ineq.relation_symbolization",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "prob.space.experiment_model",
+          "ability_key": "probability_preserving_symmetry",
+          "level": null
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 31; printed p.35, PDF p.53",
+      "node_ids": [
+        "prob.count",
+        "prob.space",
+        "prob.axioms"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex32",
+      "revision": null,
+      "section": "1.9 Exercises / Naive definition of probability",
+      "number": "32",
+      "printed_page": 36,
+      "pdf_page": 54,
+      "difficulty": 2,
+      "difficulty_basis": "a: масть и исключение специальной руки; b: ранги пар и оставшаяся карта.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.count.equiprobable_model",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "set.cardinality.count_by_description",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "set.cardinality.count_by_description",
+          "ability_key": "count_by_complement",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": "recognize_unordered_selection",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": "check_uniform_continuations",
+          "level": null
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 32; printed p.36, PDF p.54",
+      "node_ids": [
+        "prob.count"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex33",
+      "revision": null,
+      "section": "1.9 Exercises / Naive definition of probability",
+      "number": "33",
+      "printed_page": 36,
+      "pdf_page": 54,
+      "difficulty": 2,
+      "difficulty_basis": "Распределение 13 карт по четырём мастям с нижней границей 3.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.sum_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.linear.equation_modeling",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "alg.ineq.relation_symbolization",
+          "ability_key": null,
+          "level": 1
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 33; printed p.36, PDF p.54",
+      "node_ids": [
+        "prob.count"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex34",
+      "revision": null,
+      "section": "1.9 Exercises / Naive definition of probability",
+      "number": "34",
+      "printed_page": 36,
+      "pdf_page": 54,
+      "difficulty": 1,
+      "difficulty_basis": "Число последовательностей с шестью фиксированными кратностями.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.count.equiprobable_model",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.permutations.multiset_permutations",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.permutations.multiset_permutations",
+          "ability_key": "multiplicities",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.permutations.multiset_permutations",
+          "ability_key": "compute",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": "count_with_replacement",
+          "level": null
+        },
+        {
+          "elementary_id": "prob.independence.disjointness_independence",
+          "ability_key": null,
+          "level": 1
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 34; printed p.36, PDF p.54",
+      "node_ids": [
+        "prob.count",
+        "prob.independence"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex35",
+      "revision": null,
+      "section": "1.9 Exercises / Naive definition of probability",
+      "number": "35",
+      "printed_page": 36,
+      "pdf_page": 54,
+      "difficulty": 3,
+      "difficulty_basis": "a: относительный порядок значимых карт; b: ровно по одному представителю трёх рангов перед первым тузом.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.space.experiment_model",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "prob.count.equiprobable_model",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.permutations.factorial_permutations",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": "count_restricted_without_replacement",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.space.experiment_model",
+          "ability_key": "probability_preserving_symmetry",
+          "level": null
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 35; printed p.36, PDF p.54",
+      "node_ids": [
+        "prob.space",
+        "prob.count"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex36",
+      "revision": null,
+      "section": "1.9 Exercises / Naive definition of probability",
+      "number": "36",
+      "printed_page": 36,
+      "pdf_page": 54,
+      "difficulty": 2,
+      "difficulty_basis": "a: полные линейно помеченные места и соседство по кругу; b: уменьшенная равновозможная модель.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.count.equiprobable_model",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.permutations.factorial_permutations",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.space.experiment_model",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "prob.space.experiment_model",
+          "ability_key": "probability_preserving_symmetry",
+          "level": null
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 36; printed p.36, PDF p.54",
+      "node_ids": [
+        "prob.count",
+        "prob.space"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex37",
+      "revision": null,
+      "section": "1.9 Exercises / Naive definition of probability",
+      "number": "37",
+      "printed_page": 36,
+      "pdf_page": 54,
+      "difficulty": 3,
+      "difficulty_basis": "Выбрать полные пары и одиночных участников из оставшихся пар, проверить допустимые j,k.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": "recognize_unordered_selection",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.ineq.relation_symbolization",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "num.natural.comparison",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "num.powers.integer_exponents",
+          "ability_key": null,
+          "level": 1
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 37; printed p.36, PDF p.54",
+      "node_ids": [
+        "prob.count"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex38",
+      "revision": null,
+      "section": "1.9 Exercises / Naive definition of probability",
+      "number": "38",
+      "printed_page": 36,
+      "pdf_page": 54,
+      "difficulty": 2,
+      "difficulty_basis": "a: строго возрастающий список; b: неубывающий список, биекция с мультимножеством.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.proofs.double_counting",
+          "ability_key": "verify",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": "count_with_replacement",
+          "level": null
+        },
+        {
+          "elementary_id": "prob.count.equiprobable_model",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.ineq.relation_symbolization",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.combinations.multiset_selection",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.combinations.multiset_selection",
+          "ability_key": "nondecreasing",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.combinations.multiset_selection",
+          "ability_key": "encode_decode",
+          "level": null
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 38; printed p.36, PDF p.54",
+      "node_ids": [
+        "prob.count"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex39",
+      "revision": null,
+      "section": "1.9 Exercises / Naive definition of probability",
+      "number": "39",
+      "printed_page": 36,
+      "pdf_page": 54,
+      "difficulty": 2,
+      "difficulty_basis": "Выбрать пустой ящик, ящик с двойной занятостью и распределить различимые объекты.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "alg.linear.equation_modeling",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.count.equiprobable_model",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.permutations.factorial_permutations",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": "count_with_replacement",
+          "level": null
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 39; printed p.36, PDF p.54",
+      "node_ids": [
+        "prob.count"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex40",
+      "revision": null,
+      "section": "1.9 Exercises / Naive definition of probability",
+      "number": "40",
+      "printed_page": 36,
+      "pdf_page": 54,
+      "difficulty": 3,
+      "difficulty_basis": "Суммировать выборки разных длин и сравнить обратную частичную сумму ряда e.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.sum_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.sum_rule",
+          "ability_key": "sum_disjoint_case_counts",
+          "level": null
+        },
+        {
+          "elementary_id": "prob.count.equiprobable_model",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.rational.fraction_transformations",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.sigma.sum_transformations",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.geom_progression.infinite_sum",
+          "ability_key": null,
+          "level": 2
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 40; printed p.36, PDF p.54",
+      "node_ids": [
+        "prob.count"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex41",
+      "revision": null,
+      "section": "1.9 Exercises / Axioms of probability",
+      "number": "41",
+      "printed_page": 36,
+      "pdf_page": 54,
+      "difficulty": 3,
+      "difficulty_basis": "Вывести цепь неравенств; равенства через нулевые вероятности соответствующих частей, не обязательно пустоту.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.axioms.addition_complement",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "prob.axioms.probability_frequency",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.space.event_operations",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "logic.implies.conditions",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.ineq.relation_symbolization",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "set.subset.inclusion",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "logic.proof.direct_inference",
+          "ability_key": null,
+          "level": 2
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 41; printed p.36, PDF p.54",
+      "node_ids": [
+        "prob.axioms",
+        "prob.space"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex42",
+      "revision": null,
+      "section": "1.9 Exercises / Axioms of probability",
+      "number": "42",
+      "printed_page": 37,
+      "pdf_page": 55,
+      "difficulty": 2,
+      "difficulty_basis": "Разложить B на A и разность при включении.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "set.operations.difference",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "set.operations.difference",
+          "ability_key": "translate_membership",
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.axioms.addition_complement",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "set.subset.inclusion",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "logic.proof.direct_inference",
+          "ability_key": null,
+          "level": 2
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 42; printed p.37, PDF p.55",
+      "node_ids": [
+        "prob.axioms"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex43",
+      "revision": null,
+      "section": "1.9 Exercises / Axioms of probability",
+      "number": "43",
+      "printed_page": 37,
+      "pdf_page": 55,
+      "difficulty": 2,
+      "difficulty_basis": "Симметрическая разность как объединение двух несовместных частей.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.space.event_operations",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "set.operations.difference",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "set.operations.difference",
+          "ability_key": "translate_membership",
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.axioms.addition_complement",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "logic.proof.direct_inference",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.expand.distributive_expansion",
+          "ability_key": null,
+          "level": 1
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 43; printed p.37, PDF p.55",
+      "node_ids": [
+        "prob.space",
+        "prob.axioms"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex44",
+      "revision": null,
+      "section": "1.9 Exercises / Axioms of probability",
+      "number": "44",
+      "printed_page": 37,
+      "pdf_page": 55,
+      "difficulty": 2,
+      "difficulty_basis": "L3: вместо невыполнимого в общем виде требования построить контрпример и вывести корректную хвостовую формулу.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.space.event_operations",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "prob.total.partition",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.axioms.addition_complement",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "alg.sigma.indexing",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.sequences.representation",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "logic.proof.counterexample",
+          "ability_key": null,
+          "level": 2
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 44; printed p.37, PDF p.55",
+      "node_ids": [
+        "prob.space",
+        "prob.total",
+        "prob.axioms"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex45",
+      "revision": null,
+      "section": "1.9 Exercises / Axioms of probability",
+      "number": "45",
+      "printed_page": 37,
+      "pdf_page": 55,
+      "difficulty": 2,
+      "difficulty_basis": "a: конечная модель и диаграмма; b: площадь пересечения равна произведению площадей; c: формула объединения и дополнения.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.space.experiment_model",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.count.equiprobable_model",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "prob.independence.independence_check",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "set.operations.union_intersection",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "prob.geometric.uniform_model",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "prob.geometric.measure_ratio",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "geo.area.basic_formulas",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "geo.area.composite_figures",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.axioms.addition_complement",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.polynomial.operations",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "alg.expand.distributive_expansion",
+          "ability_key": null,
+          "level": 1
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 45; printed p.37, PDF p.55",
+      "node_ids": [
+        "prob.space",
+        "prob.count",
+        "prob.independence",
+        "prob.geometric",
+        "prob.axioms"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex46",
+      "revision": null,
+      "section": "1.9 Exercises / Axioms of probability",
+      "number": "46",
+      "printed_page": 37,
+      "pdf_page": 55,
+      "difficulty": 3,
+      "difficulty_basis": "Нарушение конечной аддитивности: выбрать направление сделок с одинаковыми выплатами и различными ценами.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.axioms.probability_frequency",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "prob.axioms.addition_complement",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.space.event_operations",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "logic.proof.direct_inference",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.ineq.relation_symbolization",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.expr.modeling_substitution",
+          "ability_key": null,
+          "level": 2
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 46; printed p.37, PDF p.55",
+      "node_ids": [
+        "prob.axioms",
+        "prob.space"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex47",
+      "revision": null,
+      "section": "1.9 Exercises / Inclusion-exclusion",
+      "number": "47",
+      "printed_page": 38,
+      "pdf_page": 56,
+      "difficulty": 2,
+      "difficulty_basis": "Отсутствующие значения; пересечения задают уменьшенный алфавит.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.space.event_operations",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.axioms.addition_complement",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.inclusion.two_three_sets",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.inclusion.partition_choice",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": "count_with_replacement",
+          "level": null
+        },
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.sigma.indexing",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.independence.disjointness_independence",
+          "ability_key": null,
+          "level": 1
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 47; printed p.38, PDF p.56",
+      "node_ids": [
+        "prob.space",
+        "prob.axioms",
+        "prob.count",
+        "prob.independence"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex48",
+      "revision": null,
+      "section": "1.9 Exercises / Inclusion-exclusion",
+      "number": "48",
+      "printed_page": 38,
+      "pdf_page": 56,
+      "difficulty": 2,
+      "difficulty_basis": "Объединение событий отсутствия масти; пересечения и невозможные случаи.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.space.event_operations",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.axioms.addition_complement",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.inclusion.two_three_sets",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.inclusion.partition_choice",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 2
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 48; printed p.38, PDF p.56",
+      "node_ids": [
+        "prob.space",
+        "prob.axioms",
+        "prob.count"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex49",
+      "revision": null,
+      "section": "1.9 Exercises / Inclusion-exclusion",
+      "number": "49",
+      "printed_page": 38,
+      "pdf_page": 56,
+      "difficulty": 2,
+      "difficulty_basis": "Дополнение к присутствию всех сезонов; симметричные пересечения.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "set.demorgan.transformations",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.space.event_operations",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.axioms.addition_complement",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.inclusion.two_three_sets",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.inclusion.partition_choice",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": "count_with_replacement",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.independence.disjointness_independence",
+          "ability_key": null,
+          "level": 1
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 49; printed p.38, PDF p.56",
+      "node_ids": [
+        "prob.space",
+        "prob.axioms",
+        "prob.count",
+        "prob.independence"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex50",
+      "revision": null,
+      "section": "1.9 Exercises / Inclusion-exclusion",
+      "number": "50",
+      "printed_page": 38,
+      "pdf_page": 56,
+      "difficulty": 2,
+      "difficulty_basis": "Отсутствие неподвижных точек относительной перестановки.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.space.experiment_model",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "prob.count.equiprobable_model",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.axioms.addition_complement",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.inclusion.two_three_sets",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.inclusion.partition_choice",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.permutations.factorial_permutations",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.rational.fraction_transformations",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.sigma.sum_transformations",
+          "ability_key": null,
+          "level": 2
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 50; printed p.38, PDF p.56",
+      "node_ids": [
+        "prob.space",
+        "prob.count",
+        "prob.axioms"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex51",
+      "revision": null,
+      "section": "1.9 Exercises / Inclusion-exclusion",
+      "number": "51",
+      "printed_page": 38,
+      "pdf_page": 56,
+      "difficulty": 2,
+      "difficulty_basis": "a: исключить один тип; b,c: включения–исключения по отсутствующим типам.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": "count_with_replacement",
+          "level": null
+        },
+        {
+          "elementary_id": "set.cardinality.count_by_description",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "set.cardinality.count_by_description",
+          "ability_key": "count_by_complement",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "num.powers.integer_exponents",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.inclusion.two_three_sets",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.inclusion.partition_choice",
+          "ability_key": null,
+          "level": 2
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 51; printed p.38, PDF p.56",
+      "node_ids": []
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex52",
+      "revision": null,
+      "section": "1.9 Exercises / Inclusion-exclusion",
+      "number": "52",
+      "printed_page": 38,
+      "pdf_page": 56,
+      "difficulty": 3,
+      "difficulty_basis": "Два метода: пустые дни или разбиение по профилям занятости.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "set.demorgan.transformations",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.linear.equation_modeling",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.ineq.relation_symbolization",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.sum_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.sum_rule",
+          "ability_key": "sum_disjoint_case_counts",
+          "level": null
+        },
+        {
+          "elementary_id": "prob.axioms.addition_complement",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.inclusion.two_three_sets",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.inclusion.partition_choice",
+          "ability_key": null,
+          "level": 3
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 52; printed p.38, PDF p.56",
+      "node_ids": [
+        "prob.count",
+        "prob.axioms"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex53",
+      "revision": null,
+      "section": "1.9 Exercises / Inclusion-exclusion",
+      "number": "53",
+      "printed_page": 38,
+      "pdf_page": 56,
+      "difficulty": 2,
+      "difficulty_basis": "a: ровно заданный класс; b: присутствие каждого класса, дополнение/разбиение.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.count.equiprobable_model",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "set.demorgan.transformations",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.inclusion.two_three_sets",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.inclusion.partition_choice",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.axioms.addition_complement",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "prob.space.event_operations",
+          "ability_key": null,
+          "level": 2
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 53; printed p.38, PDF p.56",
+      "node_ids": [
+        "prob.count",
+        "prob.axioms",
+        "prob.space"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex54",
+      "revision": null,
+      "section": "1.9 Exercises / Mixed practice",
+      "number": "54",
+      "printed_page": 38,
+      "pdf_page": 56,
+      "difficulty": 3,
+      "difficulty_basis": "a,b,c: сравнить подсчёты и симметрии; d (стр.39): свести гонку шаблонов к первым двум броскам; остановка почти наверное не доказывается в главе.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.combinations.properties",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "num.natural.comparison",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "prob.count.equiprobable_model",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.permutations.factorial_permutations",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "prob.space.experiment_model",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "prob.space.event_operations",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "logic.proof.direct_inference",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "logic.implies.conditions",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "num.fractions.equivalence_comparison",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.independence.disjointness_independence",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.rules.uniform_multiplicity",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.partitions.block_partitions",
+          "ability_key": null,
+          "level": 2
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 54; printed p.38, PDF p.56",
+      "node_ids": [
+        "prob.count",
+        "prob.space",
+        "prob.independence"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex55",
+      "revision": null,
+      "section": "1.9 Exercises / Mixed practice",
+      "number": "55",
+      "printed_page": 39,
+      "pdf_page": 57,
+      "difficulty": 3,
+      "difficulty_basis": "Вероятность отсутствия попадания при выборке с возвращением; стандартный предел экспоненты.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "num.round.scientific_notation",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "num.powers.exponent_rules",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.axioms.addition_complement",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": "count_with_replacement",
+          "level": null
+        },
+        {
+          "elementary_id": "calc.seq_limit.standard_limits",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "prob.independence.disjointness_independence",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "prob.independence.independence_check",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.independence.independence_check",
+          "ability_key": "finite_weighted_product",
+          "level": null
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 55; printed p.39, PDF p.57",
+      "node_ids": [
+        "prob.axioms",
+        "prob.count",
+        "prob.independence"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex56",
+      "revision": null,
+      "section": "1.9 Exercises / Mixed practice",
+      "number": "56",
+      "printed_page": 39,
+      "pdf_page": 57,
+      "difficulty": 2,
+      "difficulty_basis": "Позиция последнего дефекта: дополнение к размещению всех дефектов в начальном отрезке.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.space.experiment_model",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.space.event_operations",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.axioms.addition_complement",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.ineq.relation_symbolization",
+          "ability_key": null,
+          "level": 1
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 56; printed p.39, PDF p.57",
+      "node_ids": [
+        "prob.space",
+        "prob.axioms",
+        "prob.count"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex57",
+      "revision": null,
+      "section": "1.9 Exercises / Mixed practice",
+      "number": "57",
+      "printed_page": 39,
+      "pdf_page": 57,
+      "difficulty": 3,
+      "difficulty_basis": "a,b: одинаковые объекты, нижняя граница; c,d: различимые объекты, сюръективные назначения через включения–исключения.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "set.multisets.representation",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "set.multisets.representation",
+          "ability_key": "representation",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.combinations.multiset_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.combinations.multiset_selection",
+          "ability_key": "encode_decode",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.combinations.multiset_selection",
+          "ability_key": "empty_groups",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.combinations.multiset_selection",
+          "ability_key": "lower_bounds",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": "count_with_replacement",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "num.powers.integer_exponents",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.inclusion.two_three_sets",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.inclusion.partition_choice",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.sigma.indexing",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "fun.definition.single_valuedness",
+          "ability_key": null,
+          "level": 1
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 57; printed p.39, PDF p.57",
+      "node_ids": []
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex58",
+      "revision": null,
+      "section": "1.9 Exercises / Mixed practice",
+      "number": "58",
+      "printed_page": 39,
+      "pdf_page": 57,
+      "difficulty": 3,
+      "difficulty_basis": "a,b: списки и мультимножества; c (стр.40): экстремумы кратности, индивидуальная и суммарная вероятности классов.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.permutations.arrangements",
+          "ability_key": "count_with_replacement",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.rules.product_rule",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "num.powers.integer_exponents",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "prob.independence.disjointness_independence",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "set.multisets.representation",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "set.multisets.representation",
+          "ability_key": "representation",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.combinations.multiset_selection",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.combinations.multiset_selection",
+          "ability_key": "recognize_model",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.combinations.multiset_selection",
+          "ability_key": "encode_decode",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.permutations.multiset_permutations",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "comb.permutations.multiset_permutations",
+          "ability_key": "class_size",
+          "level": null
+        },
+        {
+          "elementary_id": "comb.permutations.multiset_permutations",
+          "ability_key": "compute",
+          "level": null
+        },
+        {
+          "elementary_id": "set.multisets.representation",
+          "ability_key": "multiplicities",
+          "level": null
+        },
+        {
+          "elementary_id": "prob.count.equiprobable_model",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "prob.count.combinatorial_probability",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "alg.rational.fraction_transformations",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "num.fractions.multiplication_division",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "logic.proof.direct_inference",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.uniform_multiplicity",
+          "ability_key": null,
+          "level": 3
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 58; printed p.39, PDF p.57",
+      "node_ids": [
+        "prob.independence",
+        "prob.count"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex59",
+      "revision": null,
+      "section": "1.9 Exercises / Mixed practice",
+      "number": "59",
+      "printed_page": 40,
+      "pdf_page": 58,
+      "difficulty": 3,
+      "difficulty_basis": "L3: доказать инвариантность двух конечных альтернатив при последовательном случайном процессе; не считать траектории равновозможными.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.space.experiment_model",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "prob.count.equiprobable_model",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.space.event_operations",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "logic.proof.direct_inference",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.space.experiment_model",
+          "ability_key": "probability_preserving_symmetry",
+          "level": null
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 59; printed p.40, PDF p.58",
+      "node_ids": [
+        "prob.space",
+        "prob.count"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex60",
+      "revision": null,
+      "section": "1.9 Exercises / Mixed practice",
+      "number": "60",
+      "printed_page": 40,
+      "pdf_page": 58,
+      "difficulty": 3,
+      "difficulty_basis": "L3: параметрическое доказательство, взвешенная модель, разложение суммы, проверка строгости и конечное выравнивание.",
+      "review_status": "draft",
+      "skill_links": [
+        {
+          "elementary_id": "prob.axioms.addition_complement",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "comb.combinations.unordered_selection",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.permutations.factorial_permutations",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "alg.sigma.indexing",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.independence.disjointness_independence",
+          "ability_key": null,
+          "level": 1
+        },
+        {
+          "elementary_id": "prob.axioms.probability_frequency",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.polynomial.operations",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.sum_rule",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "comb.rules.sum_rule",
+          "ability_key": "sum_disjoint_case_counts",
+          "level": null
+        },
+        {
+          "elementary_id": "alg.sigma.sum_transformations",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.identities.quadratic_identities",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.ineq.relation_symbolization",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "logic.proof.direct_inference",
+          "ability_key": null,
+          "level": 3
+        },
+        {
+          "elementary_id": "logic.proof.counterexample",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "alg.expr.modeling_substitution",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.independence.independence_check",
+          "ability_key": null,
+          "level": 2
+        },
+        {
+          "elementary_id": "prob.independence.independence_check",
+          "ability_key": "finite_weighted_product",
+          "level": null
+        }
+      ],
+      "statement": null,
+      "answer": null,
+      "solution": null,
+      "solution_origin": null,
+      "parts": [],
+      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "chapter": 1,
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "book": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "source_ref": "Introduction to Probability, first edition, §1.9, exercise 60; printed p.40, PDF p.58",
+      "node_ids": [
+        "prob.axioms",
+        "prob.independence"
+      ]
+    }
+  ]
+}

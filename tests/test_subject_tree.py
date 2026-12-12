@@ -14,4 +14,4 @@ class SubjectTreeTest(unittest.TestCase):
         self.assertNotIn('Школьный фундамент',[a['title'] for a in areas])
         self.assertEqual(next(n for n in d['canonical_skills'] if n['id']=='comb.graphs')['branch_id'],'graphs')
         self.assertEqual(next(n for n in d['canonical_skills'] if n['id']=='comb.rules')['branch_id'],'counting')
-        self.assertEqual(validate(d,m)['elementary_count'],328)
+        self.assertEqual(validate(d,m)['elementary_count'],331)

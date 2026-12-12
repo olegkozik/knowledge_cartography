@@ -7,6 +7,11 @@
       "domain_id": "mathematics",
       "area_id": "math.combinatorics",
       "path": "exercises/mathematics/combinatorics.json"
+    },
+    {
+      "domain_id": "mathematics",
+      "area_id": "math.probability",
+      "path": "exercises/mathematics/probability.json"
     }
   ]
 }
