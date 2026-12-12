@@ -64,7 +64,8 @@ def validate_exercise_bank(bank,catalog,chapter,source_id=None):
                 require(level is None or str(level) in (ab.get('levels') or {}),'no ability rubric at requested level')
             else:
                 require(level is None or str(level) in (skill.get('levels') or {}),'no skill rubric at requested level')
-    require(bank['coverage']!='complete' or bool(ids),'complete exercise bank is empty')
+    require(bank['coverage']!='complete' or bool(ids) or 'no_original_exercises' in bank['limitations'],'complete empty exercise bank requires no_original_exercises marker')
+    require('no_original_exercises' not in bank['limitations'] or (bank['coverage']=='complete' and not ids),'no_original_exercises requires complete empty bank')
     return len(ids)
 
 def validate_report(d,catalog,s=None):
