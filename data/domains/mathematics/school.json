@@ -1,7 +1,7 @@
 {
   "package_type": "knowledge_cartography_catalog",
   "schema_version": 1,
-  "catalog_version": "mathematics-0.1.13",
+  "catalog_version": "mathematics-0.1.14",
   "as_of": "2026-12-13",
   "importable_into_current_app": false,
   "status": "review_only",
@@ -10207,7 +10207,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "read_incidence",
+              "criterion": "Определять вершины, рёбра, смежность и степени по представлению графа.",
+              "validated": false
+            },
+            {
+              "key": "check_path_cycle",
+              "criterion": "Проверять путь или цикл по последовательности рёбер, различать простой путь и повторения.",
+              "validated": false
+            },
+            {
+              "key": "determine_connectivity",
+              "criterion": "Устанавливать связность по достижимости вершин и выделять компоненты.",
+              "validated": false
+            }
+          ]
         },
         {
           "id": "comb.graphs.trees",
@@ -10226,6 +10243,28 @@
           },
           "assessment_notes": [
             "Построение дерева последовательного выбора само по себе не подтверждает связность, единственность пути и формулу числа рёбер; для диагностики выбора использовать comb.rules.product_rule."
+          ],
+          "abilities": [
+            {
+              "key": "recognize_tree",
+              "criterion": "Проверять связность и отсутствие циклов как условия дерева.",
+              "validated": false
+            },
+            {
+              "key": "relate_edges_vertices",
+              "criterion": "Применять и обосновывать связь числа вершин и рёбер дерева.",
+              "validated": false
+            },
+            {
+              "key": "unique_simple_path",
+              "criterion": "Использовать единственность простого пути между вершинами дерева.",
+              "validated": false
+            },
+            {
+              "key": "construct_choice_tree",
+              "criterion": "Строить дерево допустимых последовательностей и проверять соответствие листьев результатам.",
+              "validated": false
+            }
           ]
         }
       ],
@@ -10294,7 +10333,24 @@
             "reviewed_at": "2026-12-12",
             "kind": "ai_subject_review",
             "reference": "Согласованное владельцем ревью главы 1 Blitzstein–Hwang, повторный аудит v3"
-          }
+          },
+          "abilities": [
+            {
+              "key": "identify_intersections",
+              "criterion": "Выделять множества, мощности и пересечения для формулы.",
+              "validated": false
+            },
+            {
+              "key": "compute_union_cardinality",
+              "criterion": "Вычислять мощность конечного объединения по известным мощностям пересечений с правильными знаками.",
+              "validated": false
+            },
+            {
+              "key": "verify_multiplicity",
+              "criterion": "Обосновывать знаки включений–исключений через кратность учёта элемента.",
+              "validated": false
+            }
+          ]
         },
         {
           "id": "comb.inclusion.partition_choice",
@@ -10310,7 +10366,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "detect_overlap",
+              "criterion": "Выявлять двойной учёт результата в пересекающихся случаях.",
+              "validated": false
+            },
+            {
+              "key": "choose_counting_partition",
+              "criterion": "Выбирать непересекающиеся случаи либо схему пересечений для исходного ограничения.",
+              "validated": false
+            },
+            {
+              "key": "check_partition_coverage",
+              "criterion": "Проверять полноту выбранной схемы и отсутствие пропущенных или многократно учтённых результатов.",
+              "validated": false
+            }
+          ]
         }
       ],
       "prerequisites": [
@@ -10379,6 +10452,11 @@
               "key": "sum_disjoint_case_counts",
               "criterion": "Разбивать множество допустимых результатов на исчерпывающие непересекающиеся случаи, подсчитывать число результатов каждого случая и складывать их количества.",
               "validated": false
+            },
+            {
+              "key": "identify_disjoint_cases",
+              "criterion": "Выделять исчерпывающие непересекающиеся альтернативы по условию и объяснять отсутствие пересечений.",
+              "validated": false
             }
           ]
         },
@@ -10410,6 +10488,26 @@
             {
               "key": "distinguish_sum_and_product",
               "criterion": "Различать альтернативные классы полных результатов и последовательные этапы формирования одного результата, обосновывая выбор правила суммы или произведения.",
+              "validated": false
+            },
+            {
+              "key": "identify_sequential_stages",
+              "criterion": "Выделять последовательные этапы, которые совместно задают один допустимый результат.",
+              "validated": false
+            },
+            {
+              "key": "count_stage_options",
+              "criterion": "Определять число допустимых вариантов на каждом заданном этапе с учётом уже сделанных выборов.",
+              "validated": false
+            },
+            {
+              "key": "multiply_stage_counts",
+              "criterion": "Вычислять число результатов произведением корректно определённых количеств вариантов этапов.",
+              "validated": false
+            },
+            {
+              "key": "verify_unique_encoding",
+              "criterion": "Проверять однозначное соответствие допустимых результатов и последовательностей выборов.",
               "validated": false
             }
           ]
@@ -10484,6 +10582,28 @@
               "confidence": "medium",
               "at_level": null,
               "min_level": null
+            }
+          ],
+          "abilities": [
+            {
+              "key": "construct_representations",
+              "criterion": "Задавать подробные представления и отображение на подсчитываемые результаты, проверять полноту.",
+              "validated": false
+            },
+            {
+              "key": "determine_representation_count",
+              "criterion": "Определять кратность представлений результата и обосновывать её постоянство либо неоднородность.",
+              "validated": false
+            },
+            {
+              "key": "divide_by_multiplicity",
+              "criterion": "Получать число результатов делением числа представлений на установленную общую кратность.",
+              "validated": false
+            },
+            {
+              "key": "handle_variable_multiplicity",
+              "criterion": "При неодинаковой кратности выбирать корректное разбиение или иной метод вместо общего деления.",
+              "validated": false
             }
           ]
         }
@@ -10560,6 +10680,21 @@
               "key": "model_adjacent_block",
               "criterion": "Выделять допустимые положения соседнего блока объектов и отдельно учитывать возможные порядки объектов внутри блока.",
               "validated": false
+            },
+            {
+              "key": "count_full_permutations",
+              "criterion": "Подсчитывать полные упорядочивания различных объектов по n!, учитывая пустое упорядочивание.",
+              "validated": false
+            },
+            {
+              "key": "model_fixed_positions",
+              "criterion": "Сводить ограничения на фиксированные позиции к упорядочиванию оставшихся объектов.",
+              "validated": false
+            },
+            {
+              "key": "model_relative_order",
+              "criterion": "Подсчитывать перестановки с заданным относительным порядком выделенных объектов, обосновывать симметрию или соответствие.",
+              "validated": false
             }
           ]
         },
@@ -10605,6 +10740,11 @@
             {
               "key": "count_without_replacement",
               "criterion": "Подсчитывать число упорядоченных выборок k различных элементов из n без дополнительных позиционных ограничений по произведению или факториальной формуле для 0≤k≤n.",
+              "validated": false
+            },
+            {
+              "key": "count_restricted_with_replacement",
+              "criterion": "Подсчитывать упорядоченные выборки с разрешённым повторением и дополнительными ограничениями на позиции или последовательность.",
               "validated": false
             }
           ]
@@ -10789,6 +10929,26 @@
               "key": "compute_binomial_coefficient",
               "criterion": "Вычислять биномиальный коэффициент C(n,k) для целых 0≤k≤n по факториальной формуле или равносильному произведению.",
               "validated": false
+            },
+            {
+              "key": "handle_required_forbidden_elements",
+              "criterion": "Фиксировать обязательные и исключать запрещённые элементы, определять оставшиеся параметры выбора.",
+              "validated": false
+            },
+            {
+              "key": "model_composition_constraints",
+              "criterion": "Представлять ограничение на состав выборки через допустимые количества элементов различных групп и параметры сочетаний.",
+              "validated": false
+            },
+            {
+              "key": "justify_combination_formula",
+              "criterion": "Обосновывать формулу сочетаний через устранение порядка и равную кратность упорядоченных выборок.",
+              "validated": false
+            },
+            {
+              "key": "check_selection_parameters",
+              "criterion": "Проверять допустимость параметров неупорядоченного выбора, в том числе невозможность выбора при k>n.",
+              "validated": false
             }
           ]
         },
@@ -10814,6 +10974,36 @@
             {
               "key": "apply_binomial_symmetry",
               "criterion": "Применять равенство C(n,k)=C(n,n−k) при подсчёте или сравнении биномиальных коэффициентов без повторного вычисления.",
+              "validated": false
+            },
+            {
+              "key": "evaluate_boundary_cases",
+              "criterion": "Определять граничные значения C(n,0), C(n,n), C(n,1) и C(n,n−1) и учитывать соглашение о невозможном выборе.",
+              "validated": false
+            },
+            {
+              "key": "recognize_pascal_identity",
+              "criterion": "Воспроизводить и распознавать рекуррентное соотношение Паскаля в треугольнике коэффициентов или символической записи.",
+              "validated": false
+            },
+            {
+              "key": "apply_pascal_identity",
+              "criterion": "Преобразовывать или вычислять коэффициенты посредством тождества Паскаля с корректными индексами.",
+              "validated": false
+            },
+            {
+              "key": "relate_adjacent_coefficients",
+              "criterion": "Связывать соседние коэффициенты при фиксированном n посредством отношения (n−k)/(k+1).",
+              "validated": false
+            },
+            {
+              "key": "apply_marked_element_identity",
+              "criterion": "Применять kC(n,k)=nC(n−1,k−1) и согласованные варианты при подсчёте с выделенным элементом.",
+              "validated": false
+            },
+            {
+              "key": "analyze_coefficient_sequence",
+              "criterion": "Определять монотонность, симметрию и положение максимума последовательности коэффициентов при фиксированном n.",
               "validated": false
             }
           ]
@@ -11008,6 +11198,28 @@
           },
           "assessment_notes": [
             "Отдельно проверять вывод общего члена, выбор индекса, степень, числовые множители и знак; вычисление C(n,k) не подтверждает остальную модель. Не переносить балл на общий навык многочленов."
+          ],
+          "abilities": [
+            {
+              "key": "model_factor_selection",
+              "criterion": "Интерпретировать образование монома как выбор одного слагаемого из каждого множителя бинома.",
+              "validated": false
+            },
+            {
+              "key": "derive_general_term",
+              "criterion": "Записывать общий член биномиального разложения с корректным коэффициентом, степенями и диапазоном индекса.",
+              "validated": false
+            },
+            {
+              "key": "extract_coefficient",
+              "criterion": "Находить индекс и коэффициент заданного монома, учитывая числовые множители и подстановки.",
+              "validated": false
+            },
+            {
+              "key": "expand_binomial",
+              "criterion": "Строить биномиальное разложение и проверять крайние члены и знаки.",
+              "validated": false
+            }
           ]
         },
         {
@@ -11027,6 +11239,28 @@
           },
           "assessment_notes": [
             "Различать подстановку в бином и комбинаторный вывод взвешенных сумм. Проверять границы индекса и знак; совпадение результата не подтверждает требуемый метод."
+          ],
+          "abilities": [
+            {
+              "key": "recognize_binomial_sum",
+              "criterion": "Распознавать сумму коэффициентов как значение биномиального разложения.",
+              "validated": false
+            },
+            {
+              "key": "choose_substitution",
+              "criterion": "Выбирать подстановки для обычных и знакопеременных сумм, включая разделение чётных и нечётных индексов.",
+              "validated": false
+            },
+            {
+              "key": "compute_weighted_sum",
+              "criterion": "Преобразовывать взвешенную сумму коэффициентов с помощью подходящего тождества или производной полинома.",
+              "validated": false
+            },
+            {
+              "key": "apply_vandermonde",
+              "criterion": "Применять свёртку Вандермонда, согласуя пределы суммирования и невозможные выборы.",
+              "validated": false
+            }
           ]
         }
       ],
@@ -12455,6 +12689,11 @@
               "key": "define_event_from_condition",
               "criterion": "Задавать событие как подмножество выбранного пространства исходов по условию, включая все и только удовлетворяющие ему исходы.",
               "validated": false
+            },
+            {
+              "key": "assign_finite_weights",
+              "criterion": "Задавать вероятностные веса элементарных исходов по условиям модели, проверять нормировку.",
+              "validated": false
             }
           ]
         },
@@ -12559,6 +12798,21 @@
             {
               "key": "interpret_relative_frequency",
               "criterion": "Вычислять относительную частоту события по числу его появлений и общему числу испытаний; интерпретировать полученную эмпирическую долю, не отождествляя её с теоретической вероятностью.",
+              "validated": false
+            },
+            {
+              "key": "state_probability_axioms",
+              "criterion": "Формулировать неотрицательность, нормировку и аддитивность вероятностной меры для несовместных событий.",
+              "validated": false
+            },
+            {
+              "key": "check_axiom_constraints",
+              "criterion": "Проверять допустимость заданной вероятностной меры по аксиомам и находить нарушения.",
+              "validated": false
+            },
+            {
+              "key": "distinguish_probability_frequency",
+              "criterion": "Различать вероятность как характеристику модели и случайную относительную частоту в серии испытаний.",
               "validated": false
             }
           ]
@@ -12726,7 +12980,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "choose_counting_representation",
+              "criterion": "Выбирать согласованное представление исходов и благоприятных результатов для комбинаторной вероятности.",
+              "validated": false
+            },
+            {
+              "key": "count_event_outcomes",
+              "criterion": "Строить подсчёт благоприятных исходов с учётом ограничения события в выбранном пространстве.",
+              "validated": false
+            },
+            {
+              "key": "check_counting_consistency",
+              "criterion": "Проверять, что числитель и знаменатель относятся к одному пространству и результаты не переучтены.",
+              "validated": false
+            }
+          ]
         }
       ],
       "prerequisites": [
@@ -12789,7 +13060,29 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "identify_condition",
+              "criterion": "Определять условие B и событие A в записи P(A при B), различать направления условности.",
+              "validated": false
+            },
+            {
+              "key": "compute_conditional_probability",
+              "criterion": "Вычислять условную вероятность через отношение совместной вероятности к вероятности условия при положительном знаменателе.",
+              "validated": false
+            },
+            {
+              "key": "restrict_sample_space",
+              "criterion": "Интерпретировать условную вероятность как перенормировку весов на событии-условии.",
+              "validated": false
+            },
+            {
+              "key": "check_positive_condition",
+              "criterion": "Проверять положительность вероятности условия и объяснять неопределённость при нулевом знаменателе.",
+              "validated": false
+            }
+          ]
         },
         {
           "id": "prob.conditional.multiplication_rule",
@@ -12805,7 +13098,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "compute_joint_from_conditionals",
+              "criterion": "Вычислять совместную вероятность через начальную и условную вероятности.",
+              "validated": false
+            },
+            {
+              "key": "apply_chain_rule",
+              "criterion": "Применять цепное правило к последовательности событий с корректными условиями.",
+              "validated": false
+            },
+            {
+              "key": "construct_probability_tree",
+              "criterion": "Строить условное дерево, нормировать ветви и вычислять веса путей.",
+              "validated": false
+            }
+          ]
         }
       ],
       "prerequisites": [
@@ -12871,6 +13181,21 @@
               "key": "finite_weighted_product",
               "criterion": "При явно заданной совместной независимости конечных выборов с заданными нормированными весами вычислять вес кортежа произведением вероятностей и суммировать по событию; не выводить совместную независимость из попарной.",
               "validated": false
+            },
+            {
+              "key": "check_product_equality",
+              "criterion": "Проверять независимость событий сравнением P(A∩B) с P(A)P(B), включая граничные вероятности.",
+              "validated": false
+            },
+            {
+              "key": "use_independent_event_product",
+              "criterion": "Вычислять совместную вероятность явно независимых событий произведением.",
+              "validated": false
+            },
+            {
+              "key": "check_conditional_equivalence",
+              "criterion": "Использовать равенство условной и безусловной вероятностей при положительном условии для проверки независимости.",
+              "validated": false
             }
           ]
         },
@@ -12888,7 +13213,29 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "distinguish_disjoint_independent",
+              "criterion": "Различать несовместность и независимость событий и проверять исключительные случаи нулевой вероятности.",
+              "validated": false
+            },
+            {
+              "key": "check_pairwise_independence",
+              "criterion": "Проверять независимость каждой пары в семействе событий.",
+              "validated": false
+            },
+            {
+              "key": "check_mutual_independence",
+              "criterion": "Проверять совместную независимость по факторизации пересечений всех соответствующих подсемейств.",
+              "validated": false
+            },
+            {
+              "key": "identify_independent_repetitions",
+              "criterion": "Устанавливать предпосылки независимых повторений, не выводя независимость из одинаковости вероятностей.",
+              "validated": false
+            }
+          ]
         }
       ],
       "prerequisites": [
@@ -12946,7 +13293,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "choose_geometric_space",
+              "criterion": "Определять геометрическое пространство равномерного выбора и соответствующую меру.",
+              "validated": false
+            },
+            {
+              "key": "justify_uniform_measure",
+              "criterion": "Обосновывать равномерность относительно выбранной меры по условиям эксперимента.",
+              "validated": false
+            },
+            {
+              "key": "check_parameterization",
+              "criterion": "Проверять, сохраняет ли изменение параметризации равномерность.",
+              "validated": false
+            }
+          ]
         },
         {
           "id": "prob.geometric.measure_ratio",
@@ -12962,7 +13326,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "describe_favorable_region",
+              "criterion": "Описывать область благоприятных исходов с корректными границами.",
+              "validated": false
+            },
+            {
+              "key": "compute_region_measure",
+              "criterion": "Вычислять длину или площадь благоприятной области и всего пространства.",
+              "validated": false
+            },
+            {
+              "key": "compute_geometric_probability",
+              "criterion": "Получать вероятность как отношение мер в обоснованной равномерной модели.",
+              "validated": false
+            }
+          ]
         }
       ],
       "prerequisites": [
@@ -13034,7 +13415,29 @@
             "reviewed_at": "2026-12-12",
             "kind": "ai_subject_review",
             "reference": "Согласованное владельцем ревью главы 1 Blitzstein–Hwang, повторный аудит v3"
-          }
+          },
+          "abilities": [
+            {
+              "key": "identify_partition",
+              "criterion": "Распознавать исчерпывающее попарно несовместное семейство относительно заданного пространства.",
+              "validated": false
+            },
+            {
+              "key": "construct_event_partition",
+              "criterion": "Строить разбиение события или пространства по существенному условию.",
+              "validated": false
+            },
+            {
+              "key": "verify_partition",
+              "criterion": "Проверять полноту и несовместность частей по их определениям.",
+              "validated": false
+            },
+            {
+              "key": "check_condition_weights",
+              "criterion": "Различать допустимость нулевых частей при аддитивности и необходимость положительности для условных вероятностей.",
+              "validated": false
+            }
+          ]
         },
         {
           "id": "prob.total.marginalization",
@@ -13050,7 +13453,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "identify_total_probability_terms",
+              "criterion": "Выделять веса частей и условные вероятности события для формулы полной вероятности.",
+              "validated": false
+            },
+            {
+              "key": "compute_total_probability",
+              "criterion": "Суммировать условные вероятности с весами по корректному разбиению.",
+              "validated": false
+            },
+            {
+              "key": "verify_weight_normalization",
+              "criterion": "Проверять нормировку весов и допустимость условий в модели полной вероятности.",
+              "validated": false
+            }
+          ]
         }
       ],
       "prerequisites": [
@@ -13113,7 +13533,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "distinguish_conditional_directions",
+              "criterion": "Различать вероятность наблюдения при гипотезе и вероятность гипотезы при наблюдении.",
+              "validated": false
+            },
+            {
+              "key": "identify_prior_likelihood_posterior",
+              "criterion": "Выделять априорную вероятность, правдоподобие наблюдения и апостериорную вероятность.",
+              "validated": false
+            },
+            {
+              "key": "interpret_evidence_update",
+              "criterion": "Объяснять изменение вероятностей гипотез после наблюдения с учётом исходных весов.",
+              "validated": false
+            }
+          ]
         },
         {
           "id": "prob.bayes.formula_application",
@@ -13129,7 +13566,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "compute_bayes_numerator",
+              "criterion": "Вычислять совместную вероятность гипотезы и наблюдения как числитель формулы Байеса.",
+              "validated": false
+            },
+            {
+              "key": "normalize_posterior",
+              "criterion": "Вычислять вероятность наблюдения по гипотезам и нормировать апостериорные веса.",
+              "validated": false
+            },
+            {
+              "key": "check_bayes_applicability",
+              "criterion": "Проверять полноту гипотез, согласованность вероятностей и ненулевой знаменатель.",
+              "validated": false
+            }
+          ]
         }
       ],
       "prerequisites": [
@@ -13203,7 +13657,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "define_random_variable",
+              "criterion": "Задавать числовое отображение исходов случайного эксперимента.",
+              "validated": false
+            },
+            {
+              "key": "identify_value_set",
+              "criterion": "Определять возможные значения случайной величины и отличать их от исходов.",
+              "validated": false
+            },
+            {
+              "key": "describe_preimage_event",
+              "criterion": "Представлять условие на значение случайной величины как событие в пространстве исходов.",
+              "validated": false
+            }
+          ]
         },
         {
           "id": "prob.rv.discrete_distribution",
@@ -13219,7 +13690,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "construct_probability_mass",
+              "criterion": "Строить распределение дискретной величины, агрегируя вероятности исходов с одинаковым значением.",
+              "validated": false
+            },
+            {
+              "key": "validate_probability_mass",
+              "criterion": "Проверять неотрицательность и нормировку дискретного закона, восстанавливать неизвестные веса.",
+              "validated": false
+            },
+            {
+              "key": "compute_value_event_probability",
+              "criterion": "Вычислять вероятность условия на значения по дискретному распределению.",
+              "validated": false
+            }
+          ]
         }
       ],
       "prerequisites": [
@@ -13287,7 +13775,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "compute_weighted_expectation",
+              "criterion": "Вычислять математическое ожидание как взвешенную сумму значений.",
+              "validated": false
+            },
+            {
+              "key": "check_expectation_existence",
+              "criterion": "Проверять существование конечного ожидания в счётном случае по абсолютной суммируемости.",
+              "validated": false
+            },
+            {
+              "key": "interpret_expectation_value",
+              "criterion": "Интерпретировать полученное ожидание в единицах величины и контексте модели.",
+              "validated": false
+            }
+          ]
         },
         {
           "id": "prob.expectation.interpretation",
@@ -13303,7 +13808,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "apply_linearity",
+              "criterion": "Применять линейность ожидания к суммам и линейным комбинациям без необоснованного требования независимости.",
+              "validated": false
+            },
+            {
+              "key": "use_indicator_expectation",
+              "criterion": "Представлять счётчик суммой индикаторов и использовать E[I_A]=P(A).",
+              "validated": false
+            },
+            {
+              "key": "distinguish_mean_guarantee",
+              "criterion": "Отличать ожидаемое среднее от гарантированного результата отдельного опыта.",
+              "validated": false
+            }
+          ]
         }
       ],
       "prerequisites": [
@@ -13370,7 +13892,29 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "compute_centered_second_moment",
+              "criterion": "Вычислять дисперсию как ожидание квадрата отклонения от среднего.",
+              "validated": false
+            },
+            {
+              "key": "compute_variance_from_moments",
+              "criterion": "Использовать разность второго момента и квадрата первого при существовании нужных моментов.",
+              "validated": false
+            },
+            {
+              "key": "compute_standard_deviation",
+              "criterion": "Вычислять стандартное отклонение и различать его единицы и единицы дисперсии.",
+              "validated": false
+            },
+            {
+              "key": "check_variance_validity",
+              "criterion": "Проверять существование, неотрицательность и вырожденный случай дисперсии.",
+              "validated": false
+            }
+          ]
         },
         {
           "id": "prob.variance.transformations",
@@ -13386,7 +13930,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "transform_variance",
+              "criterion": "Применять Var(aX+b)=a²Var(X) и объяснять изменение масштаба разброса.",
+              "validated": false
+            },
+            {
+              "key": "combine_variances",
+              "criterion": "Вычислять дисперсию суммы с учётом ковариаций и условий их исчезновения.",
+              "validated": false
+            },
+            {
+              "key": "interpret_spread_change",
+              "criterion": "Интерпретировать изменение разброса при сдвиге и масштабировании.",
+              "validated": false
+            }
+          ]
         }
       ],
       "prerequisites": [
@@ -13453,7 +14014,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "identify_success_event",
+              "criterion": "Задавать бинарный успех и неудачу и параметр вероятности успеха.",
+              "validated": false
+            },
+            {
+              "key": "verify_identical_trials",
+              "criterion": "Проверять постоянство вероятности успеха по испытаниям.",
+              "validated": false
+            },
+            {
+              "key": "verify_trial_independence",
+              "criterion": "Проверять предпосылку независимости серии и выявлять модели, где она нарушается.",
+              "validated": false
+            }
+          ]
         }
       ],
       "prerequisites": [
@@ -13519,7 +14097,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "compute_binomial_mass",
+              "criterion": "Вычислять вероятность заданного числа успехов в биномиальной модели.",
+              "validated": false
+            },
+            {
+              "key": "derive_binomial_mass",
+              "criterion": "Обосновывать множитель сочетаний и вероятность каждой последовательности успехов и неудач.",
+              "validated": false
+            },
+            {
+              "key": "compute_binomial_range",
+              "criterion": "Вычислять вероятности диапазона числа успехов суммированием или дополнением с корректными границами.",
+              "validated": false
+            }
+          ]
         },
         {
           "id": "prob.binomial.distribution_properties",
@@ -13535,7 +14130,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "compute_binomial_moments",
+              "criterion": "Вычислять ожидание и дисперсию числа успехов по параметрам n,p.",
+              "validated": false
+            },
+            {
+              "key": "derive_moments_with_indicators",
+              "criterion": "Выводить характеристики числа успехов через сумму индикаторов и независимость для дисперсии.",
+              "validated": false
+            },
+            {
+              "key": "analyze_binomial_parameters",
+              "criterion": "Анализировать изменение характеристик при изменении n,p и вырожденные случаи.",
+              "validated": false
+            }
+          ]
         }
       ],
       "prerequisites": [
@@ -13598,7 +14210,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "choose_waiting_convention",
+              "criterion": "Различать отсчёт номера первого успеха и числа неудач до него.",
+              "validated": false
+            },
+            {
+              "key": "compute_first_success_mass",
+              "criterion": "Вычислять вероятность первого успеха на заданном испытании в допустимой геометрической модели.",
+              "validated": false
+            },
+            {
+              "key": "derive_geometric_mass",
+              "criterion": "Обосновывать формулу последовательностью неудач и успеха и учитывать граничные параметры.",
+              "validated": false
+            }
+          ]
         },
         {
           "id": "prob.geometric_dist.tail_properties",
@@ -13614,7 +14243,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "compute_geometric_tail",
+              "criterion": "Вычислять хвостовые вероятности с учётом соглашения об отсчёте.",
+              "validated": false
+            },
+            {
+              "key": "compute_geometric_interval",
+              "criterion": "Вычислять вероятность интервала через разность хвостов или геометрическую сумму.",
+              "validated": false
+            },
+            {
+              "key": "justify_geometric_memorylessness",
+              "criterion": "Обосновывать отсутствие памяти при положительной вероятности условия.",
+              "validated": false
+            }
+          ]
         }
       ],
       "prerequisites": [
@@ -13677,7 +14323,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "interpret_density_area",
+              "criterion": "Интерпретировать плотность и площадь под её графиком, отличать плотность от вероятности точки.",
+              "validated": false
+            },
+            {
+              "key": "validate_density",
+              "criterion": "Проверять неотрицательность и интегральную нормировку плотности.",
+              "validated": false
+            },
+            {
+              "key": "compute_density_interval",
+              "criterion": "Вычислять вероятность интервала или составной области интегрированием плотности.",
+              "validated": false
+            }
+          ]
         }
       ],
       "prerequisites": [
@@ -13740,7 +14403,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "identify_normal_parameters",
+              "criterion": "Интерпретировать параметры центра и положительного масштаба нормального закона.",
+              "validated": false
+            },
+            {
+              "key": "compare_normal_shapes",
+              "criterion": "Сравнивать нормальные плотности по сдвигу, масштабу и симметрии.",
+              "validated": false
+            },
+            {
+              "key": "interpret_normal_density",
+              "criterion": "Различать высоту плотности и вероятность области под нормальной кривой.",
+              "validated": false
+            }
+          ]
         },
         {
           "id": "prob.gaussian.graphical_probabilities",
@@ -13756,7 +14436,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "standardize_normal_value",
+              "criterion": "Стандартизовать значение нормальной величины с учётом центра и масштаба.",
+              "validated": false
+            },
+            {
+              "key": "read_normal_probability",
+              "criterion": "Находить интервальные и хвостовые вероятности по функции распределения или таблице, используя симметрию.",
+              "validated": false
+            },
+            {
+              "key": "find_normal_quantile",
+              "criterion": "Находить порог нормальной величины по заданной вероятности.",
+              "validated": false
+            }
+          ]
         }
       ],
       "prerequisites": [
@@ -13816,7 +14513,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "identify_exponential_model",
+              "criterion": "Распознавать модель неотрицательного времени ожидания с постоянной положительной интенсивностью.",
+              "validated": false
+            },
+            {
+              "key": "relate_rate_scale",
+              "criterion": "Связывать интенсивность экспоненциального закона с масштабом и ожиданием.",
+              "validated": false
+            },
+            {
+              "key": "justify_exponential_assumptions",
+              "criterion": "Обосновывать применимость модели через её предпосылки и отличать интенсивность от масштаба.",
+              "validated": false
+            }
+          ]
         },
         {
           "id": "prob.exponential_dist.interval_probabilities",
@@ -13832,7 +14546,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "compute_exponential_tail",
+              "criterion": "Вычислять вероятность превышения времени через экспоненциальный хвост.",
+              "validated": false
+            },
+            {
+              "key": "compute_exponential_interval",
+              "criterion": "Вычислять вероятность интервала по функции распределения с учётом неотрицательной области.",
+              "validated": false
+            },
+            {
+              "key": "justify_exponential_memorylessness",
+              "criterion": "Выводить условную вероятность остаточного ожидания и обосновывать отсутствие памяти.",
+              "validated": false
+            }
+          ]
         }
       ],
       "prerequisites": [
@@ -13898,6 +14629,16 @@
               "key": "explain_frequency_stabilization",
               "criterion": "Качественно объяснять стабилизацию относительной частоты около вероятности события при независимых одинаково распределённых повторениях; не утверждать гарантированное совпадение или монотонное приближение.",
               "validated": false
+            },
+            {
+              "key": "explain_mean_stabilization",
+              "criterion": "Объяснять стабилизацию выборочного среднего около математического ожидания при подходящих предпосылках.",
+              "validated": false
+            },
+            {
+              "key": "check_lln_assumptions",
+              "criterion": "Устанавливать условия применяемой версии закона больших чисел и отличать независимость от одинакового распределения.",
+              "validated": false
             }
           ]
         },
@@ -13915,7 +14656,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "distinguish_convergence_guarantee",
+              "criterion": "Различать сходимость по вероятности и гарантированное совпадение в конечной серии.",
+              "validated": false
+            },
+            {
+              "key": "interpret_probability_deviation",
+              "criterion": "Интерпретировать вероятность отклонения среднего или частоты от предельного значения.",
+              "validated": false
+            },
+            {
+              "key": "reject_lln_misconception",
+              "criterion": "Выявлять ошибочные выводы о монотонности, компенсации прошлых исходов и гарантированном результате.",
+              "validated": false
+            }
+          ]
         }
       ],
       "prerequisites": [
@@ -13977,7 +14735,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "compute_marginal_from_joint",
+              "criterion": "Вычислять маргинальные вероятности суммированием совместной таблицы.",
+              "validated": false
+            },
+            {
+              "key": "compute_conditional_from_joint",
+              "criterion": "Вычислять условное распределение по совместной таблице при положительной маргинальной вероятности.",
+              "validated": false
+            },
+            {
+              "key": "validate_joint_table",
+              "criterion": "Проверять нормировку и ограничения совместной таблицы, восстанавливать неизвестные элементы.",
+              "validated": false
+            }
+          ]
         },
         {
           "id": "prob.joint.variable_independence",
@@ -13993,7 +14768,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "check_joint_factorization",
+              "criterion": "Проверять равенство совместной массы произведению маргинальных для заданной пары.",
+              "validated": false
+            },
+            {
+              "key": "verify_variable_independence",
+              "criterion": "Проверять факторизацию для всех пар значений и делать обоснованный вывод о независимости.",
+              "validated": false
+            },
+            {
+              "key": "construct_dependence_counterexample",
+              "criterion": "Строить контрпример к выводу о независимости по неполной проверке.",
+              "validated": false
+            }
+          ]
         }
       ],
       "prerequisites": [
@@ -14055,7 +14847,24 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "read_scatter_direction",
+              "criterion": "Определять направление линейной связи по диаграмме рассеяния.",
+              "validated": false
+            },
+            {
+              "key": "compare_scatter_strength",
+              "criterion": "Сравнивать выраженность линейной связи и влияние выбросов.",
+              "validated": false
+            },
+            {
+              "key": "distinguish_nonlinear_dependence",
+              "criterion": "Выявлять нелинейную зависимость и ограничения визуальной оценки линейной связи.",
+              "validated": false
+            }
+          ]
         },
         {
           "id": "prob.cov.correlation_coefficient",
@@ -14071,7 +14880,29 @@
             "1": false,
             "2": false,
             "3": false
-          }
+          },
+          "abilities": [
+            {
+              "key": "compute_covariance",
+              "criterion": "Вычислять ковариацию при существовании необходимых моментов.",
+              "validated": false
+            },
+            {
+              "key": "compute_correlation",
+              "criterion": "Нормировать ковариацию произведением положительных стандартных отклонений.",
+              "validated": false
+            },
+            {
+              "key": "interpret_correlation",
+              "criterion": "Интерпретировать знак и величину корреляции и проверять допустимость её значения.",
+              "validated": false
+            },
+            {
+              "key": "distinguish_correlation_independence_causality",
+              "criterion": "Различать отсутствие корреляции, независимость и причинную связь, использовать контрпримеры.",
+              "validated": false
+            }
+          ]
         }
       ],
       "prerequisites": [
@@ -14825,6 +15656,28 @@
               "at_level": null,
               "min_level": null
             }
+          ],
+          "abilities": [
+            {
+              "key": "identify_block_labels",
+              "criterion": "Различать именованные и неименованные блоки и определять допустимый профиль размеров.",
+              "validated": false
+            },
+            {
+              "key": "count_fixed_block_sizes",
+              "criterion": "Подсчитывать разбиения с заданными размерами, учитывая перестановки внутри и между неразличимыми блоками.",
+              "validated": false
+            },
+            {
+              "key": "build_partition_recurrence",
+              "criterion": "Строить рекурсию для числа блоковых разбиений по исчерпывающим случаям.",
+              "validated": false
+            },
+            {
+              "key": "handle_partition_boundaries",
+              "criterion": "Учитывать пустые и невозможные разбиения и начальные условия.",
+              "validated": false
+            }
           ]
         }
       ],
@@ -14934,6 +15787,28 @@
               "confidence": "medium",
               "at_level": null,
               "min_level": null
+            }
+          ],
+          "abilities": [
+            {
+              "key": "design_random_generator",
+              "criterion": "Задавать генератор исходов, сохраняющий вероятностную модель и правила возвращения.",
+              "validated": false
+            },
+            {
+              "key": "implement_event_indicator",
+              "criterion": "Определять проверяемое условие события для каждого сгенерированного исхода.",
+              "validated": false
+            },
+            {
+              "key": "run_repeated_simulation",
+              "criterion": "Выполнять серию повторений и вычислять относительную частоту события.",
+              "validated": false
+            },
+            {
+              "key": "validate_simulation_estimate",
+              "criterion": "Сопоставлять имитационную оценку с точным значением или проверяемым ориентиром, анализировать изменение при числе повторений.",
+              "validated": false
             }
           ]
         }
@@ -16653,7 +17528,8 @@
       "mathematics-0.1.9",
       "mathematics-0.1.10",
       "mathematics-0.1.11",
-      "mathematics-0.1.12"
+      "mathematics-0.1.12",
+      "mathematics-0.1.13"
     ],
     "compatible_report_digests": {
       "mathematics-school-draft-0.1.6-dev.1": "df37ac18edb4ec2a6d3712ce155255ddeee17f2dab4d34dbd398b373db581bc5",
@@ -16669,7 +17545,8 @@
       "mathematics-0.1.9": "719a036576a738a5b35334d2431002f75697ba7f8371edbed55bd51b81b56053",
       "mathematics-0.1.10": "f30b726fa6baafb6844ce145b565928bfb10b80575ff046996f8398b29b47bc7",
       "mathematics-0.1.11": "40dd49a26cf0289ac5d8e15f211a9b8b86217370b8bb50b826c8cf65b7d93fa8",
-      "mathematics-0.1.12": "722a61d5c67b9e495d5cdcf62f093968c4574721cc09a9347f63ba26a49a371c"
+      "mathematics-0.1.12": "722a61d5c67b9e495d5cdcf62f093968c4574721cc09a9347f63ba26a49a371c",
+      "mathematics-0.1.13": "09a9510eb961b67c0c02bfd97943c6ee3d2b2b32e64350f7ee5a4880ec89786a"
     },
     "historical_skills": {
       "draft.logic.implies.s01": {
