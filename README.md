@@ -1,5 +1,10 @@
 # Knowledge Cartography · Картография знаний
 
+## 13.12.2026 — эмпирическая детализация умений (0.1.12)
+
+Добавлены 11 согласованных наблюдаемых умений в семи существующих элементарных навыках: `prob.space.experiment_model` (`encode_outcomes`, `construct_sample_space`, `define_event_from_condition`); `set.cardinality.element_count` (`count_distinct_elements`); `set.operations.union_intersection` (`compute_union`, `compute_intersection`); `set.complement.complement` (`compute_relative_complement`); `set.operations.difference` (`compute_directed_difference`); `set.complement.complex_universes` (`compute_expression_complement`); `prob.space.event_operations` (`represent_event_operations`, `translate_event_conditions`). Сохранены 145 канонических и 331 элементарный навык, все прежние ID, критерии L1–L3, связи и существующие умения. Новые умения имеют собственный универсальный критерий, validated=false, без отдельных уровневых рубрик. Навыков с умениями: 43; всего умений: 147. Вычисление дополнения составного выражения отнесено к set.complement.complex_universes, а не к фактически не установленному применению закона де Моргана. Синхронизированы источник, экспорт и HTML. Добавлена совместимость с 0.1.11 по исходному digest. SHA-256 map: 722a61d5c67b9e495d5cdcf62f093968c4574721cc09a9347f63ba26a49a371c. Проверены неизменность существующих карточек, исходный digest и число добавлений. Личные данные не публикуются, прежние оценки автоматически не переносятся. Банки и индексы не изменены; CI и реальная личная БД проверяются отдельно.
+
+
 
 ### Индекс первой главы Блицстайна и Хванг (12.12.2026)
 
