@@ -32,7 +32,7 @@
       ]
     },
     {
-      "id": "blitzstein_hwang_introduction_to_probability_2014",
+      "id": "blitzstein",
       "title": "Introduction to Probability",
       "authors": [
         "Joseph K. Blitzstein",
@@ -44,7 +44,7 @@
         {
           "number": 1,
           "title": "Probability and counting",
-          "path": "indexes/blitzstein_hwang_introduction_to_probability_2014/ch01.json",
+          "path": "indexes/blitzstein/ch01.json",
           "catalog_version": "mathematics-0.1.11"
         }
       ]

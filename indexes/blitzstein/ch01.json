@@ -2,7 +2,7 @@
   "package_type": "knowledge_cartography_section_index",
   "schema_version": 1,
   "catalog_version": "mathematics-0.1.11",
-  "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+  "source_id": "blitzstein",
   "book": {
     "title": "Introduction to Probability",
     "author": "Joseph K. Blitzstein; Jessica Hwang",
@@ -7055,7 +7055,7 @@
   "exercise_bank_ref": {
     "path": "exercises/mathematics/probability.json",
     "area_id": "math.probability",
-    "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+    "source_id": "blitzstein",
     "chapter": 1,
     "count": 60
   }

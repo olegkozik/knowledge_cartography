@@ -10,7 +10,7 @@
   "notation": "C(n,k) denotes binomial coefficients (zero for infeasible k); factorials and sums use standard mathematical conventions. Independently phrased mathematical specifications and solutions; consult the original for exact wording.",
   "sources": [
     {
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
       "edition": "First edition, 2015 (PDF dated 2014-06-09)",
@@ -36,7 +36,7 @@
   ],
   "exercises": [
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex01",
+      "exercise_id": "blitzstein.ch01.ex01",
       "revision": null,
       "section": "1.9 Exercises / Counting",
       "number": "1",
@@ -87,7 +87,7 @@
           "level": null
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -96,7 +96,7 @@
       "node_ids": []
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex02",
+      "exercise_id": "blitzstein.ch01.ex02",
       "revision": null,
       "section": "1.9 Exercises / Counting",
       "number": "2",
@@ -162,7 +162,7 @@
           "level": 1
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -171,7 +171,7 @@
       "node_ids": []
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex03",
+      "exercise_id": "blitzstein.ch01.ex03",
       "revision": null,
       "section": "1.9 Exercises / Counting",
       "number": "3",
@@ -222,7 +222,7 @@
           "level": 1
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -231,7 +231,7 @@
       "node_ids": []
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex04",
+      "exercise_id": "blitzstein.ch01.ex04",
       "revision": null,
       "section": "1.9 Exercises / Counting",
       "number": "4",
@@ -292,7 +292,7 @@
           "level": 1
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -301,7 +301,7 @@
       "node_ids": []
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex05",
+      "exercise_id": "blitzstein.ch01.ex05",
       "revision": null,
       "section": "1.9 Exercises / Counting",
       "number": "5",
@@ -374,7 +374,7 @@
           "level": null
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -383,7 +383,7 @@
       "node_ids": []
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex06",
+      "exercise_id": "blitzstein.ch01.ex06",
       "revision": null,
       "section": "1.9 Exercises / Counting",
       "number": "6",
@@ -414,7 +414,7 @@
           "level": 2
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -423,7 +423,7 @@
       "node_ids": []
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex07",
+      "exercise_id": "blitzstein.ch01.ex07",
       "revision": null,
       "section": "1.9 Exercises / Counting",
       "number": "7",
@@ -531,7 +531,7 @@
           "level": 2
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -540,7 +540,7 @@
       "node_ids": []
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex08",
+      "exercise_id": "blitzstein.ch01.ex08",
       "revision": null,
       "section": "1.9 Exercises / Counting",
       "number": "8",
@@ -596,7 +596,7 @@
           "level": 2
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -605,7 +605,7 @@
       "node_ids": []
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex09",
+      "exercise_id": "blitzstein.ch01.ex09",
       "revision": null,
       "section": "1.9 Exercises / Counting",
       "number": "9",
@@ -671,7 +671,7 @@
           "level": null
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -680,7 +680,7 @@
       "node_ids": []
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex10",
+      "exercise_id": "blitzstein.ch01.ex10",
       "revision": null,
       "section": "1.9 Exercises / Counting",
       "number": "10",
@@ -741,7 +741,7 @@
           "level": 2
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -750,7 +750,7 @@
       "node_ids": []
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex11",
+      "exercise_id": "blitzstein.ch01.ex11",
       "revision": null,
       "section": "1.9 Exercises / Counting",
       "number": "11",
@@ -826,7 +826,7 @@
           "level": 1
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -835,7 +835,7 @@
       "node_ids": []
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex12",
+      "exercise_id": "blitzstein.ch01.ex12",
       "revision": null,
       "section": "1.9 Exercises / Counting",
       "number": "12",
@@ -898,7 +898,7 @@
           "level": 2
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -907,7 +907,7 @@
       "node_ids": []
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex13",
+      "exercise_id": "blitzstein.ch01.ex13",
       "revision": null,
       "section": "1.9 Exercises / Counting",
       "number": "13",
@@ -953,7 +953,7 @@
           "level": null
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -962,7 +962,7 @@
       "node_ids": []
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex14",
+      "exercise_id": "blitzstein.ch01.ex14",
       "revision": null,
       "section": "1.9 Exercises / Counting",
       "number": "14",
@@ -1008,7 +1008,7 @@
           "level": null
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -1017,7 +1017,7 @@
       "node_ids": []
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex15",
+      "exercise_id": "blitzstein.ch01.ex15",
       "revision": null,
       "section": "1.9 Exercises / Story proofs",
       "number": "15",
@@ -1068,7 +1068,7 @@
           "level": 1
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -1077,7 +1077,7 @@
       "node_ids": []
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex16",
+      "exercise_id": "blitzstein.ch01.ex16",
       "revision": null,
       "section": "1.9 Exercises / Story proofs",
       "number": "16",
@@ -1163,7 +1163,7 @@
           "level": null
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -1172,7 +1172,7 @@
       "node_ids": []
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex17",
+      "exercise_id": "blitzstein.ch01.ex17",
       "revision": null,
       "section": "1.9 Exercises / Story proofs",
       "number": "17",
@@ -1228,7 +1228,7 @@
           "level": 2
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -1237,7 +1237,7 @@
       "node_ids": []
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex18",
+      "exercise_id": "blitzstein.ch01.ex18",
       "revision": null,
       "section": "1.9 Exercises / Story proofs",
       "number": "18",
@@ -1323,7 +1323,7 @@
           "level": 3
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -1332,7 +1332,7 @@
       "node_ids": []
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex19",
+      "exercise_id": "blitzstein.ch01.ex19",
       "revision": null,
       "section": "1.9 Exercises / Story proofs",
       "number": "19",
@@ -1408,7 +1408,7 @@
           "level": 3
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -1417,7 +1417,7 @@
       "node_ids": []
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex20",
+      "exercise_id": "blitzstein.ch01.ex20",
       "revision": null,
       "section": "1.9 Exercises / Story proofs",
       "number": "20",
@@ -1508,7 +1508,7 @@
           "level": 1
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -1517,7 +1517,7 @@
       "node_ids": []
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex21",
+      "exercise_id": "blitzstein.ch01.ex21",
       "revision": null,
       "section": "1.9 Exercises / Naive definition of probability",
       "number": "21",
@@ -1568,7 +1568,7 @@
           "level": 1
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -1580,7 +1580,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex22",
+      "exercise_id": "blitzstein.ch01.ex22",
       "revision": null,
       "section": "1.9 Exercises / Naive definition of probability",
       "number": "22",
@@ -1616,7 +1616,7 @@
           "level": null
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -1627,7 +1627,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex23",
+      "exercise_id": "blitzstein.ch01.ex23",
       "revision": null,
       "section": "1.9 Exercises / Naive definition of probability",
       "number": "23",
@@ -1668,7 +1668,7 @@
           "level": 1
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -1680,7 +1680,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex24",
+      "exercise_id": "blitzstein.ch01.ex24",
       "revision": null,
       "section": "1.9 Exercises / Naive definition of probability",
       "number": "24",
@@ -1766,7 +1766,7 @@
           "level": 1
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -1780,7 +1780,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex25",
+      "exercise_id": "blitzstein.ch01.ex25",
       "revision": null,
       "section": "1.9 Exercises / Naive definition of probability",
       "number": "25",
@@ -1831,7 +1831,7 @@
           "level": 1
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -1844,7 +1844,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex26",
+      "exercise_id": "blitzstein.ch01.ex26",
       "revision": null,
       "section": "1.9 Exercises / Naive definition of probability",
       "number": "26",
@@ -1890,7 +1890,7 @@
           "level": 1
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -1903,7 +1903,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex27",
+      "exercise_id": "blitzstein.ch01.ex27",
       "revision": null,
       "section": "1.9 Exercises / Naive definition of probability",
       "number": "27",
@@ -2004,7 +2004,7 @@
           "level": 1
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -2015,7 +2015,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex28",
+      "exercise_id": "blitzstein.ch01.ex28",
       "revision": null,
       "section": "1.9 Exercises / Naive definition of probability",
       "number": "28",
@@ -2056,7 +2056,7 @@
           "level": 2
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -2067,7 +2067,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex29",
+      "exercise_id": "blitzstein.ch01.ex29",
       "revision": null,
       "section": "1.9 Exercises / Naive definition of probability",
       "number": "29",
@@ -2113,7 +2113,7 @@
           "level": 2
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -2124,7 +2124,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex30",
+      "exercise_id": "blitzstein.ch01.ex30",
       "revision": null,
       "section": "1.9 Exercises / Naive definition of probability",
       "number": "30",
@@ -2180,7 +2180,7 @@
           "level": 1
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -2192,7 +2192,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex31",
+      "exercise_id": "blitzstein.ch01.ex31",
       "revision": null,
       "section": "1.9 Exercises / Naive definition of probability",
       "number": "31",
@@ -2310,7 +2310,7 @@
           "level": null
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -2323,7 +2323,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex32",
+      "exercise_id": "blitzstein.ch01.ex32",
       "revision": null,
       "section": "1.9 Exercises / Naive definition of probability",
       "number": "32",
@@ -2394,7 +2394,7 @@
           "level": null
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -2405,7 +2405,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex33",
+      "exercise_id": "blitzstein.ch01.ex33",
       "revision": null,
       "section": "1.9 Exercises / Naive definition of probability",
       "number": "33",
@@ -2451,7 +2451,7 @@
           "level": 1
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -2462,7 +2462,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex34",
+      "exercise_id": "blitzstein.ch01.ex34",
       "revision": null,
       "section": "1.9 Exercises / Naive definition of probability",
       "number": "34",
@@ -2518,7 +2518,7 @@
           "level": 1
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -2530,7 +2530,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex35",
+      "exercise_id": "blitzstein.ch01.ex35",
       "revision": null,
       "section": "1.9 Exercises / Naive definition of probability",
       "number": "35",
@@ -2601,7 +2601,7 @@
           "level": null
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -2613,7 +2613,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex36",
+      "exercise_id": "blitzstein.ch01.ex36",
       "revision": null,
       "section": "1.9 Exercises / Naive definition of probability",
       "number": "36",
@@ -2674,7 +2674,7 @@
           "level": null
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -2686,7 +2686,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex37",
+      "exercise_id": "blitzstein.ch01.ex37",
       "revision": null,
       "section": "1.9 Exercises / Naive definition of probability",
       "number": "37",
@@ -2737,7 +2737,7 @@
           "level": 1
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -2748,7 +2748,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex38",
+      "exercise_id": "blitzstein.ch01.ex38",
       "revision": null,
       "section": "1.9 Exercises / Naive definition of probability",
       "number": "38",
@@ -2834,7 +2834,7 @@
           "level": null
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -2845,7 +2845,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex39",
+      "exercise_id": "blitzstein.ch01.ex39",
       "revision": null,
       "section": "1.9 Exercises / Naive definition of probability",
       "number": "39",
@@ -2901,7 +2901,7 @@
           "level": null
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -2912,7 +2912,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex40",
+      "exercise_id": "blitzstein.ch01.ex40",
       "revision": null,
       "section": "1.9 Exercises / Naive definition of probability",
       "number": "40",
@@ -2963,7 +2963,7 @@
           "level": 2
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -2974,7 +2974,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex41",
+      "exercise_id": "blitzstein.ch01.ex41",
       "revision": null,
       "section": "1.9 Exercises / Axioms of probability",
       "number": "41",
@@ -3025,7 +3025,7 @@
           "level": 2
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -3037,7 +3037,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex42",
+      "exercise_id": "blitzstein.ch01.ex42",
       "revision": null,
       "section": "1.9 Exercises / Axioms of probability",
       "number": "42",
@@ -3078,7 +3078,7 @@
           "level": 2
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -3089,7 +3089,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex43",
+      "exercise_id": "blitzstein.ch01.ex43",
       "revision": null,
       "section": "1.9 Exercises / Axioms of probability",
       "number": "43",
@@ -3135,7 +3135,7 @@
           "level": 1
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -3147,7 +3147,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex44",
+      "exercise_id": "blitzstein.ch01.ex44",
       "revision": null,
       "section": "1.9 Exercises / Axioms of probability",
       "number": "44",
@@ -3193,7 +3193,7 @@
           "level": 2
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -3206,7 +3206,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex45",
+      "exercise_id": "blitzstein.ch01.ex45",
       "revision": null,
       "section": "1.9 Exercises / Axioms of probability",
       "number": "45",
@@ -3299,7 +3299,7 @@
           "level": 1
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -3314,7 +3314,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex46",
+      "exercise_id": "blitzstein.ch01.ex46",
       "revision": null,
       "section": "1.9 Exercises / Axioms of probability",
       "number": "46",
@@ -3360,7 +3360,7 @@
           "level": 2
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -3372,7 +3372,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex47",
+      "exercise_id": "blitzstein.ch01.ex47",
       "revision": null,
       "section": "1.9 Exercises / Inclusion-exclusion",
       "number": "47",
@@ -3438,7 +3438,7 @@
           "level": 1
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -3452,7 +3452,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex48",
+      "exercise_id": "blitzstein.ch01.ex48",
       "revision": null,
       "section": "1.9 Exercises / Inclusion-exclusion",
       "number": "48",
@@ -3498,7 +3498,7 @@
           "level": 2
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -3511,7 +3511,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex49",
+      "exercise_id": "blitzstein.ch01.ex49",
       "revision": null,
       "section": "1.9 Exercises / Inclusion-exclusion",
       "number": "49",
@@ -3577,7 +3577,7 @@
           "level": 1
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -3591,7 +3591,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex50",
+      "exercise_id": "blitzstein.ch01.ex50",
       "revision": null,
       "section": "1.9 Exercises / Inclusion-exclusion",
       "number": "50",
@@ -3652,7 +3652,7 @@
           "level": 2
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -3665,7 +3665,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex51",
+      "exercise_id": "blitzstein.ch01.ex51",
       "revision": null,
       "section": "1.9 Exercises / Inclusion-exclusion",
       "number": "51",
@@ -3743,7 +3743,7 @@
           "level": 2
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -3752,7 +3752,7 @@
       "node_ids": []
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex52",
+      "exercise_id": "blitzstein.ch01.ex52",
       "revision": null,
       "section": "1.9 Exercises / Inclusion-exclusion",
       "number": "52",
@@ -3823,7 +3823,7 @@
           "level": 3
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -3835,7 +3835,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex53",
+      "exercise_id": "blitzstein.ch01.ex53",
       "revision": null,
       "section": "1.9 Exercises / Inclusion-exclusion",
       "number": "53",
@@ -3911,7 +3911,7 @@
           "level": 2
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -3924,7 +3924,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex54",
+      "exercise_id": "blitzstein.ch01.ex54",
       "revision": null,
       "section": "1.9 Exercises / Mixed practice",
       "number": "54",
@@ -4039,7 +4039,7 @@
           "level": 2
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -4052,7 +4052,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex55",
+      "exercise_id": "blitzstein.ch01.ex55",
       "revision": null,
       "section": "1.9 Exercises / Mixed practice",
       "number": "55",
@@ -4118,7 +4118,7 @@
           "level": null
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -4131,7 +4131,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex56",
+      "exercise_id": "blitzstein.ch01.ex56",
       "revision": null,
       "section": "1.9 Exercises / Mixed practice",
       "number": "56",
@@ -4192,7 +4192,7 @@
           "level": 1
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -4205,7 +4205,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex57",
+      "exercise_id": "blitzstein.ch01.ex57",
       "revision": null,
       "section": "1.9 Exercises / Mixed practice",
       "number": "57",
@@ -4325,7 +4325,7 @@
           "level": 1
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -4334,7 +4334,7 @@
       "node_ids": []
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex58",
+      "exercise_id": "blitzstein.ch01.ex58",
       "revision": null,
       "section": "1.9 Exercises / Mixed practice",
       "number": "58",
@@ -4472,7 +4472,7 @@
           "level": 3
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -4484,7 +4484,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex59",
+      "exercise_id": "blitzstein.ch01.ex59",
       "revision": null,
       "section": "1.9 Exercises / Mixed practice",
       "number": "59",
@@ -4525,7 +4525,7 @@
           "level": null
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
@@ -4537,7 +4537,7 @@
       ]
     },
     {
-      "exercise_id": "blitzstein_hwang_introduction_to_probability_2014.ch01.ex60",
+      "exercise_id": "blitzstein.ch01.ex60",
       "revision": null,
       "section": "1.9 Exercises / Mixed practice",
       "number": "60",
@@ -4660,7 +4660,7 @@
           "level": null
         }
       ],
-      "source_id": "blitzstein_hwang_introduction_to_probability_2014",
+      "source_id": "blitzstein",
       "chapter": 1,
       "author": "Joseph K. Blitzstein; Jessica Hwang",
       "book": "Introduction to Probability",
