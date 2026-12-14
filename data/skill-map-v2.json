@@ -15,8 +15,43 @@
       {
         "id": "math.algebra",
         "title": "Алгебра",
-        "status": "empty",
-        "topics": []
+        "status": "draft",
+        "topics": [
+          {
+            "id": "algebra.topic.absolute_value",
+            "title": "Абсолютная величина",
+            "skills": [
+              {
+                "id": "algebra.absolute_value.interpret",
+                "title": "Интерпретировать и вычислять абсолютную величину числа",
+                "criterion": "Объяснить |x| как расстояние от x до нуля на числовой прямой и правильно вычислить его для положительных, отрицательных чисел и нуля.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: согласованное дополнение по результатам практики; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §1.2, упражнение 4 (пример применения)"
+                  }
+                ]
+              },
+              {
+                "id": "algebra.absolute_value.equation",
+                "title": "Решать уравнения вида |x|=a",
+                "criterion": "Найти все и только решения уравнения |x|=a в заданной области, учитывая случаи a<0, a=0, a>0 и проверяя допустимость решений.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: согласованное дополнение по результатам практики; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §1.2, упражнение 4 (пример применения)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "id": "math.geometry",
@@ -411,6 +446,20 @@
                   {
                     "url": "https://richardhammack.github.io/BookOfProof/",
                     "locator": "Book of Proof, глава 1, §1.2"
+                  }
+                ]
+              },
+              {
+                "id": "sets.cartesian.plot_defined",
+                "title": "Изображать множества упорядоченных пар, заданные условием или параметрически",
+                "criterion": "Построить геометрическое представление всех и только допустимых точек, учитывая области параметров, их дискретность и непрерывность.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: согласованное дополнение по результатам практики; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §1.1, упражнение 49"
                   }
                 ]
               }
@@ -3077,8 +3126,43 @@
       {
         "id": "math.analysis",
         "title": "Математический анализ",
-        "status": "empty",
-        "topics": []
+        "status": "draft",
+        "topics": [
+          {
+            "id": "analysis.topic.sequences",
+            "title": "Числовые последовательности",
+            "skills": [
+              {
+                "id": "analysis.sequences.explicit_formula",
+                "title": "Получать и проверять явную формулу последовательности",
+                "criterion": "По заданному правилу и начальным данным вывести выражение для n-го элемента и обосновать его соответствие правилу; при конечном префиксе явно оговорить предполагаемое продолжение.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: согласованное дополнение по результатам практики; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §1.1, упражнение 22 (пример применения)"
+                  }
+                ]
+              },
+              {
+                "id": "analysis.sequences.representation",
+                "title": "Различать явное и рекуррентное задание последовательности",
+                "criterion": "Отличить формулу через индекс от правила через предыдущие члены; указать необходимые начальные данные и объяснить способ получения члена по каждому виду задания.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: согласованное дополнение по результатам практики; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §1.1, упражнение 22 (контекст применения)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "id": "math.probability",
