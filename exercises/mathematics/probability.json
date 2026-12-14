@@ -32,7 +32,8 @@
     "All 60 exercises remain draft, revision=null. 17 Selected Solutions matches plus #49 exact Stat 110 match; course sheets provide additional exact corroboration for the same 18 exercises. 42 remain independently solved without an exact author benchmark; #50 has a 100-student variant only. No answer-only source located.",
     "For #60(c) a finite mass-transfer argument replaces the optional compactness proof; strictness counterexample retained. For #44 boundary cases noted.",
     "2026-12-12: merged supplied mathematical content with the 499 skill links published for mathematics-0.1.11; exercise 28 now states the independent uniform 26-letter model directly. No independent re-verification of all mathematical solutions performed.",
-    "Audit coverage: 101 units (31 unlettered exercises and 70 lettered subparts). Exercise-level links use the agreed published mapping; part-level links are not represented in this schema."
+    "Audit coverage: 101 units (31 unlettered exercises and 70 lettered subparts). Exercise-level links use the agreed published mapping; part-level links are not represented in this schema.",
+    "2026-12-14: ИИ-ревью сложности всех 60 упражнений и 70 подпунктов по опубликованным математическим спецификациям. L1 — прямое стандартное применение; L2 — самостоятельная модель, комбинация стандартных методов или обоснование; L3 — нетривиальная конструкция, доказательство, существенно сложное разбиение или параметрический перенос. Уровень целого упражнения с подпунктами — максимум их уровней, не обязательная сложность каждого действия. Разрешено предъявлять отдельный подпункт с собственным уровнем, сохраняя exercise_id и part_id. Уровни — проектная оценка трудности задания, не авторская градация и не рубрика ability. Исходные ID, решения, 499 связей, версия и хеш карты не изменены. Ревью не является независимой экспертной валидацией."
   ],
   "exercises": [
     {
@@ -103,7 +104,7 @@
       "printed_page": 31,
       "pdf_page": 49,
       "difficulty": 2,
-      "difficulty_basis": "a: ограничения первой позиции; b: исключить запрещённый префикс.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L1 — Прямое правило произведения с ограничением первой цифры. b: L2 — Исключить запрещённый префикс, сохранив модель.",
       "review_status": "draft",
       "statement": "Consider seven-digit telephone numbers.\n(a) The first digit is neither 0 nor 1. Count the numbers.\n(b) Additionally exclude the prefix 911. Count the remaining numbers.",
       "answer": "(a) 8·10^6.\n(b) 8·10^6 − 10^4 = 7,990,000.",
@@ -115,14 +116,18 @@
           "statement": "The first digit is neither 0 nor 1. Count the numbers.",
           "answer": "8·10^6.",
           "solution": "Choose the first digit in 8 ways, each remaining digit in 10 ways.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое правило произведения с ограничением первой цифры."
         },
         {
           "part_id": "b",
           "statement": "Additionally exclude the prefix 911. Count the remaining numbers.",
           "answer": "8·10^6 − 10^4 = 7,990,000.",
           "solution": "All 10^4 numbers with that prefix were included in (a); subtract them.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Исключить запрещённый префикс, сохранив модель."
         }
       ],
       "skill_links": [
@@ -178,7 +183,7 @@
       "printed_page": 31,
       "pdf_page": 49,
       "difficulty": 2,
-      "difficulty_basis": "a: без повторов; b: запрет только соседнего повтора, одинаковое число продолжений.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L1 — Стандартное размещение без повторений. b: L2 — Самостоятельно моделировать запрет только соседнего повторения.",
       "review_status": "draft",
       "statement": "Fred chooses one of ten restaurants for each dinner from Monday to Friday.\n(a) Count schedules without any repeated restaurant.\n(b) Count schedules allowing repeats except on adjacent nights.",
       "answer": "(a) 10·9·8·7·6 = 30240.\n(b) 10·9^4 = 65610.",
@@ -190,14 +195,18 @@
           "statement": "Count schedules without any repeated restaurant.",
           "answer": "10·9·8·7·6 = 30240.",
           "solution": "There are five ordered choices, with one fewer option at each step.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 1,
+          "difficulty_basis": "Стандартное размещение без повторений."
         },
         {
           "part_id": "b",
           "statement": "Count schedules allowing repeats except on adjacent nights.",
           "answer": "10·9^4 = 65610.",
           "solution": "The first night has 10 choices; each later night excludes only the previous restaurant.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Самостоятельно моделировать запрет только соседнего повторения."
         }
       ],
       "skill_links": [
@@ -238,7 +247,7 @@
       "printed_page": 31,
       "pdf_page": 49,
       "difficulty": 2,
-      "difficulty_basis": "a: двоичный результат каждой пары; b: число неупорядоченных пар.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L2 — Сначала подсчитать пары, затем двоичные результаты матчей. b: L1 — Прямой подсчёт неупорядоченных пар.",
       "review_status": "draft",
       "statement": "In a round-robin tennis competition of n players, each pair plays exactly once and each match has a winner.\n(a) Count possible lists of match winners and losers.\n(b) Count the matches.",
       "answer": "(a) 2^{C(n,2)}.\n(b) C(n,2) = n(n−1)/2.",
@@ -250,14 +259,18 @@
           "statement": "Count possible lists of match winners and losers.",
           "answer": "2^{C(n,2)}.",
           "solution": "Fix an ordering of the C(n,2) matches. Independently as a counting choice, either member of each pair can win.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Сначала подсчитать пары, затем двоичные результаты матчей."
         },
         {
           "part_id": "b",
           "statement": "Count the matches.",
           "answer": "C(n,2) = n(n−1)/2.",
           "solution": "Every match corresponds to one unordered pair of players.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 1,
+          "difficulty_basis": "Прямой подсчёт неупорядоченных пар."
         }
       ],
       "skill_links": [
@@ -308,7 +321,7 @@
       "printed_page": 31,
       "pdf_page": 49,
       "difficulty": 2,
-      "difficulty_basis": "a: число раундов; b: конечная геометрическая сумма; c: биекция игр и выбывших.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L1 — Число раундов при последовательном делении пополам. b: L2 — Построить и вычислить конечную геометрическую сумму. c: L2 — Найти независимый подсчёт по выбывшим игрокам.",
       "review_status": "draft",
       "statement": "A single-elimination tennis tournament starts with 2^n players; each round pairs all survivors, and the losers leave until one remains.\n(a) How many rounds occur?\n(b) Sum the numbers of matches by round.\n(c) Obtain the same total directly by counting eliminations.",
       "answer": "(a) n.\n(b) 2^{n−1}+...+1 = 2^n−1.\n(c) 2^n−1.",
@@ -320,21 +333,27 @@
           "statement": "How many rounds occur?",
           "answer": "n.",
           "solution": "After r rounds 2^{n−r} players remain, so r=n.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 1,
+          "difficulty_basis": "Число раундов при последовательном делении пополам."
         },
         {
           "part_id": "b",
           "statement": "Sum the numbers of matches by round.",
           "answer": "2^{n−1}+...+1 = 2^n−1.",
           "solution": "The round sizes form a finite geometric sum.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Построить и вычислить конечную геометрическую сумму."
         },
         {
           "part_id": "c",
           "statement": "Obtain the same total directly by counting eliminations.",
           "answer": "2^n−1.",
           "solution": "Each match eliminates exactly one player; all but the champion must be eliminated.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Найти независимый подсчёт по выбывшим игрокам."
         }
       ],
       "skill_links": [
@@ -430,7 +449,7 @@
       "printed_page": 32,
       "pdf_page": 50,
       "difficulty": 3,
-      "difficulty_basis": "a: фиксированные кратности; b: исчерпывающие составы очков; c: условие остановки, разобрать последний результат.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L1 — Фиксированные кратности трёх результатов. b: L2 — Исчерпывающе перечислить допустимые составы очков. c: L3 — Учесть остановку и последний исход без переучёта.",
       "review_status": "draft",
       "statement": "A and B play chess. A win gives one point, a draw gives each half a point, and a loss gives zero. Game outcomes are ordered.\n(a) For seven games, count sequences with A winning 3, drawing 2 and losing 2.\n(b) For seven games, count sequences ending A 4 points, B 3 points.\n(c) Now stop as soon as either player reaches 4 points. Count sequences lasting exactly seven games and ending A 4, B 3.",
       "answer": "(a) 7!/(3!2!2!) = 210.\n(b) Σ_{w=1}^4 7!/[w!(8−2w)!(w−1)!] = 357.\n(c) Σ_{w=0}^3 6!/[w!(6−2w)!w!] + Σ_{w=1}^3 6!/[w!(7−2w)!(w−1)!] = 267.",
@@ -442,21 +461,27 @@
           "statement": "For seven games, count sequences with A winning 3, drawing 2 and losing 2.",
           "answer": "7!/(3!2!2!) = 210.",
           "solution": "Choose the positions of the three wins and the two draws; remaining positions are losses.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 1,
+          "difficulty_basis": "Фиксированные кратности трёх результатов."
         },
         {
           "part_id": "b",
           "statement": "For seven games, count sequences ending A 4 points, B 3 points.",
           "answer": "Σ_{w=1}^4 7!/[w!(8−2w)!(w−1)!] = 357.",
           "solution": "If A wins w times, 2w+d=8 and w+d+l=7, hence d=8−2w, l=w−1. Sum the multinomial counts for w=1,2,3,4.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Исчерпывающе перечислить допустимые составы очков."
         },
         {
           "part_id": "c",
           "statement": "Now stop as soon as either player reaches 4 points. Count sequences lasting exactly seven games and ending A 4, B 3.",
           "answer": "Σ_{w=0}^3 6!/[w!(6−2w)!w!] + Σ_{w=1}^3 6!/[w!(7−2w)!(w−1)!] = 267.",
           "solution": "A must win or draw game seven. Before a final win A has 3 points and B 3; before a draw A has 3.5 and B 2.5. For six games the two possible score equations give the displayed multinomial sums. Scores are nondecreasing, so neither player reached 4 earlier.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 3,
+          "difficulty_basis": "Учесть остановку и последний исход без переучёта."
         }
       ],
       "skill_links": [
@@ -547,7 +572,7 @@
       "printed_page": 32,
       "pdf_page": 50,
       "difficulty": 2,
-      "difficulty_basis": "a,b: группы заданных размеров, убрать перестановки групп равного размера.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L2 — Разбиение на блоки с двумя равными размерами. b: L2 — Устранить перестановки трёх неименованных блоков.",
       "review_status": "draft",
       "statement": "Partition twelve distinct people into three unlabeled teams.\n(a) One team has size 2 and the other two have size 5.\n(b) All three teams have size 4.",
       "answer": "(a) 12!/(2!5!5!2!) = 8316.\n(b) 12!/(4!^3·3!) = 5775.",
@@ -559,14 +584,18 @@
           "statement": "One team has size 2 and the other two have size 5.",
           "answer": "12!/(2!5!5!2!) = 8316.",
           "solution": "Choose the two-person team, then split the other ten into two five-person teams. Swapping the equal-size teams changes no partition.",
-          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 8(a), printed / PDF pp. 1 / 3; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #2(a), file strategic_practice_and_homework_1.pdf, printed pp. 1, PDF pp. 9; conditions and requested result agree."
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 8(a), printed / PDF pp. 1 / 3; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #2(a), file strategic_practice_and_homework_1.pdf, printed pp. 1, PDF pp. 9; conditions and requested result agree.",
+          "difficulty": 2,
+          "difficulty_basis": "Разбиение на блоки с двумя равными размерами."
         },
         {
           "part_id": "b",
           "statement": "All three teams have size 4.",
           "answer": "12!/(4!^3·3!) = 5775.",
           "solution": "An ordering of twelve people gives three successive four-person blocks; remove the within-block order and the order of the three blocks.",
-          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 8(b), printed / PDF pp. 1 / 3; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #2(b), file strategic_practice_and_homework_1.pdf, printed pp. 1, PDF pp. 9; conditions and requested result agree."
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 8(b), printed / PDF pp. 1 / 3; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #2(b), file strategic_practice_and_homework_1.pdf, printed pp. 1, PDF pp. 9; conditions and requested result agree.",
+          "difficulty": 2,
+          "difficulty_basis": "Устранить перестановки трёх неименованных блоков."
         }
       ],
       "skill_links": [
@@ -612,7 +641,7 @@
       "printed_page": 32,
       "pdf_page": 50,
       "difficulty": 2,
-      "difficulty_basis": "a: кодировать путь позициями шагов; b: произведение путей через фиксированную точку.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L1 — Стандартная кодировка пути позициями шагов. b: L2 — Разложить путь на два независимых участка через заданную точку.",
       "review_status": "draft",
       "statement": "On the integer plane, a path starts at (0,0) and each step is either one unit right or one unit up.\n(a) Count paths ending at (110,111).\n(b) Count paths to (210,211) passing through (110,111).",
       "answer": "(a) C(221,110).\n(b) C(221,110)·C(200,100).",
@@ -624,14 +653,18 @@
           "statement": "Count paths ending at (110,111).",
           "answer": "C(221,110).",
           "solution": "A path is a word of length 221 with exactly 110 right steps.",
-          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 9(a), printed / PDF pp. 1 / 3; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Naive Definition Solutions #3(a), file strategic_practice_and_homework_1.pdf, printed pp. 2, PDF pp. 4; conditions and requested result agree."
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 9(a), printed / PDF pp. 1 / 3; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Naive Definition Solutions #3(a), file strategic_practice_and_homework_1.pdf, printed pp. 2, PDF pp. 4; conditions and requested result agree.",
+          "difficulty": 1,
+          "difficulty_basis": "Стандартная кодировка пути позициями шагов."
         },
         {
           "part_id": "b",
           "statement": "Count paths to (210,211) passing through (110,111).",
           "answer": "C(221,110)·C(200,100).",
           "solution": "Split uniquely at the required point. The second segment has 100 right and 100 up steps.",
-          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 9(b), printed / PDF pp. 1 / 3; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Naive Definition Solutions #3(b), file strategic_practice_and_homework_1.pdf, printed pp. 2, PDF pp. 4; conditions and requested result agree."
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 9(b), printed / PDF pp. 1 / 3; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Naive Definition Solutions #3(b), file strategic_practice_and_homework_1.pdf, printed pp. 2, PDF pp. 4; conditions and requested result agree.",
+          "difficulty": 2,
+          "difficulty_basis": "Разложить путь на два независимых участка через заданную точку."
         }
       ],
       "skill_links": [
@@ -687,7 +720,7 @@
       "printed_page": 32,
       "pdf_page": 50,
       "difficulty": 2,
-      "difficulty_basis": "a: дополнение; b: неодинаковая кратность при выделении обязательного курса.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L2 — Посчитать допустимые выборки через исключение. b: L2 — Объяснить неоднородную кратность представлений.",
       "review_status": "draft",
       "statement": "A degree requires selecting seven of twenty courses, five of which are statistics courses; at least one selected course must be statistics.\n(a) Count valid selections.\n(b) Explain why C(5,1)·C(19,6) is not the answer.",
       "answer": "(a) C(20,7) − C(15,7).\n(b) It counts a selection with t statistics courses t times.",
@@ -699,14 +732,18 @@
           "statement": "Count valid selections.",
           "answer": "C(20,7) − C(15,7).",
           "solution": "Subtract selections drawn entirely from the fifteen other courses.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Посчитать допустимые выборки через исключение."
         },
         {
           "part_id": "b",
           "statement": "Explain why C(5,1)·C(19,6) is not the answer.",
           "answer": "It counts a selection with t statistics courses t times.",
           "solution": "Choosing a distinguished statistics course and then six others represents any valid set once for each statistics course it contains; multiplicity is not constant.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Объяснить неоднородную кратность представлений."
         }
       ],
       "skill_links": [
@@ -757,7 +794,7 @@
       "printed_page": 32,
       "pdf_page": 50,
       "difficulty": 2,
-      "difficulty_basis": "a: функции как списки образов; b: инъекции, включая m<n.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L1 — Функция как свободный выбор образов. b: L2 — Инъекции с проверкой допустимости параметров.",
       "review_status": "draft",
       "statement": "Let A and B be finite sets with |A|=n and |B|=m.\n(a) Count functions A→B.\n(b) Count injective functions A→B.",
       "answer": "(a) m^n (including one empty function for n=0).\n(b) m!/(m−n)! for n≤m; 0 for n>m.",
@@ -769,14 +806,18 @@
           "statement": "Count functions A→B.",
           "answer": "m^n (including one empty function for n=0).",
           "solution": "Choose the image of each element of A independently as a counting choice.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 1,
+          "difficulty_basis": "Функция как свободный выбор образов."
         },
         {
           "part_id": "b",
           "statement": "Count injective functions A→B.",
           "answer": "m!/(m−n)! for n≤m; 0 for n>m.",
           "solution": "Choose distinct images for the n labeled elements; if n>m there are not enough images.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Инъекции с проверкой допустимости параметров."
         }
       ],
       "skill_links": [
@@ -842,7 +883,7 @@
       "printed_page": 32,
       "pdf_page": 50,
       "difficulty": 2,
-      "difficulty_basis": "a: одна рука; b: последовательное разбиение на именованные руки; c: не свободные независимые выборы.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L1 — Одна рука как стандартное сочетание. b: L2 — Последовательное распределение карт по именованным рукам. c: L2 — Объяснить, почему независимый выбор рук переучитывает невозможные раздачи.",
       "review_status": "draft",
       "statement": "Deal a standard 52-card deck into four 13-card hands for named players A, B, C and D; order inside each hand is irrelevant.\n(a) Count possible hands for A.\n(b) Count full deals.\n(c) Why is the result not C(52,13)^4?",
       "answer": "(a) C(52,13).\n(b) C(52,13)C(39,13)C(26,13) = 52!/(13!)^4.\n(c) Hands cannot overlap.",
@@ -854,21 +895,27 @@
           "statement": "Count possible hands for A.",
           "answer": "C(52,13).",
           "solution": "Select any thirteen distinct cards.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 1,
+          "difficulty_basis": "Одна рука как стандартное сочетание."
         },
         {
           "part_id": "b",
           "statement": "Count full deals.",
           "answer": "C(52,13)C(39,13)C(26,13) = 52!/(13!)^4.",
           "solution": "Choose A’s hand, then B’s from the remaining cards, then C’s; D is forced.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Последовательное распределение карт по именованным рукам."
         },
         {
           "part_id": "c",
           "statement": "Why is the result not C(52,13)^4?",
           "answer": "Hands cannot overlap.",
           "solution": "Four independent choices of 13-card subsets would include deals with the same card assigned to multiple players.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Объяснить, почему независимый выбор рук переучитывает невозможные раздачи."
         }
       ],
       "skill_links": [
@@ -1084,7 +1131,7 @@
       "printed_page": 33,
       "pdf_page": 51,
       "difficulty": 2,
-      "difficulty_basis": "a: факториальное тождество; b: включить/не включить выделенный объект.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L1 — Прямое преобразование факториальной формулы. b: L2 — Построить комбинаторное обоснование через выделенный элемент.",
       "review_status": "draft",
       "statement": "For positive integers n≥k, establish C(n,k)+C(n,k−1)=C(n+1,k).\n(a) Use algebra.\n(b) Use a combinatorial interpretation.",
       "answer": "(a) Pascal identity.\n(b) Pascal identity.",
@@ -1096,14 +1143,18 @@
           "statement": "Use algebra.",
           "answer": "Pascal identity.",
           "solution": "Put both factorial fractions over k!(n+1−k)!; the numerator becomes n![(n+1−k)+k]=(n+1)!.",
-          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 16(a), printed / PDF pp. 2 / 4; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Story Proofs Solutions #7(a), file strategic_practice_and_homework_1.pdf, printed pp. 4, PDF pp. 6; conditions and requested result agree."
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 16(a), printed / PDF pp. 2 / 4; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Story Proofs Solutions #7(a), file strategic_practice_and_homework_1.pdf, printed pp. 4, PDF pp. 6; conditions and requested result agree.",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое преобразование факториальной формулы."
         },
         {
           "part_id": "b",
           "statement": "Use a combinatorial interpretation.",
           "answer": "Pascal identity.",
           "solution": "Choose k members from n+1 people with one distinguished person. If that person is excluded choose k of n, and if included choose k−1 of n.",
-          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 16(b), printed / PDF pp. 2 / 4; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Story Proofs Solutions #7(b), file strategic_practice_and_homework_1.pdf, printed pp. 4, PDF pp. 6; conditions and requested result agree."
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 16(b), printed / PDF pp. 2 / 4; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Story Proofs Solutions #7(b), file strategic_practice_and_homework_1.pdf, printed pp. 4, PDF pp. 6; conditions and requested result agree.",
+          "difficulty": 2,
+          "difficulty_basis": "Построить комбинаторное обоснование через выделенный элемент."
         }
       ],
       "skill_links": [
@@ -1244,7 +1295,7 @@
       "printed_page": 33,
       "pdf_page": 51,
       "difficulty": 3,
-      "difficulty_basis": "a: классификация по максимальному элементу; b: суммирование по размеру мультимножества.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L3 — Самостоятельно найти классификацию по максимальному элементу для параметрической суммы. b: L3 — Свести переменный размер мультимножества к компактному подсчёту.",
       "review_status": "draft",
       "statement": "Work with binomial coefficient sums and multisets.\n(a) For positive n≥k, prove Σ_{j=k}^n C(j,k)=C(n+1,k+1) by counting.\n(b) A packet contains 30 to 50 gummy bears inclusive, in five flavors. Count possible flavor-count vectors using only a few binomial coefficients.",
       "answer": "(a) Hockey-stick identity.\n(b) C(55,5)−C(34,5).",
@@ -1256,14 +1307,18 @@
           "statement": "For positive n≥k, prove Σ_{j=k}^n C(j,k)=C(n+1,k+1) by counting.",
           "answer": "Hockey-stick identity.",
           "solution": "Choose k+1 indices from 1 through n+1. If the largest is j+1, the other k are chosen among the first j. Sum these disjoint cases.",
-          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 18(a), printed / PDF pp. 2–3 / 4–5; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #7(a), file strategic_practice_and_homework_1.pdf, printed pp. 4, PDF pp. 12; conditions and requested result agree."
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 18(a), printed / PDF pp. 2–3 / 4–5; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #7(a), file strategic_practice_and_homework_1.pdf, printed pp. 4, PDF pp. 12; conditions and requested result agree.",
+          "difficulty": 3,
+          "difficulty_basis": "Самостоятельно найти классификацию по максимальному элементу для параметрической суммы."
         },
         {
           "part_id": "b",
           "statement": "A packet contains 30 to 50 gummy bears inclusive, in five flavors. Count possible flavor-count vectors using only a few binomial coefficients.",
           "answer": "C(55,5)−C(34,5).",
           "solution": "For total t there are C(t+4,4) nonnegative count vectors. Sum from t=30 to 50 and use the identity in (a) to subtract the sums through 29 from the sums through 50.",
-          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 18(b), printed / PDF pp. 3 / 5; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #7(b), file strategic_practice_and_homework_1.pdf, printed pp. 4–5, PDF pp. 12–13; conditions and requested result agree."
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 18(b), printed / PDF pp. 3 / 5; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #7(b), file strategic_practice_and_homework_1.pdf, printed pp. 4–5, PDF pp. 12–13; conditions and requested result agree.",
+          "difficulty": 3,
+          "difficulty_basis": "Свести переменный размер мультимножества к компактному подсчёту."
         }
       ],
       "skill_links": [
@@ -1339,7 +1394,7 @@
       "printed_page": 33,
       "pdf_page": 51,
       "difficulty": 3,
-      "difficulty_basis": "a: рекурсия по одиночной группе или вставке; b: классификация по дополнению выделенной группы.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L2 — Разбить разбиения по положению нового элемента. b: L3 — Построить двойной подсчёт параметрической суммы.",
       "review_status": "draft",
       "statement": "Let S(n,k) denote the number of partitions of {1,…,n} into k nonempty unlabeled blocks (Stirling numbers of the second kind). For example S(4,2)=7.\n(a) Prove S(n+1,k)=S(n,k−1)+kS(n,k).\n(b) Prove Σ_{j=k}^n C(n,j)S(j,k)=S(n+1,k+1).",
       "answer": "(a) Identity holds.\n(b) Identity holds.",
@@ -1351,14 +1406,18 @@
           "statement": "Prove S(n+1,k)=S(n,k−1)+kS(n,k).",
           "answer": "Identity holds.",
           "solution": "If the new element n+1 is alone, partition the remaining n into k−1 blocks. Otherwise partition them into k blocks and choose the one containing n+1.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Разбить разбиения по положению нового элемента."
         },
         {
           "part_id": "b",
           "statement": "Prove Σ_{j=k}^n C(n,j)S(j,k)=S(n+1,k+1).",
           "answer": "Identity holds.",
           "solution": "In a partition into k+1 blocks, let j count the elements outside the block containing n+1. Select those j from n and partition them into k blocks; all other elements belong to the distinguished block.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 3,
+          "difficulty_basis": "Построить двойной подсчёт параметрической суммы."
         }
       ],
       "skill_links": [
@@ -1424,7 +1483,7 @@
       "printed_page": 34,
       "pdf_page": 52,
       "difficulty": 3,
-      "difficulty_basis": "a: подсчёт пар; b: классификация трёх выборов по числу различных значений и выделенному максимуму.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L2 — Комбинаторная модель суммы первых натуральных чисел. b: L3 — Классифицировать тройные выборы по числу разных значений и максимуму.",
       "review_status": "draft",
       "statement": "Seek a counting explanation of 1^3+…+n^3=(1+…+n)^2.\n(a) Prove 1+…+n=C(n+1,2) by counting.\n(b) Prove Σ_{i=1}^n i^3 = 6C(n+1,4)+6C(n+1,3)+C(n+1,2) combinatorially.",
       "answer": "(a) Identity holds.\n(b) Identity holds.",
@@ -1436,14 +1495,18 @@
           "statement": "Prove 1+…+n=C(n+1,2) by counting.",
           "answer": "Identity holds.",
           "solution": "Count unordered pairs from {0,…,n}, grouping by the larger entry i. There are i choices for its smaller partner.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Комбинаторная модель суммы первых натуральных чисел."
         },
         {
           "part_id": "b",
           "statement": "Prove Σ_{i=1}^n i^3 = 6C(n+1,4)+6C(n+1,3)+C(n+1,2) combinatorially.",
           "answer": "Identity holds.",
           "solution": "Count (i,a,b,c) with 1≤i≤n and 0≤a,b,c<i. There are i^3 for fixed i. If the lower entries use 3 distinct values, select four values including maximum i and arrange the three in 6 ways. If they use 2 values, select three including i and assign both lower values to the three slots in 2^3−2=6 ways. If only one value occurs, select two values; the maximum is i. These cases exhaust all choices.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 3,
+          "difficulty_basis": "Классифицировать тройные выборы по числу разных значений и максимуму."
         }
       ],
       "skill_links": [
@@ -1687,7 +1750,7 @@
       "printed_page": 34,
       "pdf_page": 52,
       "difficulty": 2,
-      "difficulty_basis": "a: аналогия дней рождения; b: дополнение к повтору при независимом отборе.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L2 — Объяснить соответствие двух схем отбора и задачи дней рождения. b: L2 — Построить подсчёт через дополнение к повтору.",
       "review_status": "draft",
       "statement": "A city of 1,000,000 residents is surveyed by independently drawing 1000 residents uniformly with replacement.\n(a) Explain how sampling with and without replacement relates to the birthday problem.\n(b) Find the probability of at least one repeated resident.",
       "answer": "(a) With replacement there can be collisions; without replacement there cannot.\n(b) 1−∏_{i=0}^{999}(1−i/1,000,000).",
@@ -1699,14 +1762,18 @@
           "statement": "Explain how sampling with and without replacement relates to the birthday problem.",
           "answer": "With replacement there can be collisions; without replacement there cannot.",
           "solution": "Residents correspond to days in the birthday model and draws to people. Independent uniform draws allow repeat identities; distinct sampling rules them out.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Объяснить соответствие двух схем отбора и задачи дней рождения."
         },
         {
           "part_id": "b",
           "statement": "Find the probability of at least one repeated resident.",
           "answer": "1−∏_{i=0}^{999}(1−i/1,000,000).",
           "solution": "There are N^1000 ordered samples. Exactly N(N−1)…(N−999) have distinct residents; subtract their probability from one.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Построить подсчёт через дополнение к повтору."
         }
       ],
       "skill_links": [
@@ -1910,7 +1977,7 @@
       "printed_page": 35,
       "pdf_page": 53,
       "difficulty": 2,
-      "difficulty_basis": "a: классификация сумм по кратностям; b: совпадение крайних букв.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L2 — Разобрать кратности и сравнить числа упорядоченных исходов. b: L2 — Сопоставить ограничения на крайние буквы для двух длин.",
       "review_status": "draft",
       "statement": "Compare probabilities using <, = or >. Explain each result. A word consists of independent uniform lowercase letters from the 26-letter alphabet; palindromes read identically in either direction.\n(a) Compare total 21 versus total 22 from four fair dice.\n(b) Compare the probability that a two-letter word is a palindrome with that for a three-letter word.",
       "answer": "(a) P(21)>P(22), specifically 20/6^4 vs 10/6^4.\n(b) Equal: 1/26 in both cases.",
@@ -1922,14 +1989,18 @@
           "statement": "Compare total 21 versus total 22 from four fair dice.",
           "answer": "P(21)>P(22), specifically 20/6^4 vs 10/6^4.",
           "solution": "For 21, the multisets are (6,6,6,3), (6,6,5,4), (6,5,5,5), with 4,12,4 permutations. For 22, they are (6,6,6,4) and (6,6,5,5), with 4,6 permutations.",
-          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 27(a), printed / PDF pp. 4 / 6; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Naive Definition Solutions #1(a), file strategic_practice_and_homework_1.pdf, printed pp. 1, PDF pp. 3; conditions and requested result agree."
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 27(a), printed / PDF pp. 4 / 6; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Naive Definition Solutions #1(a), file strategic_practice_and_homework_1.pdf, printed pp. 1, PDF pp. 3; conditions and requested result agree.",
+          "difficulty": 2,
+          "difficulty_basis": "Разобрать кратности и сравнить числа упорядоченных исходов."
         },
         {
           "part_id": "b",
           "statement": "Compare the probability that a two-letter word is a palindrome with that for a three-letter word.",
           "answer": "Equal: 1/26 in both cases.",
           "solution": "In either length the final letter must equal the initial letter, with no restriction on the middle letter if present.",
-          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 27(b), printed / PDF pp. 4 / 6; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Naive Definition Solutions #1(b), file strategic_practice_and_homework_1.pdf, printed pp. 1, PDF pp. 3; conditions and requested result agree."
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 27(b), printed / PDF pp. 4 / 6; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Naive Definition Solutions #1(b), file strategic_practice_and_homework_1.pdf, printed pp. 1, PDF pp. 3; conditions and requested result agree.",
+          "difficulty": 2,
+          "difficulty_basis": "Сопоставить ограничения на крайние буквы для двух длин."
         }
       ],
       "skill_links": [
@@ -2199,7 +2270,7 @@
       "printed_page": 35,
       "pdf_page": 53,
       "difficulty": 3,
-      "difficulty_basis": "a,b: симметрия позиций и прямой подсчёт; c (стр.36): уравнения на r,g и все целочисленные решения.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L2 — Обосновать симметрию позиций без предположения независимости. b: L2 — Построить пространство и вычислить вероятности. c: L3 — Вывести уравнение и исчерпать допустимые целые решения.",
       "review_status": "draft",
       "statement": "A jar contains positive integer counts r of red balls and g of green balls. Two balls are randomly drawn in succession. Use sampling without replacement, as confirmed by the author solution.\n(a) Give an intuitive reason why the second draw has the same chance of green as the first.\n(b) Specify a sample space and calculate both probabilities.\n(c) If r+g=16 and equal-color and different-color outcomes have equal probability, list every possible pair (r,g).",
       "answer": "(a) Both probabilities equal g/(r+g).\n(b) P(G₁)=P(G₂)=g/(r+g).\n(c) (6,10), (10,6).",
@@ -2211,21 +2282,27 @@
           "statement": "Give an intuitive reason why the second draw has the same chance of green as the first.",
           "answer": "Both probabilities equal g/(r+g).",
           "solution": "Before seeing any result, the two positions of a uniform random ordering are exchangeable.",
-          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 31(a), printed / PDF pp. 5 / 7; agrees with author result. Original statement does not explicitly say without replacement; author solution resolves this ambiguity. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #6(a), file strategic_practice_and_homework_1.pdf, printed pp. 3, PDF pp. 11; conditions and requested result agree."
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 31(a), printed / PDF pp. 5 / 7; agrees with author result. Original statement does not explicitly say without replacement; author solution resolves this ambiguity. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #6(a), file strategic_practice_and_homework_1.pdf, printed pp. 3, PDF pp. 11; conditions and requested result agree.",
+          "difficulty": 2,
+          "difficulty_basis": "Обосновать симметрию позиций без предположения независимости."
         },
         {
           "part_id": "b",
           "statement": "Specify a sample space and calculate both probabilities.",
           "answer": "P(G₁)=P(G₂)=g/(r+g).",
           "solution": "Label all N=r+g balls; outcomes are ordered pairs (a,b) with a≠b, equally likely. Each event has g(N−1) outcomes among N(N−1).",
-          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 31(b), printed / PDF pp. 5 / 7; agrees with author result. Original statement does not explicitly say without replacement; author solution resolves this ambiguity. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #6(b), file strategic_practice_and_homework_1.pdf, printed pp. 3, PDF pp. 11; conditions and requested result agree."
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 31(b), printed / PDF pp. 5 / 7; agrees with author result. Original statement does not explicitly say without replacement; author solution resolves this ambiguity. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #6(b), file strategic_practice_and_homework_1.pdf, printed pp. 3, PDF pp. 11; conditions and requested result agree.",
+          "difficulty": 2,
+          "difficulty_basis": "Построить пространство и вычислить вероятности."
         },
         {
           "part_id": "c",
           "statement": "If r+g=16 and equal-color and different-color outcomes have equal probability, list every possible pair (r,g).",
           "answer": "(6,10), (10,6).",
           "solution": "Different colors have probability 2rg/(16·15). Equating to 1/2 gives rg=60. The roots of t²−16t+60=0 are 6 and 10; both assignments satisfy the constraints.",
-          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 31(c), printed / PDF pp. 5 / 7; agrees with author result. Original statement does not explicitly say without replacement; author solution resolves this ambiguity. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #6(c), file strategic_practice_and_homework_1.pdf, printed pp. 4, PDF pp. 12; conditions and requested result agree."
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 31(c), printed / PDF pp. 5 / 7; agrees with author result. Original statement does not explicitly say without replacement; author solution resolves this ambiguity. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Homework 1 Solutions #6(c), file strategic_practice_and_homework_1.pdf, printed pp. 4, PDF pp. 12; conditions and requested result agree.",
+          "difficulty": 3,
+          "difficulty_basis": "Вывести уравнение и исчерпать допустимые целые решения."
         }
       ],
       "skill_links": [
@@ -2330,7 +2407,7 @@
       "printed_page": 36,
       "pdf_page": 54,
       "difficulty": 2,
-      "difficulty_basis": "a: масть и исключение специальной руки; b: ранги пар и оставшаяся карта.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L2 — Подсчёт по мастям с исключением специальной руки. b: L2 — Выделить ранги пар и оставшейся карты, исключить переучёт.",
       "review_status": "draft",
       "statement": "A five-card hand is drawn uniformly from a standard deck. Express the following probabilities using binomial coefficients.\n(a) All five cards have one suit, excluding royal flushes (10,J,Q,K,A of a suit).\n(b) Exactly two pairs and one card of a third rank.",
       "answer": "(a) 4[C(13,5)−1]/C(52,5).\n(b) C(13,2)C(4,2)^2·44/C(52,5).",
@@ -2342,14 +2419,18 @@
           "statement": "All five cards have one suit, excluding royal flushes (10,J,Q,K,A of a suit).",
           "answer": "4[C(13,5)−1]/C(52,5).",
           "solution": "Choose the suit, choose five of its thirteen cards, and remove the single royal flush per suit.",
-          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 32(a), printed / PDF pp. 6 / 8; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Naive Definition Solutions #2(a), file strategic_practice_and_homework_1.pdf, printed pp. 1, PDF pp. 3; conditions and requested result agree."
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 32(a), printed / PDF pp. 6 / 8; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Naive Definition Solutions #2(a), file strategic_practice_and_homework_1.pdf, printed pp. 1, PDF pp. 3; conditions and requested result agree.",
+          "difficulty": 2,
+          "difficulty_basis": "Подсчёт по мастям с исключением специальной руки."
         },
         {
           "part_id": "b",
           "statement": "Exactly two pairs and one card of a third rank.",
           "answer": "C(13,2)C(4,2)^2·44/C(52,5).",
           "solution": "Choose the two distinct pair ranks, select two suits for each rank, and choose one of the 44 cards of the eleven remaining ranks.",
-          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 32(b), printed / PDF pp. 6 / 8; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Naive Definition Solutions #2(b), file strategic_practice_and_homework_1.pdf, printed pp. 2, PDF pp. 4; conditions and requested result agree."
+          "solution_origin": "Independent explanation, checked against Blitzstein & Hwang, Selected Solutions (2014), chapter 1, exercise 32(b), printed / PDF pp. 6 / 8; agrees with author result. Also checked against Joe Blitzstein, Stat 110 Fall 2011, Strategic Practice 1, Naive Definition Solutions #2(b), file strategic_practice_and_homework_1.pdf, printed pp. 2, PDF pp. 4; conditions and requested result agree.",
+          "difficulty": 2,
+          "difficulty_basis": "Выделить ранги пар и оставшейся карты, исключить переучёт."
         }
       ],
       "skill_links": [
@@ -2468,8 +2549,8 @@
       "number": "34",
       "printed_page": 36,
       "pdf_page": 54,
-      "difficulty": 1,
-      "difficulty_basis": "Число последовательностей с шестью фиксированными кратностями.",
+      "difficulty": 2,
+      "difficulty_basis": "Построить вероятностную модель фиксированных кратностей и разделить число последовательностей на 6^30.",
       "review_status": "draft",
       "statement": "Thirty dice are thrown. In the standard model of independent fair six-sided dice, find the probability that every face 1–6 appears exactly five times.",
       "answer": "30!/(5!^6·6^30).",
@@ -2537,7 +2618,7 @@
       "printed_page": 36,
       "pdf_page": 54,
       "difficulty": 3,
-      "difficulty_basis": "a: относительный порядок значимых карт; b: ровно по одному представителю трёх рангов перед первым тузом.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L2 — Уменьшенная модель относительного порядка значимых карт. b: L3 — Учитывать ровно по одному представителю трёх рангов до первого туза.",
       "review_status": "draft",
       "statement": "Shuffle a standard deck uniformly, then reveal cards until the first ace.\n(a) Find the chance that no king, queen or jack occurs before that ace.\n(b) Find the chance that exactly one king, one queen and one jack occur, in any order, before the first ace.",
       "answer": "(a) 1/4.\n(b) 3!·4^4/(16·15·14·13) = 16/455.",
@@ -2549,14 +2630,18 @@
           "statement": "Find the chance that no king, queen or jack occurs before that ace.",
           "answer": "1/4.",
           "solution": "Delete all cards other than A,K,Q,J. Their relative order is uniform, and the first of these sixteen cards must be one of the four aces.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Уменьшенная модель относительного порядка значимых карт."
         },
         {
           "part_id": "b",
           "statement": "Find the chance that exactly one king, one queen and one jack occur, in any order, before the first ace.",
           "answer": "3!·4^4/(16·15·14·13) = 16/455.",
           "solution": "In the uniform relative order of the sixteen relevant cards, the first three must be K,Q,J in some order, and the fourth must be an ace. Choose the rank order in 3! ways and one of four cards for each of the four positions.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 3,
+          "difficulty_basis": "Учитывать ровно по одному представителю трёх рангов до первого туза."
         }
       ],
       "skill_links": [
@@ -2620,7 +2705,7 @@
       "printed_page": 36,
       "pdf_page": 54,
       "difficulty": 2,
-      "difficulty_basis": "a: полные линейно помеченные места и соседство по кругу; b: уменьшенная равновозможная модель.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L2 — Соседство по кругу в полной модели размеченных мест. b: L2 — Обосновать равновозможность уменьшенной модели.",
       "review_status": "draft",
       "statement": "Tyrion, Cersei and ten other distinct people are assigned seats uniformly around a circular table. Find the probability that the named pair are neighbors using two models.\n(a) Use the 12! assignments to twelve labeled seats.\n(b) Use a smaller sample space focusing only on the two people.",
       "answer": "(a) 2/11.\n(b) 2/11.",
@@ -2632,14 +2717,18 @@
           "statement": "Use the 12! assignments to twelve labeled seats.",
           "answer": "2/11.",
           "solution": "Choose Tyrion’s seat in 12 ways and one of the two neighboring seats for Cersei; arrange the remaining ten people in 10! ways. Divide by 12!.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Соседство по кругу в полной модели размеченных мест."
         },
         {
           "part_id": "b",
           "statement": "Use a smaller sample space focusing only on the two people.",
           "answer": "2/11.",
           "solution": "Conditional on Tyrion’s position, Cersei has eleven equally likely positions, two adjacent.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Обосновать равновозможность уменьшенной модели."
         }
       ],
       "skill_links": [
@@ -2755,7 +2844,7 @@
       "printed_page": 36,
       "pdf_page": 54,
       "difficulty": 2,
-      "difficulty_basis": "a: строго возрастающий список; b: неубывающий список, биекция с мультимножеством.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L2 — Связать строго возрастающие списки с подмножествами. b: L2 — Связать неубывающие списки с мультимножествами.",
       "review_status": "draft",
       "statement": "Draw k times with replacement from balls labeled 1,…,n, with each draw uniform. Consider the ordered list of labels.\n(a) Find the chance the list is strictly increasing.\n(b) Find the chance the list is nondecreasing.",
       "answer": "(a) C(n,k)/n^k for k≤n, otherwise 0.\n(b) C(n+k−1,k)/n^k.",
@@ -2767,14 +2856,18 @@
           "statement": "Find the chance the list is strictly increasing.",
           "answer": "C(n,k)/n^k for k≤n, otherwise 0.",
           "solution": "Each k-element subset has exactly one increasing ordering.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Связать строго возрастающие списки с подмножествами."
         },
         {
           "part_id": "b",
           "statement": "Find the chance the list is nondecreasing.",
           "answer": "C(n+k−1,k)/n^k.",
           "solution": "Each multiplicity vector of total k corresponds to exactly one sorted list. Count such vectors by stars and bars.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Связать неубывающие списки с мультимножествами."
         }
       ],
       "skill_links": [
@@ -3153,8 +3246,8 @@
       "number": "44",
       "printed_page": 37,
       "pdf_page": 55,
-      "difficulty": 2,
-      "difficulty_basis": "L3: вместо невыполнимого в общем виде требования построить контрпример и вывести корректную хвостовую формулу.",
+      "difficulty": 3,
+      "difficulty_basis": "Некорректное в общем виде исходное требование: контрпример и исправленная хвостовая формула; не использовать как обычную задачу без уточнения.",
       "review_status": "draft",
       "statement": "Given events A₁,…,Aₙ, let B_k denote occurrence of at least k events and C_k occurrence of exactly k events (0≤k≤n). The printed task asks for P(B_k) using P(C_k) and P(C_{k+1}) only.",
       "answer": "Not determined in general by those two probabilities; P(B_k)=Σ_{j=k}^n P(C_j).",
@@ -3203,7 +3296,8 @@
         "prob.space",
         "prob.total",
         "prob.axioms"
-      ]
+      ],
+      "selection_note": "Исходное требование недоопределено. Предъявлять только явно исправленный вариант или задачу на контрпример."
     },
     {
       "exercise_id": "blitzstein.ch01.ex45",
@@ -3212,8 +3306,8 @@
       "number": "45",
       "printed_page": 37,
       "pdf_page": 55,
-      "difficulty": 2,
-      "difficulty_basis": "a: конечная модель и диаграмма; b: площадь пересечения равна произведению площадей; c: формула объединения и дополнения.",
+      "difficulty": 3,
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L2 — Построить нетривиальный пример независимости. b: L3 — Установить условие на площади и построить два геометрических примера. c: L2 — Вывести формулу из определения независимости и дополнения.",
       "review_status": "draft",
       "statement": "Events A and B are independent when P(A∩B)=P(A)P(B).\n(a) Give a nontrivial independent pair in a finite sample space and depict it in a Pebble World diagram.\n(b) A point is uniform in R={(x,y):0<x<1,0<y<1}. For two rectangles A₁,B₁ of areas strictly between 0 and 1, describe geometrically when membership events A,B are independent, and give both an independent and a dependent example.\n(c) For independent A,B prove P(A∪B)=P(A)+P(B)−P(A)P(B)=1−P(Aᶜ)P(Bᶜ).",
       "answer": "(a) S={HH,HT,TH,TT} with probabilities 1/4; A={HH,HT}, B={HH,TH}.\n(b) area(A₁∩B₁)=area(A₁)·area(B₁).\n(c) Both expressions equal P(A∪B).",
@@ -3225,21 +3319,27 @@
           "statement": "Give a nontrivial independent pair in a finite sample space and depict it in a Pebble World diagram.",
           "answer": "S={HH,HT,TH,TT} with probabilities 1/4; A={HH,HT}, B={HH,TH}.",
           "solution": "Define a four-element sample space with mass 1/4 at each outcome: [HH HT; TH TT]. Let A be the first row and B the first column. Both have probability 1/2, and their intersection has mass 1/4. This verifies independence from the definition without assuming it in advance.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Построить нетривиальный пример независимости."
         },
         {
           "part_id": "b",
           "statement": "A point is uniform in R={(x,y):0<x<1,0<y<1}. For two rectangles A₁,B₁ of areas strictly between 0 and 1, describe geometrically when membership events A,B are independent, and give both an independent and a dependent example.",
           "answer": "area(A₁∩B₁)=area(A₁)·area(B₁).",
           "solution": "A vertical half-strip and a horizontal half-strip intersect in a quarter square, so they are independent. Identical half-strips each have area 1/2 and intersection 1/2, not 1/4, so are dependent. In general the overlapping area must equal the product.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 3,
+          "difficulty_basis": "Установить условие на площади и построить два геометрических примера."
         },
         {
           "part_id": "c",
           "statement": "For independent A,B prove P(A∪B)=P(A)+P(B)−P(A)P(B)=1−P(Aᶜ)P(Bᶜ).",
           "answer": "Both expressions equal P(A∪B).",
           "solution": "Use inclusion-exclusion and substitute P(A∩B)=P(A)P(B). Expand 1−(1−P(A))(1−P(B)).",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Вывести формулу из определения независимости и дополнения."
         }
       ],
       "skill_links": [
@@ -3597,8 +3697,8 @@
       "number": "50",
       "printed_page": 38,
       "pdf_page": 56,
-      "difficulty": 2,
-      "difficulty_basis": "Отсутствие неподвижных точек относительной перестановки.",
+      "difficulty": 3,
+      "difficulty_basis": "Самостоятельно свести сравнение двух посадок к относительной перестановке без неподвижных точек и применить включения–исключения.",
       "review_status": "draft",
       "statement": "Twenty students occupy twenty classroom seats on Monday and Wednesday, independently choosing a uniformly random seating permutation each day. Find the probability no student occupies the same seat on both days.",
       "answer": "Σ_{j=0}^{20}(−1)^j/j!.",
@@ -3672,7 +3772,7 @@
       "printed_page": 38,
       "pdf_page": 56,
       "difficulty": 2,
-      "difficulty_basis": "a: исключить один тип; b,c: включения–исключения по отсутствующим типам.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L1 — Прямое дополнение к отсутствию одного типа символов. b: L2 — Применить включения–исключения для двух типов. c: L2 — Применить включения–исключения для трёх типов.",
       "review_status": "draft",
       "statement": "A password is an ordered eight-character string from 26 lowercase letters, 26 uppercase letters and ten digits. Repetition is allowed.\n(a) Count passwords containing at least one lowercase letter.\n(b) Count passwords containing both a lowercase and an uppercase letter.\n(c) Count passwords containing lowercase, uppercase and a digit.",
       "answer": "(a) 62^8−36^8.\n(b) 62^8−2·36^8+10^8.\n(c) 62^8−2·36^8−52^8+10^8+2·26^8.",
@@ -3684,21 +3784,27 @@
           "statement": "Count passwords containing at least one lowercase letter.",
           "answer": "62^8−36^8.",
           "solution": "Subtract strings using only the other 36 characters.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое дополнение к отсутствию одного типа символов."
         },
         {
           "part_id": "b",
           "statement": "Count passwords containing both a lowercase and an uppercase letter.",
           "answer": "62^8−2·36^8+10^8.",
           "solution": "Exclude strings missing either letter type and restore strings missing both (digits only).",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Применить включения–исключения для двух типов."
         },
         {
           "part_id": "c",
           "statement": "Count passwords containing lowercase, uppercase and a digit.",
           "answer": "62^8−2·36^8−52^8+10^8+2·26^8.",
           "solution": "Use inclusion-exclusion over missing character types; the intersections of two missing types leave one type, and missing all types leaves no length-eight strings.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Применить включения–исключения для трёх типов."
         }
       ],
       "skill_links": [
@@ -3842,7 +3948,7 @@
       "printed_page": 38,
       "pdf_page": 56,
       "difficulty": 2,
-      "difficulty_basis": "a: ровно заданный класс; b: присутствие каждого класса, дополнение/разбиение.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L1 — Прямой подсчёт гипергеометрического события с заданной кратностью. b: L2 — Разбиение или дополнение для представительства всех трёх классов.",
       "review_status": "draft",
       "statement": "A club contains 10 seniors, 12 juniors and 15 sophomores. Select a uniformly random five-person committee.\n(a) Find the probability of exactly three sophomores.\n(b) Find the probability of representation from every class.",
       "answer": "(a) C(15,3)C(22,2)/C(37,5).\n(b) [C(37,5)−C(27,5)−C(25,5)−C(22,5)+C(15,5)+C(12,5)+C(10,5)]/C(37,5).",
@@ -3854,14 +3960,18 @@
           "statement": "Find the probability of exactly three sophomores.",
           "answer": "C(15,3)C(22,2)/C(37,5).",
           "solution": "Choose three sophomores and two people from the remaining 22.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 1,
+          "difficulty_basis": "Прямой подсчёт гипергеометрического события с заданной кратностью."
         },
         {
           "part_id": "b",
           "statement": "Find the probability of representation from every class.",
           "answer": "[C(37,5)−C(27,5)−C(25,5)−C(22,5)+C(15,5)+C(12,5)+C(10,5)]/C(37,5).",
           "solution": "Subtract committees missing a class, then add committees made entirely of one class, which were subtracted twice.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Разбиение или дополнение для представительства всех трёх классов."
         }
       ],
       "skill_links": [
@@ -3931,7 +4041,7 @@
       "printed_page": 38,
       "pdf_page": 56,
       "difficulty": 3,
-      "difficulty_basis": "a,b,c: сравнить подсчёты и симметрии; d (стр.39): свести гонку шаблонов к первым двум броскам; остановка почти наверное не доказывается в главе.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L1 — Прямое сравнение двух биномиальных коэффициентов. b: L2 — Учитывать неразличимость одинаковых по размеру команд. c: L2 — Сравнить одно назначение с перестановками трёх разных дат. d: L3 — Построить аргумент для соревнования шаблонов в случайном процессе.",
       "review_status": "draft",
       "statement": "Compare the following pairs of quantities using <, = or >. Give a justification. Groups are unordered; for birthdays assume independent uniform days; for tosses assume independent fair tosses.\n(a) Choose five of ten people versus choose six of ten.\n(b) Split ten people into two unlabeled teams of five versus a team of six and a team of four.\n(c) Three people all born on January 1 versus exactly one born on each of January 1, 2 and 3.\n(d) Martin wins if HH occurs before TH when a fair coin is repeatedly tossed until either pattern first appears. Compare his winning probability with 1/2.",
       "answer": "(a) > (252 vs 210).\n(b) < (126 vs 210).\n(c) < (1/365^3 vs 6/365^3).\n(d) <; the winning probability is 1/4.",
@@ -3943,28 +4053,36 @@
           "statement": "Choose five of ten people versus choose six of ten.",
           "answer": "> (252 vs 210).",
           "solution": "C(10,5)=252 and C(10,6)=210.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое сравнение двух биномиальных коэффициентов."
         },
         {
           "part_id": "b",
           "statement": "Split ten people into two unlabeled teams of five versus a team of six and a team of four.",
           "answer": "< (126 vs 210).",
           "solution": "The equal-size split counts each partition twice when selecting the first team, so C(10,5)/2=126. A six-person team uniquely determines the other, giving C(10,6)=210.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Учитывать неразличимость одинаковых по размеру команд."
         },
         {
           "part_id": "c",
           "statement": "Three people all born on January 1 versus exactly one born on each of January 1, 2 and 3.",
           "answer": "< (1/365^3 vs 6/365^3).",
           "solution": "The first event specifies one ordered birthday triple; the second has six permutations.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Сравнить одно назначение с перестановками трёх разных дат."
         },
         {
           "part_id": "d",
           "statement": "Martin wins if HH occurs before TH when a fair coin is repeatedly tossed until either pattern first appears. Compare his winning probability with 1/2.",
           "answer": "<; the winning probability is 1/4.",
           "solution": "HH wins exactly when the first two tosses are HH. Otherwise a T occurs before any HH. If a later H occurs, the first such H creates TH before HH; if no H occurs, Martin never wins. Thus the winning event is precisely the initial HH, which has probability 1/4. Almost-sure termination is not needed to establish this event equality.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 3,
+          "difficulty_basis": "Построить аргумент для соревнования шаблонов в случайном процессе."
         }
       ],
       "skill_links": [
@@ -4138,7 +4256,7 @@
       "printed_page": 39,
       "pdf_page": 57,
       "difficulty": 2,
-      "difficulty_basis": "Позиция последнего дефекта: дополнение к размещению всех дефектов в начальном отрезке.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L2 — Связать число испытаний с позицией последнего дефекта. b: L2 — Перенести тот же метод на другой порог.",
       "review_status": "draft",
       "statement": "Twelve widgets contain exactly three defects. After they are randomly mixed, an inspector tests them sequentially until all three defects have been identified.\n(a) Find the chance that at least nine tests are required.\n(b) Find the chance that at least ten tests are required.",
       "answer": "(a) 1−C(8,3)/C(12,3)=41/55.\n(b) 1−C(9,3)/C(12,3)=34/55.",
@@ -4150,14 +4268,18 @@
           "statement": "Find the chance that at least nine tests are required.",
           "answer": "1−C(8,3)/C(12,3)=41/55.",
           "solution": "At least nine tests means the maximum defective position is at least nine. Its complement places all three defects in the first eight positions.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise. Assumes testing continues until the last defective item is actually tested, consistent with the exercise; the random mixture is modeled as a uniform position subset."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise. Assumes testing continues until the last defective item is actually tested, consistent with the exercise; the random mixture is modeled as a uniform position subset.",
+          "difficulty": 2,
+          "difficulty_basis": "Связать число испытаний с позицией последнего дефекта."
         },
         {
           "part_id": "b",
           "statement": "Find the chance that at least ten tests are required.",
           "answer": "1−C(9,3)/C(12,3)=34/55.",
           "solution": "Use the same argument with the first nine positions.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise. Assumes testing continues until the last defective item is actually tested, consistent with the exercise; the random mixture is modeled as a uniform position subset."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise. Assumes testing continues until the last defective item is actually tested, consistent with the exercise; the random mixture is modeled as a uniform position subset.",
+          "difficulty": 2,
+          "difficulty_basis": "Перенести тот же метод на другой порог."
         }
       ],
       "skill_links": [
@@ -4212,7 +4334,7 @@
       "printed_page": 39,
       "pdf_page": 57,
       "difficulty": 3,
-      "difficulty_basis": "a,b: одинаковые объекты, нижняя граница; c,d: различимые объекты, сюръективные назначения через включения–исключения.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L1 — Стандартные звёзды и черты без ограничений. b: L2 — Сдвинуть нижние границы перед подсчётом. c: L1 — Прямое правило произведения для различимых объектов. d: L3 — Подсчитать сюръективные назначения включениями–исключениями.",
       "review_status": "draft",
       "statement": "Distribute fifteen chocolate bars among ten distinct children.\n(a) The bars are interchangeable; count distributions.\n(b) Interchangeable bars, with every child receiving at least one.\n(c) All fifteen bars are distinguishable; count distributions.\n(d) Distinguishable bars and every child receives at least one.",
       "answer": "(a) C(24,9).\n(b) C(14,9).\n(c) 10^15.\n(d) Σ_{j=0}^{10}(−1)^j C(10,j)(10−j)^15.",
@@ -4224,28 +4346,36 @@
           "statement": "The bars are interchangeable; count distributions.",
           "answer": "C(24,9).",
           "solution": "The ten nonnegative integer counts sum to fifteen. Stars and bars gives C(15+10−1,10−1).",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 1,
+          "difficulty_basis": "Стандартные звёзды и черты без ограничений."
         },
         {
           "part_id": "b",
           "statement": "Interchangeable bars, with every child receiving at least one.",
           "answer": "C(14,9).",
           "solution": "Give each child one; distribute the remaining five without restriction.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Сдвинуть нижние границы перед подсчётом."
         },
         {
           "part_id": "c",
           "statement": "All fifteen bars are distinguishable; count distributions.",
           "answer": "10^15.",
           "solution": "Each labeled bar has ten recipient choices.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое правило произведения для различимых объектов."
         },
         {
           "part_id": "d",
           "statement": "Distinguishable bars and every child receives at least one.",
           "answer": "Σ_{j=0}^{10}(−1)^j C(10,j)(10−j)^15.",
           "solution": "Count assignments from bars to children. Exclude missing recipients by inclusion-exclusion over the ten children; intersections of j missing recipients permit (10−j)^15 assignments.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 3,
+          "difficulty_basis": "Подсчитать сюръективные назначения включениями–исключениями."
         }
       ],
       "skill_links": [
@@ -4341,7 +4471,7 @@
       "printed_page": 39,
       "pdf_page": 57,
       "difficulty": 3,
-      "difficulty_basis": "a,b: списки и мультимножества; c (стр.40): экстремумы кратности, индивидуальная и суммарная вероятности классов.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L1 — Прямой подсчёт упорядоченных выборок с возвращением. b: L1 — Стандартный подсчёт мультимножеств заданного размера. c: L3 — Найти экстремальные кратности и различить индивидуальную и суммарную вероятности.",
       "review_status": "draft",
       "statement": "From n≥2 distinct values a₁,…,aₙ, form a bootstrap sample by n independent uniform draws with replacement.\n(a) Count possible ordered samples.\n(b) Count samples when only the multiplicities matter.\n(c) Show that unordered samples are not equally likely. Exhibit a most likely sample b₁ and a least likely sample b₂, with probabilities p₁,p₂; find p₁/p₂ and the ratio of total probability mass of all samples with these respective probabilities.",
       "answer": "(a) n^n.\n(b) C(2n−1,n).\n(c) b₁ uses every value once; b₂ uses one value n times. p₁/p₂=n!; total mass ratio=n!/n=(n−1)!.",
@@ -4353,21 +4483,27 @@
           "statement": "Count possible ordered samples.",
           "answer": "n^n.",
           "solution": "Each of the n positions has n choices.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 1,
+          "difficulty_basis": "Прямой подсчёт упорядоченных выборок с возвращением."
         },
         {
           "part_id": "b",
           "statement": "Count samples when only the multiplicities matter.",
           "answer": "C(2n−1,n).",
           "solution": "Count nonnegative n-component vectors summing to n.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 1,
+          "difficulty_basis": "Стандартный подсчёт мультимножеств заданного размера."
         },
         {
           "part_id": "c",
           "statement": "Show that unordered samples are not equally likely. Exhibit a most likely sample b₁ and a least likely sample b₂, with probabilities p₁,p₂; find p₁/p₂ and the ratio of total probability mass of all samples with these respective probabilities.",
           "answer": "b₁ uses every value once; b₂ uses one value n times. p₁/p₂=n!; total mass ratio=n!/n=(n−1)!.",
           "solution": "For multiplicities m_i the probability is n!/[n^n∏m_i!]. The product of factorials is minimized at 1, possible only when each m_i=1, and maximized at n! when all draws are one value (any split into positive groups gives a strict multinomial factor >1). There is one maximizing multiset and n minimizing multisets. Thus their individual probabilities are n!/n^n and 1/n^n, and their total masses are n!/n^n and n/n^n.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 3,
+          "difficulty_basis": "Найти экстремальные кратности и различить индивидуальную и суммарную вероятности."
         }
       ],
       "skill_links": [
@@ -4544,7 +4680,7 @@
       "printed_page": 40,
       "pdf_page": 58,
       "difficulty": 3,
-      "difficulty_basis": "L3: параметрическое доказательство, взвешенная модель, разложение суммы, проверка строгости и конечное выравнивание.",
+      "difficulty_basis": "Общий уровень — максимум сложности подпунктов. a: L3 — Построить параметрическую взвешенную модель без равновозможности дат. b: L2 — Объяснить интуицию на крайних распределениях; это не доказательство. c: L3 — Разложить симметрическую сумму, применить AM–GM и проверить условия строгого неравенства.",
       "review_status": "draft",
       "statement": "For independent birthdays on 365 days (no February 29), let p=(p₁,…,p₃₆₅) be a probability vector. For x₁,…,xₙ define e_k(x)=Σ_{1≤j₁<…<j_k≤n}x_{j₁}…x_{j_k}; e₀=1 and e_k=0 for k>n. Let k≥2 people be sampled.\n(a) Express the chance of at least one birthday collision in terms of p and e_k.\n(b) Give intuition for why equal probabilities minimize collisions, including extreme examples.\n(c) Replace p₁,p₂ by their mean, producing r. Verify e_k(x)=x₁x₂e_{k−2}(x₃,…,xₙ)+(x₁+x₂)e_{k−1}(x₃,…,xₙ)+e_k(x₃,…,xₙ). Use AM–GM to prove the collision probability cannot increase; the printed text also claims strict decrease when p≠r. Deduce the minimizing distribution.",
       "answer": "(a) 1−k!e_k(p).\n(b) Uniform p minimizes the collision probability.\n(c) P_match(p)−P_match(r)=k!·(p₁−p₂)²/4·e_{k−2}(p₃,…,p₃₆₅)≥0. Strictness additionally requires e_{k−2}>0. Uniform is a minimizer; unique for 2≤k≤365. For k>365 every p gives probability 1.",
@@ -4556,21 +4692,28 @@
           "statement": "Express the chance of at least one birthday collision in terms of p and e_k.",
           "answer": "1−k!e_k(p).",
           "solution": "For no collision, select k distinct days. Their k! permutations each have probability equal to the product of those daily probabilities. Sum and take the complement.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 3,
+          "difficulty_basis": "Построить параметрическую взвешенную модель без равновозможности дат."
         },
         {
           "part_id": "b",
           "statement": "Give intuition for why equal probabilities minimize collisions, including extreme examples.",
           "answer": "Uniform p minimizes the collision probability.",
           "solution": "Concentrating birthdays on a single day ensures collision for k≥2. For two people the collision probability is Σp_i², smallest at equal weights. Spreading mass reduces repeated choices; the argument in (c) makes the general statement precise.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise.",
+          "difficulty": 2,
+          "difficulty_basis": "Объяснить интуицию на крайних распределениях; это не доказательство."
         },
         {
           "part_id": "c",
           "statement": "Replace p₁,p₂ by their mean, producing r. Verify e_k(x)=x₁x₂e_{k−2}(x₃,…,xₙ)+(x₁+x₂)e_{k−1}(x₃,…,xₙ)+e_k(x₃,…,xₙ). Use AM–GM to prove the collision probability cannot increase; the printed text also claims strict decrease when p≠r. Deduce the minimizing distribution.",
           "answer": "P_match(p)−P_match(r)=k!·(p₁−p₂)²/4·e_{k−2}(p₃,…,p₃₆₅)≥0. Strictness additionally requires e_{k−2}>0. Uniform is a minimizer; unique for 2≤k≤365. For k>365 every p gives probability 1.",
           "solution": "Partition k-subsets according to whether they contain both, exactly one, or neither of indices 1 and 2. This gives the stated decomposition, with e_j=0 for j<0 or j larger than the number of variables. Averaging holds the sum fixed and increases the product by (p₁−p₂)²/4, so the exact difference in collision probabilities is k!·(p₁−p₂)² e_{k−2}(p₃,…,p₃₆₅)/4. Strictness additionally requires e_{k−2}>0; for k=3 and p=(1,0,…,0), both vectors have support smaller than three and both collision probabilities are 1. To obtain a global minimum without compactness, let u=1/365. If a nonuniform vector has entries a>u>b, transfer δ=min(a−u,u−b)>0 from a to b. Their sum stays fixed, and their product increases by δ(a−b−δ)>0, since δ≤(a−b)/2. The same decomposition proves e_k cannot decrease; at least one entry becomes u, and already equal entries are untouched. After finitely many transfers the vector is uniform. If k≤365 and the original support has fewer than k positive entries, it has e_k=0, whereas uniform gives e_k>0. Otherwise, the first transfer removes at most two of at least k positive entries, so e_{k−2} of the remaining entries is positive and the improvement is strict. Hence the uniform vector is unique for 2≤k≤365. For k>365 every vector has collision probability 1.",
-          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise. The printed strictness claim in (c) is false without an additional positive-product condition. The non-strict inequality and minimizer are established, with the k>365 case distinguished."
+          "solution_origin": "Independent solution; no author answer or solution located in the supplied Selected Solutions for this exercise. The printed strictness claim in (c) is false without an additional positive-product condition. The non-strict inequality and minimizer are established, with the k>365 case distinguished.",
+          "difficulty": 3,
+          "difficulty_basis": "Разложить симметрическую сумму, применить AM–GM и проверить условия строгого неравенства.",
+          "selection_note": "Исходное утверждение о строгом уменьшении требует дополнительных условий. Уточнить формулировку до предъявления."
         }
       ],
       "skill_links": [
