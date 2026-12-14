@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "source_id": "blitzstein",
+  "title": "Введение в вероятность. Блицстайн",
+  "section": "Теория вероятностей",
+  "section_order": 20,
+  "author": "Joseph K. Blitzstein; Jessica Hwang",
+  "materials": [
+    {
+      "label": "Учебник RU",
+      "path": "book_ru.pdf"
+    },
+    {
+      "label": "Учебник EN",
+      "path": "book_en.pdf"
+    },
+    {
+      "label": "Конспект EN",
+      "path": "course_notes.pdf"
+    }
+  ],
+  "video": [
+    {
+      "label": "Видеокурс Harvard Stat 110 (YouTube)",
+      "url": "https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo"
+    }
+  ]
+}

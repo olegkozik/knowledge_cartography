@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "source_id": "hammack.book-of-proof.3.4.ru",
+  "title": "Книга доказательств. Хаммак",
+  "section": "Основы математических доказательств",
+  "section_order": 10,
+  "author": "Richard Hammack",
+  "materials": [
+    {
+      "label": "Учебник RU",
+      "path": "book_ru.pdf"
+    },
+    {
+      "label": "Учебник EN",
+      "path": "book_en.pdf"
+    }
+  ],
+  "video": [
+    {
+      "label": "Видеокурс Джереми Тейтельбаума (UConn)",
+      "url": "https://jeremy9959.net/2020-Fall-2710W-Math/"
+    }
+  ]
+}
