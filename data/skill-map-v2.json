@@ -722,1052 +722,1301 @@
         "status": "carried_forward",
         "topics": [
           {
-            "id": "topic.logic.props",
-            "title": "Высказывания и логические связки",
+            "id": "logic.topic.statements",
+            "title": "Высказывания и предикаты",
             "skills": [
               {
-                "id": "skill.logic.props.symbolization",
-                "title": "Символизация высказываний без кванторов",
-                "criterion": "Выделять атомарные высказывания и переводить между естественным языком и формулами с логическими связками, сохранять структуру и смысл.",
+                "id": "logic.statements.recognize",
+                "title": "Распознавать высказывания",
+                "criterion": "Отличить утверждение с определённым истинностным значением от вопроса, команды или открытого условия.",
                 "validated": false,
-                "review_status": "needs_review",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.symbolization"
-                },
-                "origin": "KC: прежний элементарный критерий; проверить гранулярность",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.1, §2.7, §2.9"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.propositions"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.predicates"
+                  }
+                ]
               },
               {
-                "id": "skill.logic.props.conjunction.interpret",
-                "title": "Прочитать P∧Q как одновременную истинность",
-                "criterion": "Прочитать P∧Q как одновременную истинность; Различить «и», «но» и совместные ограничения; Обосновать чтение неоднозначного условия.",
+                "id": "logic.statements.truth",
+                "title": "Определять истинность высказывания",
+                "criterion": "Установить истинность утверждения по заданным фактам или определениям.",
                 "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.conjunction",
-                  "ability_key": "interpret"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.1, §2.7, §2.9"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.propositions"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.predicates"
+                  }
+                ]
               },
               {
-                "id": "skill.logic.props.conjunction.evaluate",
-                "title": "Вычислить ∧ для заданных истинностей",
-                "criterion": "Вычислить ∧ для заданных истинностей; Восстановить допустимые значения атомов по результату; Исследовать несколько связанных ограничений на конъюнкции.",
+                "id": "logic.statements.predicate",
+                "title": "Интерпретировать предикат",
+                "criterion": "Указать свободные переменные, область допустимых значений и смысл открытого условия.",
                 "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.conjunction",
-                  "ability_key": "evaluate"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.1, §2.7, §2.9"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.propositions"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.predicates"
+                  }
+                ]
               },
               {
-                "id": "skill.logic.props.conjunction.formalize",
-                "title": "Записать два простых совместных условия",
-                "criterion": "Записать два простых совместных условия; Выделить атомы в составном словесном условии; Обосновать точную формализацию при неявных ограничениях.",
+                "id": "logic.statements.substitute",
+                "title": "Проверять предикат при подстановке",
+                "criterion": "Подставить допустимые значения переменных и установить истинность полученного высказывания.",
                 "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.conjunction",
-                  "ability_key": "formalize"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.1, §2.7, §2.9"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.propositions"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.predicates"
+                  }
+                ]
               },
               {
-                "id": "skill.logic.props.disjunction.interpret",
-                "title": "Объяснить включающее «или», включая ИИ",
-                "criterion": "Объяснить включающее «или», включая ИИ; Различить «хотя бы одно» и «ровно одно»; Разрешить неоднозначность альтернатив по контексту.",
+                "id": "logic.statements.construct",
+                "title": "Формулировать предикат",
+                "criterion": "Записать открытое условие по смыслу, сохранив переменные, область и ограничения.",
                 "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.disjunction",
-                  "ability_key": "interpret"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.disjunction.evaluate",
-                "title": "Вычислить ∨ на заданных атомах",
-                "criterion": "Вычислить ∨ на заданных атомах; Определить допустимые истинности атомов из результата; Проверить полноту при связанных ограничениях.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.disjunction",
-                  "ability_key": "evaluate"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.disjunction.formalize",
-                "title": "Записать P∨Q",
-                "criterion": "Записать P∨Q; Выразить альтернативы и исключающее «или» через связки; Обосновать перевод вложенных альтернатив без потери смысла.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.disjunction",
-                  "ability_key": "formalize"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.negation.evaluate",
-                "title": "Инвертировать И и Л",
-                "criterion": "Инвертировать И и Л; Учитывать двойное отрицание и значение подформулы; Восстанавливать допустимые значения в системе отрицаний.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.negation",
-                  "ability_key": "evaluate"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.negation.semantic_negation",
-                "title": "Сформулировать отрицание простого предложения",
-                "criterion": "Сформулировать отрицание простого предложения; Отличить отрицание от противоположного или контрарного утверждения; Сохранить точный смысл при неоднозначной формулировке.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.negation",
-                  "ability_key": "semantic_negation"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.negation.scope",
-                "title": "Указать, что отрицается",
-                "criterion": "Указать, что отрицается; Сохранять группировку и область действия; Обосновать область действия во вложенной конструкции.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.negation",
-                  "ability_key": "scope"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.negation.transform",
-                "title": "Записать ¬P и ¬¬P",
-                "criterion": "Записать ¬P и ¬¬P; Применить де Моргана и отрицание ⇒ или ⇔; Обосновать цепочку преобразований вложенных отрицаний.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.negation",
-                  "ability_key": "transform"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.implication.identify_parts",
-                "title": "Выделить условие и следствие",
-                "criterion": "Выделить условие и следствие; Выделить составные условие и следствие; Восстановить неявные ограничения и область.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.implication",
-                  "ability_key": "identify_parts"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.implication.formalize",
-                "title": "Записать P⇒Q",
-                "criterion": "Записать P⇒Q; Формализовать составное условное высказывание; Обосновать направление в нетипичной формулировке.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.implication",
-                  "ability_key": "formalize"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.implication.evaluate",
-                "title": "Вычислить четыре строки ⇒",
-                "criterion": "Вычислить четыре строки ⇒; Объяснить единственный ложный набор и случаи ложного условия; Проверить истинность в ограниченной области, отличить допустимые наборы.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.implication",
-                  "ability_key": "evaluate"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.implication.semantic_check",
-                "title": "Прочитать «если P, то Q»",
-                "criterion": "Прочитать «если P, то Q»; Отличить истинность конкретного случая от утверждения для всех; Обосновать ограничения семантики или предъявить нарушающий случай.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.implication",
-                  "ability_key": "semantic_check"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.biconditional.interpret",
-                "title": "Прочитать ⇔, назвать оба направления",
-                "criterion": "Прочитать ⇔, назвать оба направления; Интерпретировать два условных утверждения с составными частями; Обосновать границы двустороннего условия.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.biconditional",
-                  "ability_key": "interpret"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.biconditional.evaluate",
-                "title": "Вычислить ⇔ на всех четырёх наборах",
-                "criterion": "Вычислить ⇔ на всех четырёх наборах; Определить допустимые значения атомов и раскрыть через ⇒; Исследовать связанные двусторонние ограничения.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.biconditional",
-                  "ability_key": "evaluate"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.biconditional.formalize",
-                "title": "Записать «P тогда и только тогда, когда Q»",
-                "criterion": "Записать «P тогда и только тогда, когда Q»; Перевести «необходимо и достаточно» с составными частями; Обосновать точность перевода и области.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.biconditional",
-                  "ability_key": "formalize"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.biconditional.distinguish",
-                "title": "Отличить P⇔Q в данном наборе от равенства формул",
-                "criterion": "Отличить P⇔Q в данном наборе от равенства формул; Объяснить, что одного истинного набора недостаточно для эквивалентности; Анализировать локальную и глобальную равносильность при ограничениях.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.biconditional",
-                  "ability_key": "distinguish"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.compound_evaluation.parse",
-                "title": "Выделить скобки и одну подформулу",
-                "criterion": "Выделить скобки и одну подформулу; Построить порядок вычисления вложенной формулы; Обосновать структуру нетипичной формулы или устранить неоднозначность.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.compound_evaluation",
-                  "ability_key": "parse"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.compound_evaluation.evaluate_steps",
-                "title": "Вычислить формулу из двух операций по заданным атомам",
-                "criterion": "Вычислить формулу из двух операций по заданным атомам; Вычислить все подформулы на каждом наборе; Восстановить допустимые значения атомов по ограничениям.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.compound_evaluation",
-                  "ability_key": "evaluate_steps"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.compound_evaluation.enumerate",
-                "title": "Перечислить четыре набора двух атомов",
-                "criterion": "Перечислить четыре набора двух атомов; Построить полную таблицу нескольких атомов без пропусков; Обосновать полноту или противоречивость системы ограничений.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.compound_evaluation",
-                  "ability_key": "enumerate"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.compound_evaluation.verify",
-                "title": "Сверить промежуточные значения",
-                "criterion": "Сверить промежуточные значения; Локализовать ошибку и перепроверить результат; Проверить альтернативным методом и обосновать полноту.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.compound_evaluation",
-                  "ability_key": "verify"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.proposition.recognize",
-                "title": "Распознать простое высказывание",
-                "criterion": "Распознать простое высказывание; Различить высказывание и открытое предложение; Обосновать распознавание в нетипичной формулировке.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.proposition",
-                  "ability_key": "recognize"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.proposition.truth_status",
-                "title": "Различить истинное и ложное высказывание на заданных фактах",
-                "criterion": "Различить истинное и ложное высказывание на заданных фактах; Отличить неизвестную истинность от отсутствия значения истинности; Уточнить условия, при которых высказывание имеет значение истинности.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.proposition",
-                  "ability_key": "truth_status"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.predicate.recognize",
-                "title": "Отличать открытое условие от выражения и высказывания",
-                "criterion": "Отличать открытое условие от выражения и высказывания.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.predicate",
-                  "ability_key": "recognize"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.predicate.identify_variables",
-                "title": "Определять свободные аргументы и роли",
-                "criterion": "Определять свободные аргументы и роли.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.predicate",
-                  "ability_key": "identify_variables"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.predicate.identify_domain",
-                "title": "Указывать допустимые подстановки",
-                "criterion": "Указывать допустимые подстановки.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.predicate",
-                  "ability_key": "identify_domain"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.predicate.evaluate",
-                "title": "Определять истинность при допустимой подстановке",
-                "criterion": "Определять истинность при допустимой подстановке.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.predicate",
-                  "ability_key": "evaluate"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.props.predicate.construct",
-                "title": "Записывать открытое условие по смыслу",
-                "criterion": "Записывать открытое условие по смыслу.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.props.predicate",
-                  "ability_key": "construct"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.1, §2.7, §2.9"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.propositions"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.predicates"
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "topic.logic.implies",
+            "id": "logic.topic.connectives",
+            "title": "Логические связки",
+            "skills": [
+              {
+                "id": "logic.connectives.interpret",
+                "title": "Интерпретировать логические связки",
+                "criterion": "Передать смысл конъюнкции, дизъюнкции, отрицания, импликации и эквиваленции, отличая включающее или от исключающего.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.2–2.4, §2.9–2.10"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.connectives"
+                  }
+                ]
+              },
+              {
+                "id": "logic.connectives.evaluate",
+                "title": "Вычислять истинность логических связок",
+                "criterion": "Определить истинность связки по значениям её аргументов, включая импликацию с ложной посылкой.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.2–2.4, §2.9–2.10"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.connectives"
+                  }
+                ]
+              },
+              {
+                "id": "logic.connectives.formalize",
+                "title": "Формализовать составное высказывание",
+                "criterion": "Перевести словесное условие в формулу с корректными атомами, связками и группировкой, сохраняя смысл.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.2–2.4, §2.9–2.10"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.connectives"
+                  }
+                ]
+              },
+              {
+                "id": "logic.connectives.scope",
+                "title": "Определять структуру формулы",
+                "criterion": "Выделить главную связку, её аргументы и области действия вложенных связок.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.2–2.4, §2.9–2.10"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.connectives"
+                  }
+                ]
+              },
+              {
+                "id": "logic.connectives.negate",
+                "title": "Отрицать высказывания",
+                "criterion": "Сформулировать логическое отрицание, истинное тогда и только тогда, когда исходное высказывание ложно.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.2–2.4, §2.9–2.10"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.connectives"
+                  }
+                ]
+              },
+              {
+                "id": "logic.connectives.constraints",
+                "title": "Восстанавливать допустимые значения атомов",
+                "criterion": "Найти все наборы значений, удовлетворяющие заданным истинностным ограничениям.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.2–2.4, §2.9–2.10"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.connectives"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "logic.topic.truth_tables",
+            "title": "Таблицы истинности",
+            "skills": [
+              {
+                "id": "logic.truth_tables.evaluate",
+                "title": "Вычислять истинность составной формулы",
+                "criterion": "Вычислить значения подформул в порядке их вложенности и получить значение исходной формулы.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.5–2.6"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.truth_tables"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.satisfiability"
+                  }
+                ]
+              },
+              {
+                "id": "logic.truth_tables.construct",
+                "title": "Строить таблицы истинности",
+                "criterion": "Перечислить все наборы значений переменных без повторов и корректно вычислить формулу для каждого набора.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.5–2.6"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.truth_tables"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.satisfiability"
+                  }
+                ]
+              },
+              {
+                "id": "logic.truth_tables.classify",
+                "title": "Классифицировать формулы по истинности",
+                "criterion": "Установить, является ли формула тавтологией, противоречием или выполнимой нетавтологией, обосновав классификацию.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.5–2.6"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.truth_tables"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.satisfiability"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "logic.topic.conditionals",
             "title": "Условные утверждения",
             "skills": [
               {
-                "id": "skill.logic.implies.converse.recognize",
-                "title": "Распознать обратное",
-                "criterion": "Распознать обратное",
+                "id": "logic.conditionals.identify",
+                "title": "Распознавать виды условных утверждений",
+                "criterion": "Различить исходную импликацию, обратное, противоположное и контрапозицию по порядку и знакам частей.",
                 "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.converse",
-                  "ability_key": "recognize"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.3–2.4, §2.8–2.9"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.connectives"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.equivalence"
+                  }
+                ]
               },
               {
-                "id": "skill.logic.implies.converse.construct",
-                "title": "Переставить условие и следствие",
-                "criterion": "Переставить условие и следствие",
+                "id": "logic.conditionals.converse",
+                "title": "Строить обратное утверждение",
+                "criterion": "Переставить условие и следствие, сохранив их содержание и область.",
                 "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.converse",
-                  "ability_key": "construct"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.3–2.4, §2.8–2.9"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.connectives"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.equivalence"
+                  }
+                ]
               },
               {
-                "id": "skill.logic.implies.converse.verbalize",
-                "title": "Сформулировать обратное словами, точно сохранив содержание исходных атомов, числа, область, отрицания и порядок условия и следствия",
-                "criterion": "Сформулировать обратное словами, точно сохранив содержание исходных атомов, числа, область, отрицания и порядок условия и следствия.",
+                "id": "logic.conditionals.inverse",
+                "title": "Строить противоположное утверждение",
+                "criterion": "Отрицать обе части импликации без перестановки, сохранив исходную область.",
                 "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.converse",
-                  "ability_key": "verbalize"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.3–2.4, §2.8–2.9"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.connectives"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.equivalence"
+                  }
+                ]
               },
               {
-                "id": "skill.logic.implies.converse.truth_table",
-                "title": "Построить или прочитать таблицу истинности",
-                "criterion": "Построить или прочитать таблицу истинности",
+                "id": "logic.conditionals.contrapositive",
+                "title": "Строить контрапозицию",
+                "criterion": "Переставить и отрицать обе части импликации без изменения содержания исходных условий.",
                 "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.converse",
-                  "ability_key": "truth_table"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.3–2.4, §2.8–2.9"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.connectives"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.equivalence"
+                  }
+                ]
               },
               {
-                "id": "skill.logic.implies.converse.compare",
-                "title": "Различить истинность прямого и обратного",
-                "criterion": "Различить истинность прямого и обратного",
+                "id": "logic.conditionals.compare",
+                "title": "Сравнивать истинность условных утверждений",
+                "criterion": "Проверить истинность исходного и преобразованных утверждений в заданной области, не считая обратное или противоположное следствием исходного.",
                 "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.converse",
-                  "ability_key": "compare"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.3–2.4, §2.8–2.9"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.connectives"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.equivalence"
+                  }
+                ]
               },
               {
-                "id": "skill.logic.implies.converse.apply",
-                "title": "Проверить обратное в конкретной области",
-                "criterion": "Проверить обратное в конкретной области",
+                "id": "logic.conditionals.negate",
+                "title": "Отрицать импликацию",
+                "criterion": "Получить условие, при котором импликация ложна, и отличить её отрицание от противоположного утверждения.",
                 "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.converse",
-                  "ability_key": "apply"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.3–2.4, §2.8–2.9"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.connectives"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.equivalence"
+                  }
+                ]
               },
               {
-                "id": "skill.logic.implies.inverse.recognize",
-                "title": "Распознать противоположное",
-                "criterion": "Распознать противоположное",
+                "id": "logic.conditionals.conditions",
+                "title": "Определять необходимые и достаточные условия",
+                "criterion": "Установить направление импликации для данных условий и обосновать, какое является необходимым, достаточным или равносильным.",
                 "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.inverse",
-                  "ability_key": "recognize"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.3–2.4, §2.8–2.9"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.connectives"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.equivalence"
+                  }
+                ]
               },
               {
-                "id": "skill.logic.implies.inverse.construct",
-                "title": "Отрицать обе части без перестановки",
-                "criterion": "Отрицать обе части без перестановки",
+                "id": "logic.conditionals.formalize",
+                "title": "Формализовать необходимые и достаточные условия",
+                "criterion": "Записать условное или двустороннее утверждение по словесному описанию без изменения направления следования.",
                 "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.inverse",
-                  "ability_key": "construct"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.implies.inverse.verbalize",
-                "title": "Сформулировать противоположное словами, точно сохранив содержание исходных атомов, числа, область, отрицания и порядок условия и следствия",
-                "criterion": "Сформулировать противоположное словами, точно сохранив содержание исходных атомов, числа, область, отрицания и порядок условия и следствия.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.inverse",
-                  "ability_key": "verbalize"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.implies.inverse.truth_table",
-                "title": "Построить или прочитать таблицу истинности",
-                "criterion": "Построить или прочитать таблицу истинности",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.inverse",
-                  "ability_key": "truth_table"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.implies.inverse.compare",
-                "title": "Отличить противоположное от отрицания импликации",
-                "criterion": "Отличить противоположное от отрицания импликации",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.inverse",
-                  "ability_key": "compare"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.implies.inverse.apply",
-                "title": "Проверить противоположное в контексте",
-                "criterion": "Проверить противоположное в контексте",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.inverse",
-                  "ability_key": "apply"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.implies.contrapositive.recognize",
-                "title": "Распознать контрапозицию",
-                "criterion": "Распознать контрапозицию",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.contrapositive",
-                  "ability_key": "recognize"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.implies.contrapositive.construct",
-                "title": "Переставить и отрицать обе части",
-                "criterion": "Переставить и отрицать обе части",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.contrapositive",
-                  "ability_key": "construct"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.implies.contrapositive.verbalize",
-                "title": "Сформулировать контрапозицию словами, точно сохранив содержание исходных атомов, числа, область, отрицания и порядок условия и следствия",
-                "criterion": "Сформулировать контрапозицию словами, точно сохранив содержание исходных атомов, числа, область, отрицания и порядок условия и следствия.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.contrapositive",
-                  "ability_key": "verbalize"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.implies.contrapositive.truth_table",
-                "title": "Построить или прочитать таблицу истинности",
-                "criterion": "Построить или прочитать таблицу истинности",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.contrapositive",
-                  "ability_key": "truth_table"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.implies.contrapositive.justify_equivalence",
-                "title": "Обосновать равносильность прямого и контрапозиции",
-                "criterion": "Обосновать равносильность прямого и контрапозиции",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.contrapositive",
-                  "ability_key": "justify_equivalence"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.implies.contrapositive.apply",
-                "title": "Применить контрапозицию для заключения",
-                "criterion": "Применить контрапозицию для заключения",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.contrapositive",
-                  "ability_key": "apply"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.implies.contrapositive.evaluate",
-                "title": "Вычислить истинность построенной контрапозиции на заданном наборе",
-                "criterion": "Вычислить истинность построенной контрапозиции на заданном наборе; Оценить истинность контрапозиции в заданной области с составными частями; Обосновать истинность и применимость контрапозиции в нетипичном контексте.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.contrapositive",
-                  "ability_key": "evaluate"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.implies.conditions.identify_necessary",
-                "title": "Определить необходимое условие",
-                "criterion": "Определить необходимое условие",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.conditions",
-                  "ability_key": "identify_necessary"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.implies.conditions.identify_sufficient",
-                "title": "Определить достаточное условие",
-                "criterion": "Определить достаточное условие",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.conditions",
-                  "ability_key": "identify_sufficient"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.implies.conditions.formalize",
-                "title": "Формализовать словесные условия",
-                "criterion": "Формализовать словесные условия",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.conditions",
-                  "ability_key": "formalize"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.implies.conditions.distinguish",
-                "title": "Различить необходимые, достаточные и равносильные условия",
-                "criterion": "Различить необходимые, достаточные и равносильные условия",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.conditions",
-                  "ability_key": "distinguish"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.implies.conditions.justify",
-                "title": "Обосновать классификацию",
-                "criterion": "Обосновать классификацию",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.conditions",
-                  "ability_key": "justify"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.implies.formula_equivalence.compare_tables",
-                "title": "Сравнить два простых истинностных столбца",
-                "criterion": "Сравнить два простых истинностных столбца; Проверить равносильность на всех допустимых наборах; Обосновать полноту проверки в ограниченной области.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.formula_equivalence",
-                  "ability_key": "compare_tables"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.implies.formula_equivalence.disprove",
-                "title": "Предъявить различающий набор",
-                "criterion": "Предъявить различающий набор; Самостоятельно найти набор, на котором формулы различаются; Обосновать контрнабор в нетипичной области.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.formula_equivalence",
-                  "ability_key": "disprove"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.implies.formula_equivalence.justify",
-                "title": "Объяснить совпадение столбцов",
-                "criterion": "Объяснить совпадение столбцов; Обосновать равносильность законами логики; Обосновать цепочку эквивалентных преобразований и ограничения.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.implies.formula_equivalence",
-                  "ability_key": "justify"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.3–2.4, §2.8–2.9"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.connectives"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.equivalence"
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "topic.logic.proof",
-            "title": "Доказательство и контрпример",
+            "id": "logic.topic.equivalence",
+            "title": "Логическая эквивалентность",
             "skills": [
               {
-                "id": "skill.logic.proof.direct_inference.read_inference_notation",
-                "title": "Различить посылки над чертой и заключение под чертой",
-                "criterion": "Различить посылки над чертой и заключение под чертой; Прочитать несколько связанных схем вывода; Объяснить структуру и область применения нетипичной схемы.",
+                "id": "logic.equivalence.check",
+                "title": "Проверять логическую эквивалентность",
+                "criterion": "Установить совпадение значений формул на всех допустимых наборах, отличая эквивалентность от истинности эквиваленции на одном наборе.",
                 "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.proof.direct_inference",
-                  "ability_key": "read_inference_notation"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.4–2.6, §2.8, §2.10"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.equivalence"
+                  }
+                ]
               },
               {
-                "id": "skill.logic.proof.direct_inference.apply_modus_ponens",
-                "title": "Из P⇒Q и P получить Q",
-                "criterion": "Из P⇒Q и P получить Q; Применить modus ponens с составными посылками в цепочке; Обосновать применимость в нетипичной схеме.",
+                "id": "logic.equivalence.disprove",
+                "title": "Опровергать логическую эквивалентность",
+                "criterion": "Предъявить допустимый набор значений, на котором сравниваемые формулы имеют разные значения.",
                 "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.proof.direct_inference",
-                  "ability_key": "apply_modus_ponens"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.4–2.6, §2.8, §2.10"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.equivalence"
+                  }
+                ]
               },
               {
-                "id": "skill.logic.proof.direct_inference.apply_modus_tollens",
-                "title": "Из P⇒Q и ¬Q получить ¬P",
-                "criterion": "Из P⇒Q и ¬Q получить ¬P; Применить modus tollens с составными посылками в цепочке; Обосновать применимость и корректность в нетипичной ситуации.",
+                "id": "logic.equivalence.rewrite",
+                "title": "Преобразовывать формулы законами логики",
+                "criterion": "Выполнить цепочку равносильных преобразований, обосновывая применённые законы, включая де Моргана и устранение импликации.",
                 "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.proof.direct_inference",
-                  "ability_key": "apply_modus_tollens"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.4–2.6, §2.8, §2.10"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.equivalence"
+                  }
+                ]
               },
               {
-                "id": "skill.logic.proof.counterexample",
-                "title": "Контрпример",
-                "criterion": "Опровергать всеобщность допустимым примером, отличать пример от доказательства",
+                "id": "logic.equivalence.contrapositive",
+                "title": "Обосновывать эквивалентность контрапозиции",
+                "criterion": "Показать равносильность импликации и её контрапозиции логическим преобразованием или полной таблицей.",
                 "validated": false,
-                "review_status": "needs_review",
-                "legacy_origin": {
-                  "elementary_id": "logic.proof.counterexample"
-                },
-                "origin": "KC: прежний элементарный критерий; проверить гранулярность",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.4–2.6, §2.8, §2.10"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.equivalence"
+                  }
+                ]
               },
               {
-                "id": "skill.logic.proof.valid_inference",
-                "title": "Корректность логического вывода",
-                "criterion": "Проверять, следует ли заключение из посылок по логической форме, независимо от фактической истинности отдельных утверждений.",
+                "id": "logic.equivalence.normal_forms",
+                "title": "Приводить формулы к нормальной форме",
+                "criterion": "Построить эквивалентную формулу в ДНФ или КНФ и проверить соответствие выбранной форме.",
                 "validated": false,
-                "review_status": "needs_review",
-                "legacy_origin": {
-                  "elementary_id": "logic.proof.valid_inference"
-                },
-                "origin": "KC: прежний элементарный критерий; проверить гранулярность",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.4–2.6, §2.8, §2.10"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.equivalence"
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "topic.logic.contradiction",
-            "title": "Доказательство от противного",
-            "skills": [
-              {
-                "id": "skill.logic.contradiction.negating_goal",
-                "title": "Отрицание цели",
-                "criterion": "Формулировать противоположное предположение и получать противоречие",
-                "validated": false,
-                "review_status": "needs_review",
-                "legacy_origin": {
-                  "elementary_id": "logic.contradiction.negating_goal"
-                },
-                "origin": "KC: прежний элементарный критерий; проверить гранулярность",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.contradiction.contrapositive_proof",
-                "title": "Контрапозиция",
-                "criterion": "Выбирать контрапозицию или противное, отличать методы",
-                "validated": false,
-                "review_status": "needs_review",
-                "legacy_origin": {
-                  "elementary_id": "logic.contradiction.contrapositive_proof"
-                },
-                "origin": "KC: прежний элементарный критерий; проверить гранулярность",
-                "sources": []
-              }
-            ]
-          },
-          {
-            "id": "topic.logic.quantifiers",
+            "id": "logic.topic.quantifiers",
             "title": "Кванторы",
             "skills": [
               {
-                "id": "skill.logic.quantifiers.quantification.identify_scope",
-                "title": "Выделить связанную переменную, область и предикат",
-                "criterion": "Выделить связанную переменную, область и предикат; не заменять элемент всем множеством.",
+                "id": "logic.quantifiers.scope",
+                "title": "Определять область действия кванторов",
+                "criterion": "Выделить связанные и свободные переменные, области квантификации и соответствующие предикаты.",
                 "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.quantifiers.quantification",
-                  "ability_key": "identify_scope"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.7, §2.9–2.10"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.quantifiers"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.predicates"
+                  }
+                ]
               },
               {
-                "id": "skill.logic.quantifiers.quantification.formalize",
-                "title": "Самостоятельно перевести словесное утверждение в формулу, сохранив квантор, область и точный предикат",
-                "criterion": "Самостоятельно перевести словесное утверждение в формулу, сохранив квантор, область и точный предикат.",
+                "id": "logic.quantifiers.formalize",
+                "title": "Формализовать кванторные утверждения",
+                "criterion": "Перевести словесное утверждение в формулу, сохранив область, порядок кванторов и предикат.",
                 "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.quantifiers.quantification",
-                  "ability_key": "formalize"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.7, §2.9–2.10"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.quantifiers"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.predicates"
+                  }
+                ]
               },
               {
-                "id": "skill.logic.quantifiers.quantification.interpret",
-                "title": "Прочитать формулу словами, не меняя смысл и область",
-                "criterion": "Прочитать формулу словами, не меняя смысл и область.",
+                "id": "logic.quantifiers.interpret",
+                "title": "Интерпретировать кванторные утверждения",
+                "criterion": "Передать смысл формулы словами без изменения области и порядка кванторов.",
                 "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.quantifiers.quantification",
-                  "ability_key": "interpret"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.7, §2.9–2.10"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.quantifiers"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.predicates"
+                  }
+                ]
               },
               {
-                "id": "skill.logic.quantifiers.quantification.evaluate",
-                "title": "Определить истинность кванторного утверждения в заданной области",
-                "criterion": "Определить истинность кванторного утверждения в заданной области.",
+                "id": "logic.quantifiers.evaluate",
+                "title": "Определять истинность кванторных утверждений",
+                "criterion": "Обосновать истинность или ложность с помощью свидетеля, контрпримера или аргумента о всех допустимых значениях.",
                 "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.quantifiers.quantification",
-                  "ability_key": "evaluate"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.7, §2.9–2.10"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.quantifiers"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.predicates"
+                  }
+                ]
               },
               {
-                "id": "skill.logic.quantifiers.quantification.justify_truth",
-                "title": "Предъявить свидетель или контрпример либо аргументировать всеобщность или отсутствие свидетеля",
-                "criterion": "Предъявить свидетель или контрпример либо аргументировать всеобщность или отсутствие свидетеля.",
+                "id": "logic.quantifiers.dependency",
+                "title": "Анализировать зависимость кванторных переменных",
+                "criterion": "Установить, от каких предыдущих переменных может зависеть свидетель существования, и объяснить влияние перестановки кванторов.",
                 "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.quantifiers.quantification",
-                  "ability_key": "justify_truth"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.7, §2.9–2.10"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.quantifiers"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.predicates"
+                  }
+                ]
               },
               {
-                "id": "skill.logic.quantifiers.quantification.witness_dependency",
-                "title": "Объяснить зависимость свидетеля от предыдущих переменных при нескольких кванторах",
-                "criterion": "Объяснить зависимость свидетеля от предыдущих переменных при нескольких кванторах.",
+                "id": "logic.quantifiers.negate",
+                "title": "Отрицать кванторные утверждения",
+                "criterion": "Построить равносильное отрицание, меняя кванторы, сохраняя области и порядок и корректно отрицая предикат.",
                 "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.quantifiers.quantification",
-                  "ability_key": "witness_dependency"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.quantifiers.negation.semantic_negation",
-                "title": "Сформулировать логическое отрицание естественным языком, отличая «не все» от «ни один»",
-                "criterion": "Сформулировать логическое отрицание естественным языком, отличая «не все» от «ни один».",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.quantifiers.negation",
-                  "ability_key": "semantic_negation"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.quantifiers.negation.dual_quantifier",
-                "title": "Заменять ∀ на ∃ и ∃ на ∀ при продвижении отрицания внутрь формулы",
-                "criterion": "Заменять ∀ на ∃ и ∃ на ∀ при продвижении отрицания внутрь формулы.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.quantifiers.negation",
-                  "ability_key": "dual_quantifier"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.quantifiers.negation.preserve_scope",
-                "title": "Сохранять переменные, области и порядок кванторов при отрицании",
-                "criterion": "Сохранять переменные, области и порядок кванторов при отрицании.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.quantifiers.negation",
-                  "ability_key": "preserve_scope"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.quantifiers.negation.negate_predicate",
-                "title": "Точно отрицать предикат, учитывая границы и логические связки",
-                "criterion": "Точно отрицать предикат, учитывая границы и логические связки.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.quantifiers.negation",
-                  "ability_key": "negate_predicate"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
-              },
-              {
-                "id": "skill.logic.quantifiers.negation.construct_negation",
-                "title": "Самостоятельно построить целую формулу отрицания и согласовать её со словесным смыслом",
-                "criterion": "Самостоятельно построить целую формулу отрицания и согласовать её со словесным смыслом.",
-                "validated": false,
-                "review_status": "carried_forward",
-                "legacy_origin": {
-                  "elementary_id": "logic.quantifiers.negation",
-                  "ability_key": "construct_negation"
-                },
-                "origin": "KC: перенесённый критерий",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.7, §2.9–2.10"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.quantifiers"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.predicates"
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "topic.logic.induction",
+            "id": "logic.topic.inference",
+            "title": "Логический вывод",
+            "skills": [
+              {
+                "id": "logic.inference.read",
+                "title": "Интерпретировать схему вывода",
+                "criterion": "Выделить посылки и заключение, отличая истинность отдельного утверждения от корректности схемы.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.11"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.inference"
+                  }
+                ]
+              },
+              {
+                "id": "logic.inference.modus_ponens",
+                "title": "Применять modus ponens",
+                "criterion": "Получить следствие из импликации и подтверждённого условия, проверив соответствие посылок.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.11"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.inference"
+                  }
+                ]
+              },
+              {
+                "id": "logic.inference.modus_tollens",
+                "title": "Применять modus tollens",
+                "criterion": "Получить отрицание условия из импликации и отрицания её следствия.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.11"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.inference"
+                  }
+                ]
+              },
+              {
+                "id": "logic.inference.validate",
+                "title": "Проверять корректность логического вывода",
+                "criterion": "Обосновать следование заключения из посылок или предъявить набор, где посылки истинны, а заключение ложно.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.11"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.inference"
+                  }
+                ]
+              },
+              {
+                "id": "logic.inference.fallacy",
+                "title": "Распознавать ошибочные схемы вывода",
+                "criterion": "Объяснить, почему подтверждение следствия или отрицание основания не позволяет получить заявленное заключение.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §2.11"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.logic.inference"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "logic.topic.direct_proof",
+            "title": "Прямое доказательство",
+            "skills": [
+              {
+                "id": "logic.direct_proof.setup",
+                "title": "Выделять предпосылки и цель доказательства",
+                "criterion": "Сформулировать допущения, область произвольных объектов и требуемое заключение.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §4.1–4.3, §5.3, §7.1–7.2"
+                  }
+                ]
+              },
+              {
+                "id": "logic.direct_proof.definitions",
+                "title": "Применять определения в доказательстве",
+                "criterion": "Раскрыть нужные определения для получения допустимых предпосылок или установления цели.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §4.1–4.3, §5.3, §7.1–7.2"
+                  }
+                ]
+              },
+              {
+                "id": "logic.direct_proof.construct",
+                "title": "Строить прямое доказательство",
+                "criterion": "Вывести требуемое заключение из предпосылок последовательностью обоснованных шагов без предположения самого заключения.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §4.1–4.3, §5.3, §7.1–7.2"
+                  }
+                ]
+              },
+              {
+                "id": "logic.direct_proof.biconditional",
+                "title": "Доказывать равносильность утверждений",
+                "criterion": "Обосновать оба направления импликации либо замкнутую цепочку импликаций для нескольких утверждений.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §4.1–4.3, §5.3, §7.1–7.2"
+                  }
+                ]
+              },
+              {
+                "id": "logic.direct_proof.review",
+                "title": "Проверять математическое доказательство",
+                "criterion": "Выявить необоснованные переходы, потерянные ограничения или круговое рассуждение и объяснить, что требуется исправить.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §4.1–4.3, §5.3, §7.1–7.2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "logic.topic.contrapositive_proof",
+            "title": "Доказательство контрапозицией",
+            "skills": [
+              {
+                "id": "logic.contrapositive_proof.choose",
+                "title": "Выбирать метод контрапозиции",
+                "criterion": "Объяснить, почему доказательство контрапозиции устанавливает исходную импликацию, отличая его от доказательства от противного.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §5.1"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.contrapositive"
+                  }
+                ]
+              },
+              {
+                "id": "logic.contrapositive_proof.construct",
+                "title": "Доказывать контрапозицией",
+                "criterion": "Вывести отрицание исходного условия из отрицания следствия с соблюдением исходной области.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §5.1"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.contrapositive"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "logic.topic.contradiction",
+            "title": "Доказательство от противного",
+            "skills": [
+              {
+                "id": "logic.contradiction.assume",
+                "title": "Формулировать предположение от противного",
+                "criterion": "Отрицать доказываемое утверждение, сохраняя заданные предпосылки и область.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §6.1–6.3"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.contradiction"
+                  }
+                ]
+              },
+              {
+                "id": "logic.contradiction.derive",
+                "title": "Получать противоречие",
+                "criterion": "Вывести несовместимые утверждения или противоречие известному факту из предположения от противного.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §6.1–6.3"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.contradiction"
+                  }
+                ]
+              },
+              {
+                "id": "logic.contradiction.conclude",
+                "title": "Завершать доказательство от противного",
+                "criterion": "Объяснить, почему полученное противоречие исключает предположение и устанавливает требуемое утверждение.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §6.1–6.3"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.contradiction"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "logic.topic.counterexample",
+            "title": "Контрпример и опровержение",
+            "skills": [
+              {
+                "id": "logic.counterexample.construct",
+                "title": "Опровергать всеобщность контрпримером",
+                "criterion": "Предъявить объект из заданной области, удовлетворяющий предпосылкам и нарушающий заключение.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §9.1–9.3"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.counterexample"
+                  }
+                ]
+              },
+              {
+                "id": "logic.counterexample.disprove_existence",
+                "title": "Опровергать утверждение существования",
+                "criterion": "Обосновать отсутствие любого допустимого свидетеля, а не только неудачу отдельных поисков.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §9.1–9.3"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.counterexample"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "logic.topic.cases",
+            "title": "Доказательство по случаям",
+            "skills": [
+              {
+                "id": "logic.cases.partition",
+                "title": "Выделять случаи доказательства",
+                "criterion": "Построить исчерпывающий набор случаев и обосновать полноту разбиения области.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §4.4–4.5"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.cases"
+                  }
+                ]
+              },
+              {
+                "id": "logic.cases.prove",
+                "title": "Доказывать по случаям",
+                "criterion": "Получить требуемое заключение в каждом допустимом случае и сделать общий вывод.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §4.4–4.5"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.cases"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "logic.topic.existence",
+            "title": "Доказательство существования и единственности",
+            "skills": [
+              {
+                "id": "logic.existence.witness",
+                "title": "Доказывать существование конструктивно",
+                "criterion": "Предъявить допустимый объект и проверить все требуемые свойства.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §7.3–7.4"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.constructive"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.nonconstructive"
+                  }
+                ]
+              },
+              {
+                "id": "logic.existence.nonconstructive",
+                "title": "Доказывать существование неконструктивно",
+                "criterion": "Обосновать существование без предъявления конкретного объекта, явно указав аргумент, гарантирующий существование.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §7.3–7.4"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.constructive"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.nonconstructive"
+                  }
+                ]
+              },
+              {
+                "id": "logic.existence.uniqueness",
+                "title": "Доказывать единственность",
+                "criterion": "Показать, что любые два допустимых объекта с требуемыми свойствами совпадают, либо исключить все альтернативы.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §7.3–7.4"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.constructive"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.nonconstructive"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "logic.topic.induction",
             "title": "Математическая индукция",
             "skills": [
               {
-                "id": "skill.logic.induction.base_step",
-                "title": "База и переход",
-                "criterion": "Доказывать начальный случай и переход для произвольного n",
+                "id": "logic.induction.statement",
+                "title": "Формулировать индукционное утверждение",
+                "criterion": "Выбрать утверждение P(n), область индексов и корректный начальный индекс.",
                 "validated": false,
-                "review_status": "needs_review",
-                "legacy_origin": {
-                  "elementary_id": "logic.induction.base_step"
-                },
-                "origin": "KC: прежний элементарный критерий; проверить гранулярность",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §10.1–10.2"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.induction"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.strong_induction"
+                  }
+                ]
               },
               {
-                "id": "skill.logic.induction.proposition_choice",
-                "title": "Выбор утверждения",
-                "criterion": "Формулировать подходящее индукционное утверждение и область индексов",
+                "id": "logic.induction.base",
+                "title": "Доказывать базу индукции",
+                "criterion": "Проверить необходимые начальные случаи для выбранной схемы индукции.",
                 "validated": false,
-                "review_status": "needs_review",
-                "legacy_origin": {
-                  "elementary_id": "logic.induction.proposition_choice"
-                },
-                "origin": "KC: прежний элементарный критерий; проверить гранулярность",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §10.1–10.2"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.induction"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.strong_induction"
+                  }
+                ]
+              },
+              {
+                "id": "logic.induction.step",
+                "title": "Доказывать индукционный переход",
+                "criterion": "Для произвольного допустимого n вывести P(n+1) из P(n), не предполагая требуемое заключение.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §10.1–10.2"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.induction"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.strong_induction"
+                  }
+                ]
+              },
+              {
+                "id": "logic.induction.strong",
+                "title": "Применять сильную индукцию",
+                "criterion": "Вывести следующий случай из совокупности допустимых предыдущих случаев, обеспечив достаточную базу.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §10.1–10.2"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.induction"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.strong_induction"
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "topic.logic.well_ordering",
+            "id": "logic.topic.well_ordering",
             "title": "Принцип хорошей упорядоченности",
             "skills": [
               {
-                "id": "skill.logic.well_ordering.least_element_principle",
-                "title": "Применение принципа наименьшего элемента",
-                "criterion": "Указать множество допустимых целых, обосновать непустоту, выбрать наименьший элемент и использовать его минимальность.",
+                "id": "logic.well_ordering.least",
+                "title": "Применять принцип наименьшего элемента",
+                "criterion": "Обосновать непустоту множества натуральных чисел или целых, ограниченных снизу, и использовать минимальность его элемента.",
                 "validated": false,
-                "review_status": "needs_review",
-                "legacy_origin": {
-                  "elementary_id": "logic.well_ordering.least_element_principle"
-                },
-                "origin": "KC: прежний элементарный критерий; проверить гранулярность",
-                "sources": []
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §10.3"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.strong_induction"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.descent"
+                  }
+                ]
+              },
+              {
+                "id": "logic.well_ordering.counterexample",
+                "title": "Доказывать методом наименьшего контрпримера",
+                "criterion": "Предположить существование контрпримера, выбрать наименьший и показать невозможность его минимальности или существования.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: переработка критериев; требуется ревью",
+                "sources": [
+                  {
+                    "url": "https://richardhammack.github.io/BookOfProof/",
+                    "locator": "Book of Proof 3.4, §10.3"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.strong_induction"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/discrete_math.json",
+                    "locator": "discrete.proof.descent"
+                  }
+                ]
               }
             ]
+          },
+          {
+            "id": "logic.topic.formal_logic",
+            "title": "Формальная логика",
+            "skills": []
           }
         ]
       },
@@ -4791,6 +5040,81 @@
     {
       "target_id": "sets.foundations.russell",
       "prerequisite_id": "sets.inclusion.membership",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.truth_tables.evaluate",
+      "prerequisite_id": "logic.connectives.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.truth_tables.construct",
+      "prerequisite_id": "logic.truth_tables.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.truth_tables.classify",
+      "prerequisite_id": "logic.truth_tables.construct",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.equivalence.check",
+      "prerequisite_id": "logic.truth_tables.construct",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.equivalence.contrapositive",
+      "prerequisite_id": "logic.conditionals.contrapositive",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.conditionals.negate",
+      "prerequisite_id": "logic.connectives.negate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.quantifiers.negate",
+      "prerequisite_id": "logic.quantifiers.scope",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.quantifiers.negate",
+      "prerequisite_id": "logic.connectives.negate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.contrapositive_proof.construct",
+      "prerequisite_id": "logic.conditionals.contrapositive",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.contradiction.derive",
+      "prerequisite_id": "logic.contradiction.assume",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.contradiction.conclude",
+      "prerequisite_id": "logic.contradiction.derive",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.cases.prove",
+      "prerequisite_id": "logic.cases.partition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.induction.base",
+      "prerequisite_id": "logic.induction.statement",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.induction.step",
+      "prerequisite_id": "logic.induction.statement",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.well_ordering.counterexample",
+      "prerequisite_id": "logic.well_ordering.least",
       "status": "candidate"
     }
   ],
