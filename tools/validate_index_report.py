@@ -203,7 +203,7 @@ def validate_exercise_registry(catalog):
     for file in sorted((ROOT/'exercises').rglob('*.json')):
         path=file.relative_to(ROOT).as_posix()
         if path=='exercises/manifest.json':continue  # legacy snapshot, not authoritative
-        require(re.fullmatch(r'exercises/(?:[A-Za-z0-9_-]+/)+[A-Za-z0-9_-]+\\.json',path) is not None,'invalid exercise bank path: '+path)
+        require(re.fullmatch(r'exercises/(?:[A-Za-z0-9_-]+/)+[A-Za-z0-9_-]+\.json',path) is not None,'invalid exercise bank path: '+path)
         bank=json.loads(file.read_text(encoding='utf-8'))
         if bank.get('package_type')=='knowledge_cartography_area_exercises':
             new_ids=validate_area_exercise_bank(bank,catalog)
