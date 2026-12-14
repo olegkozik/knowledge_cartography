@@ -152,19 +152,65 @@ def validate_area_exercise_bank(bank,catalog):
         validate_exercise_bank(spec,catalog,chapter,source)
     return seen
 
+def validate_flat_exercise_bank(bank, category_ids):
+    """New BOOK_PROTOCOL format; independent of any snapshot of skills."""
+    require(isinstance(bank, dict) and isinstance(bank.get('exercises'), list), 'missing exercises array')
+    require(bank.get('schema_version') in (1, '1.0'), 'unsupported exercise bank format')
+    sources = bank.get('sources', [])
+    require(isinstance(sources, list), 'invalid sources')
+    source_map = {s['source_id']: s for s in sources}
+    require(len(source_map) == len(sources), 'duplicate source metadata')
+    seen = set()
+    for e in bank['exercises']:
+        eid = e.get('exercise_id')
+        require(isinstance(eid, str) and eid.strip() and eid not in seen, 'invalid/duplicate exercise_id: ' + str(eid))
+        seen.add(eid)
+        sid = e.get('source_id') or bank.get('source_id')
+        chapter = e.get('chapter', bank.get('chapter'))
+        require(isinstance(sid, str) and sid.strip(), 'missing source_id: ' + eid)
+        require((type(chapter) is int and chapter > 0) or (isinstance(chapter, str) and chapter.strip()), 'missing chapter: ' + eid)
+        source = source_map.get(sid, {})
+        for key in ('author', 'edition'):
+            require(any(isinstance(x, str) and x.strip() for x in (e.get(key), source.get(key), bank.get(key))), 'missing ' + key + ': ' + eid)
+        require(any(isinstance(x, str) and x.strip() for x in (e.get('book'), source.get('book'), source.get('title'), bank.get('title'))), 'missing book title: ' + eid)
+        require(isinstance(e.get('source_ref'), str) and e['source_ref'].strip(), 'missing source locator: ' + eid)
+        cats = e.get('categories')
+        require(isinstance(cats, list) and all(isinstance(x, str) and x in category_ids for x in cats) and len(cats)==len(set(cats)), 'invalid categories: ' + eid)
+        topics = e.get('topics')
+        require(isinstance(topics, list) and all(isinstance(x, str) and x.strip() for x in topics), 'invalid topics: ' + eid)
+        require(type(e.get('difficulty')) is int and e['difficulty'] in (1,2,3), 'invalid difficulty: ' + eid)
+        require(isinstance(e.get('difficulty_basis'), str) and e['difficulty_basis'].strip(), 'missing difficulty basis: ' + eid)
+        for key in ('statement','answer','solution'):
+            require(key in e and (e[key] is None or isinstance(e[key], str)), 'invalid ' + key + ': ' + eid)
+        parts = e.get('parts')
+        require(isinstance(parts, list), 'invalid parts: ' + eid)
+        part_ids = set()
+        for part in parts:
+            pid = part.get('part_id')
+            require(isinstance(pid, str) and pid.strip() and pid not in part_ids, 'invalid/duplicate part ID: ' + eid)
+            part_ids.add(pid)
+            require(type(part.get('difficulty')) is int and 1 <= part['difficulty'] <= e['difficulty'], 'invalid part difficulty: ' + eid)
+            require(isinstance(part.get('difficulty_basis'), str) and part['difficulty_basis'].strip(), 'missing part difficulty basis: ' + eid)
+            for key in ('statement','answer','solution'):
+                require(key in part and (part[key] is None or isinstance(part[key], str)), 'invalid part ' + key + ': ' + eid)
+    return seen
+
 def validate_exercise_registry(catalog):
-    registry=json.loads((ROOT/'exercises/manifest.json').read_text(encoding='utf-8'))
-    require(registry.get('package_type')=='knowledge_cartography_exercise_registry' and registry.get('schema_version')==1,'wrong exercise registry')
-    ids=set();paths={};areas=set()
-    for entry in registry['areas']:
-        path=entry['path']
-        require(re.fullmatch(r'exercises/[A-Za-z0-9_-]+/[A-Za-z0-9_-]+\.json',path) is not None,'invalid area exercise path')
-        require(path not in paths and entry['area_id'] not in areas,'duplicate bank path or area')
-        bank=json.loads((ROOT/path).read_text(encoding='utf-8'))
-        require(bank['area_id']==entry['area_id'] and bank['domain_id']==entry['domain_id'],'exercise registry mismatch')
-        new_ids=validate_area_exercise_bank(bank,catalog)
-        require(not ids & new_ids,'duplicate exercise across areas')
-        ids|=new_ids;paths[path]=bank;areas.add(entry['area_id'])
+    """Discover every JSON bank under exercises/<discipline>/, without a manifest."""
+    current=json.loads((ROOT/'data/skill-map-v2.json').read_text(encoding='utf-8'))
+    category_ids={c['id'] for c in current['discipline']['categories']}
+    ids=set();paths={}
+    for file in sorted((ROOT/'exercises').rglob('*.json')):
+        path=file.relative_to(ROOT).as_posix()
+        if path=='exercises/manifest.json':continue  # legacy snapshot, not authoritative
+        require(re.fullmatch(r'exercises/(?:[A-Za-z0-9_-]+/)+[A-Za-z0-9_-]+\\.json',path) is not None,'invalid exercise bank path: '+path)
+        bank=json.loads(file.read_text(encoding='utf-8'))
+        if bank.get('package_type')=='knowledge_cartography_area_exercises':
+            new_ids=validate_area_exercise_bank(bank,catalog)
+        else:
+            new_ids=validate_flat_exercise_bank(bank,category_ids)
+        require(not ids & new_ids,'duplicate exercise across banks: '+path)
+        ids|=new_ids;paths[path]=bank
     return paths
 
 def validate_bank_reference(idx,paths):

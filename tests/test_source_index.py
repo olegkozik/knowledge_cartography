@@ -16,3 +16,20 @@ class IndexTest(unittest.TestCase):
     def test_wrong_report_types(self):
         for d in ({'sections':[]},{'canonical_skills':[]},self.idx):
             with self.assertRaises(ValueError):validate_report(d,self.cat)
+
+import unittest
+from validate_index_report import validate_flat_exercise_bank
+
+class FlatBankTest(unittest.TestCase):
+    def fixture(self):
+        return {'schema_version':'1.0','source_id':'book','chapter':1,'title':'Book','author':'Author','edition':'1',
+                'exercises':[{'exercise_id':'book:1:1','source_ref':'p. 1','categories':['math.sets'],'topics':['Sets'],
+                              'difficulty':3,'difficulty_basis':'Find an idea','statement':'Problem','answer':'Answer',
+                              'solution':'Solution','parts':[]}]}
+    def test_flat_bank(self):
+        self.assertEqual(validate_flat_exercise_bank(self.fixture(),{'math.sets'}),{'book:1:1'})
+    def test_duplicate_unknown_category(self):
+        bank=self.fixture()
+        bank['exercises']*=2
+        with self.assertRaises(ValueError):validate_flat_exercise_bank(bank,{'math.sets'})
+        with self.assertRaises(ValueError):validate_flat_exercise_bank(self.fixture(),{'math.logic'})
