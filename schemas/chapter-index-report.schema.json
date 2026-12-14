@@ -754,6 +754,23 @@
               "type": "null"
             }
           ]
+        },
+        "difficulty": {
+          "enum": [
+            1,
+            2,
+            3
+          ]
+        },
+        "difficulty_basis": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "selection_note": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
         }
       },
       "required": [
@@ -894,6 +911,11 @@
           "items": {
             "$ref": "#/$defs/exercise_skill_link"
           }
+        },
+        "selection_note": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
         }
       },
       "required": [
