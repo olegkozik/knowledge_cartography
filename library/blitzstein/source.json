@@ -17,6 +17,18 @@
     {
       "label": "Конспект EN",
       "path": "course_notes.pdf"
+    },
+    {
+      "label": "Harvard STAT110 — 11 комплектов Strategic Practice и Homework с решениями; избранные решения учебника",
+      "url": "https://stat110.hsites.harvard.edu/strategic-practice-problems"
+    },
+    {
+      "label": "Justin Zhu — материалы семинаров STAT110, 2020",
+      "url": "https://justinthezhu.gitbook.io/stat110/"
+    },
+    {
+      "label": "Justin Zhu — задачи, решения семинаров и материалы R, 2018 (GitHub)",
+      "url": "https://github.com/anhnguyendepocen/Stat110Sections"
     }
   ],
   "video": [
