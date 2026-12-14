@@ -3167,7 +3167,7 @@
       {
         "id": "math.probability",
         "title": "Теория вероятностей",
-        "status": "carried_forward",
+        "status": "draft",
         "topics": [
           {
             "id": "topic.prob.space",
@@ -3262,6 +3262,24 @@
                   "ability_key": "translate_event_conditions"
                 },
                 "origin": "KC: перенесённый критерий",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.space.thinking.compare_models",
+                "title": "Сравнивать вероятностные модели",
+                "criterion": "Для одной ситуации построить две модели с различными предпосылками и объяснить различие вероятностей.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.space.thinking.partition",
+                "title": "Строить разбиение пространства",
+                "criterion": "Проверить попарную несовместность и полноту классов исходов.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
               }
             ]
@@ -3412,6 +3430,60 @@
                 },
                 "origin": "KC: перенесённый критерий",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.axioms.thinking.prove_complement",
+                "title": "Доказывать правило дополнения",
+                "criterion": "Вывести P(Aᶜ)=1−P(A) из нормировки и аддитивности.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.axioms.thinking.prove_monotonicity",
+                "title": "Доказывать монотонность вероятности",
+                "criterion": "Разложить B на A и B∖A при A⊆B и использовать неотрицательность.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.axioms.thinking.prove_inclusion",
+                "title": "Доказывать формулу включений–исключений",
+                "criterion": "Разложить объединение двух событий на непересекающиеся части.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.axioms.thinking.prove_union_bound",
+                "title": "Доказывать оценку вероятности объединения",
+                "criterion": "Получить верхнюю границу через дизъюнктное разбиение или индукцию.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.axioms.thinking.prove_empty",
+                "title": "Доказывать нулевую вероятность пустого события",
+                "criterion": "Использовать нормировку и аддитивность.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.axioms.thinking.continuity",
+                "title": "Доказывать непрерывность вероятности",
+                "criterion": "Для возрастающей последовательности событий использовать счётную аддитивность разностей; убывающий случай вывести дополнением.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
               }
             ]
           },
@@ -3495,6 +3567,24 @@
                   "ability_key": "check_counting_consistency"
                 },
                 "origin": "KC: перенесённый критерий",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.count.thinking.symmetry_test",
+                "title": "Проверять равновозможность",
+                "criterion": "Обосновать равные веса исходов механизмом опыта или симметрией, а не числом исходов.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.count.thinking.counter_model",
+                "title": "Строить неравновозможную модель",
+                "criterion": "Привести конечный пример, где подсчёт исходов без весов даёт неверную вероятность.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
               }
             ]
@@ -3592,6 +3682,42 @@
                   "ability_key": "construct_probability_tree"
                 },
                 "origin": "KC: перенесённый критерий",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.conditional.thinking.prove_chain",
+                "title": "Доказывать цепное правило",
+                "criterion": "Последовательно применить определение условной вероятности при положительных знаменателях.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.conditional.thinking.condition_space",
+                "title": "Интерпретировать условную меру",
+                "criterion": "Ограничить пространство событием положительной вероятности и нормировать веса.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.conditional.thinking.information_effect",
+                "title": "Исследовать влияние информации",
+                "criterion": "Сравнить P(A) и P(A",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.conditional.thinking.condition_counter",
+                "title": "Строить контрпримеры условной вероятности",
+                "criterion": "Построить модель, где дополнительное условие уменьшает вероятность, и модель, где увеличивает.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
               }
             ]
@@ -3703,6 +3829,42 @@
                 },
                 "origin": "KC: перенесённый критерий",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.independence.thinking.prove_complements",
+                "title": "Доказывать независимость дополнений",
+                "criterion": "Из P(AB)=P(A)P(B) вывести независимость A и Bᶜ.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.independence.thinking.pairwise_counter",
+                "title": "Различать попарную и совместную независимость контрпримером",
+                "criterion": "Построить три попарно независимых события и проверить нарушение совместной независимости.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.independence.thinking.conditional_independence",
+                "title": "Проверять условную независимость",
+                "criterion": "Сравнить условную совместную вероятность с произведением условных маргинальных при положительном условии.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.independence.thinking.conditioning_counter",
+                "title": "Исследовать изменение независимости при условии",
+                "criterion": "Построить пример независимых событий, становящихся зависимыми после обусловливания.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
               }
             ]
           },
@@ -3786,6 +3948,24 @@
                   "ability_key": "compute_geometric_probability"
                 },
                 "origin": "KC: перенесённый критерий",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.geometric.thinking.geometric_assumption",
+                "title": "Проверять геометрическую модель",
+                "criterion": "Обосновать меру и равномерность выбора, указать альтернативный механизм.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.geometric.thinking.geometric_counter",
+                "title": "Сравнивать механизмы случайного выбора",
+                "criterion": "Для одной геометрической задачи показать, как разные законы выбора меняют вероятность.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
               }
             ]
@@ -3883,6 +4063,15 @@
                   "ability_key": "verify_weight_normalization"
                 },
                 "origin": "KC: перенесённый критерий",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.total.thinking.prove_total",
+                "title": "Доказывать формулу полной вероятности",
+                "criterion": "Разбить событие по полной группе и применить аддитивность и правило умножения.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
               }
             ]
@@ -3998,6 +4187,33 @@
                     "locator": "с. 71"
                   }
                 ]
+              },
+              {
+                "id": "skill.prob.bayes.thinking.prove_bayes",
+                "title": "Доказывать теорему Байеса",
+                "criterion": "Выразить совместную вероятность двумя способами и нормировать по полной группе.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.bayes.thinking.base_rate",
+                "title": "Исследовать влияние базовой частоты",
+                "criterion": "При фиксированных условных вероятностях сравнить апостериорные вероятности для разных априорных.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.bayes.thinking.sequential",
+                "title": "Обновлять вероятность последовательно",
+                "criterion": "Использовать предыдущую апостериорную вероятность как новую априорную с корректным условным правдоподобием.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
               }
             ]
           },
@@ -4082,6 +4298,33 @@
                 },
                 "origin": "KC: перенесённый критерий",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.rv.thinking.transform",
+                "title": "Строить преобразование случайной величины",
+                "criterion": "Задать функцию от величины и определить прообразы событий.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.rv.thinking.quantile",
+                "title": "Находить квантиль",
+                "criterion": "Использовать обобщённую обратную функцию распределения с учётом скачков.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.rv.thinking.cdf_properties",
+                "title": "Обосновывать свойства функции распределения",
+                "criterion": "Вывести монотонность, пределы и правую непрерывность из свойств вероятности.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
               }
             ]
           },
@@ -4165,6 +4408,51 @@
                   "ability_key": "distinguish_mean_guarantee"
                 },
                 "origin": "KC: перенесённый критерий",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.expectation.thinking.prove_linearity",
+                "title": "Доказывать линейность ожидания",
+                "criterion": "Вывести формулу для интегрируемых величин из суммы или интеграла без предположения независимости.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.expectation.thinking.indicator",
+                "title": "Применять метод индикаторов",
+                "criterion": "Представить счётчик суммой индикаторов и вычислить ожидание.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.expectation.thinking.prove_indicator",
+                "title": "Доказывать формулу ожидания индикатора",
+                "criterion": "Получить E[1_A]=P(A) из двухточечного распределения.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.expectation.thinking.expectation_counter",
+                "title": "Исследовать смысл ожидания",
+                "criterion": "Построить распределение, где ожидание не принадлежит множеству возможных значений.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.expectation.thinking.existence",
+                "title": "Проверять существование ожидания",
+                "criterion": "Проверить интегрируемость абсолютного значения, не подменяя её главным значением.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
               }
             ]
@@ -4263,6 +4551,33 @@
                 },
                 "origin": "KC: перенесённый критерий",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.variance.thinking.prove_second",
+                "title": "Доказывать формулу дисперсии через второй момент",
+                "criterion": "Раскрыть квадрат отклонения и применить линейность ожидания.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.variance.thinking.prove_scale",
+                "title": "Доказывать преобразование дисперсии",
+                "criterion": "Вывести Var(aX+b)=a²Var(X) при конечном втором моменте.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.variance.thinking.moments",
+                "title": "Вычислять начальные и центральные моменты",
+                "criterion": "Различать степени X и X−EX и проверять существование соответствующих моментов.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
               }
             ]
           },
@@ -4307,6 +4622,15 @@
                   "ability_key": "verify_trial_independence"
                 },
                 "origin": "KC: перенесённый критерий",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.bernoulli.thinking.bernoulli_model",
+                "title": "Проверять схему Бернулли",
+                "criterion": "Обосновать одинаковую вероятность успеха и совместную независимость испытаний.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
               }
             ]
@@ -4392,6 +4716,24 @@
                 },
                 "origin": "KC: перенесённый критерий",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.binomial.thinking.prove_binomial",
+                "title": "Выводить биномиальный закон",
+                "criterion": "Посчитать последовательности с k успехами и вероятность каждой.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.binomial.thinking.binomial_parameters",
+                "title": "Исследовать параметры биномиального закона",
+                "criterion": "Объяснить изменение среднего и дисперсии при изменении n и p.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
               }
             ]
           },
@@ -4476,6 +4818,24 @@
                 },
                 "origin": "KC: перенесённый критерий",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.geometric_dist.thinking.prove_geometric",
+                "title": "Выводить геометрический закон",
+                "criterion": "Представить первое наступление успеха как последовательность неудач и успех.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.geometric_dist.thinking.memoryless_discrete",
+                "title": "Доказывать отсутствие памяти геометрического закона",
+                "criterion": "Вычислить условную вероятность хвоста при положительном условии.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
               }
             ]
           },
@@ -4520,6 +4880,33 @@
                   "ability_key": "compute_density_interval"
                 },
                 "origin": "KC: перенесённый критерий",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.continuous.thinking.density_transform",
+                "title": "Выводить плотность преобразования",
+                "criterion": "Использовать функцию распределения или замену переменной с корректной областью.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.continuous.thinking.continuous_uniform",
+                "title": "Моделировать равномерным непрерывным законом",
+                "criterion": "Обосновать постоянную плотность на интервале и вычислить вероятность.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.continuous.thinking.pit",
+                "title": "Доказывать интегральное преобразование вероятности",
+                "criterion": "Для непрерывной строго возрастающей функции распределения вывести равномерность F(X).",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
               }
             ]
@@ -4605,6 +4992,15 @@
                 },
                 "origin": "KC: перенесённый критерий",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.gaussian.thinking.normal_standard",
+                "title": "Обосновывать стандартизацию нормального закона",
+                "criterion": "Преобразовать плотность при вычитании среднего и делении на положительное стандартное отклонение.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
               }
             ]
           },
@@ -4688,6 +5084,24 @@
                   "ability_key": "justify_exponential_memorylessness"
                 },
                 "origin": "KC: перенесённый критерий",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.exponential_dist.thinking.memoryless_continuous",
+                "title": "Доказывать отсутствие памяти показательного закона",
+                "criterion": "Использовать отношение хвостовых вероятностей.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.exponential_dist.thinking.hazard",
+                "title": "Интерпретировать интенсивность отказа",
+                "criterion": "Связать условную вероятность отказа за малый интервал с постоянной интенсивностью.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
               }
             ]
@@ -4773,6 +5187,24 @@
                 },
                 "origin": "KC: перенесённый критерий",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.lln.thinking.prove_weak",
+                "title": "Доказывать слабый закон больших чисел",
+                "criterion": "Для независимых одинаково распределённых величин с конечной дисперсией применить Чебышёва к среднему.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.lln.thinking.lln_conditions",
+                "title": "Проверять условия закона больших чисел",
+                "criterion": "Указать вид сходимости и достаточные предпосылки используемой версии.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
               }
             ]
           },
@@ -4856,6 +5288,24 @@
                   "ability_key": "construct_dependence_counterexample"
                 },
                 "origin": "KC: перенесённый критерий",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.joint.thinking.conditional_law",
+                "title": "Строить условное распределение",
+                "criterion": "Нормировать совместную массу или плотность по маргинальной при положительном знаменателе.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.joint.thinking.jacobian",
+                "title": "Преобразовывать совместную плотность",
+                "criterion": "Определить область и модуль якобиана обратного преобразования.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
               }
             ]
@@ -4954,6 +5404,24 @@
                 },
                 "origin": "KC: перенесённый критерий",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.cov.thinking.prove_var_sum",
+                "title": "Доказывать формулу дисперсии суммы",
+                "criterion": "Раскрыть квадрат и выразить смешанные члены через ковариации.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.cov.thinking.uncorrelated_counter",
+                "title": "Строить зависимые некоррелированные величины",
+                "criterion": "Предъявить совместный закон с нулевой ковариацией и проверить зависимость.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
               }
             ]
           },
@@ -5012,8 +5480,277 @@
                 },
                 "origin": "KC: перенесённый критерий",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.simulation.thinking.mc_error",
+                "title": "Оценивать ошибку Монте-Карло",
+                "criterion": "Вычислить стандартную ошибку среднего независимых симуляций при конечной дисперсии.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.simulation.thinking.mc_validate",
+                "title": "Проверять имитационную модель",
+                "criterion": "Сравнить с аналитическим частным случаем и объяснить расхождение.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
               }
             ]
+          },
+          {
+            "id": "topic.prob.conditional_expectation",
+            "title": "Условное математическое ожидание",
+            "skills": [
+              {
+                "id": "skill.prob.conditional_expectation.thinking.compute",
+                "title": "Вычислять условное ожидание",
+                "criterion": "Использовать условный закон при существующем ожидании.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.conditional_expectation.thinking.total",
+                "title": "Доказывать формулу полного ожидания",
+                "criterion": "Разбить сумму или интеграл по условным законам.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.conditional_expectation.thinking.variance",
+                "title": "Доказывать формулу полной дисперсии",
+                "criterion": "Разложить отклонение на условный остаток и отклонение условного среднего.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "topic.prob.inequalities",
+            "title": "Вероятностные неравенства",
+            "skills": [
+              {
+                "id": "skill.prob.inequalities.thinking.markov",
+                "title": "Доказывать неравенство Маркова",
+                "criterion": "Оценить неотрицательную величину снизу порогом, умноженным на индикатор.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.inequalities.thinking.chebyshev",
+                "title": "Доказывать неравенство Чебышёва",
+                "criterion": "Применить Маркова к квадрату отклонения.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.inequalities.thinking.jensen",
+                "title": "Применять неравенство Йенсена",
+                "criterion": "Проверить выпуклость и существование ожиданий и определить направление оценки.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "topic.prob.additional_distributions",
+            "title": "Другие дискретные и непрерывные распределения",
+            "skills": [
+              {
+                "id": "skill.prob.additional_distributions.thinking.poisson",
+                "title": "Моделировать пуассоновским законом",
+                "criterion": "Указать параметр, область значений и предпосылки модели.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.additional_distributions.thinking.hypergeometric",
+                "title": "Выводить гипергеометрический закон",
+                "criterion": "Подсчитать выборки без возвращения по числу успехов.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.additional_distributions.thinking.gamma",
+                "title": "Интерпретировать гамма-распределение",
+                "criterion": "Указать параметризацию, область и связь с суммой независимых показательных величин.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "topic.prob.convergence",
+            "title": "Сходимость случайных величин",
+            "skills": [
+              {
+                "id": "skill.prob.convergence.thinking.probability",
+                "title": "Проверять сходимость по вероятности",
+                "criterion": "Показать стремление вероятности отклонения больше любого положительного порога к нулю.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.convergence.thinking.distribution",
+                "title": "Проверять сходимость по распределению",
+                "criterion": "Проверить сходимость функций распределения в точках непрерывности предельной функции.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "topic.prob.clt",
+            "title": "Центральная предельная теорема",
+            "skills": [
+              {
+                "id": "skill.prob.clt.thinking.apply",
+                "title": "Применять центральную предельную теорему",
+                "criterion": "Проверить достаточные условия и стандартизировать сумму или среднее.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.clt.thinking.interpret",
+                "title": "Интерпретировать центральную предельную теорему",
+                "criterion": "Различать предельный закон стандартизированной суммы и закон отдельных слагаемых.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "topic.prob.measure",
+            "title": "Основы теории меры",
+            "skills": [
+              {
+                "id": "skill.prob.measure.thinking.sigma",
+                "title": "Проверять сигма-алгебру",
+                "criterion": "Проверить наличие пространства и замкнутость относительно дополнений и счётных объединений.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              },
+              {
+                "id": "skill.prob.measure.thinking.measurable",
+                "title": "Проверять измеримость случайной величины",
+                "criterion": "Проверить принадлежность прообразов борелевских множеств сигма-алгебре.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется независимое ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "topic.prob.future_1",
+            "title": "Случайные процессы",
+            "skills": []
+          },
+          {
+            "id": "topic.prob.future_2",
+            "title": "Случайные блуждания",
+            "skills": []
+          },
+          {
+            "id": "topic.prob.future_3",
+            "title": "Цепи Маркова",
+            "skills": []
+          },
+          {
+            "id": "topic.prob.future_4",
+            "title": "Пуассоновские процессы",
+            "skills": []
+          },
+          {
+            "id": "topic.prob.future_5",
+            "title": "Процессы восстановления",
+            "skills": []
+          },
+          {
+            "id": "topic.prob.future_6",
+            "title": "Ветвящиеся процессы",
+            "skills": []
+          },
+          {
+            "id": "topic.prob.future_7",
+            "title": "Мартингалы",
+            "skills": []
+          },
+          {
+            "id": "topic.prob.future_8",
+            "title": "Броуновское движение",
+            "skills": []
+          },
+          {
+            "id": "topic.prob.future_9",
+            "title": "Гауссовские процессы",
+            "skills": []
+          },
+          {
+            "id": "topic.prob.future_10",
+            "title": "Стохастическое интегрирование",
+            "skills": []
+          },
+          {
+            "id": "topic.prob.future_11",
+            "title": "Стохастические дифференциальные уравнения",
+            "skills": []
+          },
+          {
+            "id": "topic.prob.future_12",
+            "title": "Многомерные распределения и копулы",
+            "skills": []
+          },
+          {
+            "id": "topic.prob.future_13",
+            "title": "Теория информации",
+            "skills": []
+          },
+          {
+            "id": "topic.prob.future_14",
+            "title": "Теория надёжности",
+            "skills": []
+          },
+          {
+            "id": "topic.prob.future_15",
+            "title": "Теория массового обслуживания",
+            "skills": []
+          },
+          {
+            "id": "topic.prob.future_16",
+            "title": "Теория больших уклонений",
+            "skills": []
           }
         ]
       },
