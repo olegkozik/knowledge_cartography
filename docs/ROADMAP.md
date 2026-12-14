@@ -6,7 +6,7 @@
 
 Открытые материалы:
 - [Официальная страница курса физфака МГУ](https://cmp.phys.msu.ru/ru/node/36).
-- [А. И. Чуличков — теория вероятностей, 13 лекций](https://teach-in.ru/course/probability-theory).
+- [А. И. Чуличков — теория вероятностей, 13 лекций](https://teach-in.ru/course/probability-theory); [плейлист YouTube, найденный владельцем](https://www.youtube.com/playlist?list=PLcsjsqLLSfNC8RI85YqAereyI9xCgv_7e) (альтернативная ссылка, воспроизведение не проверено).
 - [М. Л. Сердобольская — теория вероятностей и математическая статистика, 14 лекций](https://teach-in.ru/course/tvims); [семинары по теории вероятностей](https://teach-in.ru/course/teorver-seminars-serdobolskaya).
 - [Ю. П. Пытьев, И. А. Шишмарёв — учебник, 408 с. (PDF)](https://cmp.phys.msu.ru/sites/default/files/Pytiev%20Shishmarev%20Teotiya%20veroyatnostey%20i%20mat%20statistika%202010.pdf).
 - [М. Л. Сердобольская, А. И. Чуличков — пособие по решению задач, 172 с. (PDF)](https://cmp.phys.msu.ru/sites/default/files/00_Zadachnik.pdf).
