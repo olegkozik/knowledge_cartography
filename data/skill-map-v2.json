@@ -3129,6 +3129,336 @@
         "status": "draft",
         "topics": [
           {
+            "id": "analysis.topic.reals",
+            "title": "Действительные числа и полнота",
+            "skills": [
+              {
+                "id": "analysis.reals.s1",
+                "title": "Различать числовые системы",
+                "criterion": "Классифицировать числа и обосновать включения",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.reals.s2",
+                "title": "Применять свойства порядка",
+                "criterion": "Вывести неравенство с учётом знаков множителей",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.reals.s3",
+                "title": "Работать с модулем",
+                "criterion": "Перевести ограничение модуля в двойное неравенство",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.reals.s4",
+                "title": "Доказывать неравенство треугольника",
+                "criterion": "Вывести оценку модуля суммы из порядка",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.reals.s5",
+                "title": "Формулировать аксиому полноты",
+                "criterion": "Указать непустоту и ограниченность сверху",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.reals.s6",
+                "title": "Объяснять необходимость полноты",
+                "criterion": "Предъявить ограниченное рациональное множество без рационального супремума",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.reals.s7",
+                "title": "Доказывать свойство Архимеда",
+                "criterion": "Получить противоречие из существования верхней грани натуральных",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.reals.s8",
+                "title": "Доказывать плотность рациональных",
+                "criterion": "Использовать свойство Архимеда для выбора дроби между числами",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.reals.s9",
+                "title": "Доказывать принцип вложенных отрезков",
+                "criterion": "Построить общую точку через супремум левых концов",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.bounds",
+            "title": "Числовые множества, грани и супремум",
+            "skills": [
+              {
+                "id": "analysis.bounds.s1",
+                "title": "Определять ограниченность",
+                "criterion": "Предъявить границу или доказать её отсутствие",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.bounds.s2",
+                "title": "Находить верхнюю грань",
+                "criterion": "Проверить оценку для всех элементов",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.bounds.s3",
+                "title": "Находить нижнюю грань",
+                "criterion": "Проверить оценку снизу для всех элементов",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.bounds.s4",
+                "title": "Находить супремум",
+                "criterion": "Доказать верхнюю оценку и её минимальность",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.bounds.s5",
+                "title": "Находить инфимум",
+                "criterion": "Доказать нижнюю оценку и её максимальность",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.bounds.s6",
+                "title": "Различать максимум и супремум",
+                "criterion": "Проверить принадлежность грани множеству",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.bounds.s7",
+                "title": "Использовать приближение супремума",
+                "criterion": "Для любого положительного эпсилон найти элемент выше sup−ε",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.functions",
+            "title": "Функции и их свойства",
+            "skills": [
+              {
+                "id": "analysis.functions.s1",
+                "title": "Определять область задания",
+                "criterion": "Учесть все ограничения выражения",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.functions.s2",
+                "title": "Находить образ функции",
+                "criterion": "Обосновать достижимость и исключение значений",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.functions.s3",
+                "title": "Читать график",
+                "criterion": "Восстановить значения и свойства по координатам",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.functions.s4",
+                "title": "Строить кусочную функцию",
+                "criterion": "Согласовать формулы и границы частей",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.functions.s5",
+                "title": "Проверять чётность",
+                "criterion": "Проверить симметрию области и равенство f(−x)=f(x)",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.functions.s6",
+                "title": "Проверять периодичность",
+                "criterion": "Найти ненулевой период и проверить сдвиг области",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.functions.s7",
+                "title": "Проверять монотонность",
+                "criterion": "Сравнить значения для произвольных упорядоченных аргументов",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.functions.s8",
+                "title": "Проверять инъективность",
+                "criterion": "Вывести равенство аргументов из равенства значений или дать контрпример",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.functions.s9",
+                "title": "Строить обратную функцию",
+                "criterion": "Указать область обратимости и проверить композиции",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.functions.s10",
+                "title": "Строить композицию",
+                "criterion": "Определить допустимые аргументы обеих функций",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.elementary",
+            "title": "Элементарные функции",
+            "skills": [
+              {
+                "id": "analysis.elementary.s1",
+                "title": "Исследовать степенную функцию",
+                "criterion": "Указать область и характер изменения при заданном показателе",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.elementary.s2",
+                "title": "Исследовать многочлен",
+                "criterion": "Найти нули и знак на интервалах",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.elementary.s3",
+                "title": "Исследовать рациональную функцию",
+                "criterion": "Указать исключённые точки и сокращения",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.elementary.s4",
+                "title": "Исследовать экспоненту",
+                "criterion": "Связать основание с монотонностью и диапазоном",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.elementary.s5",
+                "title": "Исследовать логарифм",
+                "criterion": "Указать область и связь с обратной экспонентой",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.elementary.s6",
+                "title": "Исследовать тригонометрические функции",
+                "criterion": "Определить период, нули и знак",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.elementary.s7",
+                "title": "Работать с обратными тригонометрическими функциями",
+                "criterion": "Выбрать главную ветвь и диапазон",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.elementary.s8",
+                "title": "Преобразовывать графики",
+                "criterion": "Обосновать сдвиг, отражение и масштабирование",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
             "id": "analysis.topic.sequences",
             "title": "Числовые последовательности",
             "skills": [
@@ -3159,8 +3489,2100 @@
                     "locator": "Book of Proof 3.4, §1.1, упражнение 22 (контекст применения)"
                   }
                 ]
+              },
+              {
+                "id": "analysis.sequences.s1",
+                "title": "Вычислять члены последовательности",
+                "criterion": "Получить заданные члены из правила и начальных данных",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.sequences.s2",
+                "title": "Представлять последовательность графически",
+                "criterion": "Изобразить точки с натуральными индексами без непрерывной интерполяции",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.sequences.s3",
+                "title": "Проверять ограниченность последовательности",
+                "criterion": "Найти общие границы или опровергнуть их существование",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.sequences.s4",
+                "title": "Проверять монотонность последовательности",
+                "criterion": "Сравнить соседние члены для всех индексов",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.sequences.s5",
+                "title": "Исследовать арифметическую прогрессию",
+                "criterion": "Вывести формулу члена из постоянной разности",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.sequences.s6",
+                "title": "Исследовать геометрическую прогрессию",
+                "criterion": "Вывести формулу члена из постоянного множителя",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
               }
             ]
+          },
+          {
+            "id": "analysis.topic.seq_limit",
+            "title": "Предел последовательности",
+            "skills": [
+              {
+                "id": "analysis.seq_limit.s1",
+                "title": "Формулировать определение предела",
+                "criterion": "Записать кванторы ε и N в правильном порядке",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.seq_limit.s2",
+                "title": "Интерпретировать сходимость",
+                "criterion": "Объяснить попадание всего хвоста в любую окрестность",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.seq_limit.s3",
+                "title": "Доказывать предел по определению",
+                "criterion": "Для произвольного ε выбрать N и доказать оценку",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.seq_limit.s4",
+                "title": "Доказывать единственность предела",
+                "criterion": "Разделить предполагаемые разные пределы непересекающимися окрестностями",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.seq_limit.s5",
+                "title": "Доказывать ограниченность сходящейся последовательности",
+                "criterion": "Оценить хвост и конечный префикс",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.seq_limit.s6",
+                "title": "Вычислять пределы последовательностей",
+                "criterion": "Применить арифметику пределов с проверкой знаменателя",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.seq_limit.s7",
+                "title": "Доказывать правило суммы пределов",
+                "criterion": "Распределить допуск между слагаемыми",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.seq_limit.s8",
+                "title": "Применять теорему о зажатой последовательности",
+                "criterion": "Установить две оценки с общим пределом",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.seq_limit.s9",
+                "title": "Доказывать теорему о зажатой последовательности",
+                "criterion": "Получить общий ε-контроль из двух хвостов",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.seq_limit.s10",
+                "title": "Опровергать сходимость",
+                "criterion": "Предъявить фиксированный допуск или несовместимые подпоследовательности",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.monotone",
+            "title": "Монотонные последовательности",
+            "skills": [
+              {
+                "id": "analysis.monotone.s1",
+                "title": "Формулировать теорему о монотонной сходимости",
+                "criterion": "Указать монотонность и соответствующую ограниченность",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.monotone.s2",
+                "title": "Доказывать монотонную сходимость",
+                "criterion": "Использовать супремум или инфимум и его приближение",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.monotone.s3",
+                "title": "Применять теорему о монотонной сходимости",
+                "criterion": "Установить обе предпосылки",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.monotone.s4",
+                "title": "Исследовать рекуррентную сходимость",
+                "criterion": "Доказать инвариантный интервал и монотонность",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.monotone.s5",
+                "title": "Находить предел рекурсии",
+                "criterion": "После доказательства сходимости перейти к пределу в непрерывном правиле",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.monotone.s6",
+                "title": "Строить контрпримеры к ослаблению условий",
+                "criterion": "Показать расходящуюся монотонную или ограниченную последовательность",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.cauchy",
+            "title": "Подпоследовательности и критерий Коши",
+            "skills": [
+              {
+                "id": "analysis.cauchy.s1",
+                "title": "Строить подпоследовательность",
+                "criterion": "Задать строго возрастающие индексы",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.cauchy.s2",
+                "title": "Доказывать сохранение предела подпоследовательностью",
+                "criterion": "Связать индекс подпоследовательности с порогом исходной",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.cauchy.s3",
+                "title": "Применять Больцано–Вейерштрасса",
+                "criterion": "Проверить ограниченность и вывести существование сходящейся подпоследовательности",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.cauchy.s4",
+                "title": "Доказывать Больцано–Вейерштрасса",
+                "criterion": "Выбрать вложенные интервалы с бесконечным числом членов",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.cauchy.s5",
+                "title": "Формулировать критерий Коши",
+                "criterion": "Записать условие для всех пар индексов хвоста",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.cauchy.s6",
+                "title": "Доказывать критерий Коши",
+                "criterion": "Вывести необходимость и достаточность через полноту или сходящуюся подпоследовательность",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.cauchy.s7",
+                "title": "Применять критерий Коши",
+                "criterion": "Оценить разность произвольных поздних членов",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.limit",
+            "title": "Предел функции",
+            "skills": [
+              {
+                "id": "analysis.limit.s1",
+                "title": "Формулировать ε–δ определение",
+                "criterion": "Указать проколотую окрестность и порядок кванторов",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.limit.s2",
+                "title": "Доказывать предел по ε–δ",
+                "criterion": "Выбрать δ для произвольного ε и проверить оценку",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.limit.s3",
+                "title": "Вычислять односторонние пределы",
+                "criterion": "Ограничить аргумент нужной стороной",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.limit.s4",
+                "title": "Проверять существование двустороннего предела",
+                "criterion": "Сравнить оба односторонних предела",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.limit.s5",
+                "title": "Исследовать предел на бесконечности",
+                "criterion": "Выбрать порог аргумента для заданного допуска",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.limit.s6",
+                "title": "Исследовать бесконечный предел",
+                "criterion": "Выбрать окрестность для произвольной границы величины",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.limit.s7",
+                "title": "Применять арифметику пределов",
+                "criterion": "Проверить конечность и ненулевой предел знаменателя",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.limit.s8",
+                "title": "Устранять неопределённость алгебраически",
+                "criterion": "Преобразовать выражение в проколотой окрестности",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.limit.s9",
+                "title": "Применять критерий Гейне",
+                "criterion": "Связать предел функции с произвольными допустимыми последовательностями",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.limit.s10",
+                "title": "Доказывать критерий Гейне",
+                "criterion": "Использовать отрицание ε–δ условия для построения последовательности",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.limit.s11",
+                "title": "Применять замечательные пределы",
+                "criterion": "Привести выражение к известному пределу с допустимой заменой",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.limit.s12",
+                "title": "Опровергать существование предела",
+                "criterion": "Построить два пути приближения с разными результатами",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.infinitesimal",
+            "title": "Бесконечно малые и большие величины",
+            "skills": [
+              {
+                "id": "analysis.infinitesimal.s1",
+                "title": "Распознавать бесконечно малую",
+                "criterion": "Доказать стремление к нулю",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.infinitesimal.s2",
+                "title": "Распознавать бесконечно большую",
+                "criterion": "Проверить неограниченный рост модуля в предельном смысле",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.infinitesimal.s3",
+                "title": "Связывать обратные величины",
+                "criterion": "Проверить ненулевость и вывести соответствующий предел",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.infinitesimal.s4",
+                "title": "Доказывать свойства суммы бесконечно малых",
+                "criterion": "Применить оценку треугольника",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.infinitesimal.s5",
+                "title": "Доказывать свойство произведения",
+                "criterion": "Оценить произведение ограниченной и бесконечно малой величин",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.infinitesimal.s6",
+                "title": "Различать неопределённости",
+                "criterion": "Построить примеры разных пределов для одной неопределённой формы",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.asymptotic",
+            "title": "Асимптотические сравнения",
+            "skills": [
+              {
+                "id": "analysis.asymptotic.s1",
+                "title": "Проверять эквивалентность",
+                "criterion": "Найти предел отношения равный единице",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.asymptotic.s2",
+                "title": "Проверять малое o",
+                "criterion": "Доказать стремление отношения к нулю",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.asymptotic.s3",
+                "title": "Проверять большое O",
+                "criterion": "Найти постоянную равномерной оценки в окрестности",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.asymptotic.s4",
+                "title": "Сравнивать порядки роста",
+                "criterion": "Упорядочить функции по предельным отношениям",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.asymptotic.s5",
+                "title": "Заменять эквивалентные множители",
+                "criterion": "Обосновать сохранение предела произведения или отношения",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.asymptotic.s6",
+                "title": "Выявлять ошибку замены в сумме",
+                "criterion": "Построить пример сокращения ведущих членов",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.asymptotic.s7",
+                "title": "Получать ведущий член",
+                "criterion": "Выделить ненулевой главный член и оценить остаток",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.continuity",
+            "title": "Непрерывность функции",
+            "skills": [
+              {
+                "id": "analysis.continuity.s1",
+                "title": "Формулировать непрерывность в точке",
+                "criterion": "Связать предел со значением функции",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.continuity.s2",
+                "title": "Доказывать непрерывность по определению",
+                "criterion": "Выбрать δ для заданного ε",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.continuity.s3",
+                "title": "Проверять непрерывность на области",
+                "criterion": "Учитывать относительные окрестности граничных точек",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.continuity.s4",
+                "title": "Применять арифметику непрерывных функций",
+                "criterion": "Проверить область и ненулевой знаменатель",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.continuity.s5",
+                "title": "Доказывать непрерывность композиции",
+                "criterion": "Последовательно выбрать допуски для внешней и внутренней функций",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.continuity.s6",
+                "title": "Исследовать устранимый разрыв",
+                "criterion": "Найти конечный предел и значение продолжения",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.continuity.s7",
+                "title": "Исследовать скачок",
+                "criterion": "Вычислить различные конечные односторонние пределы",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.continuity.s8",
+                "title": "Исследовать разрыв второго рода",
+                "criterion": "Показать отсутствие хотя бы одного конечного одностороннего предела",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.continuity.s9",
+                "title": "Согласовывать кусочные функции",
+                "criterion": "Найти параметры равенства пределов и значения в точке склейки",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.continuous_properties",
+            "title": "Свойства непрерывных функций",
+            "skills": [
+              {
+                "id": "analysis.continuous_properties.s1",
+                "title": "Формулировать теорему о промежуточных значениях",
+                "criterion": "Указать непрерывность на отрезке и диапазон между концами",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.continuous_properties.s2",
+                "title": "Доказывать теорему о промежуточных значениях",
+                "criterion": "Использовать супремум множества или вложенные отрезки",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.continuous_properties.s3",
+                "title": "Применять теорему о корне",
+                "criterion": "Проверить смену знака и непрерывность",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.continuous_properties.s4",
+                "title": "Формулировать теорему о достижении экстремумов",
+                "criterion": "Указать компактный отрезок и непрерывность",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.continuous_properties.s5",
+                "title": "Доказывать достижение экстремумов",
+                "criterion": "Использовать ограниченность и сходящуюся подпоследовательность",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.continuous_properties.s6",
+                "title": "Доказывать ограниченность непрерывной функции на отрезке",
+                "criterion": "Получить противоречие через Больцано–Вейерштрасса",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.continuous_properties.s7",
+                "title": "Строить контрпримеры без компактности",
+                "criterion": "Предъявить непрерывную функцию без максимума или без ограниченности",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.continuous_properties.s8",
+                "title": "Обосновывать непрерывность обратной функции",
+                "criterion": "Использовать строгую монотонность и непрерывность на интервале",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.uniform",
+            "title": "Равномерная непрерывность",
+            "skills": [
+              {
+                "id": "analysis.uniform.s1",
+                "title": "Формулировать равномерную непрерывность",
+                "criterion": "Выбрать δ независимо от точки области",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.uniform.s2",
+                "title": "Различать обычную и равномерную непрерывность",
+                "criterion": "Сравнить порядок кванторов",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.uniform.s3",
+                "title": "Доказывать равномерную непрерывность",
+                "criterion": "Получить общую оценку разности значений",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.uniform.s4",
+                "title": "Опровергать равномерную непрерывность",
+                "criterion": "Найти пары сближающихся аргументов с разделёнными значениями",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.uniform.s5",
+                "title": "Доказывать теорему Кантора",
+                "criterion": "Использовать компактность и противоречие с непрерывностью",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.uniform.s6",
+                "title": "Применять условие Липшица",
+                "criterion": "Получить равномерный δ из постоянной Липшица",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.derivative",
+            "title": "Производная и дифференцируемость",
+            "skills": [
+              {
+                "id": "analysis.derivative.s1",
+                "title": "Интерпретировать производную",
+                "criterion": "Объяснить локальную скорость изменения",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.derivative.s2",
+                "title": "Формулировать определение производной",
+                "criterion": "Записать предел разностного отношения",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.derivative.s3",
+                "title": "Вычислять производную по определению",
+                "criterion": "Преобразовать разностное отношение и найти предел",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.derivative.s4",
+                "title": "Интерпретировать производную геометрически",
+                "criterion": "Связать её с наклоном касательной",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.derivative.s5",
+                "title": "Определять дифференцируемость",
+                "criterion": "Проверить существование конечной производной",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.derivative.s6",
+                "title": "Исследовать односторонние производные",
+                "criterion": "Сравнить соответствующие пределы",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.derivative.s7",
+                "title": "Доказывать непрерывность дифференцируемой функции",
+                "criterion": "Выразить приращение через разностное отношение",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.derivative.s8",
+                "title": "Строить непрерывную недифференцируемую функцию",
+                "criterion": "Проверить непрерывность и отсутствие производной",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.derivative.s9",
+                "title": "Интерпретировать производную физически",
+                "criterion": "Указать мгновенную скорость и единицы измерения",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.derivative.s10",
+                "title": "Восстанавливать локальное поведение функции",
+                "criterion": "Получить линейное приближение из значения и производной",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.derivative.s11",
+                "title": "Исследовать дифференцируемость кусочных функций",
+                "criterion": "Проверить непрерывность и односторонние производные в склейке",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.derivative.s12",
+                "title": "Различать локальные и глобальные свойства",
+                "criterion": "Показать почему производная в одной точке не определяет монотонность на интервале",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.derivative_rules",
+            "title": "Правила дифференцирования",
+            "skills": [
+              {
+                "id": "analysis.derivative_rules.s1",
+                "title": "Дифференцировать сумму",
+                "criterion": "Применить линейность производной",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.derivative_rules.s2",
+                "title": "Дифференцировать произведение",
+                "criterion": "Учесть оба слагаемых правила",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.derivative_rules.s3",
+                "title": "Дифференцировать частное",
+                "criterion": "Проверить ненулевость знаменателя",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.derivative_rules.s4",
+                "title": "Дифференцировать композицию",
+                "criterion": "Выделить внутреннюю функцию и применить цепное правило",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.derivative_rules.s5",
+                "title": "Дифференцировать обратную функцию",
+                "criterion": "Проверить обратимость и ненулевую производную",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.derivative_rules.s6",
+                "title": "Вычислять производные высших порядков",
+                "criterion": "Последовательно дифференцировать на допустимой области",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.derivative_rules.s7",
+                "title": "Доказывать правило произведения",
+                "criterion": "Разложить приращение и перейти к пределу",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.derivative_rules.s8",
+                "title": "Доказывать цепное правило",
+                "criterion": "Использовать линейные приближения и оценки остатков",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.differential",
+            "title": "Дифференциалы и приближения",
+            "skills": [
+              {
+                "id": "analysis.differential.s1",
+                "title": "Формулировать дифференциал",
+                "criterion": "Выделить линейную часть приращения",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.differential.s2",
+                "title": "Доказывать эквивалентность дифференцируемости и линейного приближения",
+                "criterion": "Разделить остаток на приращение и перейти к пределу",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.differential.s3",
+                "title": "Вычислять линейное приближение",
+                "criterion": "Подставить малое приращение в касательную",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.differential.s4",
+                "title": "Оценивать погрешность приближения",
+                "criterion": "Ограничить остаток при заданном диапазоне",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.differential.s5",
+                "title": "Сравнивать абсолютную и относительную погрешности",
+                "criterion": "Указать ненулевую базу и вычислить обе оценки",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.mvt",
+            "title": "Теоремы дифференциального исчисления",
+            "skills": [
+              {
+                "id": "analysis.mvt.s1",
+                "title": "Доказывать теорему Ферма",
+                "criterion": "Сравнить знаки односторонних разностных отношений в экстремуме",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.mvt.s2",
+                "title": "Доказывать теорему Ролля",
+                "criterion": "Использовать достижение экстремума и теорему Ферма",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.mvt.s3",
+                "title": "Доказывать теорему Лагранжа",
+                "criterion": "Вычесть секущую и применить Ролля",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.mvt.s4",
+                "title": "Применять теорему Лагранжа",
+                "criterion": "Проверить непрерывность и дифференцируемость и оценить приращение",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.mvt.s5",
+                "title": "Доказывать теорему Коши",
+                "criterion": "Построить вспомогательную функцию и применить Ролля",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.mvt.s6",
+                "title": "Применять правило Лопиталя",
+                "criterion": "Проверить форму неопределённости и условия применимости",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.mvt.s7",
+                "title": "Обосновывать правило Лопиталя для формы 0/0",
+                "criterion": "Использовать теорему Коши при подходящих предпосылках",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.mvt.s8",
+                "title": "Строить контрпримеры без условий теорем",
+                "criterion": "Указать нарушенную предпосылку и неверный вывод",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.mvt.s9",
+                "title": "Доказывать постоянство функции при нулевой производной",
+                "criterion": "Применить Лагранжа к произвольной паре точек",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.investigation",
+            "title": "Исследование функций",
+            "skills": [
+              {
+                "id": "analysis.investigation.s1",
+                "title": "Находить критические точки",
+                "criterion": "Учесть нули и отсутствие производной внутри области",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.investigation.s2",
+                "title": "Определять интервалы монотонности",
+                "criterion": "Исследовать знак производной",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.investigation.s3",
+                "title": "Классифицировать локальные экстремумы",
+                "criterion": "Проверить смену знака производной",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.investigation.s4",
+                "title": "Применять тест второй производной",
+                "criterion": "Проверить стационарность и ненулевой знак второй производной",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.investigation.s5",
+                "title": "Исследовать выпуклость",
+                "criterion": "Обосновать монотонность производной или знак второй производной",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.investigation.s6",
+                "title": "Находить точки перегиба",
+                "criterion": "Проверить изменение выпуклости",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.investigation.s7",
+                "title": "Находить вертикальные асимптоты",
+                "criterion": "Проверить бесконечный односторонний предел",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.investigation.s8",
+                "title": "Находить наклонные асимптоты",
+                "criterion": "Найти коэффициенты и проверить исчезновение разности",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.investigation.s9",
+                "title": "Строить график по исследованию",
+                "criterion": "Согласовать область, пределы, монотонность и выпуклость",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.investigation.s10",
+                "title": "Решать задачи оптимизации",
+                "criterion": "Построить целевую функцию и сравнить кандидатов с границами",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.taylor",
+            "title": "Формула Тейлора",
+            "skills": [
+              {
+                "id": "analysis.taylor.s1",
+                "title": "Строить многочлен Тейлора",
+                "criterion": "Вычислить коэффициенты по производным в центре",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.taylor.s2",
+                "title": "Различать формулы Тейлора и Маклорена",
+                "criterion": "Указать центр разложения",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.taylor.s3",
+                "title": "Формулировать остаток Пеано",
+                "criterion": "Указать порядок малого o и условия",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.taylor.s4",
+                "title": "Формулировать остаток Лагранжа",
+                "criterion": "Указать промежуточную точку и условия гладкости",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.taylor.s5",
+                "title": "Доказывать формулу Тейлора с остатком Лагранжа",
+                "criterion": "Применить повторно Ролля к вспомогательной функции",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.taylor.s6",
+                "title": "Оценивать остаток Тейлора",
+                "criterion": "Ограничить производную нужного порядка",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.taylor.s7",
+                "title": "Вычислять пределы разложениями",
+                "criterion": "Сохранить первый ненулевой член после сокращений",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.taylor.s8",
+                "title": "Исследовать локальное поведение по Тейлору",
+                "criterion": "Определить знак первого ненулевого члена и контролировать остаток",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.primitive",
+            "title": "Первообразная и неопределённый интеграл",
+            "skills": [
+              {
+                "id": "analysis.primitive.s1",
+                "title": "Формулировать определение первообразной",
+                "criterion": "Проверить равенство производной подынтегральной функции",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.primitive.s2",
+                "title": "Проверять первообразную",
+                "criterion": "Продифференцировать ответ",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.primitive.s3",
+                "title": "Доказывать отличие первообразных на константу",
+                "criterion": "Применить теорему о нулевой производной на интервале",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.primitive.s4",
+                "title": "Вычислять табличные интегралы",
+                "criterion": "Применить формулу с правильной областью",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.primitive.s5",
+                "title": "Использовать линейность интегрирования",
+                "criterion": "Разделить сумму и вынести постоянные множители",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.primitive.s6",
+                "title": "Учитывать связность области",
+                "criterion": "Указать независимые константы на разных интервалах",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.integration_methods",
+            "title": "Методы интегрирования",
+            "skills": [
+              {
+                "id": "analysis.integration_methods.s1",
+                "title": "Интегрировать заменой переменной",
+                "criterion": "Выбрать замену и преобразовать дифференциал",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.integration_methods.s2",
+                "title": "Обосновывать замену переменной",
+                "criterion": "Применить цепное правило к первообразной",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.integration_methods.s3",
+                "title": "Интегрировать по частям",
+                "criterion": "Выбрать множители и вычислить оставшийся интеграл",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.integration_methods.s4",
+                "title": "Выводить формулу интегрирования по частям",
+                "criterion": "Проинтегрировать правило произведения",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.integration_methods.s5",
+                "title": "Интегрировать рациональные функции",
+                "criterion": "Разложить на простейшие дроби",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.integration_methods.s6",
+                "title": "Интегрировать тригонометрические выражения",
+                "criterion": "Выбрать тождество или подстановку",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.integration_methods.s7",
+                "title": "Применять тригонометрическую подстановку",
+                "criterion": "Учесть область и обратное преобразование",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.integration_methods.s8",
+                "title": "Сравнивать методы интегрирования",
+                "criterion": "Обосновать выбор и проверить результат дифференцированием",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.riemann",
+            "title": "Определённый интеграл Римана",
+            "skills": [
+              {
+                "id": "analysis.riemann.s1",
+                "title": "Строить разбиение отрезка",
+                "criterion": "Указать упорядоченные узлы и мелкость",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.riemann.s2",
+                "title": "Строить интегральную сумму",
+                "criterion": "Выбрать метки и умножить значения на длины частей",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.riemann.s3",
+                "title": "Формулировать интегрируемость Римана",
+                "criterion": "Указать общий предел сумм при стремлении мелкости к нулю",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.riemann.s4",
+                "title": "Вычислять интеграл по суммам",
+                "criterion": "Получить предел сумм для простой функции",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.riemann.s5",
+                "title": "Строить суммы Дарбу",
+                "criterion": "Использовать инфимумы и супремумы на частях",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.riemann.s6",
+                "title": "Применять критерий Дарбу",
+                "criterion": "Найти разбиение с произвольно малой разностью сумм",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.riemann.s7",
+                "title": "Доказывать интегрируемость непрерывной функции",
+                "criterion": "Использовать равномерную непрерывность для оценки колебаний",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.riemann.s8",
+                "title": "Применять линейность и аддитивность",
+                "criterion": "Разбить интеграл по функциям и промежуткам",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.riemann.s9",
+                "title": "Оценивать интеграл",
+                "criterion": "Использовать порядок функций и длину интервала",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.riemann.s10",
+                "title": "Строить неинтегрируемую ограниченную функцию",
+                "criterion": "Показать ненулевой разрыв верхних и нижних сумм",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.ftc",
+            "title": "Основная теорема анализа",
+            "skills": [
+              {
+                "id": "analysis.ftc.s1",
+                "title": "Формулировать теорему о производной интеграла",
+                "criterion": "Указать непрерывность подынтегральной функции",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.ftc.s2",
+                "title": "Доказывать теорему о производной интеграла",
+                "criterion": "Оценить среднее значение на малом интервале через непрерывность",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.ftc.s3",
+                "title": "Доказывать формулу Ньютона–Лейбница",
+                "criterion": "Связать интеграл с первообразной и константой",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.ftc.s4",
+                "title": "Применять формулу Ньютона–Лейбница",
+                "criterion": "Вычислить разность значений первообразной",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.ftc.s5",
+                "title": "Дифференцировать интеграл с переменными пределами",
+                "criterion": "Применить основную теорему и цепное правило",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.ftc.s6",
+                "title": "Выполнять замену в определённом интеграле",
+                "criterion": "Преобразовать пределы и дифференциал",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.integral_apps",
+            "title": "Приложения интеграла",
+            "skills": [
+              {
+                "id": "analysis.integral_apps.s1",
+                "title": "Вычислять площадь между графиками",
+                "criterion": "Разбить область по пересечениям и интегрировать разность",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.integral_apps.s2",
+                "title": "Вычислять объём по сечениям",
+                "criterion": "Построить площадь сечения и проинтегрировать",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.integral_apps.s3",
+                "title": "Вычислять объём вращения",
+                "criterion": "Выбрать радиусы и корректные пределы",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.integral_apps.s4",
+                "title": "Вычислять длину гладкой кривой",
+                "criterion": "Проверить параметризацию и интегрировать скорость",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.integral_apps.s5",
+                "title": "Вычислять среднее значение функции",
+                "criterion": "Разделить интеграл на длину интервала",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.integral_apps.s6",
+                "title": "Моделировать накопление величины",
+                "criterion": "Связать плотность или скорость с интегралом и единицами",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.integral_apps.s7",
+                "title": "Выводить интегральную модель из сумм",
+                "criterion": "Построить приближённые суммы и объяснить предельный переход",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.improper",
+            "title": "Несобственные интегралы",
+            "skills": [
+              {
+                "id": "analysis.improper.s1",
+                "title": "Определять несобственный интеграл",
+                "criterion": "Выделить бесконечную границу или особую точку и записать предел",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.improper.s2",
+                "title": "Вычислять несобственный интеграл",
+                "criterion": "Вычислить предел усечённых интегралов",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.improper.s3",
+                "title": "Исследовать степенные интегралы",
+                "criterion": "Получить условия сходимости у нуля и бесконечности",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.improper.s4",
+                "title": "Применять признак сравнения",
+                "criterion": "Проверить неотрицательность и оценку на проблемном участке",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.improper.s5",
+                "title": "Применять предельное сравнение",
+                "criterion": "Проверить положительный конечный предел отношения",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.improper.s6",
+                "title": "Различать абсолютную и условную сходимость",
+                "criterion": "Исследовать интеграл модуля и исходный интеграл",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.improper.s7",
+                "title": "Различать сходимость и главное значение",
+                "criterion": "Проверить независимые пределы по обе стороны особенности",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.series",
+            "title": "Числовые ряды",
+            "skills": [
+              {
+                "id": "analysis.series.s1",
+                "title": "Формулировать сходимость ряда",
+                "criterion": "Определить предел частичных сумм",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.series.s2",
+                "title": "Доказывать необходимое условие сходимости",
+                "criterion": "Выразить член разностью соседних частичных сумм",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.series.s3",
+                "title": "Вычислять геометрический ряд",
+                "criterion": "Вывести сумму и проверить модуль знаменателя прогрессии",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.series.s4",
+                "title": "Исследовать ряд сравнением",
+                "criterion": "Проверить знаки и сравнить с известным рядом",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.series.s5",
+                "title": "Применять признак Даламбера",
+                "criterion": "Вычислить предел отношения модулей и учесть пограничный случай",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.series.s6",
+                "title": "Применять радикальный признак Коши",
+                "criterion": "Вычислить верхний предел корней модулей",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.series.s7",
+                "title": "Применять признак Лейбница",
+                "criterion": "Проверить убывание модулей к нулю и оценить остаток",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.series.s8",
+                "title": "Различать абсолютную и условную сходимость",
+                "criterion": "Проверить исходный ряд и ряд модулей",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.series.s9",
+                "title": "Доказывать признак сравнения",
+                "criterion": "Использовать монотонность и ограниченность частичных сумм",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.function_series",
+            "title": "Функциональные последовательности и ряды",
+            "skills": [
+              {
+                "id": "analysis.function_series.s1",
+                "title": "Находить поточечный предел",
+                "criterion": "Зафиксировать аргумент и вычислить предел",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.function_series.s2",
+                "title": "Формулировать равномерную сходимость",
+                "criterion": "Указать общий порог индекса для всей области",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.function_series.s3",
+                "title": "Проверять равномерную сходимость",
+                "criterion": "Оценить супремум ошибки",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.function_series.s4",
+                "title": "Опровергать равномерную сходимость",
+                "criterion": "Выбрать зависящие от индекса точки с ненулевой ошибкой",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.function_series.s5",
+                "title": "Применять признак Вейерштрасса",
+                "criterion": "Найти суммируемые числовые мажоранты",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.function_series.s6",
+                "title": "Доказывать непрерывность равномерного предела",
+                "criterion": "Разложить разность на три контролируемых слагаемых",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.function_series.s7",
+                "title": "Обосновывать почленное интегрирование",
+                "criterion": "Проверить равномерную сходимость на отрезке и оценить интеграл остатка",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.power_series",
+            "title": "Степенные ряды",
+            "skills": [
+              {
+                "id": "analysis.power_series.s1",
+                "title": "Находить радиус сходимости",
+                "criterion": "Применить формулу Коши–Адамара или отношение коэффициентов",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.power_series.s2",
+                "title": "Исследовать концы интервала сходимости",
+                "criterion": "Проверить каждый граничный ряд отдельно",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.power_series.s3",
+                "title": "Доказывать абсолютную сходимость внутри радиуса",
+                "criterion": "Сравнить с геометрической мажорантой",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.power_series.s4",
+                "title": "Дифференцировать степенной ряд",
+                "criterion": "Указать внутренность интервала и новый ряд",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.power_series.s5",
+                "title": "Интегрировать степенной ряд",
+                "criterion": "Указать область и константу",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.power_series.s6",
+                "title": "Различать ряд Тейлора и функцию",
+                "criterion": "Проверить стремление остатка к нулю или привести контрпример",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.multivariable",
+            "title": "Функции нескольких переменных",
+            "skills": [
+              {
+                "id": "analysis.multivariable.s1",
+                "title": "Определять область функции нескольких переменных",
+                "criterion": "Представить ограничения как множество точек",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.multivariable.s2",
+                "title": "Интерпретировать линии уровня",
+                "criterion": "Связать уравнение уровня с графиком функции",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.multivariable.s3",
+                "title": "Доказывать многомерный предел",
+                "criterion": "Оценить отклонение через норму вектора",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.multivariable.s4",
+                "title": "Опровергать многомерный предел",
+                "criterion": "Построить пути с разными пределами",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.multivariable.s5",
+                "title": "Проверять многомерную непрерывность",
+                "criterion": "Связать предел по всем направлениям со значением",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.multiderivative",
+            "title": "Дифференцирование нескольких переменных",
+            "skills": [
+              {
+                "id": "analysis.multiderivative.s1",
+                "title": "Вычислять частные производные",
+                "criterion": "Зафиксировать остальные координаты",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.multiderivative.s2",
+                "title": "Вычислять градиент и направленную производную",
+                "criterion": "Проверить дифференцируемость и единичное направление",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.multiderivative.s3",
+                "title": "Проверять полную дифференцируемость",
+                "criterion": "Оценить остаток относительно нормы приращения",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.multiderivative.s4",
+                "title": "Применять многомерное цепное правило",
+                "criterion": "Согласовать размеры матриц Якоби",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.multiderivative.s5",
+                "title": "Исследовать стационарные точки",
+                "criterion": "Решить уравнение градиента и проверить квадратичную форму Гессе",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.multiderivative.s6",
+                "title": "Строить контрпример достаточности частных производных",
+                "criterion": "Предъявить функцию с частными производными без полной дифференцируемости",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.multiple_integrals",
+            "title": "Кратные интегралы",
+            "skills": [
+              {
+                "id": "analysis.multiple_integrals.s1",
+                "title": "Задавать область кратного интегрирования",
+                "criterion": "Описать границы сечений и порядок переменных",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.multiple_integrals.s2",
+                "title": "Вычислять повторный интеграл",
+                "criterion": "Проверить условия перехода и последовательно интегрировать",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.multiple_integrals.s3",
+                "title": "Менять порядок интегрирования",
+                "criterion": "Переписать область без потери или добавления точек",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              },
+              {
+                "id": "analysis.multiple_integrals.s4",
+                "title": "Применять замену координат",
+                "criterion": "Преобразовать область и учесть модуль якобиана",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: авторский черновой критерий; требуется ревью",
+                "sources": []
+              }
+            ]
+          },
+          {
+            "id": "analysis.topic.future_1",
+            "title": "Метрические пространства",
+            "skills": []
+          },
+          {
+            "id": "analysis.topic.future_2",
+            "title": "Неявные функции и обратные отображения",
+            "skills": []
+          },
+          {
+            "id": "analysis.topic.future_3",
+            "title": "Интегралы, зависящие от параметра",
+            "skills": []
+          },
+          {
+            "id": "analysis.topic.future_4",
+            "title": "Криволинейные интегралы",
+            "skills": []
+          },
+          {
+            "id": "analysis.topic.future_5",
+            "title": "Поверхностные интегралы",
+            "skills": []
+          },
+          {
+            "id": "analysis.topic.future_6",
+            "title": "Векторный анализ",
+            "skills": []
+          },
+          {
+            "id": "analysis.topic.future_7",
+            "title": "Ряды Фурье",
+            "skills": []
+          },
+          {
+            "id": "analysis.topic.future_8",
+            "title": "Мера и интеграл Лебега",
+            "skills": []
           }
         ]
       },
