@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "source_id": "butuzov",
+  "title": "Математический анализ. Бутузов",
+  "section": "Математический анализ",
+  "section_order": 30,
+  "author": "Валентин Фёдорович Бутузов",
+  "materials": [
+    {
+      "label": "Лекции по математическому анализу. Часть I (PDF)",
+      "url": "https://math.phys.msu.ru/archive/2024_2025/28/Lecture_1.pdf"
+    },
+    {
+      "label": "Лекции по математическому анализу. Часть II (PDF)",
+      "url": "https://math.phys.msu.ru/archive/2016_2017/28/Lecture_2.pdf"
+    },
+    {
+      "label": "Лекции по математическому анализу. Часть III (PDF)",
+      "url": "https://math.phys.msu.ru/data/364/Butuzov_3_%281%29.pdf"
+    }
+  ],
+  "video": [
+    {
+      "label": "Математический анализ. Часть I (Teach-in, 22 лекции)",
+      "url": "https://teach-in.ru/course/mathan1"
+    },
+    {
+      "label": "Математический анализ. Часть II (Teach-in, 21 лекция; В. Ф. Бутузов и Е. Е. Букжалёв)",
+      "url": "https://teach-in.ru/course/mathan2"
+    },
+    {
+      "label": "Математический анализ. Часть III (Teach-in, 23 лекции)",
+      "url": "https://teach-in.ru/course/calculus-butuzov-part3"
+    }
+  ],
+  "chapters": {}
+}
