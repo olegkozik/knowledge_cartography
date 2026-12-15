@@ -24,5 +24,8 @@
       "label": "Видеокурс Harvard Stat 110 (YouTube)",
       "url": "https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo"
     }
-  ]
+  ],
+  "chapters": {
+    "1": "Вероятность и комбинаторика"
+  }
 }
