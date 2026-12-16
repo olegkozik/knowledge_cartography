@@ -4152,6 +4152,42 @@
                     "locator": "Кандидатный ориентир программы из KC v1: 5–6 классы с. 14–16; алгебра с. 41–44; геометрия с. 71 и далее; вероятность и статистика — соответствующий курс; построчное соответствие не подтверждено"
                   }
                 ]
+              },
+              {
+                "id": "geometry.area.equal_base_height",
+                "title": "Обосновывать отношения площадей через основания и высоты",
+                "criterion": "Для треугольников с общей высотой сравнить основания, с общим основанием — высоты; при равенстве площадей обосновать равенство соответствующих величин при ненулевом общем множителе.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.area.composite_figures; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Площади плоских фигур; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.area.incircle_area",
+                "title": "Связывать площадь треугольника с радиусом вписанной окружности",
+                "criterion": "Разбить треугольник от центра вписанной окружности на три треугольника общей высоты r и получить S=pr, где p — полупериметр; применять формулу для неизвестной величины.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.area.basic_formulas; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Площади плоских фигур; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
               }
             ]
           },
@@ -4202,6 +4238,42 @@
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра с. 14–17, геометрия с. 56–58, вероятность и статистика с. 83–85; построчное соответствие не подтверждено"
                   }
                 ]
+              },
+              {
+                "id": "geometry.basics.diagram_constraints",
+                "title": "Отделять условия от свойств рисунка",
+                "criterion": "Перенести данные задачи в обозначения; отличать заданную коллинеарность, порядок точек, равенство или перпендикулярность от визуального впечатления; выявить недостающие условия по допустимой конфигурации.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.basics.objects; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Точки, прямые, углы; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.basics.segment_additivity",
+                "title": "Учитывать порядок точек при вычислении отрезков",
+                "criterion": "Для коллинеарных точек установить, какая лежит между другими, и записать соответствующее равенство длин; различить внутреннее и внешнее деление.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.basics.measurements_properties; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Точки, прямые, углы; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
               }
             ]
           },
@@ -4250,6 +4322,24 @@
                   {
                     "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_ooo_frp_matematika-5-9_ugl.pdf",
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра с. 14–17, геометрия с. 56–58, вероятность и статистика с. 83–85; построчное соответствие не подтверждено"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.parallel.angle_converse",
+                "title": "Доказывать параллельность по углам",
+                "criterion": "Выделить одну секущую и соответствующую пару углов; установить равенство накрест лежащих или соответственных углов либо сумму односторонних 180° и применить обратный признак, не предполагая параллельность заранее.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.parallel.parallelism; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Параллельность и перпендикулярность; авторский критерий KC, не дословное соответствие"
                   }
                 ]
               }
@@ -4322,6 +4412,150 @@
                   {
                     "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_ooo_frp_matematika-5-9_ugl.pdf",
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра с. 14–17, геометрия с. 56–58, вероятность и статистика с. 83–85; построчное соответствие не подтверждено"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.triangles.existence",
+                "title": "Проверять существование треугольника по сторонам",
+                "criterion": "Проверить положительность трёх длин и строгое неравенство для наибольшей стороны; отделить вырожденный случай равенства от треугольника.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.triangles.angles_sides; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Треугольники и равенство; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.triangles.side_angle_order",
+                "title": "Связывать порядок сторон и противоположных углов",
+                "criterion": "Сопоставить каждой стороне противоположный угол и обосновать сравнение длин по сравнению углов либо наоборот; отличать это от равенства треугольников.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.triangles.angles_sides; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Треугольники и равенство; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.triangles.isosceles",
+                "title": "Применять прямой и обратный признаки равнобедренного треугольника",
+                "criterion": "По равным сторонам вывести равенство углов при основании или по равным углам установить равные стороны; корректно определить основание.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.triangles.congruence; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Треугольники и равенство; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.triangles.median_intersection",
+                "title": "Использовать точку пересечения медиан",
+                "criterion": "Установить, что медианы проходят через одну точку, и применить отношение 2:1, отсчитывая большую часть от вершины; восстановить нужные длины.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.triangles.special_lines; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Треугольники и равенство; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.triangles.bisector_ratio",
+                "title": "Использовать отношение отрезков на биссектрисе",
+                "criterion": "Для внутренней биссектрисы записать отношение частей противоположной стороны к отношению прилежащих сторон, соблюсти соответствие и найти неизвестный отрезок.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.triangles.special_lines; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Треугольники и равенство; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.triangles.perpendicular_bisectors",
+                "title": "Находить центр описанной окружности треугольника",
+                "criterion": "Использовать пересечение серединных перпендикуляров как точку, равноудалённую от вершин; определить её положение, в том числе вне тупоугольного треугольника.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.triangles.special_lines; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Треугольники и равенство; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.triangles.incenter",
+                "title": "Находить центр вписанной окружности треугольника",
+                "criterion": "Обосновать пересечение внутренних биссектрис как точку, равноудалённую от сторон; провести радиус перпендикулярно стороне.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.triangles.special_lines; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Треугольники и равенство; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.triangles.orthocenter",
+                "title": "Работать с ортоцентром",
+                "criterion": "Провести высоты к прямым, содержащим стороны; найти их пересечение и различить расположение ортоцентра для острого, прямого и тупого треугольников.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.triangles.special_lines; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Треугольники и равенство; авторский критерий KC, не дословное соответствие"
                   }
                 ]
               }
@@ -4404,6 +4638,150 @@
                     "locator": "Сопоставленный внешний ориентир: geo.circle.area; критерий KC самостоятельный"
                   }
                 ]
+              },
+              {
+                "id": "geometry.circle.chord_distance",
+                "title": "Связывать длину хорды и расстояние до центра",
+                "criterion": "Использовать перпендикуляр из центра к хорде для её деления пополам; сопоставить равные хорды и равные расстояния от центра.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.circle.elements_tangents; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Окружность и круг; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.circle.tangent_test",
+                "title": "Обосновывать касание прямой и окружности",
+                "criterion": "Проверить принадлежность точки окружности и перпендикулярность радиуса прямой в этой точке; применить равенство длин касательных из одной внешней точки.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.circle.elements_tangents; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Окружность и круг; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.circle.inscribed_arc",
+                "title": "Выбирать дугу для вписанного угла",
+                "criterion": "Выделить дугу, не содержащую вершину угла; связать её градусную меру с вписанным углом, включая угол, опирающийся на диаметр.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.circle.inscribed_angles_figures; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Окружность и круг; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.circle.chord_tangent_angle",
+                "title": "Находить угол между касательной и хордой",
+                "criterion": "Соотнести выбранный угол между лучом касательной и хордой с соответствующей дугой или вписанным углом; учесть дополнительный угол.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.circle.inscribed_angles_figures; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Окружность и круг; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.circle.cyclic_quadrilateral",
+                "title": "Доказывать вписанность четырёхугольника",
+                "criterion": "Для невырожденного выпуклого четырёхугольника применить сумму противоположных углов 180° или обратный признак через равные углы, опирающиеся на одну хорду; проверить расположение вершин.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.circle.inscribed_angles_figures; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Окружность и круг; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.circle.tangential_quadrilateral",
+                "title": "Использовать свойства описанного четырёхугольника",
+                "criterion": "Вывести равенство сумм противоположных сторон из равенства касательных из каждой вершины; применять необходимое условие без необоснованного обратного вывода для произвольной фигуры.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.circle.elements_tangents; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Окружность и круг; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.circle.power_of_point",
+                "title": "Применять степень точки относительно окружности",
+                "criterion": "При пересечении хорд внутри окружности или секущих и касательной из внешней точки записать произведения длин с правильными концами; для касательной использовать квадрат её длины.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.circle.elements_tangents; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/147/147.5/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Окружность и круг; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.circle.intersecting_chord_angles",
+                "title": "Определять углы пересекающихся хорд и секущих",
+                "criterion": "Различить вершину внутри и вне окружности; выбрать соответствующие дуги и использовать полусумму или полуразность их мер соответственно.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.circle.inscribed_angles_figures; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/147/147.5/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Окружность и круг; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
               }
             ]
           },
@@ -4454,6 +4832,42 @@
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра с. 14–17, геометрия с. 56–58, вероятность и статистика с. 83–85; построчное соответствие не подтверждено"
                   }
                 ]
+              },
+              {
+                "id": "geometry.construction.locus_both_directions",
+                "title": "Обосновывать полноту геометрического места точек",
+                "criterion": "Доказать необходимость и достаточность условия принадлежности искомому месту, например для равноудалённости от двух точек; учесть вырожденные случаи и ограничения области.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.construction.loci; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/147/147.5/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Геометрические построения и места точек; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.construction.construction_feasibility",
+                "title": "Исследовать существование и число решений построения",
+                "criterion": "Свести построение к пересечению определённых прямых или окружностей; проверить число пересечений, отличить симметричные решения от совпадающих и обосновать полноту.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.construction.compass_straightedge; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/147/147.5/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Геометрические построения и места точек; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
               }
             ]
           },
@@ -4502,6 +4916,60 @@
                   {
                     "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_ooo_frp_matematika-5-9_ugl.pdf",
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра с. 14–17, геометрия с. 56–58, вероятность и статистика с. 83–85; построчное соответствие не подтверждено"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.similarity.intercept_theorem",
+                "title": "Применять пропорциональные отрезки при параллельных прямых",
+                "criterion": "Распознать параллельные прямые, пересекающие стороны угла или две секущие, записать отношения соответствующих отрезков; при обратном выводе проверить условия конфигурации.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.similarity.scale_proportions; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Подобие и гомотетия; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.similarity.homothety_center",
+                "title": "Определять центр и коэффициент гомотетии",
+                "criterion": "Соотнести пары соответствующих точек с общим центром, определить коэффициент по направлению и отношению расстояний; различить отрицательный и положительный коэффициенты.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.similarity.scale_proportions; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Подобие и гомотетия; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.similarity.similarity_dimensions",
+                "title": "Сопоставлять масштаб длин, площадей и объёмов",
+                "criterion": "При подобии с положительным масштабом k использовать k, k² и k³ для соответствующих величин; объяснить различие показателей и восстановить масштаб из отношения площадей или объёмов.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.similarity.scale_proportions; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Подобие и гомотетия; авторский критерий KC, не дословное соответствие"
                   }
                 ]
               }
@@ -4560,6 +5028,42 @@
                   {
                     "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_ooo_frp_matematika-5-9_ugl.pdf",
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра с. 14–17, геометрия с. 56–58, вероятность и статистика с. 83–85; построчное соответствие не подтверждено"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.pythagoras.altitude_projections",
+                "title": "Использовать метрические соотношения в прямоугольном треугольнике",
+                "criterion": "Обозначить проекции катетов на гипотенузу и высоту к ней; вывести или применить отношения из подобия: квадрат катета равен произведению гипотенузы на его проекцию, квадрат высоты — произведению проекций.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.pythagoras.apply; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/147/147.5/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Теорема Пифагора; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.pythagoras.proof_by_area",
+                "title": "Доказывать теорему Пифагора геометрически",
+                "criterion": "Представить одну и ту же площадь двумя разбиениями либо вывести равенство квадратов сторон из подобия прямоугольных треугольников; не использовать доказываемую теорему в посылках.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.pythagoras.apply; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Теорема Пифагора; авторский критерий KC, не дословное соответствие"
                   }
                 ]
               }
@@ -4634,6 +5138,96 @@
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра с. 14–17, геометрия с. 56–58, вероятность и статистика с. 83–85; построчное соответствие не подтверждено"
                   }
                 ]
+              },
+              {
+                "id": "geometry.quadrilaterals.parallelogram_test",
+                "title": "Доказывать, что четырёхугольник является параллелограммом",
+                "criterion": "Выбрать достаточный признак по данным о противоположных сторонах или диагоналях и доказать его условия; не подменять признак одним необходимым свойством.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.quadrilaterals.parallelogram_types; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Четырехугольники и многоугольники; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.quadrilaterals.special_diagonals",
+                "title": "Различать диагональные признаки частных параллелограммов",
+                "criterion": "У уже установленного параллелограмма по равенству или перпендикулярности диагоналей вывести прямоугольник или ромб; для квадрата проверить оба свойства.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.quadrilaterals.parallelogram_types; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Четырехугольники и многоугольники; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.quadrilaterals.triangle_midline",
+                "title": "Применять теорему о средней линии треугольника",
+                "criterion": "Проверить, что концы отрезка являются серединами двух сторон; вывести параллельность третьей стороне и отношение длин 1:2; при обратном выводе учесть принадлежность точки стороне.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.quadrilaterals.trapezoid_midlines; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Четырехугольники и многоугольники; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.quadrilaterals.trapezoid_isosceles",
+                "title": "Использовать свойства равнобедренной трапеции",
+                "criterion": "Для трапеции с неравными основаниями установить равенство боковых сторон, углов при одном основании или диагоналей по подходящему признаку; различать основания и боковые стороны.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.quadrilaterals.trapezoid_midlines; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Четырехугольники и многоугольники; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.quadrilaterals.regular_polygon_radius",
+                "title": "Связывать правильный многоугольник с окружностями",
+                "criterion": "Разбить правильный n-угольник на равные центральные треугольники; использовать угол 360°/n и связь стороны, апофемы и радиуса для нахождения элементов.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.quadrilaterals.polygon_angles; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Четырехугольники и многоугольники; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
               }
             ]
           },
@@ -4706,6 +5300,60 @@
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра с. 14–17, геометрия с. 56–58, вероятность и статистика с. 83–85; построчное соответствие не подтверждено"
                   }
                 ]
+              },
+              {
+                "id": "geometry.trig_triangle.sine_ambiguity",
+                "title": "Разбирать неоднозначность решения треугольника по синусу",
+                "criterion": "При заданных двух сторонах и угле, не заключённом между ними, проверить допустимость отношения синусов и оба возможных угла B и 180°−B; исключить варианты, нарушающие сумму углов.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.trig_triangle.triangle_solving; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Тригонометрия треугольника; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.trig_triangle.circumradius_sine",
+                "title": "Связывать стороны треугольника с радиусом описанной окружности",
+                "criterion": "Сопоставить стороне противоположный угол и применить a/sin A=2R; проверить положительность и геометрическую допустимость найденного радиуса.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.trig_triangle.triangle_solving; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Тригонометрия треугольника; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.trig_triangle.cosine_angle_type",
+                "title": "Определять вид угла по квадратам сторон",
+                "criterion": "Использовать теорему косинусов для определения знака косинуса противоположного угла; корректно различать острый, прямой и тупой угол.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.trig_triangle.triangle_solving; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Тригонометрия треугольника; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
               }
             ]
           },
@@ -4754,6 +5402,42 @@
                   {
                     "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_ooo_frp_matematika-5-9_ugl.pdf",
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра с. 14–17, геометрия с. 56–58, вероятность и статистика с. 83–85; построчное соответствие не подтверждено"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.transforms.axis_center_recovery",
+                "title": "Восстанавливать параметры движения по соответствующим точкам",
+                "criterion": "По двум или более парам соответствующих точек определить возможную ось отражения, центр поворота либо вектор переноса; проверить найденное движение на всех заданных парах.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.transforms.symmetry_translation; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Движения плоскости; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.transforms.symmetry_proof",
+                "title": "Использовать симметрию в геометрическом доказательстве",
+                "criterion": "Найти движение, переводящее элементы фигуры друг в друга, обосновать соответствие и вывести равенство нужных длин или углов, а не только сослаться на симметричный рисунок.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.transforms.invariants; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Движения плоскости; авторский критерий KC, не дословное соответствие"
                   }
                 ]
               }
@@ -4840,6 +5524,78 @@
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра с. 14–17, геометрия с. 56–58, вероятность и статистика с. 83–85; построчное соответствие не подтверждено"
                   }
                 ]
+              },
+              {
+                "id": "geometry.coord.line_incidence",
+                "title": "Устанавливать принадлежность точки прямой по уравнению",
+                "criterion": "Подставить координаты в уравнение прямой и проверить его; при составлении по двум различным точкам учесть вертикальный случай и исключить вырожденные коэффициенты.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.coord.line_circle; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Координатная геометрия; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.coord.circle_equation",
+                "title": "Восстанавливать центр и радиус окружности из уравнения",
+                "criterion": "Привести квадратное уравнение окружности к сумме квадратов переносом и выделением полных квадратов; различить положительный, нулевой и отрицательный квадрат радиуса.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.coord.line_circle; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Координатная геометрия; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.coord.line_circle_intersection",
+                "title": "Определять пересечение и касание прямой и окружности",
+                "criterion": "Решить совместно уравнения либо сравнить расстояние от центра до прямой с радиусом; различить две, одну и ноль точек пересечения.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.coord.line_circle; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Координатная геометрия; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.coord.coordinate_proof",
+                "title": "Строить координатное доказательство геометрического утверждения",
+                "criterion": "Выбрать систему координат, не сужающую исходную конфигурацию, выразить заданные отношения и вывести целевое равенство или принадлежность; проверить особые случаи деления на ноль.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.coord.line_circle; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Координатная геометрия; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
               }
             ]
           },
@@ -4910,6 +5666,222 @@
                   {
                     "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_matematika_10_11_ugl.pdf",
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра и начала анализа с. 15–18, геометрия с. 40–41, вероятность и статистика с. 71–72; построчное соответствие не подтверждено"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.solid_rel.plane_determination",
+                "title": "Обосновывать определённость плоскости",
+                "criterion": "Выбрать достаточные данные для единственной плоскости: три неколлинеарные точки, прямая и внешняя точка, две пересекающиеся или две различные параллельные прямые; проверить невырожденность.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.solid_rel.relative_positions; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-371/federalnaia-obrazovatelnaia-programma-srednego-obshchego/iii/111/111.8/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Прямые и плоскости в пространстве; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.solid_rel.skew_lines",
+                "title": "Отличать скрещивающиеся прямые от параллельных",
+                "criterion": "Установить отсутствие общей плоскости для скрещивающихся прямых, отличая их от непересекающихся компланарных; не полагаться на вид проекции.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.solid_rel.relative_positions; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-371/federalnaia-obrazovatelnaia-programma-srednego-obshchego/iii/111/111.8/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Прямые и плоскости в пространстве; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.solid_rel.line_plane_parallel",
+                "title": "Доказывать параллельность прямой и плоскости",
+                "criterion": "Найти в плоскости прямую, параллельную данной, и проверить, что данная прямая не лежит в плоскости; сделать вывод по признаку.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.solid_rel.relative_positions; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-371/federalnaia-obrazovatelnaia-programma-srednego-obshchego/iii/111/111.8/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Прямые и плоскости в пространстве; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.solid_rel.planes_parallel",
+                "title": "Доказывать параллельность двух плоскостей",
+                "criterion": "Установить параллельность двух пересекающихся прямых одной плоскости соответствующим пересекающимся прямым другой и исключить совпадение плоскостей.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.solid_rel.relative_positions; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-371/federalnaia-obrazovatelnaia-programma-srednego-obshchego/iii/111/111.8/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Прямые и плоскости в пространстве; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.solid_rel.line_plane_perpendicular",
+                "title": "Доказывать перпендикулярность прямой и плоскости",
+                "criterion": "Проверить перпендикулярность прямой двум пересекающимся прямым плоскости в точке её пересечения с плоскостью; объяснить, почему одной прямой недостаточно.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.solid_rel.perpendicular_projections; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-371/federalnaia-obrazovatelnaia-programma-srednego-obshchego/iii/111/111.8/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Прямые и плоскости в пространстве; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.solid_rel.planes_perpendicular",
+                "title": "Доказывать перпендикулярность плоскостей",
+                "criterion": "Выделить прямую одной плоскости, перпендикулярную другой, и применить признак; при вычислении двугранного угла построить линейный угол.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.solid_rel.perpendicular_projections; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-371/federalnaia-obrazovatelnaia-programma-srednego-obshchego/iii/111/111.8/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Прямые и плоскости в пространстве; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.solid_rel.three_perpendiculars",
+                "title": "Применять теорему о трёх перпендикулярах",
+                "criterion": "Выделить наклонную, её ортогональную проекцию и прямую плоскости через основание наклонной; использовать прямую или обратную теорему с проверкой условий.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.solid_rel.perpendicular_projections; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-371/federalnaia-obrazovatelnaia-programma-srednego-obshchego/iii/111/111.8/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Прямые и плоскости в пространстве; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.solid_rel.line_plane_angle",
+                "title": "Находить угол прямой с плоскостью",
+                "criterion": "Построить ортогональную проекцию наклонной и определить острый или нулевой угол между ними; для перпендикулярной прямой выделить случай 90°.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.solid_rel.perpendicular_projections; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-371/federalnaia-obrazovatelnaia-programma-srednego-obshchego/iii/111/111.8/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Прямые и плоскости в пространстве; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.solid_rel.dihedral_angle",
+                "title": "Строить линейный угол двугранного угла",
+                "criterion": "В обеих гранях из одной точки ребра провести лучи, перпендикулярные ребру; различить выбранный двугранный угол и меньший угол между плоскостями.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.solid_rel.perpendicular_projections; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-371/federalnaia-obrazovatelnaia-programma-srednego-obshchego/iii/111/111.8/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Прямые и плоскости в пространстве; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.solid_rel.point_plane_distance",
+                "title": "Находить расстояние от точки до плоскости",
+                "criterion": "Определить основание перпендикуляра и вычислить длину перпендикуляра; отличить её от длины наклонной или произвольного отрезка до плоскости.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.solid_rel.perpendicular_projections; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-371/federalnaia-obrazovatelnaia-programma-srednego-obshchego/iii/111/111.8/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Прямые и плоскости в пространстве; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.solid_rel.skew_distance",
+                "title": "Находить расстояние между скрещивающимися прямыми",
+                "criterion": "Выделить общий перпендикуляр либо плоскость через одну прямую, параллельную другой; обосновать сведение к расстоянию и вычислить его.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.solid_rel.perpendicular_projections; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-371/federalnaia-obrazovatelnaia-programma-srednego-obshchego/iii/112/112.8/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Прямые и плоскости в пространстве; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.solid_rel.section_trace",
+                "title": "Обосновывать след секущей плоскости на грани",
+                "criterion": "Найти две различные общие точки секущей плоскости и плоскости грани, провести их прямую и ограничить её ребрами грани; продолжать по смежным граням до замыкания сечения.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.solid_rel.sections; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-371/federalnaia-obrazovatelnaia-programma-srednego-obshchego/iii/111/111.8/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Прямые и плоскости в пространстве; авторский критерий KC, не дословное соответствие"
                   }
                 ]
               }
@@ -4984,6 +5956,60 @@
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра и начала анализа с. 15–18, геометрия с. 40–41, вероятность и статистика с. 71–72; построчное соответствие не подтверждено"
                   }
                 ]
+              },
+              {
+                "id": "geometry.polyhedra.prism_height",
+                "title": "Различать высоту призмы и боковое ребро",
+                "criterion": "Построить или определить перпендикулярное расстояние между плоскостями оснований; для наклонной призмы не считать боковое ребро высотой без основания.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.polyhedra.structure; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-371/federalnaia-obrazovatelnaia-programma-srednego-obshchego/iii/111/111.8/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Многогранники; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.polyhedra.pyramid_slant_height",
+                "title": "Различать высоту, апофему и боковое ребро пирамиды",
+                "criterion": "Для правильной пирамиды выделить соответствующие прямоугольные треугольники с высотой основания или радиусом; вычислить нужный элемент, не смешивая апофему и высоту.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.polyhedra.structure; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-371/federalnaia-obrazovatelnaia-programma-srednego-obshchego/iii/111/111.8/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Многогранники; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.polyhedra.truncated_pyramid",
+                "title": "Использовать подобие сечений усечённой пирамиды",
+                "criterion": "При параллельном основанию сечении восстановить масштаб и соответствующие высоты; получить объём усечённой пирамиды как разность объёмов подобных пирамид.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.polyhedra.volume; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-371/federalnaia-obrazovatelnaia-programma-srednego-obshchego/iii/112/112.8/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Многогранники; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
               }
             ]
           },
@@ -5032,6 +6058,42 @@
                   {
                     "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_matematika_10_11_ugl.pdf",
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра и начала анализа с. 15–18, геометрия с. 40–41, вероятность и статистика с. 71–72; построчное соответствие не подтверждено"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.spatial_coord.plane_incidence",
+                "title": "Проверять принадлежность точек плоскости в координатах",
+                "criterion": "Подставить координаты в уравнение плоскости с ненулевой нормалью или проверить совместность параметрической записи; использовать это для проверки компланарности заданных точек.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.spatial_coord.angles_planes; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-371/federalnaia-obrazovatelnaia-programma-srednego-obshchego/iii/111/111.8/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Координаты в пространстве; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.spatial_coord.coordinate_point_plane_distance",
+                "title": "Вычислять расстояние от точки до плоскости по нормали",
+                "criterion": "Для плоскости Ax+By+Cz+D=0 с ненулевой нормалью использовать модуль значения левой части в точке, делённый на длину нормали; объяснить роль нормировки.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.spatial_coord.angles_planes; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-371/federalnaia-obrazovatelnaia-programma-srednego-obshchego/iii/111/111.8/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Координаты в пространстве; авторский критерий KC, не дословное соответствие"
                   }
                 ]
               }
@@ -5104,6 +6166,150 @@
                   {
                     "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_matematika_10_11_ugl.pdf",
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра и начала анализа с. 15–18, геометрия с. 40–41, вероятность и статистика с. 71–72; построчное соответствие не подтверждено"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.solids_round.axial_sections",
+                "title": "Использовать осевые и параллельные основанию сечения тел вращения",
+                "criterion": "Определить форму осевого сечения прямого кругового цилиндра или конуса и сечения параллельно основанию; связать элементы сечения с радиусом и высотой тела.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.solids_round.cylinder_cone; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-371/federalnaia-obrazovatelnaia-programma-srednego-obshchego/iii/111/111.8/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Тела вращения; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.solids_round.cone_slant_height",
+                "title": "Находить образующую прямого конуса",
+                "criterion": "В осевом сечении выделить прямоугольный треугольник из радиуса, высоты и образующей; использовать правильный элемент в площади боковой поверхности.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.solids_round.cylinder_cone; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-371/federalnaia-obrazovatelnaia-programma-srednego-obshchego/iii/111/111.8/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Тела вращения; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.solids_round.sphere_section_radius",
+                "title": "Находить радиус сечения шара плоскостью",
+                "criterion": "По радиусу шара R и расстоянию d от центра до плоскости определить радиус сечения sqrt(R²−d²) при d<R; разобрать касание и отсутствие пересечения.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.solids_round.sphere_ball; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-371/federalnaia-obrazovatelnaia-programma-srednego-obshchego/iii/111/111.8/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Тела вращения; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.solids_round.frustum_cone",
+                "title": "Работать с усечённым конусом через подобие",
+                "criterion": "Восстановить высоту исходного прямого конуса по радиусам и высоте усечённого; вычислить объём разностью объёмов либо равносильной формулой; выделить цилиндрический случай отдельно.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; отдельное наблюдаемое действие, без переноса оценок",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык geometry.solids_round.cylinder_cone; декомпозиция, не эквивалентность оценок"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-371/federalnaia-obrazovatelnaia-programma-srednego-obshchego/iii/112/112.8/",
+                    "locator": "Кандидатный тематический ориентир ФРП: Тела вращения; авторский критерий KC, не дословное соответствие"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "geometry.topic.vector_method",
+            "title": "Векторный метод в геометрии",
+            "skills": [
+              {
+                "id": "geometry.vector_method.collinearity_proof",
+                "title": "Доказывать коллинеарность и параллельность векторным методом",
+                "criterion": "Выразить направленные отрезки через общие векторы и получить пропорциональность ненулевых направлений; сделать геометрический вывод с учётом совпадающих точек.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; геометрический вывод, не дублирование вычислительной операции",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный навык linalg.t1.s6; операция в линейной алгебре, перенос оценок исключён"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный навык linalg.t1.s2; операция в линейной алгебре, перенос оценок исключён"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "ФРП 7–9 классов, векторы и геометрические задачи; тематический ориентир"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.vector_method.division_ratio",
+                "title": "Выражать положение точки делением отрезка",
+                "criterion": "Записать радиус-вектор точки, делящей отрезок в заданном отношении, как аффинную комбинацию концов; различать внутреннее и внешнее деление и проверить сумму коэффициентов.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; геометрический вывод, не дублирование вычислительной операции",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный навык linalg.t1.s1; операция в линейной алгебре, перенос оценок исключён"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный навык linalg.t1.s4; операция в линейной алгебре, перенос оценок исключён"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "ФРП 7–9 классов, векторы и геометрические задачи; тематический ориентир"
+                  }
+                ]
+              },
+              {
+                "id": "geometry.vector_method.geometric_vector_identity",
+                "title": "Доказывать геометрическое утверждение векторным равенством",
+                "criterion": "Перевести условие о серединах, параллелограмме или пересечении отрезков в равенства направленных отрезков; вывести целевое отношение и интерпретировать его в исходной фигуре.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательная детализация P3 16.12.2026; геометрический вывод, не дублирование вычислительной операции",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный навык linalg.t1.s2; операция в линейной алгебре, перенос оценок исключён"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/7d079d571a7a6dcf61b426ca537f4195de7b1303/data/skill-map-v2.json",
+                    "locator": "Смежный навык linalg.t1.s5; операция в линейной алгебре, перенос оценок исключён"
+                  },
+                  {
+                    "url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+                    "locator": "ФРП 7–9 классов, векторы и геометрические задачи; тематический ориентир"
                   }
                 ]
               }
