@@ -36,8 +36,8 @@
       "2.12"
     ],
     "difficulty_counts": {
-      "1": 81,
-      "2": 26,
+      "1": 82,
+      "2": 25,
       "3": 0
     },
     "author_answer_count": 56,
@@ -1394,8 +1394,8 @@
       "solution_origin": "Самостоятельное решение; сопоставлено с авторским ответом",
       "solution_ref": "Book of Proof 3.4, Solutions, §2.5, exercise 11, p. 300 (PDF 312)",
       "solution_status": "verified_against_author",
-      "difficulty": 2,
-      "difficulty_basis": "Распутать вложенную эквиваленцию и импликацию.",
+      "difficulty": 1,
+      "difficulty_basis": "Прямо применить определения конъюнкции, эквиваленции и ложной импликации при заданном P=F.",
       "parts": []
     },
     {
