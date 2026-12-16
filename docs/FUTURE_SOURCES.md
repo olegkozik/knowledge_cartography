@@ -78,7 +78,7 @@
 
 ### Математический анализ RU — МГУ, В. Ф. Бутузов (выбран 15.12.2026)
 
-Основные пособия и видеокурсы зарегистрированы в [library/butuzov/source.json](../library/butuzov/source.json). Здесь сохраняются дополнительные материалы; банк и главы пока не подготовлены.
+В активном [library/butuzov/source.json](../library/butuzov/source.json) по решению владельца оставлены YouTube-плейлисты лекций и семинаров первой части. Учебные материалы первой части будут добавлены отдельно. Здесь сохраняются перспективные ссылки, не активный список.
 
 - [Авторские материалы кафедры физфака МГУ](https://math.phys.msu.ru/Education/General_courses/Mathematical_analysis_1/show_page).
 - Видеолекции: [часть I](https://teach-in.ru/course/mathan1), [часть II](https://teach-in.ru/course/mathan2), [часть III](https://teach-in.ru/course/calculus-butuzov-part3).
