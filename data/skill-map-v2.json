@@ -21295,6 +21295,416 @@
       "target_id": "geometry.vector_method.geometric_vector_identity",
       "prerequisite_id": "linalg.t1.s5",
       "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.inclusion.two_three_sets.identify_intersections",
+      "prerequisite_id": "sets.operations.intersection",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.inclusion.two_three_sets.identify_intersections",
+      "prerequisite_id": "sets.finite.count",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.inclusion.two_three_sets.compute_union_cardinality",
+      "prerequisite_id": "skill.comb.inclusion.two_three_sets.identify_intersections",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.inclusion.two_three_sets.verify_multiplicity",
+      "prerequisite_id": "skill.comb.inclusion.partition_choice.detect_overlap",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.inclusion.partition_choice.detect_overlap",
+      "prerequisite_id": "sets.operations.intersection",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.inclusion.partition_choice.choose_counting_partition",
+      "prerequisite_id": "skill.comb.inclusion.partition_choice.detect_overlap",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.inclusion.partition_choice.check_partition_coverage",
+      "prerequisite_id": "skill.comb.inclusion.partition_choice.detect_overlap",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.rules.sum_rule.sum_disjoint_case_counts",
+      "prerequisite_id": "skill.comb.rules.sum_rule.identify_disjoint_cases",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.rules.sum_rule.sum_disjoint_case_counts",
+      "prerequisite_id": "arithmetic.add_sub.meaning_inverse",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.rules.sum_rule.identify_disjoint_cases",
+      "prerequisite_id": "logic.cases.partition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.rules.product_rule.check_uniform_continuations",
+      "prerequisite_id": "skill.comb.rules.product_rule.count_stage_options",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.rules.product_rule.distinguish_sum_and_product",
+      "prerequisite_id": "skill.comb.rules.sum_rule.identify_disjoint_cases",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.rules.product_rule.distinguish_sum_and_product",
+      "prerequisite_id": "skill.comb.rules.product_rule.identify_sequential_stages",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.rules.product_rule.count_stage_options",
+      "prerequisite_id": "skill.comb.rules.product_rule.identify_sequential_stages",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.rules.product_rule.multiply_stage_counts",
+      "prerequisite_id": "skill.comb.rules.product_rule.count_stage_options",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.rules.product_rule.multiply_stage_counts",
+      "prerequisite_id": "arithmetic.mul_div.meaning_inverse",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.rules.product_rule.verify_unique_encoding",
+      "prerequisite_id": "skill.comb.rules.product_rule.identify_sequential_stages",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.rules.uniform_multiplicity.construct_representations",
+      "prerequisite_id": "sets.finite.count",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.rules.uniform_multiplicity.determine_representation_count",
+      "prerequisite_id": "skill.comb.rules.uniform_multiplicity.construct_representations",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.rules.uniform_multiplicity.divide_by_multiplicity",
+      "prerequisite_id": "skill.comb.rules.uniform_multiplicity.determine_representation_count",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.rules.uniform_multiplicity.divide_by_multiplicity",
+      "prerequisite_id": "arithmetic.mul_div.meaning_inverse",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.rules.uniform_multiplicity.handle_variable_multiplicity",
+      "prerequisite_id": "skill.comb.rules.uniform_multiplicity.determine_representation_count",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.permutations.factorial_permutations.model_adjacent_block",
+      "prerequisite_id": "skill.comb.permutations.arrangements.distinguish_ordered_outcomes",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.permutations.factorial_permutations.count_full_permutations",
+      "prerequisite_id": "skill.comb.permutations.arrangements.distinguish_ordered_outcomes",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.permutations.factorial_permutations.model_fixed_positions",
+      "prerequisite_id": "skill.comb.permutations.factorial_permutations.count_full_permutations",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.permutations.factorial_permutations.model_relative_order",
+      "prerequisite_id": "skill.comb.permutations.arrangements.distinguish_ordered_outcomes",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.permutations.arrangements.count_restricted_without_replacement",
+      "prerequisite_id": "skill.comb.rules.product_rule.count_stage_options",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.permutations.arrangements.count_restricted_without_replacement",
+      "prerequisite_id": "skill.comb.permutations.arrangements.distinguish_ordered_outcomes",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.permutations.arrangements.count_empty_selection",
+      "prerequisite_id": "skill.comb.permutations.arrangements.distinguish_ordered_outcomes",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.permutations.arrangements.distinguish_ordered_outcomes",
+      "prerequisite_id": "sets.cartesian.tuples",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.permutations.arrangements.count_with_replacement",
+      "prerequisite_id": "skill.comb.permutations.arrangements.distinguish_ordered_outcomes",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.permutations.arrangements.count_with_replacement",
+      "prerequisite_id": "arithmetic.powers.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.permutations.arrangements.count_without_replacement",
+      "prerequisite_id": "skill.comb.permutations.arrangements.distinguish_ordered_outcomes",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.permutations.arrangements.count_restricted_with_replacement",
+      "prerequisite_id": "skill.comb.permutations.arrangements.distinguish_ordered_outcomes",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.permutations.multiset_permutations.multiplicities",
+      "prerequisite_id": "arithmetic.add_sub.meaning_inverse",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.permutations.multiset_permutations.label_objects",
+      "prerequisite_id": "skill.comb.permutations.multiset_permutations.multiplicities",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.permutations.multiset_permutations.class_size",
+      "prerequisite_id": "skill.comb.permutations.multiset_permutations.multiplicities",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.permutations.multiset_permutations.compute",
+      "prerequisite_id": "skill.comb.permutations.multiset_permutations.multiplicities",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.permutations.multiset_permutations.constraints",
+      "prerequisite_id": "skill.comb.permutations.multiset_permutations.multiplicities",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.combinations.unordered_selection.recognize_unordered_selection",
+      "prerequisite_id": "sets.finite.count",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.combinations.unordered_selection.handle_required_forbidden_elements",
+      "prerequisite_id": "skill.comb.combinations.unordered_selection.recognize_unordered_selection",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.combinations.unordered_selection.model_composition_constraints",
+      "prerequisite_id": "skill.comb.combinations.unordered_selection.recognize_unordered_selection",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.combinations.unordered_selection.justify_combination_formula",
+      "prerequisite_id": "skill.comb.rules.uniform_multiplicity.divide_by_multiplicity",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.combinations.unordered_selection.justify_combination_formula",
+      "prerequisite_id": "skill.comb.permutations.arrangements.count_without_replacement",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.combinations.unordered_selection.justify_combination_formula",
+      "prerequisite_id": "skill.comb.permutations.factorial_permutations.count_full_permutations",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.combinations.unordered_selection.check_selection_parameters",
+      "prerequisite_id": "skill.comb.combinations.unordered_selection.recognize_unordered_selection",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.combinations.properties.apply_binomial_symmetry",
+      "prerequisite_id": "skill.comb.combinations.unordered_selection.recognize_unordered_selection",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.combinations.properties.evaluate_boundary_cases",
+      "prerequisite_id": "skill.comb.combinations.unordered_selection.check_selection_parameters",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.combinations.properties.apply_pascal_identity",
+      "prerequisite_id": "skill.comb.combinations.properties.recognize_pascal_identity",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.combinations.properties.apply_marked_element_identity",
+      "prerequisite_id": "skill.comb.combinations.unordered_selection.recognize_unordered_selection",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.combinations.multiset_selection.encode_decode",
+      "prerequisite_id": "skill.comb.combinations.multiset_selection.recognize_model",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.combinations.multiset_selection.empty_groups",
+      "prerequisite_id": "skill.comb.combinations.multiset_selection.recognize_model",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.combinations.multiset_selection.lower_bounds",
+      "prerequisite_id": "skill.comb.combinations.multiset_selection.recognize_model",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.combinations.multiset_selection.upper_bounds",
+      "prerequisite_id": "skill.comb.combinations.multiset_selection.recognize_model",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.combinations.multiset_selection.nondecreasing",
+      "prerequisite_id": "sets.cartesian.tuples",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.binomial.expansion.model_factor_selection",
+      "prerequisite_id": "algebra.expand.distributive_expansion",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.binomial.expansion.derive_general_term",
+      "prerequisite_id": "arithmetic.powers.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.binomial.expansion.derive_general_term",
+      "prerequisite_id": "skill.comb.combinations.unordered_selection.recognize_unordered_selection",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.binomial.expansion.extract_coefficient",
+      "prerequisite_id": "skill.comb.binomial.expansion.derive_general_term",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.binomial.expansion.expand_binomial",
+      "prerequisite_id": "skill.comb.binomial.expansion.derive_general_term",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.binomial.binomial_sums.recognize_binomial_sum",
+      "prerequisite_id": "skill.comb.binomial.expansion.derive_general_term",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.binomial.binomial_sums.choose_substitution",
+      "prerequisite_id": "skill.comb.binomial.binomial_sums.recognize_binomial_sum",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.binomial.binomial_sums.compute_weighted_sum",
+      "prerequisite_id": "algebra.sigma.indexing",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.binomial.binomial_sums.apply_vandermonde",
+      "prerequisite_id": "algebra.sigma.indexing",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.binomial.binomial_sums.apply_vandermonde",
+      "prerequisite_id": "skill.comb.combinations.properties.evaluate_boundary_cases",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.existence.pigeonhole.classify",
+      "prerequisite_id": "skill.comb.existence.pigeonhole.objects",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.existence.pigeonhole.bound",
+      "prerequisite_id": "skill.comb.existence.pigeonhole.classify",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.existence.pigeonhole.bound",
+      "prerequisite_id": "arithmetic.round.floor_ceiling",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.existence.pigeonhole.threshold",
+      "prerequisite_id": "skill.comb.existence.pigeonhole.bound",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.existence.pigeonhole.interpret",
+      "prerequisite_id": "skill.comb.existence.pigeonhole.classify",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.proofs.double_counting.interpret_sides",
+      "prerequisite_id": "sets.finite.count",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.proofs.double_counting.model",
+      "prerequisite_id": "skill.comb.proofs.double_counting.interpret_sides",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.proofs.double_counting.direct_count",
+      "prerequisite_id": "sets.finite.count",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.proofs.double_counting.partition",
+      "prerequisite_id": "skill.comb.rules.sum_rule.identify_disjoint_cases",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.proofs.double_counting.verify",
+      "prerequisite_id": "skill.comb.rules.uniform_multiplicity.construct_representations",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.proofs.double_counting.parameters",
+      "prerequisite_id": "skill.comb.proofs.double_counting.interpret_sides",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.partitions.block_partitions.identify_block_labels",
+      "prerequisite_id": "sets.finite.count",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.partitions.block_partitions.count_fixed_block_sizes",
+      "prerequisite_id": "skill.comb.partitions.block_partitions.identify_block_labels",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.partitions.block_partitions.build_partition_recurrence",
+      "prerequisite_id": "skill.comb.partitions.block_partitions.identify_block_labels",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.partitions.block_partitions.build_partition_recurrence",
+      "prerequisite_id": "skill.comb.rules.sum_rule.identify_disjoint_cases",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.partitions.block_partitions.handle_partition_boundaries",
+      "prerequisite_id": "skill.comb.partitions.block_partitions.identify_block_labels",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.powerset.count",
+      "prerequisite_id": "skill.comb.rules.product_rule.multiply_stage_counts",
+      "status": "candidate"
     }
   ],
   "notes": [
