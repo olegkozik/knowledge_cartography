@@ -18981,6 +18981,26 @@
       "status": "candidate"
     },
     {
+      "target_id": "arithmetic.fractions.equivalence",
+      "prerequisite_id": "arithmetic.fractions.meaning",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.fractions.simplify",
+      "prerequisite_id": "arithmetic.fractions.equivalence",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.fractions.common_denominator",
+      "prerequisite_id": "arithmetic.fractions.equivalence",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.fractions.add_sub_same",
+      "prerequisite_id": "arithmetic.fractions.meaning",
+      "status": "candidate"
+    },
+    {
       "target_id": "arithmetic.fractions.add_sub_unlike",
       "prerequisite_id": "arithmetic.fractions.common_denominator",
       "status": "candidate"
@@ -18991,18 +19011,478 @@
       "status": "candidate"
     },
     {
-      "target_id": "arithmetic.fractions.compare",
-      "prerequisite_id": "arithmetic.fractions.common_denominator",
+      "target_id": "arithmetic.fractions.divide",
+      "prerequisite_id": "arithmetic.fractions.reciprocal",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.fractions.divide",
+      "prerequisite_id": "arithmetic.fractions.multiply",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.fractions.part_of_quantity",
+      "prerequisite_id": "arithmetic.fractions.multiply",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.fractions.whole_from_part",
+      "prerequisite_id": "arithmetic.fractions.divide",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.divisibility.euclidean_algorithm",
+      "prerequisite_id": "arithmetic.divisibility.division_remainder",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.powers.zero_negative",
+      "prerequisite_id": "arithmetic.powers.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.powers.zero_negative",
+      "prerequisite_id": "arithmetic.fractions.reciprocal",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.powers.product_quotient",
+      "prerequisite_id": "arithmetic.powers.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.powers.power_power",
+      "prerequisite_id": "arithmetic.powers.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.powers.rational_exponents",
+      "prerequisite_id": "arithmetic.roots.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.powers.rational_exponents",
+      "prerequisite_id": "arithmetic.powers.zero_negative",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.roots.root_square",
+      "prerequisite_id": "arithmetic.roots.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.roots.root_square",
+      "prerequisite_id": "algebra.absolute_value.interpret",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.decimals.convert",
+      "prerequisite_id": "arithmetic.natural.place_value",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.decimals.add_sub",
+      "prerequisite_id": "arithmetic.natural.place_value",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.decimals.multiply",
+      "prerequisite_id": "arithmetic.natural.place_value",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.decimals.divide",
+      "prerequisite_id": "arithmetic.natural.place_value",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.decimals.repeating_decimals",
+      "prerequisite_id": "arithmetic.natural.place_value",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.decimals.repeating_decimals",
+      "prerequisite_id": "algebra.linear.isolate_unknown",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.percent.find_part",
+      "prerequisite_id": "arithmetic.fractions.part_of_quantity",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.percent.find_rate",
+      "prerequisite_id": "arithmetic.fractions.meaning",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.percent.original_value",
+      "prerequisite_id": "arithmetic.fractions.whole_from_part",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.round.error_bounds",
+      "prerequisite_id": "algebra.absolute_value.interpret",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.intervals.notation",
+      "prerequisite_id": "algebra.ineq.relation_symbolization",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.intervals.operations",
+      "prerequisite_id": "arithmetic.intervals.notation",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.abs.case_sign",
+      "prerequisite_id": "algebra.absolute_value.interpret",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.abs.distance_conditions",
+      "prerequisite_id": "algebra.absolute_value.interpret",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.abs_eq.case_equations",
+      "prerequisite_id": "algebra.abs.case_sign",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.abs.graph",
+      "prerequisite_id": "algebra.abs.case_sign",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.abs.graph",
+      "prerequisite_id": "algebra.function_graph.plotting_interpretation",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.polynomials.common_factor",
+      "prerequisite_id": "algebra.expand.distributive_expansion",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.factor.grouping",
+      "prerequisite_id": "algebra.polynomials.common_factor",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.polynomial.add_sub",
+      "prerequisite_id": "algebra.expand.like_terms",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.polynomial.multiply",
+      "prerequisite_id": "algebra.expand.distributive_expansion",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.polynomial.multiply",
+      "prerequisite_id": "arithmetic.powers.product_quotient",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.polynomial.divide_monomial",
+      "prerequisite_id": "arithmetic.powers.product_quotient",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.polynomial.operations",
+      "prerequisite_id": "algebra.polynomial.add_sub",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.polynomial.operations",
+      "prerequisite_id": "algebra.polynomial.multiply",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.polynomial.operations",
+      "prerequisite_id": "algebra.polynomial.divide_monomial",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.factor.identities",
+      "prerequisite_id": "algebra.identities.difference_squares",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.factor.identities",
+      "prerequisite_id": "algebra.identities.square_sum",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.factor.identities",
+      "prerequisite_id": "algebra.identities.cubic_identities",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.quadratic.complete_square",
+      "prerequisite_id": "algebra.identities.square_sum",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.linear.isolate_unknown",
+      "prerequisite_id": "algebra.equivalence.equivalent_transformations",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.expr.solve_formula",
+      "prerequisite_id": "algebra.equivalence.equivalent_transformations",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.systems.substitution",
+      "prerequisite_id": "algebra.linear.isolate_unknown",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.systems.elimination",
+      "prerequisite_id": "algebra.expand.like_terms",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.nonlinear_systems.substitution",
+      "prerequisite_id": "algebra.equivalence.equivalent_transformations",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.radicals.domain",
+      "prerequisite_id": "arithmetic.roots.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.radicals.expression_transformations",
+      "prerequisite_id": "algebra.radicals.domain",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.radicals.expression_transformations",
+      "prerequisite_id": "arithmetic.roots.root_square",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.radicals.conjugate",
+      "prerequisite_id": "algebra.identities.difference_squares",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.rational.cancel",
+      "prerequisite_id": "algebra.rational.domain",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.rational.cancel",
+      "prerequisite_id": "arithmetic.fractions.equivalence",
       "status": "candidate"
     },
     {
       "target_id": "algebra.rational.add_sub",
-      "prerequisite_id": "arithmetic.fractions.add_sub_unlike",
+      "prerequisite_id": "algebra.rational.domain",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.rational.mul_div",
+      "prerequisite_id": "algebra.rational.domain",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.rational_eq.solving_on_domain",
+      "prerequisite_id": "algebra.rational.domain",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.rational_eq.solving_on_domain",
+      "prerequisite_id": "algebra.equivalence.equivalent_transformations",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.ineq.linear",
+      "prerequisite_id": "algebra.ineq.transform",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.ineq.reciprocals",
+      "prerequisite_id": "arithmetic.fractions.reciprocal",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.ineq.square_comparison",
+      "prerequisite_id": "algebra.absolute_value.interpret",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.ineq.systems_unions",
+      "prerequisite_id": "arithmetic.intervals.operations",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.sign_chart.sign_product",
+      "prerequisite_id": "arithmetic.signed.mul_div",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.sign_chart.interval_method",
+      "prerequisite_id": "algebra.sign_chart.sign_product",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.sign_chart.interval_method",
+      "prerequisite_id": "arithmetic.intervals.notation",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.sign_chart.boundaries_multiplicity",
+      "prerequisite_id": "algebra.sign_chart.sign_product",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.radical_eq.exponentiation",
+      "prerequisite_id": "algebra.radicals.domain",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.radical_eq.exponentiation",
+      "prerequisite_id": "algebra.equivalence.equivalent_transformations",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.logarithm.evaluation",
+      "prerequisite_id": "algebra.logarithm.definition_domain",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.logarithm.properties_change",
+      "prerequisite_id": "algebra.logarithm.definition_domain",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.logarithm.special_bases_conversion",
+      "prerequisite_id": "algebra.logarithm.definition_domain",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.log_eq.equations",
+      "prerequisite_id": "algebra.logarithm.definition_domain",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.log_eq.inequalities",
+      "prerequisite_id": "algebra.logarithm.definition_domain",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.log_eq.inequalities",
+      "prerequisite_id": "algebra.ineq.transform",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.function_definition.evaluate",
+      "prerequisite_id": "algebra.function_definition.single_valuedness",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.function_definition.compose_formula",
+      "prerequisite_id": "algebra.function_definition.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.trig.tan_cot",
+      "prerequisite_id": "algebra.trig.unit_circle",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.trig_id.basic_identities",
+      "prerequisite_id": "algebra.trig.tan_cot",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.trig_id.reduction_symmetry",
+      "prerequisite_id": "algebra.trig.unit_circle",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.trig_eq.basic_equations",
+      "prerequisite_id": "algebra.trig.tan_cot",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.complex.polar_form",
+      "prerequisite_id": "algebra.trig.unit_circle",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.complex.polar_operations",
+      "prerequisite_id": "algebra.complex.polar_form",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.pythagoras.converse",
+      "prerequisite_id": "geometry.pythagoras.apply",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.pythagoras.apply",
+      "prerequisite_id": "arithmetic.roots.evaluate",
       "status": "candidate"
     },
     {
       "target_id": "geometry.coord.distance",
       "prerequisite_id": "geometry.pythagoras.apply",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.similarity.scale_proportions",
+      "prerequisite_id": "geometry.similarity.similarity_criteria",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.trig_triangle.side_ratios",
+      "prerequisite_id": "arithmetic.fractions.meaning",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.reals.s4",
+      "prerequisite_id": "algebra.absolute_value.interpret",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.reals.s4",
+      "prerequisite_id": "algebra.ineq.transform",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.functions.s10",
+      "prerequisite_id": "algebra.function_definition.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.series.s3",
+      "prerequisite_id": "algebra.geom_progression.finite_sum",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t6.s7",
+      "prerequisite_id": "algebra.linear.isolate_unknown",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t6.s2",
+      "prerequisite_id": "algebra.equivalence.equivalent_transformations",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.probability_frequency.interpret_relative_frequency",
+      "prerequisite_id": "arithmetic.fractions.meaning",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.count.equiprobable_model.count_probability_ratio",
+      "prerequisite_id": "arithmetic.fractions.meaning",
       "status": "candidate"
     }
   ],
