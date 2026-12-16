@@ -21705,6 +21705,1106 @@
       "target_id": "sets.powerset.count",
       "prerequisite_id": "skill.comb.rules.product_rule.multiply_stage_counts",
       "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.space.experiment_model.probability_preserving_symmetry",
+      "prerequisite_id": "skill.prob.space.experiment_model.define_event_from_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.space.experiment_model.construct_sample_space",
+      "prerequisite_id": "skill.prob.space.experiment_model.encode_outcomes",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.space.experiment_model.define_event_from_condition",
+      "prerequisite_id": "sets.inclusion.subset",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.space.experiment_model.assign_finite_weights",
+      "prerequisite_id": "skill.prob.space.experiment_model.encode_outcomes",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.space.event_operations.represent_event_operations",
+      "prerequisite_id": "sets.operations.union",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.space.event_operations.represent_event_operations",
+      "prerequisite_id": "sets.operations.intersection",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.space.event_operations.represent_event_operations",
+      "prerequisite_id": "sets.operations.complement",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.space.event_operations.represent_event_operations",
+      "prerequisite_id": "skill.prob.space.experiment_model.define_event_from_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.space.event_operations.translate_event_conditions",
+      "prerequisite_id": "skill.prob.space.event_operations.represent_event_operations",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.space.event_operations.translate_event_conditions",
+      "prerequisite_id": "logic.connectives.interpret",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.space.thinking.partition",
+      "prerequisite_id": "skill.prob.space.experiment_model.define_event_from_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.probability_frequency.check_axiom_constraints",
+      "prerequisite_id": "skill.prob.axioms.probability_frequency.state_probability_axioms",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.probability_frequency.distinguish_probability_frequency",
+      "prerequisite_id": "skill.prob.axioms.probability_frequency.interpret_relative_frequency",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.addition_complement.compute_union_probability",
+      "prerequisite_id": "skill.prob.space.event_operations.represent_event_operations",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.addition_complement.compute_complement_probability",
+      "prerequisite_id": "sets.operations.complement",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.addition_complement.compute_difference_probability",
+      "prerequisite_id": "sets.operations.difference",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.addition_complement.compute_difference_probability",
+      "prerequisite_id": "sets.operations.intersection",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.addition_complement.compute_symmetric_difference_probability",
+      "prerequisite_id": "skill.prob.space.event_operations.represent_event_operations",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.addition_complement.justify_overlap_correction",
+      "prerequisite_id": "skill.prob.axioms.probability_frequency.state_probability_axioms",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.addition_complement.justify_overlap_correction",
+      "prerequisite_id": "skill.prob.axioms.thinking.prove_inclusion",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.addition_complement.apply_inclusion_exclusion",
+      "prerequisite_id": "sets.families.union",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.addition_complement.apply_inclusion_exclusion",
+      "prerequisite_id": "sets.families.intersection",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.addition_complement.check_probability_consistency",
+      "prerequisite_id": "skill.prob.axioms.probability_frequency.state_probability_axioms",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.addition_complement.check_probability_consistency",
+      "prerequisite_id": "skill.prob.axioms.addition_complement.compute_union_probability",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.thinking.prove_complement",
+      "prerequisite_id": "skill.prob.axioms.probability_frequency.state_probability_axioms",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.thinking.prove_complement",
+      "prerequisite_id": "sets.operations.complement",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.thinking.prove_monotonicity",
+      "prerequisite_id": "skill.prob.axioms.probability_frequency.state_probability_axioms",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.thinking.prove_monotonicity",
+      "prerequisite_id": "sets.inclusion.subset",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.thinking.prove_monotonicity",
+      "prerequisite_id": "sets.operations.difference",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.thinking.prove_inclusion",
+      "prerequisite_id": "skill.prob.space.event_operations.represent_event_operations",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.thinking.prove_inclusion",
+      "prerequisite_id": "sets.operations.difference",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.thinking.prove_union_bound",
+      "prerequisite_id": "skill.prob.axioms.probability_frequency.state_probability_axioms",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.thinking.prove_empty",
+      "prerequisite_id": "skill.prob.axioms.probability_frequency.state_probability_axioms",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.thinking.continuity",
+      "prerequisite_id": "analysis.expanded.t90.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.axioms.thinking.continuity",
+      "prerequisite_id": "skill.prob.axioms.thinking.prove_complement",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.count.equiprobable_model.justify_equiprobability",
+      "prerequisite_id": "skill.prob.space.experiment_model.encode_outcomes",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.count.equiprobable_model.reject_unequal_aggregation",
+      "prerequisite_id": "skill.prob.space.experiment_model.assign_finite_weights",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.count.combinatorial_probability.choose_counting_representation",
+      "prerequisite_id": "skill.prob.space.experiment_model.encode_outcomes",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.count.combinatorial_probability.choose_counting_representation",
+      "prerequisite_id": "skill.prob.space.experiment_model.define_event_from_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.count.combinatorial_probability.count_event_outcomes",
+      "prerequisite_id": "skill.prob.space.experiment_model.define_event_from_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.count.combinatorial_probability.count_event_outcomes",
+      "prerequisite_id": "sets.finite.count",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.count.combinatorial_probability.check_counting_consistency",
+      "prerequisite_id": "skill.prob.count.combinatorial_probability.choose_counting_representation",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.count.combinatorial_probability.check_counting_consistency",
+      "prerequisite_id": "skill.comb.inclusion.partition_choice.detect_overlap",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.count.thinking.symmetry_test",
+      "prerequisite_id": "skill.prob.space.experiment_model.encode_outcomes",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.count.thinking.counter_model",
+      "prerequisite_id": "skill.prob.space.experiment_model.assign_finite_weights",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.count.thinking.counter_model",
+      "prerequisite_id": "skill.prob.count.equiprobable_model.count_probability_ratio",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.conditional.conditional_space.identify_condition",
+      "prerequisite_id": "skill.prob.space.experiment_model.define_event_from_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.conditional.conditional_space.check_positive_condition",
+      "prerequisite_id": "skill.prob.conditional.conditional_space.identify_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.conditional.conditional_space.compute_conditional_probability",
+      "prerequisite_id": "skill.prob.conditional.conditional_space.check_positive_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.conditional.conditional_space.compute_conditional_probability",
+      "prerequisite_id": "sets.operations.intersection",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.conditional.conditional_space.compute_conditional_probability",
+      "prerequisite_id": "arithmetic.fractions.meaning",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.conditional.conditional_space.restrict_sample_space",
+      "prerequisite_id": "skill.prob.conditional.conditional_space.check_positive_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.conditional.multiplication_rule.compute_joint_from_conditionals",
+      "prerequisite_id": "skill.prob.conditional.conditional_space.identify_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.conditional.multiplication_rule.apply_chain_rule",
+      "prerequisite_id": "skill.prob.conditional.multiplication_rule.compute_joint_from_conditionals",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.conditional.multiplication_rule.construct_probability_tree",
+      "prerequisite_id": "skill.prob.conditional.multiplication_rule.compute_joint_from_conditionals",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.conditional.thinking.prove_chain",
+      "prerequisite_id": "skill.prob.conditional.conditional_space.compute_conditional_probability",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.conditional.thinking.condition_space",
+      "prerequisite_id": "skill.prob.conditional.conditional_space.check_positive_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.conditional.thinking.condition_space",
+      "prerequisite_id": "skill.prob.space.experiment_model.assign_finite_weights",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.conditional.thinking.information_effect",
+      "prerequisite_id": "skill.prob.conditional.conditional_space.identify_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.conditional.thinking.condition_counter",
+      "prerequisite_id": "skill.prob.conditional.thinking.information_effect",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.independence.independence_check.finite_weighted_product",
+      "prerequisite_id": "sets.cartesian.tuples",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.independence.independence_check.finite_weighted_product",
+      "prerequisite_id": "skill.prob.independence.independence_check.use_independent_event_product",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.independence.independence_check.check_product_equality",
+      "prerequisite_id": "sets.operations.intersection",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.independence.independence_check.use_independent_event_product",
+      "prerequisite_id": "sets.operations.intersection",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.independence.independence_check.check_conditional_equivalence",
+      "prerequisite_id": "skill.prob.conditional.conditional_space.check_positive_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.independence.disjointness_independence.distinguish_disjoint_independent",
+      "prerequisite_id": "skill.prob.independence.independence_check.check_product_equality",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.independence.disjointness_independence.check_pairwise_independence",
+      "prerequisite_id": "skill.prob.independence.independence_check.check_product_equality",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.independence.disjointness_independence.check_mutual_independence",
+      "prerequisite_id": "sets.families.intersection",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.independence.thinking.prove_complements",
+      "prerequisite_id": "skill.prob.independence.independence_check.check_product_equality",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.independence.thinking.prove_complements",
+      "prerequisite_id": "skill.prob.axioms.addition_complement.compute_complement_probability",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.independence.thinking.pairwise_counter",
+      "prerequisite_id": "skill.prob.independence.disjointness_independence.check_pairwise_independence",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.independence.thinking.pairwise_counter",
+      "prerequisite_id": "skill.prob.independence.disjointness_independence.check_mutual_independence",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.independence.thinking.conditional_independence",
+      "prerequisite_id": "skill.prob.conditional.conditional_space.check_positive_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.independence.thinking.conditional_independence",
+      "prerequisite_id": "sets.operations.intersection",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.independence.thinking.conditioning_counter",
+      "prerequisite_id": "skill.prob.independence.independence_check.check_product_equality",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.independence.thinking.conditioning_counter",
+      "prerequisite_id": "skill.prob.independence.thinking.conditional_independence",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.geometric.uniform_model.justify_uniform_measure",
+      "prerequisite_id": "skill.prob.geometric.uniform_model.choose_geometric_space",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.geometric.uniform_model.check_parameterization",
+      "prerequisite_id": "skill.prob.geometric.uniform_model.justify_uniform_measure",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.geometric.measure_ratio.describe_favorable_region",
+      "prerequisite_id": "skill.prob.space.experiment_model.define_event_from_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.geometric.measure_ratio.compute_geometric_probability",
+      "prerequisite_id": "skill.prob.geometric.uniform_model.justify_uniform_measure",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.geometric.measure_ratio.compute_geometric_probability",
+      "prerequisite_id": "arithmetic.fractions.meaning",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.geometric.thinking.geometric_assumption",
+      "prerequisite_id": "skill.prob.geometric.uniform_model.justify_uniform_measure",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.geometric.thinking.geometric_counter",
+      "prerequisite_id": "skill.prob.geometric.uniform_model.choose_geometric_space",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.total.partition.identify_partition",
+      "prerequisite_id": "skill.prob.space.experiment_model.define_event_from_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.total.partition.construct_event_partition",
+      "prerequisite_id": "skill.prob.total.partition.identify_partition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.total.partition.verify_partition",
+      "prerequisite_id": "skill.prob.space.event_operations.represent_event_operations",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.total.partition.check_condition_weights",
+      "prerequisite_id": "skill.prob.conditional.conditional_space.check_positive_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.total.partition.check_condition_weights",
+      "prerequisite_id": "skill.prob.axioms.probability_frequency.state_probability_axioms",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.total.marginalization.identify_total_probability_terms",
+      "prerequisite_id": "skill.prob.total.partition.identify_partition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.total.marginalization.identify_total_probability_terms",
+      "prerequisite_id": "skill.prob.conditional.conditional_space.identify_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.total.marginalization.compute_total_probability",
+      "prerequisite_id": "skill.prob.total.marginalization.identify_total_probability_terms",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.total.marginalization.verify_weight_normalization",
+      "prerequisite_id": "skill.prob.total.marginalization.identify_total_probability_terms",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.total.marginalization.verify_weight_normalization",
+      "prerequisite_id": "skill.prob.conditional.conditional_space.check_positive_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.total.thinking.prove_total",
+      "prerequisite_id": "skill.prob.total.partition.construct_event_partition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.total.thinking.prove_total",
+      "prerequisite_id": "skill.prob.conditional.multiplication_rule.compute_joint_from_conditionals",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.total.thinking.prove_total",
+      "prerequisite_id": "skill.prob.axioms.probability_frequency.state_probability_axioms",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.bayes.reverse_condition.distinguish_conditional_directions",
+      "prerequisite_id": "skill.prob.conditional.conditional_space.identify_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.bayes.reverse_condition.identify_prior_likelihood_posterior",
+      "prerequisite_id": "skill.prob.bayes.reverse_condition.distinguish_conditional_directions",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.bayes.reverse_condition.interpret_evidence_update",
+      "prerequisite_id": "skill.prob.bayes.reverse_condition.identify_prior_likelihood_posterior",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.bayes.formula_application.compute_bayes_numerator",
+      "prerequisite_id": "skill.prob.conditional.multiplication_rule.compute_joint_from_conditionals",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.bayes.formula_application.normalize_posterior",
+      "prerequisite_id": "skill.prob.total.marginalization.compute_total_probability",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.bayes.formula_application.normalize_posterior",
+      "prerequisite_id": "skill.prob.bayes.formula_application.compute_bayes_numerator",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.bayes.formula_application.check_bayes_applicability",
+      "prerequisite_id": "skill.prob.total.partition.identify_partition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.bayes.formula_application.check_bayes_applicability",
+      "prerequisite_id": "skill.prob.conditional.conditional_space.check_positive_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.bayes.thinking.prove_bayes",
+      "prerequisite_id": "skill.prob.conditional.multiplication_rule.compute_joint_from_conditionals",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.bayes.thinking.prove_bayes",
+      "prerequisite_id": "skill.prob.total.marginalization.compute_total_probability",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.bayes.thinking.base_rate",
+      "prerequisite_id": "skill.prob.bayes.reverse_condition.identify_prior_likelihood_posterior",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.bayes.thinking.sequential",
+      "prerequisite_id": "skill.prob.bayes.reverse_condition.identify_prior_likelihood_posterior",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.rv.random_variable.define_random_variable",
+      "prerequisite_id": "algebra.function_definition.single_valuedness",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.rv.random_variable.identify_value_set",
+      "prerequisite_id": "skill.prob.rv.random_variable.define_random_variable",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.rv.random_variable.describe_preimage_event",
+      "prerequisite_id": "skill.prob.rv.random_variable.define_random_variable",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.rv.random_variable.describe_preimage_event",
+      "prerequisite_id": "skill.prob.space.experiment_model.define_event_from_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.rv.discrete_distribution.construct_probability_mass",
+      "prerequisite_id": "skill.prob.rv.random_variable.identify_value_set",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.rv.discrete_distribution.validate_probability_mass",
+      "prerequisite_id": "skill.prob.axioms.probability_frequency.state_probability_axioms",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.rv.discrete_distribution.compute_value_event_probability",
+      "prerequisite_id": "skill.prob.rv.random_variable.identify_value_set",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.rv.thinking.transform",
+      "prerequisite_id": "skill.prob.rv.random_variable.describe_preimage_event",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.rv.thinking.transform",
+      "prerequisite_id": "algebra.function_definition.compose_formula",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.rv.thinking.cdf_properties",
+      "prerequisite_id": "skill.prob.axioms.thinking.prove_monotonicity",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.rv.thinking.cdf_properties",
+      "prerequisite_id": "skill.prob.axioms.thinking.continuity",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.expectation.weighted_mean.compute_weighted_expectation",
+      "prerequisite_id": "skill.prob.rv.random_variable.identify_value_set",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.expectation.weighted_mean.check_expectation_existence",
+      "prerequisite_id": "analysis.expanded.t52.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.expectation.interpretation.use_indicator_expectation",
+      "prerequisite_id": "skill.prob.space.experiment_model.define_event_from_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.expectation.thinking.indicator",
+      "prerequisite_id": "skill.prob.expectation.interpretation.use_indicator_expectation",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.expectation.thinking.indicator",
+      "prerequisite_id": "skill.prob.expectation.interpretation.apply_linearity",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.expectation.thinking.prove_indicator",
+      "prerequisite_id": "skill.prob.expectation.weighted_mean.compute_weighted_expectation",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.expectation.thinking.expectation_counter",
+      "prerequisite_id": "skill.prob.expectation.weighted_mean.compute_weighted_expectation",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.variance.computation.compute_variance_from_moments",
+      "prerequisite_id": "skill.prob.variance.thinking.moments",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.variance.computation.compute_standard_deviation",
+      "prerequisite_id": "arithmetic.roots.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.variance.computation.check_variance_validity",
+      "prerequisite_id": "skill.prob.variance.thinking.moments",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.variance.transformations.combine_variances",
+      "prerequisite_id": "skill.prob.cov.correlation_coefficient.compute_covariance",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.variance.transformations.interpret_spread_change",
+      "prerequisite_id": "skill.prob.variance.transformations.transform_variance",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.variance.thinking.prove_second",
+      "prerequisite_id": "algebra.identities.square_sum",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.variance.thinking.prove_second",
+      "prerequisite_id": "skill.prob.expectation.interpretation.apply_linearity",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.variance.thinking.prove_scale",
+      "prerequisite_id": "skill.prob.expectation.interpretation.apply_linearity",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.variance.thinking.moments",
+      "prerequisite_id": "arithmetic.powers.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.bernoulli.trial_model.identify_success_event",
+      "prerequisite_id": "sets.operations.complement",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.bernoulli.trial_model.verify_identical_trials",
+      "prerequisite_id": "skill.prob.bernoulli.trial_model.identify_success_event",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.bernoulli.thinking.bernoulli_model",
+      "prerequisite_id": "skill.prob.bernoulli.trial_model.verify_identical_trials",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.bernoulli.thinking.bernoulli_model",
+      "prerequisite_id": "skill.prob.bernoulli.trial_model.verify_trial_independence",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.binomial.success_count_probabilities.compute_binomial_mass",
+      "prerequisite_id": "skill.comb.combinations.unordered_selection.compute_binomial_coefficient",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.binomial.success_count_probabilities.compute_binomial_mass",
+      "prerequisite_id": "arithmetic.powers.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.binomial.success_count_probabilities.derive_binomial_mass",
+      "prerequisite_id": "skill.comb.combinations.unordered_selection.recognize_unordered_selection",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.binomial.success_count_probabilities.derive_binomial_mass",
+      "prerequisite_id": "skill.prob.independence.independence_check.use_independent_event_product",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.binomial.success_count_probabilities.compute_binomial_range",
+      "prerequisite_id": "skill.prob.binomial.success_count_probabilities.compute_binomial_mass",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.binomial.distribution_properties.compute_binomial_moments",
+      "prerequisite_id": "skill.prob.bernoulli.trial_model.identify_success_event",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.binomial.distribution_properties.derive_moments_with_indicators",
+      "prerequisite_id": "skill.prob.expectation.thinking.indicator",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.binomial.distribution_properties.derive_moments_with_indicators",
+      "prerequisite_id": "skill.prob.variance.transformations.combine_variances",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.binomial.distribution_properties.analyze_binomial_parameters",
+      "prerequisite_id": "skill.prob.binomial.distribution_properties.compute_binomial_moments",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.binomial.thinking.prove_binomial",
+      "prerequisite_id": "skill.comb.combinations.unordered_selection.recognize_unordered_selection",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.binomial.thinking.prove_binomial",
+      "prerequisite_id": "skill.prob.independence.independence_check.use_independent_event_product",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.binomial.thinking.binomial_parameters",
+      "prerequisite_id": "skill.prob.binomial.distribution_properties.compute_binomial_moments",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.geometric_dist.waiting_for_success.choose_waiting_convention",
+      "prerequisite_id": "skill.prob.bernoulli.trial_model.identify_success_event",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.geometric_dist.waiting_for_success.compute_first_success_mass",
+      "prerequisite_id": "skill.prob.geometric_dist.waiting_for_success.choose_waiting_convention",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.geometric_dist.waiting_for_success.derive_geometric_mass",
+      "prerequisite_id": "skill.prob.geometric_dist.thinking.prove_geometric",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.geometric_dist.waiting_for_success.derive_geometric_mass",
+      "prerequisite_id": "skill.prob.independence.independence_check.use_independent_event_product",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.geometric_dist.tail_properties.compute_geometric_tail",
+      "prerequisite_id": "skill.prob.geometric_dist.waiting_for_success.choose_waiting_convention",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.geometric_dist.tail_properties.compute_geometric_interval",
+      "prerequisite_id": "skill.prob.geometric_dist.waiting_for_success.choose_waiting_convention",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.geometric_dist.tail_properties.justify_geometric_memorylessness",
+      "prerequisite_id": "skill.prob.geometric_dist.thinking.memoryless_discrete",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.geometric_dist.thinking.prove_geometric",
+      "prerequisite_id": "skill.prob.bernoulli.trial_model.identify_success_event",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.geometric_dist.thinking.memoryless_discrete",
+      "prerequisite_id": "skill.prob.conditional.conditional_space.compute_conditional_probability",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.geometric_dist.thinking.memoryless_discrete",
+      "prerequisite_id": "skill.prob.geometric_dist.tail_properties.compute_geometric_tail",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.continuous.continuous_model.validate_density",
+      "prerequisite_id": "skill.prob.continuous.continuous_model.interpret_density_area",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.continuous.continuous_model.compute_density_interval",
+      "prerequisite_id": "skill.prob.continuous.continuous_model.interpret_density_area",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.continuous.thinking.continuous_uniform",
+      "prerequisite_id": "skill.prob.continuous.continuous_model.validate_density",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.continuous.thinking.pit",
+      "prerequisite_id": "skill.prob.rv.random_variable.describe_preimage_event",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.gaussian.shape_parameters.compare_normal_shapes",
+      "prerequisite_id": "skill.prob.gaussian.shape_parameters.identify_normal_parameters",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.gaussian.shape_parameters.interpret_normal_density",
+      "prerequisite_id": "skill.prob.continuous.continuous_model.interpret_density_area",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.gaussian.graphical_probabilities.standardize_normal_value",
+      "prerequisite_id": "skill.prob.gaussian.shape_parameters.identify_normal_parameters",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.gaussian.graphical_probabilities.find_normal_quantile",
+      "prerequisite_id": "skill.prob.gaussian.shape_parameters.identify_normal_parameters",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.gaussian.thinking.normal_standard",
+      "prerequisite_id": "skill.prob.gaussian.graphical_probabilities.standardize_normal_value",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.gaussian.thinking.normal_standard",
+      "prerequisite_id": "skill.prob.continuous.thinking.density_transform",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.exponential_dist.waiting_time_model.relate_rate_scale",
+      "prerequisite_id": "skill.prob.exponential_dist.waiting_time_model.identify_exponential_model",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.exponential_dist.waiting_time_model.justify_exponential_assumptions",
+      "prerequisite_id": "skill.prob.exponential_dist.waiting_time_model.relate_rate_scale",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.exponential_dist.interval_probabilities.compute_exponential_tail",
+      "prerequisite_id": "skill.prob.exponential_dist.waiting_time_model.identify_exponential_model",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.exponential_dist.interval_probabilities.compute_exponential_interval",
+      "prerequisite_id": "skill.prob.exponential_dist.waiting_time_model.identify_exponential_model",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.exponential_dist.interval_probabilities.justify_exponential_memorylessness",
+      "prerequisite_id": "skill.prob.exponential_dist.thinking.memoryless_continuous",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.exponential_dist.interval_probabilities.justify_exponential_memorylessness",
+      "prerequisite_id": "skill.prob.exponential_dist.interval_probabilities.compute_exponential_tail",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.exponential_dist.thinking.memoryless_continuous",
+      "prerequisite_id": "skill.prob.conditional.conditional_space.compute_conditional_probability",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.exponential_dist.thinking.hazard",
+      "prerequisite_id": "skill.prob.conditional.conditional_space.identify_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.lln.frequency_mean.explain_frequency_stabilization",
+      "prerequisite_id": "skill.prob.axioms.probability_frequency.distinguish_probability_frequency",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.lln.frequency_mean.explain_mean_stabilization",
+      "prerequisite_id": "skill.prob.expectation.interpretation.distinguish_mean_guarantee",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.lln.limitations.distinguish_convergence_guarantee",
+      "prerequisite_id": "skill.prob.lln.limitations.interpret_probability_deviation",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.lln.limitations.reject_lln_misconception",
+      "prerequisite_id": "skill.prob.lln.frequency_mean.explain_frequency_stabilization",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.lln.thinking.prove_weak",
+      "prerequisite_id": "skill.prob.variance.transformations.combine_variances",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.lln.thinking.prove_weak",
+      "prerequisite_id": "skill.prob.variance.transformations.transform_variance",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.lln.thinking.prove_weak",
+      "prerequisite_id": "skill.prob.convergence.thinking.probability",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.lln.thinking.lln_conditions",
+      "prerequisite_id": "skill.prob.lln.frequency_mean.check_lln_assumptions",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.joint.joint_table.compute_marginal_from_joint",
+      "prerequisite_id": "skill.prob.axioms.probability_frequency.state_probability_axioms",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.joint.joint_table.compute_conditional_from_joint",
+      "prerequisite_id": "skill.prob.conditional.conditional_space.compute_conditional_probability",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.joint.joint_table.compute_conditional_from_joint",
+      "prerequisite_id": "skill.prob.joint.joint_table.compute_marginal_from_joint",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.joint.joint_table.validate_joint_table",
+      "prerequisite_id": "skill.prob.axioms.probability_frequency.state_probability_axioms",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.joint.variable_independence.verify_variable_independence",
+      "prerequisite_id": "skill.prob.joint.variable_independence.check_joint_factorization",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.joint.variable_independence.construct_dependence_counterexample",
+      "prerequisite_id": "skill.prob.joint.variable_independence.verify_variable_independence",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.joint.thinking.conditional_law",
+      "prerequisite_id": "arithmetic.fractions.meaning",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.joint.thinking.jacobian",
+      "prerequisite_id": "analysis.expanded.t77.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.cov.dependence.compare_scatter_strength",
+      "prerequisite_id": "skill.prob.cov.dependence.read_scatter_direction",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.cov.correlation_coefficient.compute_covariance",
+      "prerequisite_id": "skill.prob.variance.thinking.moments",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.cov.correlation_coefficient.compute_correlation",
+      "prerequisite_id": "skill.prob.cov.correlation_coefficient.compute_covariance",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.cov.correlation_coefficient.compute_correlation",
+      "prerequisite_id": "skill.prob.variance.computation.compute_standard_deviation",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.cov.thinking.prove_var_sum",
+      "prerequisite_id": "algebra.identities.square_sum",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.cov.thinking.prove_var_sum",
+      "prerequisite_id": "skill.prob.cov.correlation_coefficient.compute_covariance",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.cov.thinking.uncorrelated_counter",
+      "prerequisite_id": "skill.prob.cov.correlation_coefficient.compute_covariance",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.simulation.event_frequency.design_random_generator",
+      "prerequisite_id": "skill.prob.space.experiment_model.encode_outcomes",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.simulation.event_frequency.implement_event_indicator",
+      "prerequisite_id": "skill.prob.space.experiment_model.define_event_from_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.simulation.event_frequency.run_repeated_simulation",
+      "prerequisite_id": "skill.prob.axioms.probability_frequency.interpret_relative_frequency",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.simulation.event_frequency.validate_simulation_estimate",
+      "prerequisite_id": "skill.prob.simulation.event_frequency.run_repeated_simulation",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.simulation.thinking.mc_error",
+      "prerequisite_id": "skill.prob.variance.computation.compute_standard_deviation",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.simulation.thinking.mc_validate",
+      "prerequisite_id": "skill.prob.simulation.event_frequency.run_repeated_simulation",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.conditional_expectation.thinking.variance",
+      "prerequisite_id": "skill.prob.conditional_expectation.thinking.compute",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.inequalities.thinking.markov",
+      "prerequisite_id": "skill.prob.space.experiment_model.define_event_from_condition",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.inequalities.thinking.chebyshev",
+      "prerequisite_id": "skill.prob.variance.computation.compute_centered_second_moment",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.additional_distributions.thinking.hypergeometric",
+      "prerequisite_id": "skill.comb.combinations.unordered_selection.model_composition_constraints",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.additional_distributions.thinking.hypergeometric",
+      "prerequisite_id": "skill.prob.count.equiprobable_model.count_probability_ratio",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.additional_distributions.thinking.gamma",
+      "prerequisite_id": "skill.prob.exponential_dist.waiting_time_model.identify_exponential_model",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.convergence.thinking.probability",
+      "prerequisite_id": "analysis.seq_limit.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.convergence.thinking.distribution",
+      "prerequisite_id": "analysis.seq_limit.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.clt.thinking.apply",
+      "prerequisite_id": "skill.prob.convergence.thinking.distribution",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.measure.thinking.sigma",
+      "prerequisite_id": "sets.operations.complement",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.measure.thinking.sigma",
+      "prerequisite_id": "sets.families.union",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.measure.thinking.measurable",
+      "prerequisite_id": "skill.prob.rv.random_variable.describe_preimage_event",
+      "status": "candidate"
     }
   ],
   "notes": [
