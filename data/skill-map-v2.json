@@ -23985,6 +23985,1826 @@
       "target_id": "linalg.t54.s3",
       "prerequisite_id": "linalg.t54.s1",
       "status": "candidate"
+    },
+    {
+      "target_id": "analysis.reals.s2",
+      "prerequisite_id": "algebra.ineq.transform",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.reals.s3",
+      "prerequisite_id": "algebra.abs.distance_conditions",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.reals.s5",
+      "prerequisite_id": "analysis.bounds.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.reals.s6",
+      "prerequisite_id": "analysis.bounds.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.reals.s7",
+      "prerequisite_id": "logic.contradiction.assume",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.reals.s7",
+      "prerequisite_id": "analysis.bounds.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.reals.s9",
+      "prerequisite_id": "analysis.bounds.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.bounds.s4",
+      "prerequisite_id": "analysis.bounds.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.bounds.s5",
+      "prerequisite_id": "analysis.bounds.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.bounds.s6",
+      "prerequisite_id": "sets.inclusion.membership",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.bounds.s7",
+      "prerequisite_id": "logic.quantifiers.scope",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.functions.s2",
+      "prerequisite_id": "algebra.function_definition.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.functions.s3",
+      "prerequisite_id": "algebra.function_graph.plotting_interpretation",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.functions.s4",
+      "prerequisite_id": "algebra.function_definition.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.functions.s5",
+      "prerequisite_id": "analysis.functions.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.functions.s5",
+      "prerequisite_id": "algebra.function_definition.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.functions.s6",
+      "prerequisite_id": "analysis.functions.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.functions.s6",
+      "prerequisite_id": "algebra.function_definition.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.functions.s7",
+      "prerequisite_id": "algebra.function_definition.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.functions.s8",
+      "prerequisite_id": "algebra.function_definition.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.functions.s9",
+      "prerequisite_id": "analysis.functions.s10",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.functions.s10",
+      "prerequisite_id": "analysis.functions.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.elementary.s1",
+      "prerequisite_id": "analysis.functions.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.elementary.s3",
+      "prerequisite_id": "algebra.rational.cancel",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.elementary.s4",
+      "prerequisite_id": "analysis.functions.s7",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.elementary.s5",
+      "prerequisite_id": "algebra.logarithm.definition_domain",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.elementary.s6",
+      "prerequisite_id": "algebra.trig.unit_circle",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.elementary.s7",
+      "prerequisite_id": "analysis.elementary.s6",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.elementary.s8",
+      "prerequisite_id": "algebra.function_graph.plotting_interpretation",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t6.s2",
+      "prerequisite_id": "analysis.expanded.t6.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t7.s1",
+      "prerequisite_id": "algebra.ineq.relation_symbolization",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t7.s2",
+      "prerequisite_id": "analysis.expanded.t7.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t7.s5",
+      "prerequisite_id": "analysis.expanded.t7.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t8.s1",
+      "prerequisite_id": "sets.families.union",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t8.s2",
+      "prerequisite_id": "analysis.expanded.t7.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t8.s2",
+      "prerequisite_id": "analysis.bounds.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t8.s3",
+      "prerequisite_id": "analysis.cauchy.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t8.s4",
+      "prerequisite_id": "logic.counterexample.construct",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t9.s2",
+      "prerequisite_id": "analysis.expanded.t9.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t9.s4",
+      "prerequisite_id": "analysis.expanded.t9.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t10.s2",
+      "prerequisite_id": "analysis.expanded.t10.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t10.s3",
+      "prerequisite_id": "analysis.expanded.t10.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t10.s4",
+      "prerequisite_id": "analysis.expanded.t10.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.sequences.explicit_formula",
+      "prerequisite_id": "analysis.sequences.representation",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.sequences.s2",
+      "prerequisite_id": "analysis.sequences.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.sequences.s3",
+      "prerequisite_id": "analysis.bounds.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.sequences.s6",
+      "prerequisite_id": "arithmetic.powers.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.seq_limit.s1",
+      "prerequisite_id": "logic.quantifiers.scope",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.seq_limit.s3",
+      "prerequisite_id": "analysis.seq_limit.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.seq_limit.s4",
+      "prerequisite_id": "analysis.seq_limit.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.seq_limit.s5",
+      "prerequisite_id": "analysis.seq_limit.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.seq_limit.s5",
+      "prerequisite_id": "analysis.sequences.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.seq_limit.s7",
+      "prerequisite_id": "analysis.seq_limit.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.seq_limit.s7",
+      "prerequisite_id": "analysis.reals.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.seq_limit.s9",
+      "prerequisite_id": "analysis.seq_limit.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.monotone.s2",
+      "prerequisite_id": "analysis.monotone.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.monotone.s3",
+      "prerequisite_id": "analysis.sequences.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.monotone.s3",
+      "prerequisite_id": "analysis.sequences.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.monotone.s4",
+      "prerequisite_id": "analysis.sequences.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.monotone.s4",
+      "prerequisite_id": "analysis.sequences.representation",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.monotone.s5",
+      "prerequisite_id": "analysis.sequences.representation",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.monotone.s5",
+      "prerequisite_id": "analysis.continuity.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.monotone.s6",
+      "prerequisite_id": "analysis.seq_limit.s10",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.cauchy.s2",
+      "prerequisite_id": "analysis.cauchy.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.cauchy.s2",
+      "prerequisite_id": "analysis.seq_limit.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.cauchy.s3",
+      "prerequisite_id": "analysis.sequences.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.cauchy.s4",
+      "prerequisite_id": "analysis.cauchy.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.cauchy.s5",
+      "prerequisite_id": "logic.quantifiers.scope",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.cauchy.s6",
+      "prerequisite_id": "analysis.cauchy.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.cauchy.s6",
+      "prerequisite_id": "analysis.seq_limit.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.cauchy.s7",
+      "prerequisite_id": "analysis.cauchy.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t15.s4",
+      "prerequisite_id": "analysis.expanded.t15.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t15.s4",
+      "prerequisite_id": "analysis.expanded.t15.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t16.s1",
+      "prerequisite_id": "logic.quantifiers.scope",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t16.s2",
+      "prerequisite_id": "analysis.expanded.t16.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t16.s3",
+      "prerequisite_id": "logic.quantifiers.negate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t16.s4",
+      "prerequisite_id": "analysis.expanded.t16.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t16.s4",
+      "prerequisite_id": "analysis.seq_limit.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.limit.s1",
+      "prerequisite_id": "logic.quantifiers.scope",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.limit.s2",
+      "prerequisite_id": "analysis.limit.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.limit.s4",
+      "prerequisite_id": "analysis.limit.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.limit.s9",
+      "prerequisite_id": "analysis.seq_limit.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.limit.s10",
+      "prerequisite_id": "logic.quantifiers.negate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.limit.s10",
+      "prerequisite_id": "analysis.limit.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t18.s3",
+      "prerequisite_id": "analysis.expanded.t18.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t18.s3",
+      "prerequisite_id": "analysis.expanded.t18.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t18.s4",
+      "prerequisite_id": "logic.quantifiers.scope",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.infinitesimal.s3",
+      "prerequisite_id": "arithmetic.fractions.reciprocal",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.infinitesimal.s3",
+      "prerequisite_id": "analysis.infinitesimal.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.infinitesimal.s3",
+      "prerequisite_id": "analysis.infinitesimal.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.infinitesimal.s4",
+      "prerequisite_id": "analysis.reals.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.infinitesimal.s4",
+      "prerequisite_id": "analysis.infinitesimal.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.infinitesimal.s5",
+      "prerequisite_id": "analysis.bounds.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.infinitesimal.s5",
+      "prerequisite_id": "analysis.infinitesimal.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.infinitesimal.s6",
+      "prerequisite_id": "logic.counterexample.construct",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.asymptotic.s2",
+      "prerequisite_id": "analysis.infinitesimal.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.asymptotic.s5",
+      "prerequisite_id": "analysis.asymptotic.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.asymptotic.s6",
+      "prerequisite_id": "analysis.asymptotic.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.continuity.s1",
+      "prerequisite_id": "algebra.function_definition.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.continuity.s2",
+      "prerequisite_id": "analysis.continuity.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.continuity.s2",
+      "prerequisite_id": "analysis.limit.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.continuity.s3",
+      "prerequisite_id": "analysis.continuity.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.continuity.s4",
+      "prerequisite_id": "analysis.continuity.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.continuity.s5",
+      "prerequisite_id": "analysis.functions.s10",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.continuity.s5",
+      "prerequisite_id": "analysis.continuity.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.continuity.s6",
+      "prerequisite_id": "analysis.continuity.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.continuity.s7",
+      "prerequisite_id": "analysis.limit.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.continuity.s8",
+      "prerequisite_id": "analysis.limit.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.continuity.s9",
+      "prerequisite_id": "analysis.limit.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.continuity.s9",
+      "prerequisite_id": "analysis.continuity.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t22.s3",
+      "prerequisite_id": "analysis.continuity.s6",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t22.s4",
+      "prerequisite_id": "analysis.continuity.s8",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.continuous_properties.s1",
+      "prerequisite_id": "analysis.continuity.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.continuous_properties.s3",
+      "prerequisite_id": "analysis.continuity.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.continuous_properties.s4",
+      "prerequisite_id": "analysis.continuity.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.continuous_properties.s5",
+      "prerequisite_id": "analysis.cauchy.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.continuous_properties.s6",
+      "prerequisite_id": "analysis.cauchy.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.continuous_properties.s6",
+      "prerequisite_id": "logic.contradiction.assume",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.continuous_properties.s7",
+      "prerequisite_id": "logic.counterexample.construct",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.continuous_properties.s7",
+      "prerequisite_id": "analysis.continuity.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.continuous_properties.s8",
+      "prerequisite_id": "analysis.functions.s7",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.continuous_properties.s8",
+      "prerequisite_id": "analysis.continuity.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.uniform.s1",
+      "prerequisite_id": "logic.quantifiers.scope",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.uniform.s2",
+      "prerequisite_id": "analysis.uniform.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.uniform.s2",
+      "prerequisite_id": "analysis.continuity.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.uniform.s3",
+      "prerequisite_id": "analysis.uniform.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.uniform.s4",
+      "prerequisite_id": "analysis.uniform.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.uniform.s5",
+      "prerequisite_id": "analysis.uniform.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.uniform.s5",
+      "prerequisite_id": "analysis.continuity.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.uniform.s6",
+      "prerequisite_id": "analysis.uniform.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t25.s1",
+      "prerequisite_id": "analysis.expanded.t7.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t25.s2",
+      "prerequisite_id": "analysis.seq_limit.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.derivative.s3",
+      "prerequisite_id": "analysis.derivative.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.derivative.s4",
+      "prerequisite_id": "algebra.function_linear.coefficients",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.derivative.s6",
+      "prerequisite_id": "analysis.limit.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.derivative.s7",
+      "prerequisite_id": "analysis.derivative.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.derivative.s7",
+      "prerequisite_id": "analysis.continuity.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.derivative.s8",
+      "prerequisite_id": "analysis.continuity.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.derivative.s8",
+      "prerequisite_id": "analysis.derivative.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.derivative.s9",
+      "prerequisite_id": "analysis.derivative.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.derivative.s11",
+      "prerequisite_id": "analysis.derivative.s6",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.derivative.s11",
+      "prerequisite_id": "analysis.continuity.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.derivative.s12",
+      "prerequisite_id": "analysis.functions.s7",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.derivative_rules.s4",
+      "prerequisite_id": "analysis.functions.s10",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.derivative_rules.s5",
+      "prerequisite_id": "analysis.functions.s8",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.derivative_rules.s7",
+      "prerequisite_id": "analysis.derivative.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.derivative_rules.s8",
+      "prerequisite_id": "analysis.differential.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.derivative_rules.s8",
+      "prerequisite_id": "analysis.asymptotic.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t28.s3",
+      "prerequisite_id": "analysis.derivative_rules.s6",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t28.s3",
+      "prerequisite_id": "skill.comb.combinations.unordered_selection.compute_binomial_coefficient",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t28.s4",
+      "prerequisite_id": "analysis.derivative_rules.s6",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t28.s4",
+      "prerequisite_id": "analysis.continuity.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.differential.s2",
+      "prerequisite_id": "analysis.derivative.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.differential.s2",
+      "prerequisite_id": "analysis.asymptotic.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.differential.s5",
+      "prerequisite_id": "arithmetic.round.error_bounds",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.differential.s5",
+      "prerequisite_id": "arithmetic.fractions.meaning",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.mvt.s1",
+      "prerequisite_id": "analysis.derivative.s6",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.mvt.s2",
+      "prerequisite_id": "analysis.continuous_properties.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.mvt.s3",
+      "prerequisite_id": "algebra.function_linear.coefficients",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.mvt.s4",
+      "prerequisite_id": "analysis.continuity.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.mvt.s4",
+      "prerequisite_id": "analysis.derivative.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.mvt.s6",
+      "prerequisite_id": "analysis.expanded.t31.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.mvt.s9",
+      "prerequisite_id": "analysis.mvt.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t31.s2",
+      "prerequisite_id": "analysis.expanded.t31.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t31.s4",
+      "prerequisite_id": "analysis.expanded.t31.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.taylor.s1",
+      "prerequisite_id": "analysis.derivative_rules.s6",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.taylor.s3",
+      "prerequisite_id": "analysis.asymptotic.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.taylor.s4",
+      "prerequisite_id": "analysis.expanded.t28.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.taylor.s6",
+      "prerequisite_id": "analysis.derivative_rules.s6",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.taylor.s7",
+      "prerequisite_id": "analysis.asymptotic.s7",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.taylor.s8",
+      "prerequisite_id": "analysis.asymptotic.s7",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t34.s2",
+      "prerequisite_id": "analysis.derivative_rules.s6",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t34.s3",
+      "prerequisite_id": "analysis.expanded.t34.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.investigation.s1",
+      "prerequisite_id": "analysis.derivative.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.investigation.s4",
+      "prerequisite_id": "analysis.expanded.t33.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.investigation.s4",
+      "prerequisite_id": "analysis.derivative_rules.s6",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.investigation.s6",
+      "prerequisite_id": "analysis.investigation.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.investigation.s7",
+      "prerequisite_id": "analysis.limit.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.investigation.s7",
+      "prerequisite_id": "analysis.limit.s6",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.investigation.s8",
+      "prerequisite_id": "analysis.limit.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.investigation.s9",
+      "prerequisite_id": "analysis.functions.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.investigation.s9",
+      "prerequisite_id": "analysis.investigation.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.investigation.s9",
+      "prerequisite_id": "analysis.investigation.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.investigation.s10",
+      "prerequisite_id": "algebra.expr.modeling_substitution",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t36.s2",
+      "prerequisite_id": "algebra.function_linear.coefficients",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t37.s2",
+      "prerequisite_id": "arithmetic.round.error_bounds",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.primitive.s2",
+      "prerequisite_id": "analysis.primitive.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.primitive.s3",
+      "prerequisite_id": "analysis.primitive.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.primitive.s3",
+      "prerequisite_id": "analysis.derivative_rules.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.primitive.s6",
+      "prerequisite_id": "analysis.primitive.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.integration_methods.s2",
+      "prerequisite_id": "analysis.derivative_rules.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.integration_methods.s2",
+      "prerequisite_id": "analysis.primitive.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.integration_methods.s4",
+      "prerequisite_id": "analysis.derivative_rules.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.integration_methods.s7",
+      "prerequisite_id": "analysis.integration_methods.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.integration_methods.s8",
+      "prerequisite_id": "analysis.primitive.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t40.s1",
+      "prerequisite_id": "analysis.riemann.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t40.s2",
+      "prerequisite_id": "analysis.riemann.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t40.s2",
+      "prerequisite_id": "analysis.bounds.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t40.s3",
+      "prerequisite_id": "analysis.riemann.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t40.s3",
+      "prerequisite_id": "analysis.bounds.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t40.s4",
+      "prerequisite_id": "analysis.expanded.t40.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t40.s4",
+      "prerequisite_id": "analysis.expanded.t40.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.riemann.s2",
+      "prerequisite_id": "analysis.riemann.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.riemann.s3",
+      "prerequisite_id": "analysis.riemann.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.riemann.s4",
+      "prerequisite_id": "analysis.riemann.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.riemann.s4",
+      "prerequisite_id": "analysis.seq_limit.s6",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.riemann.s5",
+      "prerequisite_id": "analysis.bounds.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.riemann.s5",
+      "prerequisite_id": "analysis.bounds.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.riemann.s5",
+      "prerequisite_id": "analysis.riemann.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.riemann.s6",
+      "prerequisite_id": "analysis.riemann.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.riemann.s7",
+      "prerequisite_id": "analysis.uniform.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.riemann.s10",
+      "prerequisite_id": "analysis.riemann.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t42.s4",
+      "prerequisite_id": "analysis.riemann.s9",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.ftc.s2",
+      "prerequisite_id": "analysis.continuity.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.ftc.s3",
+      "prerequisite_id": "analysis.primitive.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.ftc.s4",
+      "prerequisite_id": "algebra.function_definition.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.ftc.s5",
+      "prerequisite_id": "analysis.ftc.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.ftc.s5",
+      "prerequisite_id": "analysis.derivative_rules.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.integral_apps.s1",
+      "prerequisite_id": "algebra.function_graph.equation_intersections",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.integral_apps.s4",
+      "prerequisite_id": "analysis.expanded.t36.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.integral_apps.s5",
+      "prerequisite_id": "arithmetic.fractions.meaning",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.integral_apps.s7",
+      "prerequisite_id": "analysis.riemann.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t46.s1",
+      "prerequisite_id": "analysis.riemann.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t46.s2",
+      "prerequisite_id": "analysis.riemann.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t46.s3",
+      "prerequisite_id": "analysis.riemann.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.improper.s2",
+      "prerequisite_id": "analysis.improper.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.improper.s3",
+      "prerequisite_id": "analysis.improper.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.improper.s4",
+      "prerequisite_id": "analysis.improper.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.improper.s5",
+      "prerequisite_id": "analysis.improper.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.improper.s6",
+      "prerequisite_id": "analysis.improper.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.improper.s6",
+      "prerequisite_id": "algebra.absolute_value.interpret",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.improper.s7",
+      "prerequisite_id": "analysis.improper.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t48.s1",
+      "prerequisite_id": "analysis.riemann.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t48.s1",
+      "prerequisite_id": "algebra.absolute_value.interpret",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t49.s1",
+      "prerequisite_id": "analysis.riemann.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.series.s1",
+      "prerequisite_id": "analysis.seq_limit.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.series.s2",
+      "prerequisite_id": "analysis.series.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.series.s5",
+      "prerequisite_id": "analysis.seq_limit.s6",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.series.s6",
+      "prerequisite_id": "analysis.expanded.t15.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.series.s6",
+      "prerequisite_id": "arithmetic.roots.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.series.s7",
+      "prerequisite_id": "analysis.sequences.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.series.s8",
+      "prerequisite_id": "algebra.absolute_value.interpret",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.series.s9",
+      "prerequisite_id": "analysis.monotone.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t51.s5",
+      "prerequisite_id": "analysis.improper.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t52.s1",
+      "prerequisite_id": "algebra.absolute_value.interpret",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t52.s2",
+      "prerequisite_id": "analysis.series.s8",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t53.s1",
+      "prerequisite_id": "analysis.series.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t53.s3",
+      "prerequisite_id": "algebra.sigma.indexing",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.function_series.s1",
+      "prerequisite_id": "analysis.seq_limit.s6",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.function_series.s2",
+      "prerequisite_id": "logic.quantifiers.scope",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.function_series.s3",
+      "prerequisite_id": "analysis.function_series.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.function_series.s3",
+      "prerequisite_id": "analysis.bounds.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.function_series.s4",
+      "prerequisite_id": "analysis.function_series.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.function_series.s5",
+      "prerequisite_id": "analysis.series.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.function_series.s6",
+      "prerequisite_id": "analysis.reals.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.function_series.s6",
+      "prerequisite_id": "analysis.function_series.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.function_series.s7",
+      "prerequisite_id": "analysis.function_series.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.function_series.s7",
+      "prerequisite_id": "analysis.riemann.s9",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t55.s1",
+      "prerequisite_id": "analysis.seq_limit.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t55.s2",
+      "prerequisite_id": "analysis.bounds.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t55.s2",
+      "prerequisite_id": "analysis.function_series.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t55.s3",
+      "prerequisite_id": "analysis.function_series.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t56.s2",
+      "prerequisite_id": "analysis.cauchy.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t56.s3",
+      "prerequisite_id": "analysis.series.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t57.s1",
+      "prerequisite_id": "analysis.function_series.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t57.s1",
+      "prerequisite_id": "analysis.continuity.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t57.s4",
+      "prerequisite_id": "logic.counterexample.construct",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.power_series.s2",
+      "prerequisite_id": "analysis.series.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.power_series.s3",
+      "prerequisite_id": "analysis.series.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.power_series.s4",
+      "prerequisite_id": "algebra.sigma.indexing",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.power_series.s5",
+      "prerequisite_id": "algebra.sigma.indexing",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t59.s1",
+      "prerequisite_id": "analysis.expanded.t28.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t59.s4",
+      "prerequisite_id": "analysis.expanded.t28.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t60.s1",
+      "prerequisite_id": "logic.quantifiers.scope",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t60.s2",
+      "prerequisite_id": "analysis.expanded.t60.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t60.s3",
+      "prerequisite_id": "analysis.expanded.t60.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t61.s2",
+      "prerequisite_id": "linalg.t26.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.multivariable.s1",
+      "prerequisite_id": "sets.notation.set_builder",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.multivariable.s2",
+      "prerequisite_id": "analysis.functions.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.multivariable.s3",
+      "prerequisite_id": "linalg.t25.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t63.s1",
+      "prerequisite_id": "linalg.t25.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.multiderivative.s1",
+      "prerequisite_id": "algebra.function_definition.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.multiderivative.s2",
+      "prerequisite_id": "analysis.multiderivative.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.multiderivative.s2",
+      "prerequisite_id": "analysis.expanded.t65.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.multiderivative.s3",
+      "prerequisite_id": "analysis.expanded.t66.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.multiderivative.s4",
+      "prerequisite_id": "linalg.t3.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.multiderivative.s4",
+      "prerequisite_id": "analysis.expanded.t67.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.multiderivative.s5",
+      "prerequisite_id": "analysis.expanded.t65.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.multiderivative.s5",
+      "prerequisite_id": "analysis.expanded.t69.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.multiderivative.s5",
+      "prerequisite_id": "linalg.t40.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.multiderivative.s6",
+      "prerequisite_id": "analysis.multiderivative.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.multiderivative.s6",
+      "prerequisite_id": "analysis.multiderivative.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t65.s2",
+      "prerequisite_id": "analysis.multiderivative.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t65.s3",
+      "prerequisite_id": "analysis.expanded.t65.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t65.s4",
+      "prerequisite_id": "analysis.multivariable.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t65.s4",
+      "prerequisite_id": "analysis.expanded.t65.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t66.s1",
+      "prerequisite_id": "analysis.expanded.t66.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t66.s3",
+      "prerequisite_id": "linalg.t25.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t66.s3",
+      "prerequisite_id": "analysis.asymptotic.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t66.s4",
+      "prerequisite_id": "analysis.multiderivative.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t66.s4",
+      "prerequisite_id": "analysis.multiderivative.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t67.s1",
+      "prerequisite_id": "analysis.multiderivative.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t67.s2",
+      "prerequisite_id": "linalg.t18.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t67.s3",
+      "prerequisite_id": "analysis.expanded.t67.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t68.s2",
+      "prerequisite_id": "linalg.t22.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t68.s4",
+      "prerequisite_id": "analysis.expanded.t68.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t69.s1",
+      "prerequisite_id": "analysis.multiderivative.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t69.s3",
+      "prerequisite_id": "analysis.expanded.t69.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t70.s1",
+      "prerequisite_id": "analysis.expanded.t69.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t70.s2",
+      "prerequisite_id": "analysis.multiderivative.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t70.s4",
+      "prerequisite_id": "analysis.taylor.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t71.s2",
+      "prerequisite_id": "linalg.t40.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t72.s1",
+      "prerequisite_id": "analysis.expanded.t65.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t72.s2",
+      "prerequisite_id": "linalg.t20.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t73.s1",
+      "prerequisite_id": "analysis.expanded.t67.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t73.s4",
+      "prerequisite_id": "logic.counterexample.construct",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t73.s4",
+      "prerequisite_id": "analysis.expanded.t73.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t74.s1",
+      "prerequisite_id": "analysis.expanded.t67.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t74.s3",
+      "prerequisite_id": "analysis.expanded.t74.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t74.s4",
+      "prerequisite_id": "logic.counterexample.construct",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.multiple_integrals.s3",
+      "prerequisite_id": "analysis.multiple_integrals.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.multiple_integrals.s4",
+      "prerequisite_id": "analysis.expanded.t77.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.multiple_integrals.s4",
+      "prerequisite_id": "analysis.expanded.t77.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t76.s1",
+      "prerequisite_id": "analysis.multiple_integrals.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t76.s2",
+      "prerequisite_id": "analysis.expanded.t76.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t77.s1",
+      "prerequisite_id": "analysis.expanded.t67.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t77.s1",
+      "prerequisite_id": "linalg.t8.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t77.s3",
+      "prerequisite_id": "algebra.trig.unit_circle",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t77.s4",
+      "prerequisite_id": "algebra.trig.unit_circle",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t78.s3",
+      "prerequisite_id": "analysis.expanded.t78.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t78.s3",
+      "prerequisite_id": "analysis.ftc.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t78.s4",
+      "prerequisite_id": "analysis.improper.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t78.s4",
+      "prerequisite_id": "analysis.function_series.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t79.s1",
+      "prerequisite_id": "analysis.integral_apps.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t79.s2",
+      "prerequisite_id": "analysis.expanded.t36.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t80.s2",
+      "prerequisite_id": "analysis.expanded.t80.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t80.s3",
+      "prerequisite_id": "analysis.expanded.t80.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t81.s4",
+      "prerequisite_id": "analysis.expanded.t79.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t82.s1",
+      "prerequisite_id": "analysis.multiderivative.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t82.s2",
+      "prerequisite_id": "analysis.multiderivative.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t82.s4",
+      "prerequisite_id": "analysis.expanded.t69.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t83.s2",
+      "prerequisite_id": "analysis.expanded.t65.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t84.s2",
+      "prerequisite_id": "analysis.expanded.t84.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t84.s3",
+      "prerequisite_id": "analysis.expanded.t84.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t85.s2",
+      "prerequisite_id": "analysis.expanded.t80.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t85.s3",
+      "prerequisite_id": "analysis.expanded.t85.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t86.s2",
+      "prerequisite_id": "analysis.expanded.t86.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t86.s3",
+      "prerequisite_id": "analysis.expanded.t86.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t86.s3",
+      "prerequisite_id": "analysis.expanded.t82.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t87.s2",
+      "prerequisite_id": "analysis.multiderivative.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t87.s4",
+      "prerequisite_id": "analysis.expanded.t87.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t88.s2",
+      "prerequisite_id": "analysis.expanded.t87.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t88.s4",
+      "prerequisite_id": "analysis.expanded.t87.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t88.s4",
+      "prerequisite_id": "analysis.expanded.t88.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t89.s1",
+      "prerequisite_id": "sets.operations.complement",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t89.s1",
+      "prerequisite_id": "sets.families.union",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t89.s3",
+      "prerequisite_id": "sets.families.union",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t89.s3",
+      "prerequisite_id": "sets.families.intersection",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t89.s4",
+      "prerequisite_id": "analysis.expanded.t89.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t90.s2",
+      "prerequisite_id": "sets.families.union",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t90.s3",
+      "prerequisite_id": "analysis.expanded.t90.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t91.s2",
+      "prerequisite_id": "analysis.expanded.t91.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t92.s4",
+      "prerequisite_id": "logic.counterexample.construct",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t93.s2",
+      "prerequisite_id": "algebra.absolute_value.interpret",
+      "status": "candidate"
     }
   ],
   "notes": [
