@@ -21268,11 +21268,6 @@
     },
     {
       "target_id": "geometry.vector_method.division_ratio",
-      "prerequisite_id": "linalg.t1.s1",
-      "status": "candidate"
-    },
-    {
-      "target_id": "geometry.vector_method.division_ratio",
       "prerequisite_id": "linalg.t1.s4",
       "status": "candidate"
     },
@@ -22804,6 +22799,1191 @@
     {
       "target_id": "skill.prob.measure.thinking.measurable",
       "prerequisite_id": "skill.prob.rv.random_variable.describe_preimage_event",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t1.s2",
+      "prerequisite_id": "linalg.t1.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t1.s3",
+      "prerequisite_id": "linalg.t1.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t1.s4",
+      "prerequisite_id": "linalg.t1.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t1.s6",
+      "prerequisite_id": "arithmetic.ratios.ratios_scale",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t2.s1",
+      "prerequisite_id": "linalg.t1.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t2.s2",
+      "prerequisite_id": "linalg.t1.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t2.s2",
+      "prerequisite_id": "linalg.t2.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t2.s3",
+      "prerequisite_id": "linalg.t24.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t2.s3",
+      "prerequisite_id": "linalg.t2.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t2.s4",
+      "prerequisite_id": "linalg.t1.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t2.s4",
+      "prerequisite_id": "linalg.t26.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t2.s6",
+      "prerequisite_id": "geometry.basics.objects",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t2.s7",
+      "prerequisite_id": "geometry.solid_rel.relative_positions",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t3.s2",
+      "prerequisite_id": "linalg.t3.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t3.s4",
+      "prerequisite_id": "linalg.t3.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t3.s4",
+      "prerequisite_id": "linalg.t11.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t3.s5",
+      "prerequisite_id": "linalg.t3.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t3.s6",
+      "prerequisite_id": "linalg.t3.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t3.s7",
+      "prerequisite_id": "linalg.t3.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t3.s8",
+      "prerequisite_id": "algebra.sigma.indexing",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t3.s8",
+      "prerequisite_id": "linalg.t3.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t3.s9",
+      "prerequisite_id": "linalg.t3.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t3.s9",
+      "prerequisite_id": "logic.counterexample.construct",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t4.s3",
+      "prerequisite_id": "linalg.t3.s7",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t4.s5",
+      "prerequisite_id": "linalg.t3.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t4.s6",
+      "prerequisite_id": "linalg.t3.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t4.s7",
+      "prerequisite_id": "linalg.t3.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t5.s1",
+      "prerequisite_id": "algebra.expr.variable_parameter",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t5.s2",
+      "prerequisite_id": "linalg.t3.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t5.s3",
+      "prerequisite_id": "sets.operations.intersection",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t5.s4",
+      "prerequisite_id": "linalg.t11.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t5.s5",
+      "prerequisite_id": "algebra.expr.modeling_substitution",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t5.s6",
+      "prerequisite_id": "linalg.t20.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t5.s7",
+      "prerequisite_id": "linalg.t6.s6",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t5.s7",
+      "prerequisite_id": "algebra.linear.isolate_unknown",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t6.s2",
+      "prerequisite_id": "linalg.t6.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t6.s3",
+      "prerequisite_id": "linalg.t6.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t6.s4",
+      "prerequisite_id": "linalg.t6.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t6.s6",
+      "prerequisite_id": "linalg.t6.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t7.s1",
+      "prerequisite_id": "linalg.t20.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t7.s2",
+      "prerequisite_id": "linalg.t3.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t7.s3",
+      "prerequisite_id": "linalg.t3.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t7.s4",
+      "prerequisite_id": "linalg.t3.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t7.s5",
+      "prerequisite_id": "linalg.t3.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t7.s6",
+      "prerequisite_id": "linalg.t3.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t8.s3",
+      "prerequisite_id": "linalg.t6.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t8.s4",
+      "prerequisite_id": "algebra.absolute_value.interpret",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t8.s6",
+      "prerequisite_id": "linalg.t3.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t8.s8",
+      "prerequisite_id": "linalg.t8.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t9.s2",
+      "prerequisite_id": "linalg.t9.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t9.s3",
+      "prerequisite_id": "linalg.t9.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t9.s4",
+      "prerequisite_id": "linalg.t9.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t9.s4",
+      "prerequisite_id": "logic.counterexample.construct",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t10.s1",
+      "prerequisite_id": "linalg.t11.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t10.s2",
+      "prerequisite_id": "linalg.t11.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t10.s3",
+      "prerequisite_id": "sets.operations.intersection",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t10.s5",
+      "prerequisite_id": "sets.operations.union",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t10.s6",
+      "prerequisite_id": "linalg.t10.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t10.s6",
+      "prerequisite_id": "logic.counterexample.construct",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t11.s2",
+      "prerequisite_id": "linalg.t11.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t11.s3",
+      "prerequisite_id": "linalg.t11.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t11.s4",
+      "prerequisite_id": "linalg.t11.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t11.s5",
+      "prerequisite_id": "linalg.t10.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t12.s1",
+      "prerequisite_id": "linalg.t11.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t12.s2",
+      "prerequisite_id": "linalg.t12.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t12.s3",
+      "prerequisite_id": "linalg.t11.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t12.s4",
+      "prerequisite_id": "linalg.t11.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t12.s5",
+      "prerequisite_id": "linalg.t12.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t12.s6",
+      "prerequisite_id": "linalg.t12.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t13.s1",
+      "prerequisite_id": "linalg.t12.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t13.s1",
+      "prerequisite_id": "linalg.t11.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t13.s2",
+      "prerequisite_id": "linalg.t13.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t13.s3",
+      "prerequisite_id": "linalg.t13.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t13.s4",
+      "prerequisite_id": "linalg.t11.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t13.s4",
+      "prerequisite_id": "linalg.t13.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t13.s5",
+      "prerequisite_id": "sets.finite.count",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t13.s7",
+      "prerequisite_id": "linalg.t12.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t14.s1",
+      "prerequisite_id": "linalg.t11.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t14.s2",
+      "prerequisite_id": "linalg.t11.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t14.s3",
+      "prerequisite_id": "linalg.t14.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t14.s4",
+      "prerequisite_id": "linalg.t3.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t14.s5",
+      "prerequisite_id": "linalg.t14.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t14.s6",
+      "prerequisite_id": "linalg.t14.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t15.s1",
+      "prerequisite_id": "linalg.t10.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t15.s2",
+      "prerequisite_id": "linalg.t10.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t15.s3",
+      "prerequisite_id": "linalg.t15.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t15.s4",
+      "prerequisite_id": "linalg.t15.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t15.s5",
+      "prerequisite_id": "linalg.t10.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t15.s5",
+      "prerequisite_id": "linalg.t10.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t16.s2",
+      "prerequisite_id": "linalg.t16.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t16.s3",
+      "prerequisite_id": "linalg.t16.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t16.s4",
+      "prerequisite_id": "linalg.t13.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t16.s5",
+      "prerequisite_id": "linalg.t16.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t17.s2",
+      "prerequisite_id": "linalg.t17.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t17.s3",
+      "prerequisite_id": "linalg.t17.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t17.s4",
+      "prerequisite_id": "linalg.t17.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t17.s5",
+      "prerequisite_id": "linalg.t17.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t17.s5",
+      "prerequisite_id": "linalg.t18.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t18.s1",
+      "prerequisite_id": "linalg.t11.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t18.s2",
+      "prerequisite_id": "linalg.t14.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t18.s4",
+      "prerequisite_id": "linalg.t1.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t18.s5",
+      "prerequisite_id": "algebra.function_definition.single_valuedness",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t18.s7",
+      "prerequisite_id": "linalg.t18.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t18.s7",
+      "prerequisite_id": "logic.counterexample.construct",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t19.s3",
+      "prerequisite_id": "linalg.t10.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t19.s3",
+      "prerequisite_id": "linalg.t18.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t19.s4",
+      "prerequisite_id": "linalg.t10.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t19.s4",
+      "prerequisite_id": "linalg.t18.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t20.s1",
+      "prerequisite_id": "linalg.t13.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t20.s2",
+      "prerequisite_id": "linalg.t13.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t20.s4",
+      "prerequisite_id": "linalg.t20.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t20.s5",
+      "prerequisite_id": "linalg.t20.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t20.s6",
+      "prerequisite_id": "linalg.t20.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t21.s1",
+      "prerequisite_id": "linalg.t11.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t21.s2",
+      "prerequisite_id": "linalg.t11.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t21.s3",
+      "prerequisite_id": "linalg.t19.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t21.s4",
+      "prerequisite_id": "linalg.t19.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t21.s5",
+      "prerequisite_id": "linalg.t20.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t21.s5",
+      "prerequisite_id": "linalg.t20.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t21.s6",
+      "prerequisite_id": "linalg.t26.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t22.s1",
+      "prerequisite_id": "linalg.t14.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t22.s2",
+      "prerequisite_id": "linalg.t3.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t22.s3",
+      "prerequisite_id": "linalg.t18.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t22.s3",
+      "prerequisite_id": "linalg.t3.s6",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t22.s4",
+      "prerequisite_id": "linalg.t14.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t23.s1",
+      "prerequisite_id": "linalg.t18.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t23.s1",
+      "prerequisite_id": "linalg.t19.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t23.s1",
+      "prerequisite_id": "linalg.t19.s6",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t23.s2",
+      "prerequisite_id": "linalg.t23.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t23.s4",
+      "prerequisite_id": "linalg.t3.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t24.s3",
+      "prerequisite_id": "algebra.complex.algebraic_form",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t24.s4",
+      "prerequisite_id": "linalg.t24.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t24.s5",
+      "prerequisite_id": "linalg.t24.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t25.s3",
+      "prerequisite_id": "linalg.t24.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t25.s3",
+      "prerequisite_id": "arithmetic.roots.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t26.s1",
+      "prerequisite_id": "linalg.t24.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t26.s2",
+      "prerequisite_id": "linalg.t26.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t26.s3",
+      "prerequisite_id": "linalg.t26.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t26.s4",
+      "prerequisite_id": "linalg.t26.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t26.s5",
+      "prerequisite_id": "linalg.t13.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t27.s1",
+      "prerequisite_id": "linalg.t26.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t27.s1",
+      "prerequisite_id": "linalg.t25.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t27.s2",
+      "prerequisite_id": "linalg.t25.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t27.s3",
+      "prerequisite_id": "linalg.t28.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t27.s4",
+      "prerequisite_id": "linalg.t26.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t27.s5",
+      "prerequisite_id": "linalg.t24.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t28.s1",
+      "prerequisite_id": "linalg.t24.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t28.s3",
+      "prerequisite_id": "linalg.t22.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t28.s4",
+      "prerequisite_id": "linalg.t26.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t28.s5",
+      "prerequisite_id": "linalg.t26.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t29.s2",
+      "prerequisite_id": "linalg.t29.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t29.s3",
+      "prerequisite_id": "linalg.t29.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t29.s5",
+      "prerequisite_id": "linalg.t29.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t30.s2",
+      "prerequisite_id": "linalg.t30.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t30.s3",
+      "prerequisite_id": "linalg.t30.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t30.s4",
+      "prerequisite_id": "linalg.t30.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t30.s5",
+      "prerequisite_id": "linalg.t17.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t30.s5",
+      "prerequisite_id": "linalg.t24.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t31.s2",
+      "prerequisite_id": "linalg.t31.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t31.s3",
+      "prerequisite_id": "linalg.t31.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t31.s5",
+      "prerequisite_id": "linalg.t19.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t31.s6",
+      "prerequisite_id": "linalg.t31.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t31.s6",
+      "prerequisite_id": "linalg.t8.s7",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t31.s7",
+      "prerequisite_id": "linalg.t12.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t31.s7",
+      "prerequisite_id": "linalg.t31.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t32.s1",
+      "prerequisite_id": "linalg.t8.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t32.s2",
+      "prerequisite_id": "algebra.poly_eq.integer_roots_multiplicity",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t32.s3",
+      "prerequisite_id": "linalg.t13.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t33.s2",
+      "prerequisite_id": "linalg.t33.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t33.s3",
+      "prerequisite_id": "linalg.t33.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t33.s4",
+      "prerequisite_id": "linalg.t11.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t33.s5",
+      "prerequisite_id": "linalg.t18.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t34.s1",
+      "prerequisite_id": "linalg.t18.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t34.s2",
+      "prerequisite_id": "linalg.t34.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t34.s3",
+      "prerequisite_id": "linalg.t34.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t34.s4",
+      "prerequisite_id": "linalg.t34.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t35.s2",
+      "prerequisite_id": "linalg.t13.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t35.s2",
+      "prerequisite_id": "linalg.t31.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t35.s3",
+      "prerequisite_id": "linalg.t4.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t35.s4",
+      "prerequisite_id": "linalg.t35.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t35.s5",
+      "prerequisite_id": "linalg.t31.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t35.s6",
+      "prerequisite_id": "linalg.t35.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t35.s6",
+      "prerequisite_id": "logic.counterexample.construct",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t36.s2",
+      "prerequisite_id": "linalg.t36.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t36.s4",
+      "prerequisite_id": "linalg.t36.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t37.s1",
+      "prerequisite_id": "linalg.t30.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t37.s2",
+      "prerequisite_id": "linalg.t30.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t37.s3",
+      "prerequisite_id": "linalg.t37.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t37.s3",
+      "prerequisite_id": "linalg.t31.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t37.s4",
+      "prerequisite_id": "linalg.t37.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t37.s4",
+      "prerequisite_id": "linalg.t26.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t37.s6",
+      "prerequisite_id": "linalg.t37.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t38.s1",
+      "prerequisite_id": "linalg.t24.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t38.s2",
+      "prerequisite_id": "linalg.t38.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t38.s3",
+      "prerequisite_id": "linalg.t38.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t38.s3",
+      "prerequisite_id": "linalg.t24.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t38.s4",
+      "prerequisite_id": "linalg.t25.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t38.s4",
+      "prerequisite_id": "linalg.t38.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t38.s5",
+      "prerequisite_id": "linalg.t31.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t38.s5",
+      "prerequisite_id": "linalg.t38.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t39.s1",
+      "prerequisite_id": "linalg.t18.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t39.s3",
+      "prerequisite_id": "linalg.t14.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t39.s4",
+      "prerequisite_id": "linalg.t20.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t40.s4",
+      "prerequisite_id": "linalg.t8.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t41.s1",
+      "prerequisite_id": "linalg.t4.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t41.s2",
+      "prerequisite_id": "linalg.t4.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t41.s2",
+      "prerequisite_id": "linalg.t4.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t41.s3",
+      "prerequisite_id": "linalg.t21.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t41.s5",
+      "prerequisite_id": "linalg.t6.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t42.s1",
+      "prerequisite_id": "linalg.t27.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t42.s1",
+      "prerequisite_id": "linalg.t4.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t42.s2",
+      "prerequisite_id": "linalg.t27.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t42.s2",
+      "prerequisite_id": "linalg.t4.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t42.s2",
+      "prerequisite_id": "linalg.t3.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t42.s3",
+      "prerequisite_id": "linalg.t27.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t43.s2",
+      "prerequisite_id": "linalg.t4.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t43.s3",
+      "prerequisite_id": "linalg.t6.s7",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t44.s3",
+      "prerequisite_id": "linalg.t44.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t44.s3",
+      "prerequisite_id": "linalg.t44.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t44.s4",
+      "prerequisite_id": "linalg.t44.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t44.s5",
+      "prerequisite_id": "linalg.t37.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t45.s2",
+      "prerequisite_id": "linalg.t3.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t45.s3",
+      "prerequisite_id": "linalg.t25.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t47.s4",
+      "prerequisite_id": "linalg.t3.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t48.s2",
+      "prerequisite_id": "linalg.t3.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t48.s2",
+      "prerequisite_id": "linalg.t3.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t49.s3",
+      "prerequisite_id": "linalg.t19.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t50.s1",
+      "prerequisite_id": "skill.prob.axioms.probability_frequency.state_probability_axioms",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t50.s2",
+      "prerequisite_id": "linalg.t3.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t51.s3",
+      "prerequisite_id": "linalg.t44.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t51.s4",
+      "prerequisite_id": "linalg.t44.s6",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t52.s1",
+      "prerequisite_id": "linalg.t18.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t52.s4",
+      "prerequisite_id": "linalg.t52.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t52.s4",
+      "prerequisite_id": "linalg.t52.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t53.s2",
+      "prerequisite_id": "linalg.t53.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t53.s3",
+      "prerequisite_id": "linalg.t13.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t54.s3",
+      "prerequisite_id": "linalg.t54.s1",
       "status": "candidate"
     }
   ],
