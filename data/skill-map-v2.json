@@ -20967,11 +20967,6 @@
       "status": "candidate"
     },
     {
-      "target_id": "geometry.area.composite_figures",
-      "prerequisite_id": "geometry.area.basic_formulas",
-      "status": "candidate"
-    },
-    {
       "target_id": "geometry.area.equal_base_height",
       "prerequisite_id": "geometry.area.basic_formulas",
       "status": "candidate"
@@ -21188,11 +21183,6 @@
     },
     {
       "target_id": "geometry.spatial_coord.distance_3d",
-      "prerequisite_id": "geometry.coord.distance",
-      "status": "candidate"
-    },
-    {
-      "target_id": "geometry.spatial_coord.distance_3d",
       "prerequisite_id": "geometry.coord.midpoint",
       "status": "candidate"
     },
@@ -21374,11 +21364,6 @@
     {
       "target_id": "skill.comb.rules.product_rule.verify_unique_encoding",
       "prerequisite_id": "skill.comb.rules.product_rule.identify_sequential_stages",
-      "status": "candidate"
-    },
-    {
-      "target_id": "skill.comb.rules.uniform_multiplicity.construct_representations",
-      "prerequisite_id": "sets.finite.count",
       "status": "candidate"
     },
     {
@@ -22347,11 +22332,6 @@
       "status": "candidate"
     },
     {
-      "target_id": "skill.prob.variance.transformations.combine_variances",
-      "prerequisite_id": "skill.prob.cov.correlation_coefficient.compute_covariance",
-      "status": "candidate"
-    },
-    {
       "target_id": "skill.prob.variance.transformations.interpret_spread_change",
       "prerequisite_id": "skill.prob.variance.transformations.transform_variance",
       "status": "candidate"
@@ -22369,11 +22349,6 @@
     {
       "target_id": "skill.prob.variance.thinking.prove_scale",
       "prerequisite_id": "skill.prob.expectation.interpretation.apply_linearity",
-      "status": "candidate"
-    },
-    {
-      "target_id": "skill.prob.variance.thinking.moments",
-      "prerequisite_id": "arithmetic.powers.evaluate",
       "status": "candidate"
     },
     {
@@ -22702,11 +22677,6 @@
       "status": "candidate"
     },
     {
-      "target_id": "skill.prob.cov.thinking.prove_var_sum",
-      "prerequisite_id": "skill.prob.cov.correlation_coefficient.compute_covariance",
-      "status": "candidate"
-    },
-    {
       "target_id": "skill.prob.cov.thinking.uncorrelated_counter",
       "prerequisite_id": "skill.prob.cov.correlation_coefficient.compute_covariance",
       "status": "candidate"
@@ -22742,18 +22712,8 @@
       "status": "candidate"
     },
     {
-      "target_id": "skill.prob.conditional_expectation.thinking.variance",
-      "prerequisite_id": "skill.prob.conditional_expectation.thinking.compute",
-      "status": "candidate"
-    },
-    {
       "target_id": "skill.prob.inequalities.thinking.markov",
       "prerequisite_id": "skill.prob.space.experiment_model.define_event_from_condition",
-      "status": "candidate"
-    },
-    {
-      "target_id": "skill.prob.inequalities.thinking.chebyshev",
-      "prerequisite_id": "skill.prob.variance.computation.compute_centered_second_moment",
       "status": "candidate"
     },
     {
@@ -22782,11 +22742,6 @@
       "status": "candidate"
     },
     {
-      "target_id": "skill.prob.clt.thinking.apply",
-      "prerequisite_id": "skill.prob.convergence.thinking.distribution",
-      "status": "candidate"
-    },
-    {
       "target_id": "skill.prob.measure.thinking.sigma",
       "prerequisite_id": "sets.operations.complement",
       "status": "candidate"
@@ -22799,11 +22754,6 @@
     {
       "target_id": "skill.prob.measure.thinking.measurable",
       "prerequisite_id": "skill.prob.rv.random_variable.describe_preimage_event",
-      "status": "candidate"
-    },
-    {
-      "target_id": "linalg.t1.s2",
-      "prerequisite_id": "linalg.t1.s1",
       "status": "candidate"
     },
     {
@@ -23012,11 +22962,6 @@
       "status": "candidate"
     },
     {
-      "target_id": "linalg.t7.s4",
-      "prerequisite_id": "linalg.t3.s5",
-      "status": "candidate"
-    },
-    {
       "target_id": "linalg.t7.s5",
       "prerequisite_id": "linalg.t3.s5",
       "status": "candidate"
@@ -23029,11 +22974,6 @@
     {
       "target_id": "linalg.t8.s3",
       "prerequisite_id": "linalg.t6.s1",
-      "status": "candidate"
-    },
-    {
-      "target_id": "linalg.t8.s4",
-      "prerequisite_id": "algebra.absolute_value.interpret",
       "status": "candidate"
     },
     {
@@ -23202,11 +23142,6 @@
       "status": "candidate"
     },
     {
-      "target_id": "linalg.t14.s4",
-      "prerequisite_id": "linalg.t3.s4",
-      "status": "candidate"
-    },
-    {
       "target_id": "linalg.t14.s5",
       "prerequisite_id": "linalg.t14.s2",
       "status": "candidate"
@@ -23323,17 +23258,7 @@
     },
     {
       "target_id": "linalg.t19.s3",
-      "prerequisite_id": "linalg.t10.s1",
-      "status": "candidate"
-    },
-    {
-      "target_id": "linalg.t19.s3",
       "prerequisite_id": "linalg.t18.s1",
-      "status": "candidate"
-    },
-    {
-      "target_id": "linalg.t19.s4",
-      "prerequisite_id": "linalg.t10.s1",
       "status": "candidate"
     },
     {
@@ -23454,11 +23379,6 @@
     {
       "target_id": "linalg.t24.s3",
       "prerequisite_id": "algebra.complex.algebraic_form",
-      "status": "candidate"
-    },
-    {
-      "target_id": "linalg.t24.s4",
-      "prerequisite_id": "linalg.t24.s1",
       "status": "candidate"
     },
     {
@@ -23587,11 +23507,6 @@
       "status": "candidate"
     },
     {
-      "target_id": "linalg.t30.s5",
-      "prerequisite_id": "linalg.t24.s2",
-      "status": "candidate"
-    },
-    {
       "target_id": "linalg.t31.s2",
       "prerequisite_id": "linalg.t31.s1",
       "status": "candidate"
@@ -23629,11 +23544,6 @@
     {
       "target_id": "linalg.t32.s1",
       "prerequisite_id": "linalg.t8.s1",
-      "status": "candidate"
-    },
-    {
-      "target_id": "linalg.t32.s2",
-      "prerequisite_id": "algebra.poly_eq.integer_roots_multiplicity",
       "status": "candidate"
     },
     {
@@ -23937,11 +23847,6 @@
       "status": "candidate"
     },
     {
-      "target_id": "linalg.t50.s1",
-      "prerequisite_id": "skill.prob.axioms.probability_frequency.state_probability_axioms",
-      "status": "candidate"
-    },
-    {
       "target_id": "linalg.t50.s2",
       "prerequisite_id": "linalg.t3.s4",
       "status": "candidate"
@@ -23989,11 +23894,6 @@
     {
       "target_id": "analysis.reals.s2",
       "prerequisite_id": "algebra.ineq.transform",
-      "status": "candidate"
-    },
-    {
-      "target_id": "analysis.reals.s3",
-      "prerequisite_id": "algebra.abs.distance_conditions",
       "status": "candidate"
     },
     {
@@ -24134,11 +24034,6 @@
     {
       "target_id": "analysis.expanded.t6.s2",
       "prerequisite_id": "analysis.expanded.t6.s1",
-      "status": "candidate"
-    },
-    {
-      "target_id": "analysis.expanded.t7.s1",
-      "prerequisite_id": "algebra.ineq.relation_symbolization",
       "status": "candidate"
     },
     {
@@ -24702,11 +24597,6 @@
       "status": "candidate"
     },
     {
-      "target_id": "analysis.derivative_rules.s4",
-      "prerequisite_id": "analysis.functions.s10",
-      "status": "candidate"
-    },
-    {
       "target_id": "analysis.derivative_rules.s5",
       "prerequisite_id": "analysis.functions.s8",
       "status": "candidate"
@@ -24774,11 +24664,6 @@
     {
       "target_id": "analysis.mvt.s2",
       "prerequisite_id": "analysis.continuous_properties.s4",
-      "status": "candidate"
-    },
-    {
-      "target_id": "analysis.mvt.s3",
-      "prerequisite_id": "algebra.function_linear.coefficients",
       "status": "candidate"
     },
     {
@@ -24907,11 +24792,6 @@
       "status": "candidate"
     },
     {
-      "target_id": "analysis.expanded.t36.s2",
-      "prerequisite_id": "algebra.function_linear.coefficients",
-      "status": "candidate"
-    },
-    {
       "target_id": "analysis.expanded.t37.s2",
       "prerequisite_id": "arithmetic.round.error_bounds",
       "status": "candidate"
@@ -25009,11 +24889,6 @@
     {
       "target_id": "analysis.riemann.s4",
       "prerequisite_id": "analysis.riemann.s2",
-      "status": "candidate"
-    },
-    {
-      "target_id": "analysis.riemann.s4",
-      "prerequisite_id": "analysis.seq_limit.s6",
       "status": "candidate"
     },
     {
@@ -25227,11 +25102,6 @@
       "status": "candidate"
     },
     {
-      "target_id": "analysis.function_series.s1",
-      "prerequisite_id": "analysis.seq_limit.s6",
-      "status": "candidate"
-    },
-    {
       "target_id": "analysis.function_series.s2",
       "prerequisite_id": "logic.quantifiers.scope",
       "status": "candidate"
@@ -25392,11 +25262,6 @@
       "status": "candidate"
     },
     {
-      "target_id": "analysis.multiderivative.s1",
-      "prerequisite_id": "algebra.function_definition.evaluate",
-      "status": "candidate"
-    },
-    {
       "target_id": "analysis.multiderivative.s2",
       "prerequisite_id": "analysis.multiderivative.s3",
       "status": "candidate"
@@ -25424,11 +25289,6 @@
     {
       "target_id": "analysis.multiderivative.s5",
       "prerequisite_id": "analysis.expanded.t65.s2",
-      "status": "candidate"
-    },
-    {
-      "target_id": "analysis.multiderivative.s5",
-      "prerequisite_id": "analysis.expanded.t69.s3",
       "status": "candidate"
     },
     {
@@ -25534,11 +25394,6 @@
     {
       "target_id": "analysis.expanded.t70.s2",
       "prerequisite_id": "analysis.multiderivative.s1",
-      "status": "candidate"
-    },
-    {
-      "target_id": "analysis.expanded.t70.s4",
-      "prerequisite_id": "analysis.taylor.s1",
       "status": "candidate"
     },
     {
@@ -25802,8 +25657,793 @@
       "status": "candidate"
     },
     {
-      "target_id": "analysis.expanded.t93.s2",
+      "target_id": "arithmetic.natural.comparison",
+      "prerequisite_id": "arithmetic.natural.place_value",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.numeral_systems.conversion",
+      "prerequisite_id": "arithmetic.numeral_systems.positional_notation",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.numeral_systems.arithmetic",
+      "prerequisite_id": "arithmetic.numeral_systems.positional_notation",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.add_sub.computation",
+      "prerequisite_id": "arithmetic.add_sub.meaning_inverse",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.mul_div.computation",
+      "prerequisite_id": "arithmetic.mul_div.meaning_inverse",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.fractions.mixed_convert",
+      "prerequisite_id": "arithmetic.fractions.meaning",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.fractions.compare",
+      "prerequisite_id": "arithmetic.fractions.meaning",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.divisibility.gcd",
+      "prerequisite_id": "arithmetic.divisibility.divisibility_remainder",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.divisibility.lcm",
+      "prerequisite_id": "arithmetic.divisibility.divisibility_remainder",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.divisibility.division_algorithm_proof",
+      "prerequisite_id": "logic.well_ordering.least",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.decimals.compare",
+      "prerequisite_id": "arithmetic.natural.place_value",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.ratios.direct_proportionality",
+      "prerequisite_id": "arithmetic.ratios.ratios_scale",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.signed.add_sub",
+      "prerequisite_id": "arithmetic.signed.number_line",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.percent.percentage_change",
+      "prerequisite_id": "arithmetic.percent.find_rate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.modular.residue_arithmetic",
+      "prerequisite_id": "arithmetic.divisibility.division_remainder",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.modular.euclidean_algorithm_integer_problems",
+      "prerequisite_id": "arithmetic.divisibility.divisibility_remainder",
+      "status": "candidate"
+    },
+    {
+      "target_id": "arithmetic.roots.simplify",
+      "prerequisite_id": "arithmetic.roots.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.absolute_value.equation",
       "prerequisite_id": "algebra.absolute_value.interpret",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.abs_eq.inequalities",
+      "prerequisite_id": "algebra.absolute_value.interpret",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.linear.solution_count",
+      "prerequisite_id": "algebra.equivalence.equivalent_transformations",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.linear.equation_modeling",
+      "prerequisite_id": "algebra.expr.modeling_substitution",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.radicals.rationalize_monomial",
+      "prerequisite_id": "algebra.rational.domain",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.quadratic.discriminant",
+      "prerequisite_id": "arithmetic.roots.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.rational_eq.transformation_choice",
+      "prerequisite_id": "algebra.rational.domain",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.sigma.sum_transformations",
+      "prerequisite_id": "algebra.sigma.indexing",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.exp_eq.inequalities",
+      "prerequisite_id": "analysis.elementary.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.radical_eq.condition_systems",
+      "prerequisite_id": "algebra.radicals.domain",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.log_eq.combined_methods",
+      "prerequisite_id": "algebra.logarithm.definition_domain",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.function_linear.line_plotting",
+      "prerequisite_id": "algebra.function_linear.coefficients",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.function_rational.hyperbola",
+      "prerequisite_id": "arithmetic.ratios.inverse_proportionality",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.function_rational.linear_fractional",
+      "prerequisite_id": "algebra.rational.domain",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.function_quadratic.analysis",
+      "prerequisite_id": "algebra.function_quadratic.parabola",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.function_exponential.graphs_models",
+      "prerequisite_id": "algebra.function_graph.plotting_interpretation",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.function_logarithmic.composite_relationships",
+      "prerequisite_id": "algebra.logarithm.definition_domain",
+      "status": "candidate"
+    },
+    {
+      "target_id": "algebra.trig_id.double_half",
+      "prerequisite_id": "algebra.trig.unit_circle",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.trig_triangle.circumradius_sine",
+      "prerequisite_id": "geometry.triangles.angles_sides",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.coord.line_circle",
+      "prerequisite_id": "geometry.coord.line_incidence",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.coord.line_circle",
+      "prerequisite_id": "geometry.coord.circle_equation",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.notation.enumerate",
+      "prerequisite_id": "sets.inclusion.membership",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.notation.predicate",
+      "prerequisite_id": "logic.statements.construct",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.notation.set_builder",
+      "prerequisite_id": "logic.statements.predicate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.notation.empty",
+      "prerequisite_id": "sets.inclusion.membership",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.notation.equality",
+      "prerequisite_id": "sets.inclusion.membership",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.inclusion.distinguish",
+      "prerequisite_id": "sets.inclusion.subset",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.inclusion.proper",
+      "prerequisite_id": "sets.notation.equality",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.operations.union",
+      "prerequisite_id": "sets.inclusion.membership",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.operations.intersection",
+      "prerequisite_id": "sets.inclusion.membership",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.operations.difference",
+      "prerequisite_id": "sets.inclusion.membership",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.operations.complement",
+      "prerequisite_id": "sets.inclusion.membership",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.operations.membership_logic",
+      "prerequisite_id": "logic.connectives.interpret",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.cartesian.construct",
+      "prerequisite_id": "sets.cartesian.tuples",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.cartesian.plot",
+      "prerequisite_id": "sets.cartesian.tuples",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.cartesian.plot_defined",
+      "prerequisite_id": "sets.cartesian.tuples",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.families.union",
+      "prerequisite_id": "sets.families.interpret",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.families.intersection",
+      "prerequisite_id": "sets.families.interpret",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.families.quantifiers",
+      "prerequisite_id": "logic.quantifiers.scope",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.families.quantifiers",
+      "prerequisite_id": "sets.families.union",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.families.quantifiers",
+      "prerequisite_id": "sets.families.intersection",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.finite.count_description",
+      "prerequisite_id": "sets.finite.count",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.finite.count_complement",
+      "prerequisite_id": "sets.inclusion.subset",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.finite.count_complement",
+      "prerequisite_id": "sets.finite.count",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.finite.multiplicity",
+      "prerequisite_id": "sets.finite.types",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.finite.representation",
+      "prerequisite_id": "sets.finite.multiplicity",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.finite.equality",
+      "prerequisite_id": "sets.finite.multiplicity",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.finite.size",
+      "prerequisite_id": "sets.finite.multiplicity",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.finite.size",
+      "prerequisite_id": "arithmetic.add_sub.meaning_inverse",
+      "status": "candidate"
+    },
+    {
+      "target_id": "sets.infinite.inclusion_cardinality",
+      "prerequisite_id": "sets.inclusion.proper",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.statements.substitute",
+      "prerequisite_id": "logic.statements.predicate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.statements.substitute",
+      "prerequisite_id": "logic.statements.truth",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.statements.construct",
+      "prerequisite_id": "logic.statements.predicate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.connectives.formalize",
+      "prerequisite_id": "logic.connectives.interpret",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.connectives.constraints",
+      "prerequisite_id": "logic.connectives.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.truth_tables.evaluate",
+      "prerequisite_id": "logic.connectives.scope",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.conditionals.identify",
+      "prerequisite_id": "logic.connectives.interpret",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.conditionals.converse",
+      "prerequisite_id": "logic.conditionals.identify",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.conditionals.inverse",
+      "prerequisite_id": "logic.conditionals.identify",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.conditionals.inverse",
+      "prerequisite_id": "logic.connectives.negate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.conditionals.contrapositive",
+      "prerequisite_id": "logic.conditionals.identify",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.conditionals.contrapositive",
+      "prerequisite_id": "logic.connectives.negate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.conditionals.compare",
+      "prerequisite_id": "logic.conditionals.identify",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.conditionals.compare",
+      "prerequisite_id": "logic.connectives.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.conditionals.negate",
+      "prerequisite_id": "logic.conditionals.identify",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.conditionals.conditions",
+      "prerequisite_id": "logic.conditionals.identify",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.conditionals.formalize",
+      "prerequisite_id": "logic.conditionals.identify",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.equivalence.disprove",
+      "prerequisite_id": "logic.connectives.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.equivalence.normal_forms",
+      "prerequisite_id": "logic.connectives.interpret",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.quantifiers.formalize",
+      "prerequisite_id": "logic.quantifiers.scope",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.quantifiers.interpret",
+      "prerequisite_id": "logic.quantifiers.scope",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.quantifiers.dependency",
+      "prerequisite_id": "logic.quantifiers.scope",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.inference.modus_ponens",
+      "prerequisite_id": "logic.conditionals.identify",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.inference.modus_tollens",
+      "prerequisite_id": "logic.conditionals.identify",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.inference.modus_tollens",
+      "prerequisite_id": "logic.connectives.negate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.inference.validate",
+      "prerequisite_id": "logic.inference.read",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.inference.fallacy",
+      "prerequisite_id": "logic.conditionals.identify",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.direct_proof.construct",
+      "prerequisite_id": "logic.direct_proof.setup",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.direct_proof.review",
+      "prerequisite_id": "logic.inference.read",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.contrapositive_proof.choose",
+      "prerequisite_id": "logic.conditionals.contrapositive",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.contradiction.assume",
+      "prerequisite_id": "logic.connectives.negate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "logic.induction.strong",
+      "prerequisite_id": "logic.induction.statement",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.permutations.multiset_permutations.multiplicities",
+      "prerequisite_id": "sets.finite.multiplicity",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.combinations.multiset_selection.recognize_model",
+      "prerequisite_id": "sets.finite.types",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.comb.existence.pigeonhole.bound",
+      "prerequisite_id": "logic.quantifiers.scope",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t3.s3",
+      "prerequisite_id": "linalg.t3.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t8.s2",
+      "prerequisite_id": "linalg.t3.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t8.s5",
+      "prerequisite_id": "arithmetic.signed.number_line",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t18.s3",
+      "prerequisite_id": "algebra.function_definition.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t28.s2",
+      "prerequisite_id": "linalg.t26.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t31.s4",
+      "prerequisite_id": "linalg.t31.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t36.s5",
+      "prerequisite_id": "linalg.t3.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t40.s6",
+      "prerequisite_id": "arithmetic.signed.number_line",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t46.s2",
+      "prerequisite_id": "linalg.t3.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t47.s1",
+      "prerequisite_id": "linalg.t5.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t47.s2",
+      "prerequisite_id": "linalg.t5.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t48.s1",
+      "prerequisite_id": "linalg.t3.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t49.s1",
+      "prerequisite_id": "linalg.t3.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t49.s2",
+      "prerequisite_id": "linalg.t3.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t51.s1",
+      "prerequisite_id": "linalg.t3.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "linalg.t52.s2",
+      "prerequisite_id": "linalg.t52.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.reals.s1",
+      "prerequisite_id": "sets.inclusion.subset",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t3.s3",
+      "prerequisite_id": "arithmetic.fractions.meaning",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t9.s3",
+      "prerequisite_id": "analysis.expanded.t9.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.seq_limit.s8",
+      "prerequisite_id": "analysis.reals.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.asymptotic.s3",
+      "prerequisite_id": "logic.quantifiers.scope",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.derivative.s10",
+      "prerequisite_id": "analysis.differential.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.derivative_rules.s3",
+      "prerequisite_id": "algebra.rational.domain",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.differential.s3",
+      "prerequisite_id": "analysis.differential.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.differential.s4",
+      "prerequisite_id": "arithmetic.round.error_bounds",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.mvt.s8",
+      "prerequisite_id": "logic.counterexample.construct",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.investigation.s3",
+      "prerequisite_id": "analysis.investigation.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.integration_methods.s5",
+      "prerequisite_id": "algebra.rational.domain",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.ftc.s6",
+      "prerequisite_id": "algebra.function_definition.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.integral_apps.s3",
+      "prerequisite_id": "geometry.circle.elements_tangents",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.integral_apps.s6",
+      "prerequisite_id": "arithmetic.measure.dimensions_modeling",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t45.s2",
+      "prerequisite_id": "analysis.integral_apps.s6",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t48.s4",
+      "prerequisite_id": "analysis.continuity.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t48.s4",
+      "prerequisite_id": "logic.counterexample.construct",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t52.s3",
+      "prerequisite_id": "analysis.sequences.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t53.s2",
+      "prerequisite_id": "analysis.series.s8",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t56.s1",
+      "prerequisite_id": "analysis.series.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t56.s4",
+      "prerequisite_id": "analysis.function_series.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t63.s3",
+      "prerequisite_id": "analysis.functions.s10",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t66.s2",
+      "prerequisite_id": "analysis.expanded.t67.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t67.s4",
+      "prerequisite_id": "analysis.expanded.t67.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t71.s1",
+      "prerequisite_id": "analysis.multiderivative.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t72.s4",
+      "prerequisite_id": "algebra.function_definition.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t76.s4",
+      "prerequisite_id": "analysis.multiple_integrals.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t81.s1",
+      "prerequisite_id": "linalg.t1.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t83.s3",
+      "prerequisite_id": "algebra.function_definition.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t84.s4",
+      "prerequisite_id": "analysis.expanded.t79.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t86.s4",
+      "prerequisite_id": "analysis.expanded.t80.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t90.s1",
+      "prerequisite_id": "sets.families.union",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t92.s1",
+      "prerequisite_id": "analysis.expanded.t89.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t92.s2",
+      "prerequisite_id": "analysis.expanded.t89.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "analysis.expanded.t92.s3",
+      "prerequisite_id": "analysis.expanded.t89.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.independence.disjointness_independence.identify_independent_repetitions",
+      "prerequisite_id": "skill.prob.bernoulli.trial_model.verify_trial_independence",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.rv.thinking.quantile",
+      "prerequisite_id": "analysis.bounds.s5",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.cov.correlation_coefficient.distinguish_correlation_independence_causality",
+      "prerequisite_id": "logic.counterexample.construct",
+      "status": "candidate"
+    },
+    {
+      "target_id": "skill.prob.clt.thinking.apply",
+      "prerequisite_id": "skill.prob.variance.computation.compute_standard_deviation",
       "status": "candidate"
     }
   ],
