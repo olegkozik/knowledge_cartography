@@ -101,12 +101,12 @@
 | `geometry.coord.distance` — Вычислять расстояние между точками на плоскости | `geometry.pythagoras.apply` — Применять теорему Пифагора | Критерий требует обоснования формулы через Пифагора. |
 | `geometry.similarity.scale_proportions` — Находить неизвестные длины и отношения площадей, применять гомотетию | `geometry.similarity.similarity_criteria` — Распознавать подобные треугольники и соответствующие стороны | Необходимо установить подобие и соответствие сторон. |
 | `geometry.trig_triangle.side_ratios` — Вычислять sin, cos, tan острых углов и неизвестные стороны | `arithmetic.fractions.meaning` — Интерпретировать обыкновенную дробь | Тригонометрические отношения определяются частными длин. |
-| `analysis.reals.s4` — Доказывать неравенство треугольника | `algebra.absolute_value.interpret` — Интерпретировать и вычислять абсолютную величину числа | Доказательство оценки модуля требует определения модуля. |
-| `analysis.reals.s4` — Доказывать неравенство треугольника | `algebra.ineq.transform` — Равносильно преобразовывать числовые неравенства | Вывод неравенства требует корректных преобразований порядка. |
-| `analysis.functions.s10` — Строить композицию | `algebra.function_definition.evaluate` — Вычислять значение функции по заданию | Область композиции зависит от допустимости промежуточного значения. |
-| `analysis.series.s3` — Вычислять геометрический ряд | `algebra.geom_progression.finite_sum` — Вычислять конечную сумму геометрической прогрессии | Сумма геометрического ряда выводится из конечных частичных сумм и предела. |
-| `linalg.t6.s7` — Выполнять обратную подстановку | `algebra.linear.isolate_unknown` — Решать линейные уравнения | Обратная подстановка требует последовательного выделения неизвестных. |
-| `linalg.t6.s2` — Обосновывать сохранение решений | `algebra.equivalence.equivalent_transformations` — Проверять равносильность преобразований уравнений | Обратимость операций сохраняет множество решений. |
+| `analysis.reals.triangle_inequality_proof` — Доказывать неравенство треугольника | `algebra.absolute_value.interpret` — Интерпретировать и вычислять абсолютную величину числа | Доказательство оценки модуля требует определения модуля. |
+| `analysis.reals.triangle_inequality_proof` — Доказывать неравенство треугольника | `algebra.ineq.transform` — Равносильно преобразовывать числовые неравенства | Вывод неравенства требует корректных преобразований порядка. |
+| `analysis.functions.composition_domain` — Строить композицию | `algebra.function_definition.evaluate` — Вычислять значение функции по заданию | Область композиции зависит от допустимости промежуточного значения. |
+| `analysis.series.geometric_sum` — Вычислять геометрический ряд | `algebra.geom_progression.finite_sum` — Вычислять конечную сумму геометрической прогрессии | Сумма геометрического ряда выводится из конечных частичных сумм и предела. |
+| `linalg.elimination.back_substitution` — Выполнять обратную подстановку | `algebra.linear.isolate_unknown` — Решать линейные уравнения | Обратная подстановка требует последовательного выделения неизвестных. |
+| `linalg.elimination.prove_solution_preservation` — Обосновывать сохранение решений | `algebra.equivalence.equivalent_transformations` — Проверять равносильность преобразований уравнений | Обратимость операций сохраняет множество решений. |
 | `skill.prob.axioms.probability_frequency.interpret_relative_frequency` — Вычислять относительную частоту события по числу его появлений и общему числу испытаний | `arithmetic.fractions.meaning` — Интерпретировать обыкновенную дробь | Относительная частота определяется отношением количества появлений к испытаниям. |
 | `skill.prob.count.equiprobable_model.count_probability_ratio` — Вычислять вероятность события как отношение числа благоприятных элементарных исходов к общему числу исходов в заданной конечной равновозможной модели | `arithmetic.fractions.meaning` — Интерпретировать обыкновенную дробь | Критерий требует вычислить отношение двух чисел. |
 
@@ -154,26 +154,26 @@
 | `geometry.coord.line_circle` | `algebra.quadratic.discriminant` | Если взаимное расположение определяется числом корней полученного квадратного уравнения. |
 | `geometry.coord.line_circle` | `algebra.quadratic.complete_square` | Если уравнение окружности приводится к каноническому виду выделением квадратов. |
 | `geometry.area.composite_figures` | `geometry.area.basic_formulas` | Если составная фигура разбивается на фигуры с базовыми формулами площадей. |
-| `analysis.reals.s3` | `algebra.abs.distance_conditions` | Если ограничение модуля интерпретируется как расстояние; действия могут частично совпадать, не начислять оценки дважды. |
-| `analysis.bounds.s1` | `algebra.ineq.transform` | Если граница доказывается алгебраической оценкой. |
-| `analysis.functions.s1` | `algebra.rational.domain` | Если формула имеет знаменатель с переменной. |
-| `analysis.functions.s1` | `algebra.radicals.domain` | Если формула содержит радикал, ограничивающий вещественную область. |
-| `analysis.functions.s1` | `algebra.logarithm.definition_domain` | Если формула содержит логарифм. |
-| `analysis.functions.s10` | `algebra.function_definition.compose_formula` | Если область композиции ищется через явную подстановку; не создавать цикл в основном графе. |
-| `analysis.seq_limit.s3` | `algebra.ineq.linear` | Если выбор N сводится к линейному неравенству. |
-| `analysis.seq_limit.s3` | `arithmetic.round.floor_ceiling` | Если требуется явный целочисленный порог N из вещественной оценки. |
-| `analysis.limit.s2` | `algebra.abs.case_sign` | Если доказательство требует раскрывать модули по знаку. |
-| `analysis.limit.s2` | `algebra.ineq.transform` | Если δ выбирается преобразованием алгебраической оценки. |
-| `analysis.limit.s8` | `algebra.rational.cancel` | Если неопределённость устраняется сокращением общего множителя. |
-| `analysis.limit.s8` | `algebra.radicals.conjugate` | Если неопределённость устраняется умножением на сопряжённое. |
-| `analysis.limit.s8` | `algebra.rational.add_sub` | Если выражение сначала приводится к общему знаменателю. |
-| `analysis.limit.s11` | `algebra.trig.radians` | Если используется замечательный предел sin x/x при x→0; угол в радианах. |
-| `analysis.derivative.s3` | `algebra.rational.cancel` | Если разностное отношение упрощается сокращением при ненулевом приращении. |
-| `analysis.derivative.s3` | `algebra.radicals.conjugate` | Если разностное отношение содержит разность корней. |
-| `linalg.t6.s1` | `arithmetic.fractions.add_sub_unlike` | Если элементы строк — дроби с различными знаменателями. |
-| `linalg.t6.s1` | `arithmetic.fractions.divide` | Если нормировка ведущего элемента требует деления на дробь. |
-| `linalg.t8.s1` | `arithmetic.signed.mul_div` | Если определитель вычисляется над действительными числами со знаками. |
-| `linalg.t24.s2` | `arithmetic.signed.add_sub` | Если скалярное произведение вычисляется по действительным координатам. |
+| `analysis.reals.absolute_value_bounds` | `algebra.abs.distance_conditions` | Если ограничение модуля интерпретируется как расстояние; действия могут частично совпадать, не начислять оценки дважды. |
+| `analysis.bounds.boundedness` | `algebra.ineq.transform` | Если граница доказывается алгебраической оценкой. |
+| `analysis.functions.domain` | `algebra.rational.domain` | Если формула имеет знаменатель с переменной. |
+| `analysis.functions.domain` | `algebra.radicals.domain` | Если формула содержит радикал, ограничивающий вещественную область. |
+| `analysis.functions.domain` | `algebra.logarithm.definition_domain` | Если формула содержит логарифм. |
+| `analysis.functions.composition_domain` | `algebra.function_definition.compose_formula` | Если область композиции ищется через явную подстановку; не создавать цикл в основном графе. |
+| `analysis.sequence_limits.epsilon_proof` | `algebra.ineq.linear` | Если выбор N сводится к линейному неравенству. |
+| `analysis.sequence_limits.epsilon_proof` | `arithmetic.round.floor_ceiling` | Если требуется явный целочисленный порог N из вещественной оценки. |
+| `analysis.function_limits.epsilon_delta_proof` | `algebra.abs.case_sign` | Если доказательство требует раскрывать модули по знаку. |
+| `analysis.function_limits.epsilon_delta_proof` | `algebra.ineq.transform` | Если δ выбирается преобразованием алгебраической оценки. |
+| `analysis.function_limits.algebraic_simplification` | `algebra.rational.cancel` | Если неопределённость устраняется сокращением общего множителя. |
+| `analysis.function_limits.algebraic_simplification` | `algebra.radicals.conjugate` | Если неопределённость устраняется умножением на сопряжённое. |
+| `analysis.function_limits.algebraic_simplification` | `algebra.rational.add_sub` | Если выражение сначала приводится к общему знаменателю. |
+| `analysis.function_limits.standard_limits` | `algebra.trig.radians` | Если используется замечательный предел sin x/x при x→0; угол в радианах. |
+| `analysis.derivative.compute_by_definition` | `algebra.rational.cancel` | Если разностное отношение упрощается сокращением при ненулевом приращении. |
+| `analysis.derivative.compute_by_definition` | `algebra.radicals.conjugate` | Если разностное отношение содержит разность корней. |
+| `linalg.elimination.row_operations` | `arithmetic.fractions.add_sub_unlike` | Если элементы строк — дроби с различными знаменателями. |
+| `linalg.elimination.row_operations` | `arithmetic.fractions.divide` | Если нормировка ведущего элемента требует деления на дробь. |
+| `linalg.determinants.compute` | `arithmetic.signed.mul_div` | Если определитель вычисляется над действительными числами со знаками. |
+| `linalg.inner_products.compute` | `arithmetic.signed.add_sub` | Если скалярное произведение вычисляется по действительным координатам. |
 | `skill.prob.axioms.addition_complement.compute_union_probability` | `arithmetic.fractions.add_sub_unlike` | Если числовые вероятности заданы дробями с различными знаменателями. |
 | `skill.prob.conditional.conditional_space.compute_conditional_probability` | `arithmetic.fractions.divide` | Если совместная вероятность и вероятность условия заданы обыкновенными дробями. |
 | `skill.prob.independence.independence_check.use_independent_event_product` | `arithmetic.fractions.multiply` | Если вероятности заданы обыкновенными дробями. |

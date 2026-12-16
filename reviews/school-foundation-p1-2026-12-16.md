@@ -311,9 +311,9 @@
 
 ### `algebra.function_definition.compose_formula` — Вычислять формулу и значение композиции функций
 
-Критерий: Для заданных f и g выполнить подстановку g(x) в f, различать f∘g и g∘f и вычислить заданное значение на допустимой области. Определение всей области композиции отдельно наблюдается в analysis.functions.s10.
+Критерий: Для заданных f и g выполнить подстановку g(x) в f, различать f∘g и g∘f и вычислить заданное значение на допустимой области. Определение всей области композиции отдельно наблюдается в analysis.functions.composition_domain.
 
-Смежные прежние ID: `analysis.functions.s10`, `algebra.expr.modeling_substitution`. Основание: В действующем analysis.functions.s10 критерий проверяет область, а не саму подстановку. 
+Смежные прежние ID: `analysis.functions.composition_domain`, `algebra.expr.modeling_substitution`. Основание: В действующем analysis.functions.composition_domain критерий проверяет область, а не саму подстановку.
 
 Оценка не наследуется; новый навык требует собственного наблюдения.
 

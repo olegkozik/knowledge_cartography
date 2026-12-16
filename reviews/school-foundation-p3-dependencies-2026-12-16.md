@@ -120,10 +120,10 @@
 | `geometry.polyhedra.truncated_pyramid` | `geometry.similarity.similarity_dimensions` | масштаб подобных пирамид |
 | `geometry.spatial_coord.distance_3d` | `geometry.coord.distance` | разности координат |
 | `geometry.spatial_coord.distance_3d` | `geometry.coord.midpoint` | средние координаты |
-| `geometry.spatial_coord.angles_planes` | `linalg.t2.s3` | векторное вычисление угла |
-| `geometry.spatial_coord.plane_incidence` | `linalg.t2.s7` | уравнение плоскости |
+| `geometry.spatial_coord.angles_planes` | `linalg.vector_geometry.angle` | векторное вычисление угла |
+| `geometry.spatial_coord.plane_incidence` | `linalg.vector_geometry.plane_equation` | уравнение плоскости |
 | `geometry.spatial_coord.coordinate_point_plane_distance` | `geometry.spatial_coord.plane_incidence` | подстановка координат |
-| `geometry.spatial_coord.coordinate_point_plane_distance` | `linalg.t2.s1` | длина нормали |
+| `geometry.spatial_coord.coordinate_point_plane_distance` | `linalg.vector_geometry.length` | длина нормали |
 | `geometry.spatial_coord.coordinate_point_plane_distance` | `algebra.absolute_value.interpret` | модуль значения |
 | `geometry.solids_round.axial_sections` | `geometry.solids_round.cylinder_cone` | радиус и высота |
 | `geometry.solids_round.cone_slant_height` | `geometry.solids_round.axial_sections` | прямоугольный треугольник сечения |
@@ -133,14 +133,14 @@
 | `geometry.solids_round.sphere_section_radius` | `geometry.pythagoras.apply` | радиус сечения из прямоугольного треугольника |
 | `geometry.solids_round.frustum_cone` | `geometry.solids_round.cylinder_cone` | элементы и объём полного конуса |
 | `geometry.solids_round.frustum_cone` | `geometry.similarity.scale_proportions` | восстановление высоты |
-| `geometry.vector_method.collinearity_proof` | `linalg.t1.s6` | пропорциональность направлений |
-| `geometry.vector_method.collinearity_proof` | `linalg.t1.s3` | разность радиус-векторов |
-| `geometry.vector_method.division_ratio` | `linalg.t1.s1` | радиус-векторы |
-| `geometry.vector_method.division_ratio` | `linalg.t1.s4` | умножение на скаляр |
-| `geometry.vector_method.division_ratio` | `linalg.t1.s2` | сложение векторов |
+| `geometry.vector_method.collinearity_proof` | `linalg.vectors.collinearity` | пропорциональность направлений |
+| `geometry.vector_method.collinearity_proof` | `linalg.vectors.subtract` | разность радиус-векторов |
+| `geometry.vector_method.division_ratio` | `linalg.vectors.coordinates` | радиус-векторы |
+| `geometry.vector_method.division_ratio` | `linalg.vectors.scale` | умножение на скаляр |
+| `geometry.vector_method.division_ratio` | `linalg.vectors.add` | сложение векторов |
 | `geometry.vector_method.division_ratio` | `arithmetic.ratios.ratios_scale` | отношение деления |
-| `geometry.vector_method.geometric_vector_identity` | `linalg.t1.s3` | разности радиус-векторов |
-| `geometry.vector_method.geometric_vector_identity` | `linalg.t1.s5` | геометрический смысл равенства |
+| `geometry.vector_method.geometric_vector_identity` | `linalg.vectors.subtract` | разности радиус-векторов |
+| `geometry.vector_method.geometric_vector_identity` | `linalg.vectors.geometric_operations` | геометрический смысл равенства |
 
 ## Условные зависимости и альтернативные методы
 
@@ -194,7 +194,7 @@
 | `geometry.solids_round.composite_solids` | `geometry.solids_round.cylinder_cone` | если модель содержит цилиндр или конус |
 | `geometry.solids_round.composite_solids` | `geometry.solids_round.sphere_ball` | если модель содержит шар |
 | `geometry.solids_round.composite_solids` | `geometry.polyhedra.volume` | если модель содержит многогранник |
-| `geometry.spatial_coord.angles_planes` | `linalg.t2.s7` | при вычислении угла по нормалям |
+| `geometry.spatial_coord.angles_planes` | `linalg.vector_geometry.plane_equation` | при вычислении угла по нормалям |
 | `geometry.spatial_coord.angles_planes` | `geometry.spatial_coord.coordinate_point_plane_distance` | при вычислении расстояния от точки до плоскости |
 | `geometry.vector_method.geometric_vector_identity` | `geometry.vector_method.division_ratio` | если задано деление отрезка в отношении |
 

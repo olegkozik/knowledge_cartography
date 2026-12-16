@@ -10,14 +10,14 @@
 - `algebra.identities.square_sum` → `skill.prob.variance.computation.compute_centered_second_moment` — При предварительном раскрытии квадрата.
 - `geometry.area.basic_formulas` → `skill.prob.geometric.measure_ratio.compute_region_measure` — Для плоских областей с элементарной формулой площади.
 - `geometry.radial.coordinate_regions` → `skill.prob.geometric.measure_ratio.describe_favorable_region` — Когда событие задано радиальным ограничением.
-- `analysis.ftc.s6` → `skill.prob.continuous.thinking.density_transform` — При замене переменной в интеграле.
-- `analysis.improper.s2` → `skill.prob.continuous.continuous_model.validate_density` — Для несобственного интеграла на неограниченной оси.
-- `analysis.expanded.t91.s3` → `skill.prob.expectation.thinking.existence` — При проверке по Лебегу.
-- `analysis.expanded.t34.s1` → `skill.prob.inequalities.thinking.jensen` — Если выпуклость доказывают определением.
-- `analysis.expanded.t34.s2` → `skill.prob.inequalities.thinking.jensen` — При двукратной дифференцируемости через знак второй производной.
+- `analysis.fundamental_theorem.substitution` → `skill.prob.continuous.thinking.density_transform` — При замене переменной в интеграле.
+- `analysis.improper_integrals.evaluate` → `skill.prob.continuous.continuous_model.validate_density` — Для несобственного интеграла на неограниченной оси.
+- `analysis.lebesgue_integral.signed_integrability` → `skill.prob.expectation.thinking.existence` — При проверке по Лебегу.
+- `analysis.convexity.definition_test` → `skill.prob.inequalities.thinking.jensen` — Если выпуклость доказывают определением.
+- `analysis.convexity.second_derivative_test` → `skill.prob.inequalities.thinking.jensen` — При двукратной дифференцируемости через знак второй производной.
 - `skill.prob.joint.joint_table.compute_conditional_from_joint` → `skill.prob.conditional_expectation.thinking.compute` — Для дискретной таблицы.
 - `skill.prob.expectation.weighted_mean.compute_weighted_expectation` → `skill.prob.conditional_expectation.thinking.total` — При суммировании по дискретным значениям.
-- `analysis.expanded.t76.s3` → `skill.prob.conditional_expectation.thinking.total` — При перестановке интегралов с выполненными условиями Фубини.
+- `analysis.iterated_integrals.fubini` → `skill.prob.conditional_expectation.thinking.total` — При перестановке интегралов с выполненными условиями Фубини.
 - `skill.prob.joint.variable_independence.verify_variable_independence` → `skill.prob.cov.thinking.uncorrelated_counter` — При проверке зависимости конечной таблицей.
 - `logic.counterexample.construct` → `skill.prob.independence.thinking.pairwise_counter` — Если строят опровержение универсального вывода.
 - `skill.comb.rules.sum_rule.sum_disjoint_case_counts` → `skill.prob.count.combinatorial_probability.count_event_outcomes` — При разбиении события на непересекающиеся случаи.
@@ -61,7 +61,7 @@
 `sets.operations.difference` | `skill.prob.axioms.thinking.prove_inclusion` | Разность удаляет общий фрагмент объединения.
 `skill.prob.axioms.probability_frequency.state_probability_axioms` | `skill.prob.axioms.thinking.prove_union_bound` | Верхняя граница использует аддитивность для несовместных частей.
 `skill.prob.axioms.probability_frequency.state_probability_axioms` | `skill.prob.axioms.thinking.prove_empty` | Используются нормировка и аддитивность.
-`analysis.expanded.t90.s2` | `skill.prob.axioms.thinking.continuity` | Суммируют меры непересекающихся приращений и переходят к дополнениям.
+`analysis.lebesgue_measure.countable_additivity` | `skill.prob.axioms.thinking.continuity` | Суммируют меры непересекающихся приращений и переходят к дополнениям.
 `skill.prob.axioms.thinking.prove_complement` | `skill.prob.axioms.thinking.continuity` | Суммируют меры непересекающихся приращений и переходят к дополнениям.
 `skill.prob.space.experiment_model.encode_outcomes` | `skill.prob.count.equiprobable_model.justify_equiprobability` | Механизм должен одинаково взвешивать именно выбранные исходы.
 `skill.prob.space.experiment_model.assign_finite_weights` | `skill.prob.count.equiprobable_model.reject_unequal_aggregation` | Сравнивают суммарные веса полученных групп.
@@ -148,7 +148,7 @@
 `skill.prob.axioms.thinking.prove_monotonicity` | `skill.prob.rv.thinking.cdf_properties` | Монотонность следует из вложения событий, пределы из непрерывности меры.
 `skill.prob.axioms.thinking.continuity` | `skill.prob.rv.thinking.cdf_properties` | Монотонность следует из вложения событий, пределы из непрерывности меры.
 `skill.prob.rv.random_variable.identify_value_set` | `skill.prob.expectation.weighted_mean.compute_weighted_expectation` | Взвешиваются значения величины, а не метки исходов.
-`analysis.expanded.t52.s1` | `skill.prob.expectation.weighted_mean.check_expectation_existence` | Проверяют сходимость суммы модулей взвешенных значений.
+`analysis.absolute_convergence.test_absolute` | `skill.prob.expectation.weighted_mean.check_expectation_existence` | Проверяют сходимость суммы модулей взвешенных значений.
 `skill.prob.space.experiment_model.define_event_from_condition` | `skill.prob.expectation.interpretation.use_indicator_expectation` | Каждый индикатор отвечает за одно событие.
 `skill.prob.expectation.interpretation.use_indicator_expectation` | `skill.prob.expectation.thinking.indicator` | Ожидания индикаторов складываются по линейности.
 `skill.prob.expectation.interpretation.apply_linearity` | `skill.prob.expectation.thinking.indicator` | Ожидания индикаторов складываются по линейности.
@@ -222,7 +222,7 @@
 `skill.prob.joint.variable_independence.check_joint_factorization` | `skill.prob.joint.variable_independence.verify_variable_independence` | Равенство требуется для каждой пары значений.
 `skill.prob.joint.variable_independence.verify_variable_independence` | `skill.prob.joint.variable_independence.construct_dependence_counterexample` | Строят провал факторизации вне проверенной части.
 `arithmetic.fractions.meaning` | `skill.prob.joint.thinking.conditional_law` | Совместный закон нормируют делением на положительную маргинальную величину.
-`analysis.expanded.t77.s1` | `skill.prob.joint.thinking.jacobian` | Масштаб объёма определяется модулем якобиана обратного отображения.
+`analysis.change_of_variables.jacobian` | `skill.prob.joint.thinking.jacobian` | Масштаб объёма определяется модулем якобиана обратного отображения.
 `skill.prob.cov.dependence.read_scatter_direction` | `skill.prob.cov.dependence.compare_scatter_strength` | Влияние выброса оценивается относительно направления облака.
 `skill.prob.variance.thinking.moments` | `skill.prob.cov.correlation_coefficient.compute_covariance` | Для смешанного момента проверяют центрирование и существование.
 `skill.prob.cov.correlation_coefficient.compute_covariance` | `skill.prob.cov.correlation_coefficient.compute_correlation` | Числитель есть ковариация, знаменатель — произведение положительных стандартных отклонений.
@@ -242,8 +242,8 @@
 `skill.comb.combinations.unordered_selection.model_composition_constraints` | `skill.prob.additional_distributions.thinking.hypergeometric` | Выборки фиксированного состава делят на все равновероятные выборки.
 `skill.prob.count.equiprobable_model.count_probability_ratio` | `skill.prob.additional_distributions.thinking.hypergeometric` | Выборки фиксированного состава делят на все равновероятные выборки.
 `skill.prob.exponential_dist.waiting_time_model.identify_exponential_model` | `skill.prob.additional_distributions.thinking.gamma` | Слагаемые интерпретируют как времена ожидания.
-`analysis.seq_limit.s1` | `skill.prob.convergence.thinking.probability` | Предел к нулю берут для числовой последовательности вероятностей.
-`analysis.seq_limit.s1` | `skill.prob.convergence.thinking.distribution` | Для фиксированной точки непрерывности проверяют числовой предел.
+`analysis.sequence_limits.definition` | `skill.prob.convergence.thinking.probability` | Предел к нулю берут для числовой последовательности вероятностей.
+`analysis.sequence_limits.definition` | `skill.prob.convergence.thinking.distribution` | Для фиксированной точки непрерывности проверяют числовой предел.
 `skill.prob.convergence.thinking.distribution` | `skill.prob.clt.thinking.apply` | Стандартизованная сумма сходится по распределению.
 `sets.operations.complement` | `skill.prob.measure.thinking.sigma` | Проверяются дополнения и объединения счётных семейств.
 `sets.families.union` | `skill.prob.measure.thinking.sigma` | Проверяются дополнения и объединения счётных семейств.
