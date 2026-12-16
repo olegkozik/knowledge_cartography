@@ -20122,16 +20122,6 @@
       "status": "candidate"
     },
     {
-      "target_id": "logic.truth_tables.classify",
-      "prerequisite_id": "logic.truth_tables.construct",
-      "status": "candidate"
-    },
-    {
-      "target_id": "logic.equivalence.check",
-      "prerequisite_id": "logic.truth_tables.construct",
-      "status": "candidate"
-    },
-    {
       "target_id": "logic.equivalence.contrapositive",
       "prerequisite_id": "logic.conditionals.contrapositive",
       "status": "candidate"
@@ -20439,16 +20429,6 @@
     {
       "target_id": "algebra.expr.solve_formula",
       "prerequisite_id": "algebra.equivalence.equivalent_transformations",
-      "status": "candidate"
-    },
-    {
-      "target_id": "algebra.systems.substitution",
-      "prerequisite_id": "algebra.linear.isolate_unknown",
-      "status": "candidate"
-    },
-    {
-      "target_id": "algebra.systems.elimination",
-      "prerequisite_id": "algebra.expand.like_terms",
       "status": "candidate"
     },
     {
@@ -20982,11 +20962,6 @@
       "status": "candidate"
     },
     {
-      "target_id": "geometry.quadrilaterals.trapezoid_isosceles",
-      "prerequisite_id": "geometry.quadrilaterals.trapezoid_midlines",
-      "status": "candidate"
-    },
-    {
       "target_id": "geometry.quadrilaterals.regular_polygon_radius",
       "prerequisite_id": "geometry.quadrilaterals.polygon_angles",
       "status": "candidate"
@@ -21034,11 +21009,6 @@
     {
       "target_id": "geometry.trig_triangle.sine_ambiguity",
       "prerequisite_id": "algebra.trig.unit_circle",
-      "status": "candidate"
-    },
-    {
-      "target_id": "geometry.trig_triangle.circumradius_sine",
-      "prerequisite_id": "geometry.triangles.perpendicular_bisectors",
       "status": "candidate"
     },
     {
@@ -21119,11 +21089,6 @@
     {
       "target_id": "geometry.solid_rel.line_plane_parallel",
       "prerequisite_id": "geometry.solid_rel.relative_positions",
-      "status": "candidate"
-    },
-    {
-      "target_id": "geometry.solid_rel.planes_parallel",
-      "prerequisite_id": "geometry.solid_rel.line_plane_parallel",
       "status": "candidate"
     },
     {
@@ -21289,11 +21254,6 @@
     {
       "target_id": "geometry.solids_round.frustum_cone",
       "prerequisite_id": "geometry.solids_round.cylinder_cone",
-      "status": "candidate"
-    },
-    {
-      "target_id": "geometry.solids_round.frustum_cone",
-      "prerequisite_id": "geometry.similarity.scale_proportions",
       "status": "candidate"
     },
     {
