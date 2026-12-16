@@ -376,7 +376,7 @@
               {
                 "id": "arithmetic.fractions.meaning",
                 "title": "Интерпретировать обыкновенную дробь",
-                "criterion": "Объяснить дробь a/b как a долей величины 1/b при b≠0; соотнести с частным и числовой прямой.",
+                "criterion": "Для целых a и b≠0 объяснить a/b как частное и число на прямой; для положительного знаменателя и неотрицательного числителя интерпретировать a долей величины 1/b. Для отрицательных дробей учитывать знак.",
                 "validated": false,
                 "review_status": "draft",
                 "origin": "KC v1: num.fractions.fraction_meaning; переработка в единый критерий v2, предметное ревью требуется",
@@ -622,6 +622,90 @@
                     "locator": "Сопоставленный внешний ориентир: frac.ops.div; критерий KC самостоятельный"
                   }
                 ]
+              },
+              {
+                "id": "arithmetic.fractions.equivalence",
+                "title": "Применять основное свойство дроби",
+                "criterion": "Умножить числитель и знаменатель на один и тот же ненулевой целый множитель или разделить на общий ненулевой целый делитель; объяснить сохранение значения. Отличать равносильное преобразование от изменения только одной части дроби.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Понимание эквивалентности отдельно от получения несократимой записи и общего знаменателя.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык arithmetic.fractions.simplify; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык arithmetic.fractions.common_denominator; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/external/imaginesis/2026-10-18/data/skills.csv",
+                    "locator": "Внешний кандидат: fraction-expand"
+                  }
+                ]
+              },
+              {
+                "id": "arithmetic.fractions.reciprocal",
+                "title": "Находить обратное число",
+                "criterion": "Для ненулевого рационального a найти 1/a, проверить произведение a·(1/a)=1; объяснить отсутствие обратного у нуля и отличие обратного числа от противоположного.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Самостоятельная предпосылка деления дробей.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык arithmetic.fractions.divide; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/fractions.json",
+                    "locator": "Внешний кандидат: frac.reciprocal; совпадение проверяемого действия, критерий KC самостоятельный"
+                  }
+                ]
+              },
+              {
+                "id": "arithmetic.fractions.part_of_quantity",
+                "title": "Находить дробь от величины",
+                "criterion": "Определить исходное целое Q и дробь r, вычислить rQ, интерпретировать результат в тех же единицах; различать долю величины и величину целиком.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Отдельное действие в задачах на долю.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык arithmetic.fractions.multiply; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык arithmetic.fractions.meaning; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/fractions.json",
+                    "locator": "Внешний кандидат: frac.of_number; совпадение проверяемого действия, критерий KC самостоятельный"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/external/imaginesis/2026-10-18/data/skills.csv",
+                    "locator": "Внешний кандидат: fraction-of-quantity"
+                  }
+                ]
+              },
+              {
+                "id": "arithmetic.fractions.whole_from_part",
+                "title": "Восстанавливать целое по известной части",
+                "criterion": "По известной части P и ненулевой доле r найти Q=P/r и проверить rQ=P; при r=0 различить несовместность и неопределённость.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Обратная задача, не подтверждается вычислением части.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык arithmetic.fractions.divide; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык arithmetic.fractions.meaning; содержательная декомпозиция, не перенос оценки"
+                  }
+                ]
               }
             ]
           },
@@ -631,8 +715,8 @@
             "skills": [
               {
                 "id": "arithmetic.divisibility.divisibility_remainder",
-                "title": "Применять признаки делимости, деление с остатком",
-                "criterion": "Применять признаки делимости, деление с остатком.",
+                "title": "Применять признаки делимости",
+                "criterion": "Проверить делимость целого числа на заданное ненулевое целое посредством корректного признака или равенства a=bq с целым q; обосновать вывод.",
                 "validated": false,
                 "review_status": "draft",
                 "origin": "KC v1: num.divisibility.divisibility_remainder; переработка в единый критерий v2, предметное ревью требуется",
@@ -686,7 +770,7 @@
               {
                 "id": "arithmetic.divisibility.lcm",
                 "title": "Находить наименьшее общее кратное",
-                "criterion": "Вычислить НОК ненулевых целых чисел по разложению или связи с НОД и проверить кратность.",
+                "criterion": "Для ненулевых целых чисел найти наименьшее положительное общее кратное по разложению или связи с НОД; подтвердить кратность и минимальность, а не только кратность.",
                 "validated": false,
                 "review_status": "draft",
                 "origin": "KC v1: num.divisibility.gcd_lcm; переработка в единый критерий v2, предметное ревью требуется",
@@ -716,6 +800,42 @@
                   {
                     "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_ooo_frp_matematika-5-9_baza.pdf",
                     "locator": "Кандидатный ориентир программы из KC v1: 5–6 классы с. 14–16; алгебра с. 41–44; геометрия с. 71 и далее; вероятность и статистика — соответствующий курс; построчное соответствие не подтверждено"
+                  }
+                ]
+              },
+              {
+                "id": "arithmetic.divisibility.division_remainder",
+                "title": "Выполнять деление с остатком",
+                "criterion": "Для целого a и положительного целого b найти целые q,r с a=bq+r и 0≤r<b, в том числе при отрицательном a; проверить оба условия.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Вычисление отличается от признака делимости и доказательства существования.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык arithmetic.divisibility.divisibility_remainder; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык arithmetic.divisibility.division_algorithm_proof; содержательная декомпозиция, не перенос оценки"
+                  }
+                ]
+              },
+              {
+                "id": "arithmetic.divisibility.euclidean_algorithm",
+                "title": "Выполнять алгоритм Евклида",
+                "criterion": "Для двух целых чисел, не равных одновременно нулю, последовательно делить неотрицательные модули с остатком и использовать равенство gcd(a,b)=gcd(b,r); последний ненулевой остаток или ненулевое исходное число является НОД.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Различать метод нахождения НОД и произвольную задачу о делимости.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык arithmetic.modular.euclidean_algorithm_integer_problems; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык arithmetic.divisibility.gcd; содержательная декомпозиция, не перенос оценки"
                   }
                 ]
               }
@@ -815,8 +935,8 @@
               },
               {
                 "id": "arithmetic.powers.rational_exponents",
-                "title": "Связывать дробный показатель с корнем, учитывать область допустимости",
-                "criterion": "Связывать дробный показатель с корнем, учитывать область допустимости.",
+                "title": "Преобразовывать рациональные степени и корни",
+                "criterion": "Для положительного a и рационального m/n (n>0) применить a^(m/n)=(ⁿ√a)^m, учитывая отрицательный показатель; для a=0 разрешать только положительный показатель. Для отрицательных оснований явно оговорить используемое вещественное соглашение (несократимая дробь с нечётным знаменателем), не переносить свойства произвольно.",
                 "validated": false,
                 "review_status": "draft",
                 "origin": "KC v1: num.powers.rational_exponents; переработка в единый критерий v2, предметное ревью требуется",
@@ -962,7 +1082,7 @@
               {
                 "id": "arithmetic.decimals.repeating_decimals",
                 "title": "Переводить периодические дроби в обыкновенные",
-                "criterion": "Распознавать период и переводить простые периодические записи в рациональную дробь.",
+                "criterion": "Выделить предпериод и период (включая отсутствие предпериода), сдвинуть десятичную запись на соответствующее число разрядов, вычесть совпадающие бесконечные хвосты, решить равенство и проверить знак и точность дроби.",
                 "validated": false,
                 "review_status": "draft",
                 "origin": "KC v1: num.decimals.repeating_decimals; переработка в единый критерий v2, предметное ревью требуется",
@@ -1007,8 +1127,8 @@
               },
               {
                 "id": "arithmetic.ratios.proportions",
-                "title": "Находить неизвестный член пропорции, различать прямую и обратную зависимости",
-                "criterion": "Находить неизвестный член пропорции, различать прямую и обратную зависимости.",
+                "title": "Решать пропорции",
+                "criterion": "По равенству двух отношений с ненулевыми знаменателями найти неизвестное допустимое значение, обосновать равносильность перемножения крест-накрест и проверить исходное равенство.",
                 "validated": false,
                 "review_status": "draft",
                 "origin": "KC v1: num.ratios.proportions; переработка в единый критерий v2, предметное ревью требуется",
@@ -1024,6 +1144,34 @@
                   {
                     "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_ooo_frp_matematika-5-9_ugl.pdf",
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра с. 14–17, геометрия с. 56–58, вероятность и статистика с. 83–85; построчное соответствие не подтверждено"
+                  }
+                ]
+              },
+              {
+                "id": "arithmetic.ratios.direct_proportionality",
+                "title": "Распознавать прямую пропорциональность",
+                "criterion": "Установить, описывается ли зависимость y=kx с постоянным k на заданной области; проверять постоянство y/x для x≠0 и y=0 при x=0, если ноль входит в область.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Не смешивать решённую пропорцию и определение характера зависимости.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык arithmetic.ratios.proportions; содержательная декомпозиция, не перенос оценки"
+                  }
+                ]
+              },
+              {
+                "id": "arithmetic.ratios.inverse_proportionality",
+                "title": "Распознавать обратную пропорциональность",
+                "criterion": "Установить, описывается ли зависимость y=k/x с постоянным ненулевым k на области x≠0; проверить постоянство произведения xy и допустимость аргументов.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Независимая модель, отличная от прямой.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык arithmetic.ratios.proportions; содержательная декомпозиция, не перенос оценки"
                   }
                 ]
               }
@@ -1095,8 +1243,8 @@
             "skills": [
               {
                 "id": "arithmetic.round.rounding_error",
-                "title": "Округлять и оценивать абсолютную и относительную погрешности",
-                "criterion": "Округлять и оценивать абсолютную и относительную погрешности.",
+                "title": "Округлять число до заданного разряда",
+                "criterion": "Выполнить округление до заданного разряда по оговорённому правилу (включая случай середины); указать точность результата.",
                 "validated": false,
                 "review_status": "draft",
                 "origin": "KC v1: num.round.rounding_error; переработка в единый критерий v2, предметное ревью требуется",
@@ -1139,8 +1287,8 @@
               },
               {
                 "id": "arithmetic.round.floor_ceiling",
-                "title": "Целая часть (floor) и округление вверх (ceil) (приближения и порядок величины)",
-                "criterion": "Точные функции floor и ceil: целые границы числа, в том числе отрицательные аргументы; не приближённое округление до разряда и не погрешность.",
+                "title": "Вычислять целую часть и округление вверх",
+                "criterion": "Найти целые k=⌊x⌋ и l=⌈x⌉, проверив k≤x<k+1 и l−1<x≤l; учитывать отрицательные и целые аргументы. Не смешивать с приближённым округлением.",
                 "validated": false,
                 "review_status": "draft",
                 "origin": "KC v1: num.round.floor_ceiling; переработка в единый критерий v2, предметное ревью требуется",
@@ -1156,6 +1304,20 @@
                   {
                     "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_ooo_frp_matematika-5-9_ugl.pdf",
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра с. 14–17, геометрия с. 56–58, вероятность и статистика с. 83–85; построчное соответствие не подтверждено"
+                  }
+                ]
+              },
+              {
+                "id": "arithmetic.round.error_bounds",
+                "title": "Оценивать абсолютную и относительную погрешности",
+                "criterion": "Для точного значения x и приближения a найти |a−x| и при x≠0 относительную погрешность |a−x|/|x|; если известно лишь ограничение ошибки, вывести соответствующий интервал, не выдавая верхнюю оценку за точную ошибку.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Отличать округление от оценки ошибки.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык arithmetic.round.rounding_error; содержательная декомпозиция, не перенос оценки"
                   }
                 ]
               }
@@ -1238,6 +1400,24 @@
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра с. 14–17, геометрия с. 56–58, вероятность и статистика с. 83–85; построчное соответствие не подтверждено"
                   }
                 ]
+              },
+              {
+                "id": "arithmetic.percent.original_value",
+                "title": "Восстанавливать исходную величину по процентному изменению",
+                "criterion": "По конечной величине F и знаковому относительному изменению r найти исходное значение F/(1+r) при 1+r≠0; проверить исходное изменение и отличить обратное действие от повторного изменения на тот же процент.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Типичный пробел при обратных процентных задачах.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык arithmetic.percent.percentage_change; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык arithmetic.percent.find_part; содержательная декомпозиция, не перенос оценки"
+                  }
+                ]
               }
             ]
           },
@@ -1297,8 +1477,8 @@
               },
               {
                 "id": "arithmetic.modular.euclidean_algorithm_integer_problems",
-                "title": "Применять алгоритм Евклида и рассуждать о делимости выражений",
-                "criterion": "Применять алгоритм Евклида и рассуждать о делимости выражений.",
+                "title": "Решать задачи на делимость целых выражений",
+                "criterion": "Обосновать требуемую делимость целочисленного выражения посредством разложения, остатков или свойств делимости; проверить применимость метода.",
                 "validated": false,
                 "review_status": "draft",
                 "origin": "KC v1: num.modular.euclidean_algorithm_integer_problems; переработка в единый критерий v2, предметное ревью требуется",
@@ -1375,8 +1555,8 @@
             "skills": [
               {
                 "id": "arithmetic.roots.evaluate",
-                "title": "Вычислять арифметические корни",
-                "criterion": "Определить неотрицательное значение корня чётной степени из неотрицательного числа, корень нечётной степени из действительного числа и допустимость исходного выражения.",
+                "title": "Вычислять корни целой положительной степени",
+                "criterion": "Для целого n≥2 определить корень чётной степени из неотрицательного числа как неотрицательное решение y^n=a; для нечётной степени найти единственное действительное решение, включая отрицательные a. При чётном n и a<0 отметить отсутствие действительного корня.",
                 "validated": false,
                 "review_status": "draft",
                 "origin": "KC v1: num.roots.principal_root; переработка в единый критерий v2, предметное ревью требуется",
@@ -1599,6 +1779,28 @@
                     "locator": "Сопоставленный внешний ориентир: absolute-value"
                   }
                 ]
+              },
+              {
+                "id": "algebra.abs.graph",
+                "title": "Строить график выражения с модулем",
+                "criterion": "Определить участки знака подмодульного выражения, построить соответствующие ветви с корректными границами и областью определения; объяснить отражение отрицательной части графика для y=|f(x)|.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Контекстное графическое действие не равно раскрытию модуля.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.abs.case_sign; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.function_graph.plotting_interpretation; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/algebra.json",
+                    "locator": "Внешний кандидат: alg.func.absolute_value; совпадение проверяемого действия, критерий KC самостоятельный"
+                  }
+                ]
               }
             ]
           },
@@ -1658,8 +1860,8 @@
               },
               {
                 "id": "algebra.polynomial.operations",
-                "title": "Складывать, умножать и делить на одночлен при допустимости",
-                "criterion": "Складывать, умножать и делить на одночлен при допустимости.",
+                "title": "Выполнять комбинированные операции с многочленами",
+                "criterion": "Преобразовать выражение, требующее сочетания сложения, умножения или деления многочлена на ненулевой одночлен; привести результат к корректному виду, сохранив область исходного выражения. Одиночная операция не подтверждает весь комбинированный навык.",
                 "validated": false,
                 "review_status": "draft",
                 "origin": "KC v1: alg.polynomial.operations; переработка в единый критерий v2, предметное ревью требуется",
@@ -1751,6 +1953,78 @@
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра с. 14–17, геометрия с. 56–58, вероятность и статистика с. 83–85; построчное соответствие не подтверждено"
                   }
                 ]
+              },
+              {
+                "id": "algebra.polynomial.add_sub",
+                "title": "Складывать и вычитать многочлены",
+                "criterion": "Раскрыть скобки с учётом знака, объединить одночлены с одинаковой буквенной частью и привести коэффициенты.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Изолированное действие, а не комбинированная задача.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.polynomial.operations; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.expand.like_terms; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/algebra.json",
+                    "locator": "Внешний кандидат: alg.poly.add_sub; совпадение проверяемого действия, критерий KC самостоятельный"
+                  }
+                ]
+              },
+              {
+                "id": "algebra.polynomial.multiply",
+                "title": "Умножать многочлены",
+                "criterion": "Умножить каждое слагаемое первого многочлена на каждое слагаемое второго, применить свойства степеней и привести подобные; проверить равенство.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Выделение отдельной операции.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.polynomial.operations; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.expand.distributive_expansion; содержательная декомпозиция, не перенос оценки"
+                  }
+                ]
+              },
+              {
+                "id": "algebra.polynomial.divide_monomial",
+                "title": "Делить многочлен на одночлен",
+                "criterion": "Разделить слагаемые на ненулевой одночлен, корректно применить правила показателей; определить, является ли результат многочленом, и сохранить ограничения при буквенном делителе.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Отдельное действие с контролем области.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.polynomial.operations; содержательная декомпозиция, не перенос оценки"
+                  }
+                ]
+              },
+              {
+                "id": "algebra.factor.quadratic",
+                "title": "Разлагать квадратный трёхчлен на линейные множители",
+                "criterion": "При a≠0 найти действительные корни и представить ax²+bx+c как a(x−r₁)(x−r₂), учесть кратный корень; при отсутствии действительных корней указать невозможность такого разложения над R. Проверить коэффициенты.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Различать нахождение корней и разложение многочлена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.factor.identities; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.quadratic.discriminant; содержательная декомпозиция, не перенос оценки"
+                  }
+                ]
               }
             ]
           },
@@ -1799,6 +2073,28 @@
                   {
                     "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_ooo_frp_matematika-5-9_ugl.pdf",
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра с. 14–17, геометрия с. 56–58, вероятность и статистика с. 83–85; построчное соответствие не подтверждено"
+                  }
+                ]
+              },
+              {
+                "id": "algebra.expr.solve_formula",
+                "title": "Выражать переменную из формулы",
+                "criterion": "Выразить заданную переменную через остальные, обосновав допустимость преобразований; при делении на параметр рассмотреть его нулевое значение и указать область эквивалентности.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Буквенная формула требует контроля параметров, а не только решения числового уравнения.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.linear.isolate_unknown; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.equivalence.equivalent_transformations; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/algebra.json",
+                    "locator": "Внешний кандидат: alg.eq.literal; совпадение проверяемого действия, критерий KC самостоятельный"
                   }
                 ]
               }
@@ -2134,8 +2430,8 @@
               },
               {
                 "id": "algebra.radicals.expression_transformations",
-                "title": "Упрощать радикалы с переменными без потери условий, рационализировать знаменатели",
-                "criterion": "Упрощать радикалы с переменными без потери условий, рационализировать знаменатели.",
+                "title": "Преобразовывать радикалы с переменными",
+                "criterion": "Выносить или вносить допустимые множители под корень, приводить подобные радикалы и упрощать выражения, учитывая чётность степени корня, знаки и исходную область определения. Рационализация знаменателя проверяется отдельно.",
                 "validated": false,
                 "review_status": "draft",
                 "origin": "KC v1: alg.radicals.expression_transformations; переработка в единый критерий v2, предметное ревью требуется",
@@ -2151,6 +2447,50 @@
                   {
                     "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_ooo_frp_matematika-5-9_ugl.pdf",
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра с. 14–17, геометрия с. 56–58, вероятность и статистика с. 83–85; построчное соответствие не подтверждено"
+                  }
+                ]
+              },
+              {
+                "id": "algebra.radicals.rationalize_monomial",
+                "title": "Рационализировать знаменатель с одним радикалом",
+                "criterion": "Выбрать ненулевой множитель, превращающий содержащий радикал знаменатель в рациональное относительно радикала выражение; умножить обе части дроби на этот множитель, сохранить исходные ограничения.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Рационализация одночлена отличается от сопряжённой суммы.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.radicals.expression_transformations; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.rational.cancel; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/algebra.json",
+                    "locator": "Внешний кандидат: alg.radical.rationalize; совпадение проверяемого действия, критерий KC самостоятельный"
+                  }
+                ]
+              },
+              {
+                "id": "algebra.radicals.conjugate",
+                "title": "Преобразовывать выражения с сопряжённым радикалом",
+                "criterion": "Выбрать сопряжённое к сумме или разности двух выражений с квадратными корнями, применить (u+v)(u−v)=u²−v²; при умножении дроби на сопряжённое проверить его ненулевость и сохранить область допустимости. В предельных преобразованиях указать, где равенство действительно.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Отдельная операция, существенная для пределов.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.radicals.expression_transformations; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.identities.difference_squares; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/algebra.json",
+                    "locator": "Внешний кандидат: alg.radical.conjugate; совпадение проверяемого действия, критерий KC самостоятельный"
                   }
                 ]
               }
@@ -2249,6 +2589,38 @@
                   {
                     "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_ooo_frp_matematika-5-9_ugl.pdf",
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра с. 14–17, геометрия с. 56–58, вероятность и статистика с. 83–85; построчное соответствие не подтверждено"
+                  }
+                ]
+              },
+              {
+                "id": "algebra.ineq.reciprocals",
+                "title": "Сравнивать обратные величины",
+                "criterion": "При ненулевых a,b обосновать порядок 1/a и 1/b: на каждом из промежутков одного знака функция 1/x строго убывает; при разных знаках сравнить по знаку. Не обращать неравенство без проверки знаков и нулей.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Частный метод со своими ограничениями; нужен при оценках.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.ineq.transform; содержательная декомпозиция, не перенос оценки"
+                  }
+                ]
+              },
+              {
+                "id": "algebra.ineq.square_comparison",
+                "title": "Сравнивать величины посредством квадратов",
+                "criterion": "При сравнении a² и b² учитывать |a| и |b|; переход между a<b и a²<b² равносилен на неотрицательных аргументах, порядок обращается на неположительных; при разных знаках исследовать модули. Обосновать условия.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Нельзя механически возводить неравенство в квадрат.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.ineq.transform; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.abs.case_sign; содержательная декомпозиция, не перенос оценки"
                   }
                 ]
               }
@@ -2415,6 +2787,36 @@
                   {
                     "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_ooo_frp_matematika-5-9_ugl.pdf",
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра с. 14–17, геометрия с. 56–58, вероятность и статистика с. 83–85; построчное соответствие не подтверждено"
+                  }
+                ]
+              },
+              {
+                "id": "algebra.quadratic.complete_square",
+                "title": "Выделять полный квадрат",
+                "criterion": "При a≠0 представить ax²+bx+c как a(x+b/(2a))²+c−b²/(4a); проверить раскрытием скобок и использовать преобразование для решения или нахождения вершины при необходимости.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Отдельный метод, не следствие знания формулы дискриминанта.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.identities.square_sum; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.quadratic.discriminant; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.function_quadratic.parabola; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/algebra.json",
+                    "locator": "Внешний кандидат: alg.quad.complete_square; совпадение проверяемого действия, критерий KC самостоятельный"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/external/catalog-browser.json",
+                    "locator": "Learning Commons, производная выборка: 310098f1-72a5-5295-8f19-d58e112ea71f"
                   }
                 ]
               }
@@ -3033,6 +3435,42 @@
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра и начала анализа с. 15–18, геометрия с. 40–41, вероятность и статистика с. 71–72; построчное соответствие не подтверждено"
                   }
                 ]
+              },
+              {
+                "id": "algebra.complex.polar_form",
+                "title": "Переходить к тригонометрической форме комплексного числа",
+                "criterion": "Для z≠0 найти r=|z| и аргумент с учётом четверти, записать z=r(cos φ+i sin φ) и восстановить алгебраическую форму; учитывать неоднозначность аргумента с точностью до 2π и отсутствие определённого аргумента у нуля.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Прямой пропуск из v1 alg.complex.polar_form; отличать представление от вычисления.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.complex.algebraic_form; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.trig.unit_circle; содержательная декомпозиция, не перенос оценки"
+                  }
+                ]
+              },
+              {
+                "id": "algebra.complex.polar_operations",
+                "title": "Умножать и возводить комплексные числа в степень в тригонометрической форме",
+                "criterion": "При умножении ненулевых комплексных чисел перемножить модули и сложить аргументы; применить формулу Муавра для целой степени с учётом допустимости отрицательного показателя и отдельного случая нуля.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Вторая часть исходного v1, наблюдаемая отдельно.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.complex.algebraic_form; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.trig_id.addition_reduction_formulas; содержательная декомпозиция, не перенос оценки"
+                  }
+                ]
               }
             ]
           },
@@ -3061,6 +3499,24 @@
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра с. 14–17, геометрия с. 56–58, вероятность и статистика с. 83–85; построчное соответствие не подтверждено"
                   }
                 ]
+              },
+              {
+                "id": "algebra.function_graph.equation_intersections",
+                "title": "Решать уравнения графическим методом",
+                "criterion": "Представить f(x)=g(x) как пересечения графиков на общей области определения, установить абсциссы решений и отличить приблизительное чтение графика от точного решения; при утверждении полноты обосновать отсутствие иных пересечений.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Отдельное интерпретируемое действие.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.function_graph.plotting_interpretation; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.equivalence.identity_equation; содержательная декомпозиция, не перенос оценки"
+                  }
+                ]
               }
             ]
           },
@@ -3087,6 +3543,42 @@
                   {
                     "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_ooo_frp_matematika-5-9_ugl.pdf",
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра с. 14–17, геометрия с. 56–58, вероятность и статистика с. 83–85; построчное соответствие не подтверждено"
+                  }
+                ]
+              },
+              {
+                "id": "algebra.function_definition.evaluate",
+                "title": "Вычислять значение функции по заданию",
+                "criterion": "По допустимому аргументу вычислить значение функции, заданной формулой, таблицей или кусочным правилом; выбрать правильную ветвь на границе и отличить аргумент от значения. При недопустимом аргументе указать, что значение не определено.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Восстановление части v1, не покрытой явным критерием чтения графика или построения кусочной функции.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.function_definition.single_valuedness; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.expr.modeling_substitution; содержательная декомпозиция, не перенос оценки"
+                  }
+                ]
+              },
+              {
+                "id": "algebra.function_definition.compose_formula",
+                "title": "Вычислять формулу и значение композиции функций",
+                "criterion": "Для заданных f и g выполнить подстановку g(x) в f, различать f∘g и g∘f и вычислить заданное значение на допустимой области. Определение всей области композиции отдельно наблюдается в analysis.functions.s10.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; В действующем analysis.functions.s10 критерий проверяет область, а не саму подстановку.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык analysis.functions.s10; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.expr.modeling_substitution; содержательная декомпозиция, не перенос оценки"
                   }
                 ]
               }
@@ -3342,8 +3834,8 @@
               },
               {
                 "id": "algebra.trig.unit_circle",
-                "title": "Определять значения и знаки тригонометрических функций по окружности",
-                "criterion": "Связать синус и косинус с координатами единичной окружности, определить четверть, знаки и специальные значения.",
+                "title": "Определять синус и косинус по единичной окружности",
+                "criterion": "Связать sin и cos с координатами единичной окружности, определить четверть или ось, знак и точные значения для специальных углов с учётом периодичности.",
                 "validated": false,
                 "review_status": "draft",
                 "origin": "KC v1: geo.trig.radians_unit_circle; переработка в единый критерий v2, предметное ревью требуется",
@@ -3365,6 +3857,20 @@
                     "locator": "Сопоставленный внешний ориентир: trig.basics.unit_circle; критерий KC самостоятельный"
                   }
                 ]
+              },
+              {
+                "id": "algebra.trig.tan_cot",
+                "title": "Вычислять тангенс и котангенс",
+                "criterion": "Применить tan x=sin x/cos x при cos x≠0 и cot x=cos x/sin x при sin x≠0; определить знак, точное значение и точки, где выражение не определено.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Самостоятельное действие с отдельными ограничениями.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.trig.unit_circle; содержательная декомпозиция, не перенос оценки"
+                  }
+                ]
               }
             ]
           },
@@ -3374,8 +3880,8 @@
             "skills": [
               {
                 "id": "algebra.trig_id.basic_identities",
-                "title": "Упрощать выражения, учитывать области допустимости",
-                "criterion": "Упрощать выражения, учитывать области допустимости.",
+                "title": "Применять основные тригонометрические тождества",
+                "criterion": "Упростить выражение с помощью sin²x+cos²x=1 и следствий 1+tan²x=1/cos²x, 1+cot²x=1/sin²x на их областях определения; обосновать равенство, не теряя исходные ограничения.",
                 "validated": false,
                 "review_status": "draft",
                 "origin": "KC v1: geo.trig_id.basic_identities; переработка в единый критерий v2, предметное ревью требуется",
@@ -3396,8 +3902,8 @@
               },
               {
                 "id": "algebra.trig_id.addition_reduction_formulas",
-                "title": "Применять формулы сложения, двойного угла и приведения",
-                "criterion": "Применять формулы сложения, двойного угла и приведения.",
+                "title": "Применять формулы сложения и разности углов",
+                "criterion": "Применить формулы sin(a±b), cos(a±b) или tan(a±b) с учётом знака и ограничений для тангенса; проверить корректность преобразования.",
                 "validated": false,
                 "review_status": "draft",
                 "origin": "KC v1: geo.trig_id.addition_reduction_formulas; переработка в единый критерий v2, предметное ревью требуется",
@@ -3415,6 +3921,56 @@
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра и начала анализа с. 15–18, геометрия с. 40–41, вероятность и статистика с. 71–72; построчное соответствие не подтверждено"
                   }
                 ]
+              },
+              {
+                "id": "algebra.trig_id.double_half",
+                "title": "Преобразовывать двойные и половинные углы",
+                "criterion": "Применять формулы двойного угла и следствия для квадратов синуса и косинуса половинного угла; при извлечении корня выбирать знак по четверти и учитывать область допустимости.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Отдельная группа формул, существенная для анализа.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.trig_id.addition_reduction_formulas; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.trig_id.basic_identities; содержательная декомпозиция, не перенос оценки"
+                  }
+                ]
+              },
+              {
+                "id": "algebra.trig_id.reduction_symmetry",
+                "title": "Применять формулы приведения",
+                "criterion": "Сводить угол вида kπ/2±x к функции аргумента x, учитывая смену функции, знак, чётность, период и точки неопределённости.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Приведение требует отличного от сложения контроля четверти.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.trig_id.addition_reduction_formulas; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.trig.unit_circle; содержательная декомпозиция, не перенос оценки"
+                  }
+                ]
+              },
+              {
+                "id": "algebra.trig_id.sum_product",
+                "title": "Преобразовывать суммы и произведения тригонометрических функций",
+                "criterion": "Применить формулы суммы в произведение и произведения в сумму, правильно выбрать полусумму и полуразность углов; проверить знак и коэффициенты.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Отдельный тип преобразований, используемый в анализе.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.trig_id.addition_reduction_formulas; содержательная декомпозиция, не перенос оценки"
+                  }
+                ]
               }
             ]
           },
@@ -3424,8 +3980,8 @@
             "skills": [
               {
                 "id": "algebra.trig_eq.basic_equations",
-                "title": "Записывать полное периодическое множество решений",
-                "criterion": "Записывать полное периодическое множество решений.",
+                "title": "Решать простейшие тригонометрические уравнения",
+                "criterion": "Для sin x=a, cos x=a, tan x=a или cot x=a определить существование решений, записать все периодические семейства с целым параметром и корректным периодом; при ограничении промежутка выбрать только допустимые решения.",
                 "validated": false,
                 "review_status": "draft",
                 "origin": "KC v1: geo.trig_eq.basic_equations; переработка в единый критерий v2, предметное ревью требуется",
@@ -3489,6 +4045,34 @@
                   {
                     "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_matematika_10_11_ugl.pdf",
                     "locator": "Кандидатный ориентир программы из KC v1: Алгебра и начала анализа с. 15–18, геометрия с. 40–41, вероятность и статистика с. 71–72; построчное соответствие не подтверждено"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "algebra.topic.nonlinear_systems",
+            "title": "Нелинейные системы уравнений",
+            "skills": [
+              {
+                "id": "algebra.nonlinear_systems.substitution",
+                "title": "Решать нелинейные системы подстановкой",
+                "criterion": "Выразить переменную или ввести допустимую замену, получить эквивалентные условия, восстановить все допустимые пары и проверить их в исходной системе; контролировать потерянные ветви.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: содержательное ревью P1 16.12.2026; Нелинейные ветви и проверка полноты отсутствуют у линейной подстановки.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.systems.substitution; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/c609b096b0776cc39a7d6359c5c868c3a8dab6a5/data/skill-map-v2.json",
+                    "locator": "Смежный исходный навык algebra.equivalence.equivalent_transformations; содержательная декомпозиция, не перенос оценки"
+                  },
+                  {
+                    "url": "https://github.com/chuma-beep/mathua/blob/483fcfb5ca6c72e0f6d8750e5e75f940c354f877/data/concepts/algebra.json",
+                    "locator": "Внешний кандидат: alg.systems.nonlinear; совпадение проверяемого действия, критерий KC самостоятельный"
                   }
                 ]
               }
