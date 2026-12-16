@@ -20690,6 +20690,651 @@
       "target_id": "skill.prob.count.equiprobable_model.count_probability_ratio",
       "prerequisite_id": "arithmetic.fractions.meaning",
       "status": "candidate"
+    },
+    {
+      "target_id": "geometry.basics.measurements_properties",
+      "prerequisite_id": "geometry.basics.objects",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.basics.diagram_constraints",
+      "prerequisite_id": "geometry.basics.objects",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.basics.segment_additivity",
+      "prerequisite_id": "geometry.basics.objects",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.parallel.parallelism",
+      "prerequisite_id": "geometry.basics.measurements_properties",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.parallel.perpendicularity",
+      "prerequisite_id": "geometry.basics.objects",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.parallel.angle_converse",
+      "prerequisite_id": "geometry.parallel.parallelism",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.triangles.angles_sides",
+      "prerequisite_id": "geometry.basics.measurements_properties",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.triangles.congruence",
+      "prerequisite_id": "geometry.basics.objects",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.triangles.special_lines",
+      "prerequisite_id": "geometry.basics.objects",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.triangles.existence",
+      "prerequisite_id": "geometry.triangles.angles_sides",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.triangles.side_angle_order",
+      "prerequisite_id": "geometry.basics.measurements_properties",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.triangles.isosceles",
+      "prerequisite_id": "geometry.basics.objects",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.triangles.median_intersection",
+      "prerequisite_id": "geometry.triangles.special_lines",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.triangles.median_intersection",
+      "prerequisite_id": "arithmetic.ratios.ratios_scale",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.triangles.bisector_ratio",
+      "prerequisite_id": "geometry.triangles.special_lines",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.triangles.bisector_ratio",
+      "prerequisite_id": "arithmetic.ratios.proportions",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.triangles.perpendicular_bisectors",
+      "prerequisite_id": "geometry.parallel.perpendicularity",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.triangles.incenter",
+      "prerequisite_id": "geometry.triangles.special_lines",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.triangles.incenter",
+      "prerequisite_id": "geometry.parallel.perpendicularity",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.triangles.orthocenter",
+      "prerequisite_id": "geometry.triangles.special_lines",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.triangles.orthocenter",
+      "prerequisite_id": "geometry.parallel.perpendicularity",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.circle.elements_tangents",
+      "prerequisite_id": "geometry.basics.objects",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.circle.inscribed_angles_figures",
+      "prerequisite_id": "geometry.basics.measurements_properties",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.circle.chord_distance",
+      "prerequisite_id": "geometry.circle.elements_tangents",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.circle.chord_distance",
+      "prerequisite_id": "geometry.parallel.perpendicularity",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.circle.tangent_test",
+      "prerequisite_id": "geometry.circle.elements_tangents",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.circle.tangent_test",
+      "prerequisite_id": "geometry.parallel.perpendicularity",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.circle.inscribed_arc",
+      "prerequisite_id": "geometry.circle.inscribed_angles_figures",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.circle.chord_tangent_angle",
+      "prerequisite_id": "geometry.circle.inscribed_arc",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.circle.chord_tangent_angle",
+      "prerequisite_id": "geometry.circle.elements_tangents",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.circle.cyclic_quadrilateral",
+      "prerequisite_id": "geometry.circle.inscribed_arc",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.circle.tangential_quadrilateral",
+      "prerequisite_id": "geometry.circle.tangent_test",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.circle.power_of_point",
+      "prerequisite_id": "geometry.circle.elements_tangents",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.circle.power_of_point",
+      "prerequisite_id": "arithmetic.powers.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.circle.intersecting_chord_angles",
+      "prerequisite_id": "geometry.circle.inscribed_arc",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.construction.compass_straightedge",
+      "prerequisite_id": "geometry.basics.objects",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.construction.locus_both_directions",
+      "prerequisite_id": "geometry.construction.loci",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.construction.locus_both_directions",
+      "prerequisite_id": "logic.direct_proof.biconditional",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.construction.construction_feasibility",
+      "prerequisite_id": "geometry.construction.compass_straightedge",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.construction.construction_feasibility",
+      "prerequisite_id": "geometry.construction.loci",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.similarity.similarity_criteria",
+      "prerequisite_id": "geometry.basics.objects",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.similarity.similarity_criteria",
+      "prerequisite_id": "arithmetic.ratios.ratios_scale",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.similarity.intercept_theorem",
+      "prerequisite_id": "geometry.parallel.parallelism",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.similarity.intercept_theorem",
+      "prerequisite_id": "arithmetic.ratios.ratios_scale",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.similarity.homothety_center",
+      "prerequisite_id": "arithmetic.ratios.ratios_scale",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.similarity.homothety_center",
+      "prerequisite_id": "geometry.basics.segment_additivity",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.similarity.similarity_dimensions",
+      "prerequisite_id": "arithmetic.powers.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.similarity.similarity_dimensions",
+      "prerequisite_id": "arithmetic.ratios.ratios_scale",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.pythagoras.apply",
+      "prerequisite_id": "arithmetic.powers.evaluate",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.pythagoras.apply",
+      "prerequisite_id": "geometry.basics.objects",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.pythagoras.altitude_projections",
+      "prerequisite_id": "geometry.triangles.special_lines",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.pythagoras.altitude_projections",
+      "prerequisite_id": "geometry.similarity.similarity_criteria",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.quadrilaterals.parallelogram_types",
+      "prerequisite_id": "geometry.basics.objects",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.quadrilaterals.trapezoid_midlines",
+      "prerequisite_id": "arithmetic.ratios.ratios_scale",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.quadrilaterals.polygon_angles",
+      "prerequisite_id": "geometry.triangles.angles_sides",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.quadrilaterals.parallelogram_test",
+      "prerequisite_id": "geometry.quadrilaterals.parallelogram_types",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.quadrilaterals.special_diagonals",
+      "prerequisite_id": "geometry.quadrilaterals.parallelogram_types",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.quadrilaterals.triangle_midline",
+      "prerequisite_id": "arithmetic.ratios.ratios_scale",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.quadrilaterals.trapezoid_isosceles",
+      "prerequisite_id": "geometry.quadrilaterals.trapezoid_midlines",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.quadrilaterals.regular_polygon_radius",
+      "prerequisite_id": "geometry.quadrilaterals.polygon_angles",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.area.composite_figures",
+      "prerequisite_id": "geometry.area.basic_formulas",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.area.equal_base_height",
+      "prerequisite_id": "geometry.area.basic_formulas",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.area.incircle_area",
+      "prerequisite_id": "geometry.area.basic_formulas",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.area.incircle_area",
+      "prerequisite_id": "geometry.triangles.incenter",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.trig_triangle.side_ratios",
+      "prerequisite_id": "geometry.basics.objects",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.trig_triangle.triangle_solving",
+      "prerequisite_id": "geometry.triangles.angles_sides",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.trig_triangle.trigonometric_areas",
+      "prerequisite_id": "geometry.area.basic_formulas",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.trig_triangle.sine_ambiguity",
+      "prerequisite_id": "geometry.trig_triangle.triangle_solving",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.trig_triangle.sine_ambiguity",
+      "prerequisite_id": "algebra.trig.unit_circle",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.trig_triangle.circumradius_sine",
+      "prerequisite_id": "geometry.triangles.perpendicular_bisectors",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.trig_triangle.cosine_angle_type",
+      "prerequisite_id": "geometry.trig_triangle.triangle_solving",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.trig_triangle.cosine_angle_type",
+      "prerequisite_id": "algebra.trig.unit_circle",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.transforms.symmetry_translation",
+      "prerequisite_id": "geometry.basics.objects",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.transforms.invariants",
+      "prerequisite_id": "geometry.transforms.symmetry_translation",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.transforms.axis_center_recovery",
+      "prerequisite_id": "geometry.transforms.symmetry_translation",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.transforms.symmetry_proof",
+      "prerequisite_id": "geometry.transforms.invariants",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.coord.line_incidence",
+      "prerequisite_id": "geometry.basics.objects",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.coord.circle_equation",
+      "prerequisite_id": "geometry.circle.elements_tangents",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.coord.line_circle_intersection",
+      "prerequisite_id": "geometry.coord.line_incidence",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.coord.line_circle_intersection",
+      "prerequisite_id": "geometry.coord.circle_equation",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.radial.coordinate_regions",
+      "prerequisite_id": "geometry.coord.distance",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.radial.coordinate_regions",
+      "prerequisite_id": "arithmetic.intervals.operations",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.solid_rel.relative_positions",
+      "prerequisite_id": "geometry.basics.objects",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.solid_rel.plane_determination",
+      "prerequisite_id": "geometry.solid_rel.relative_positions",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.solid_rel.skew_lines",
+      "prerequisite_id": "geometry.solid_rel.plane_determination",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.solid_rel.line_plane_parallel",
+      "prerequisite_id": "geometry.solid_rel.relative_positions",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.solid_rel.planes_parallel",
+      "prerequisite_id": "geometry.solid_rel.line_plane_parallel",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.solid_rel.line_plane_perpendicular",
+      "prerequisite_id": "geometry.parallel.perpendicularity",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.solid_rel.line_plane_perpendicular",
+      "prerequisite_id": "geometry.solid_rel.plane_determination",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.solid_rel.planes_perpendicular",
+      "prerequisite_id": "geometry.solid_rel.line_plane_perpendicular",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.solid_rel.three_perpendiculars",
+      "prerequisite_id": "geometry.solid_rel.line_plane_perpendicular",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.solid_rel.line_plane_angle",
+      "prerequisite_id": "geometry.solid_rel.line_plane_perpendicular",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.solid_rel.dihedral_angle",
+      "prerequisite_id": "geometry.parallel.perpendicularity",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.solid_rel.point_plane_distance",
+      "prerequisite_id": "geometry.solid_rel.line_plane_perpendicular",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.solid_rel.skew_distance",
+      "prerequisite_id": "geometry.solid_rel.skew_lines",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.solid_rel.section_trace",
+      "prerequisite_id": "geometry.solid_rel.plane_determination",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.solid_rel.sections",
+      "prerequisite_id": "geometry.solid_rel.section_trace",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.polyhedra.surface_area",
+      "prerequisite_id": "geometry.polyhedra.structure",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.polyhedra.surface_area",
+      "prerequisite_id": "geometry.area.basic_formulas",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.polyhedra.volume",
+      "prerequisite_id": "geometry.polyhedra.structure",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.polyhedra.prism_height",
+      "prerequisite_id": "geometry.solid_rel.point_plane_distance",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.polyhedra.prism_height",
+      "prerequisite_id": "geometry.polyhedra.structure",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.polyhedra.pyramid_slant_height",
+      "prerequisite_id": "geometry.polyhedra.structure",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.polyhedra.pyramid_slant_height",
+      "prerequisite_id": "geometry.pythagoras.apply",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.polyhedra.truncated_pyramid",
+      "prerequisite_id": "geometry.polyhedra.volume",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.polyhedra.truncated_pyramid",
+      "prerequisite_id": "geometry.similarity.similarity_dimensions",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.spatial_coord.distance_3d",
+      "prerequisite_id": "geometry.coord.distance",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.spatial_coord.distance_3d",
+      "prerequisite_id": "geometry.coord.midpoint",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.spatial_coord.angles_planes",
+      "prerequisite_id": "linalg.t2.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.spatial_coord.plane_incidence",
+      "prerequisite_id": "linalg.t2.s7",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.spatial_coord.coordinate_point_plane_distance",
+      "prerequisite_id": "geometry.spatial_coord.plane_incidence",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.spatial_coord.coordinate_point_plane_distance",
+      "prerequisite_id": "linalg.t2.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.spatial_coord.coordinate_point_plane_distance",
+      "prerequisite_id": "algebra.absolute_value.interpret",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.solids_round.axial_sections",
+      "prerequisite_id": "geometry.solids_round.cylinder_cone",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.solids_round.cone_slant_height",
+      "prerequisite_id": "geometry.solids_round.axial_sections",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.solids_round.cone_slant_height",
+      "prerequisite_id": "geometry.pythagoras.apply",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.solids_round.sphere_section_radius",
+      "prerequisite_id": "geometry.solids_round.sphere_ball",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.solids_round.sphere_section_radius",
+      "prerequisite_id": "geometry.solid_rel.point_plane_distance",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.solids_round.sphere_section_radius",
+      "prerequisite_id": "geometry.pythagoras.apply",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.solids_round.frustum_cone",
+      "prerequisite_id": "geometry.solids_round.cylinder_cone",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.solids_round.frustum_cone",
+      "prerequisite_id": "geometry.similarity.scale_proportions",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.vector_method.collinearity_proof",
+      "prerequisite_id": "linalg.t1.s6",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.vector_method.collinearity_proof",
+      "prerequisite_id": "linalg.t1.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.vector_method.division_ratio",
+      "prerequisite_id": "linalg.t1.s1",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.vector_method.division_ratio",
+      "prerequisite_id": "linalg.t1.s4",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.vector_method.division_ratio",
+      "prerequisite_id": "linalg.t1.s2",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.vector_method.division_ratio",
+      "prerequisite_id": "arithmetic.ratios.ratios_scale",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.vector_method.geometric_vector_identity",
+      "prerequisite_id": "linalg.t1.s3",
+      "status": "candidate"
+    },
+    {
+      "target_id": "geometry.vector_method.geometric_vector_identity",
+      "prerequisite_id": "linalg.t1.s5",
+      "status": "candidate"
     }
   ],
   "notes": [
