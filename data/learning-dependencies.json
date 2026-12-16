@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "package_type": "kc_learning_dependencies",
+  "status": "draft",
+  "scope": "mathematics",
+  "edges": [
+    {
+      "prerequisite_id": "math.sets",
+      "target_id": "math.probability",
+      "level": "category",
+      "relation": "recommended",
+      "status": "candidate",
+      "reason": "События описываются множествами; не требуется освоить всю теорию множеств."
+    },
+    {
+      "prerequisite_id": "math.combinatorics",
+      "target_id": "math.probability",
+      "level": "category",
+      "relation": "recommended",
+      "status": "candidate",
+      "reason": "Подсчёт конечных равновозможных исходов; не условие для всех вероятностных моделей."
+    },
+    {
+      "prerequisite_id": "math.analysis",
+      "target_id": "math.probability",
+      "level": "category",
+      "relation": "recommended",
+      "status": "candidate",
+      "reason": "Анализ необходим для непрерывных моделей и предельных результатов, но не для начала дискретной вероятности."
+    },
+    {
+      "prerequisite_id": "math.algebra",
+      "target_id": "math.analysis",
+      "level": "category",
+      "relation": "recommended",
+      "status": "candidate",
+      "reason": "Алгебраические преобразования и функции облегчают анализ."
+    },
+    {
+      "prerequisite_id": "math.algebra",
+      "target_id": "math.linear_algebra",
+      "level": "category",
+      "relation": "recommended",
+      "status": "candidate",
+      "reason": "Алгебраические преобразования необходимы в вычислительной части курса."
+    },
+    {
+      "prerequisite_id": "math.probability",
+      "target_id": "math.statistics",
+      "level": "category",
+      "relation": "recommended",
+      "status": "candidate",
+      "reason": "Распределения, ожидания и вероятностные модели лежат в основе математической статистики."
+    },
+    {
+      "prerequisite_id": "math.analysis",
+      "target_id": "math.optimization",
+      "level": "category",
+      "relation": "recommended",
+      "status": "candidate",
+      "reason": "Дифференцирование необходимо в гладкой оптимизации, не во всех видах оптимизации."
+    },
+    {
+      "prerequisite_id": "math.linear_algebra",
+      "target_id": "math.optimization",
+      "level": "category",
+      "relation": "recommended",
+      "status": "candidate",
+      "reason": "Векторные и матричные методы полезны для многомерной оптимизации."
+    },
+    {
+      "prerequisite_id": "sets.topic.operations",
+      "target_id": "topic.prob.space",
+      "level": "topic",
+      "relation": "required",
+      "status": "candidate",
+      "reason": "Операции над событиями как над множествами."
+    },
+    {
+      "prerequisite_id": "topic.comb.rules",
+      "target_id": "topic.prob.count",
+      "level": "topic",
+      "relation": "required",
+      "status": "candidate",
+      "reason": "Подсчёт конечных исходов по правилам сложения и умножения."
+    },
+    {
+      "prerequisite_id": "topic.comb.combinations",
+      "target_id": "topic.prob.count",
+      "level": "topic",
+      "relation": "conditional",
+      "status": "candidate",
+      "reason": "Когда исходы являются неупорядоченными выборками."
+    },
+    {
+      "prerequisite_id": "topic.comb.permutations",
+      "target_id": "topic.prob.count",
+      "level": "topic",
+      "relation": "conditional",
+      "status": "candidate",
+      "reason": "Когда исходы различаются порядком."
+    },
+    {
+      "prerequisite_id": "topic.prob.conditional",
+      "target_id": "topic.prob.bayes",
+      "level": "topic",
+      "relation": "required",
+      "status": "candidate",
+      "reason": "Формула Байеса опирается на условную вероятность."
+    },
+    {
+      "prerequisite_id": "topic.prob.total",
+      "target_id": "topic.prob.bayes",
+      "level": "topic",
+      "relation": "conditional",
+      "status": "candidate",
+      "reason": "Для вычисления знаменателя через разбиение пространства исходов."
+    },
+    {
+      "prerequisite_id": "topic.prob.rv",
+      "target_id": "topic.prob.expectation",
+      "level": "topic",
+      "relation": "required",
+      "status": "candidate",
+      "reason": "Ожидание определяется для случайной величины и её распределения."
+    },
+    {
+      "prerequisite_id": "analysis.topic.series",
+      "target_id": "topic.prob.expectation",
+      "level": "topic",
+      "relation": "conditional",
+      "status": "candidate",
+      "reason": "Для ожиданий дискретных величин со счётным бесконечным носителем."
+    },
+    {
+      "prerequisite_id": "analysis.topic.riemann",
+      "target_id": "topic.prob.continuous",
+      "level": "topic",
+      "relation": "conditional",
+      "status": "candidate",
+      "reason": "Для обычных задач с плотностями и интегрируемыми функциями в элементарном курсе."
+    },
+    {
+      "prerequisite_id": "analysis.topic.improper",
+      "target_id": "topic.prob.continuous",
+      "level": "topic",
+      "relation": "conditional",
+      "status": "candidate",
+      "reason": "При неограниченном носителе или несобственном интеграле плотности."
+    },
+    {
+      "prerequisite_id": "analysis.topic.derivative",
+      "target_id": "topic.prob.continuous",
+      "level": "topic",
+      "relation": "conditional",
+      "status": "candidate",
+      "reason": "При восстановлении плотности из дифференцируемой функции распределения."
+    },
+    {
+      "prerequisite_id": "topic.prob.continuous",
+      "target_id": "topic.prob.gaussian",
+      "level": "topic",
+      "relation": "required",
+      "status": "candidate",
+      "reason": "Нормальное распределение является непрерывным."
+    },
+    {
+      "prerequisite_id": "topic.prob.continuous",
+      "target_id": "topic.prob.exponential_dist",
+      "level": "topic",
+      "relation": "required",
+      "status": "candidate",
+      "reason": "Показательное распределение является непрерывным."
+    },
+    {
+      "prerequisite_id": "analysis.topic.multiple_integrals",
+      "target_id": "topic.prob.joint",
+      "level": "topic",
+      "relation": "conditional",
+      "status": "candidate",
+      "reason": "Для совместных непрерывных плотностей, не для дискретного случая."
+    },
+    {
+      "prerequisite_id": "analysis.topic.expanded_77",
+      "target_id": "topic.prob.joint",
+      "level": "topic",
+      "relation": "conditional",
+      "status": "candidate",
+      "reason": "При преобразовании многомерной непрерывной плотности."
+    },
+    {
+      "prerequisite_id": "topic.prob.expectation",
+      "target_id": "topic.prob.variance",
+      "level": "topic",
+      "relation": "required",
+      "status": "candidate",
+      "reason": "Дисперсия определяется через ожидание."
+    },
+    {
+      "prerequisite_id": "topic.prob.expectation",
+      "target_id": "topic.prob.cov",
+      "level": "topic",
+      "relation": "required",
+      "status": "candidate",
+      "reason": "Ковариация определяется через ожидание."
+    },
+    {
+      "prerequisite_id": "analysis.topic.seq_limit",
+      "target_id": "topic.prob.convergence",
+      "level": "topic",
+      "relation": "recommended",
+      "status": "candidate",
+      "reason": "Понятие предела помогает освоить виды сходимости."
+    },
+    {
+      "prerequisite_id": "topic.prob.convergence",
+      "target_id": "topic.prob.clt",
+      "level": "topic",
+      "relation": "recommended",
+      "status": "candidate",
+      "reason": "Нужна соответствующая форма сходимости для строгой формулировки ЦПТ."
+    },
+    {
+      "prerequisite_id": "analysis.topic.multiderivative",
+      "target_id": "analysis.topic.expanded_65",
+      "level": "topic",
+      "relation": "required",
+      "status": "candidate",
+      "reason": "Градиент дифференцируемой функции строится из частных производных."
+    },
+    {
+      "prerequisite_id": "linalg.topic.t8",
+      "target_id": "analysis.topic.expanded_77",
+      "level": "topic",
+      "relation": "conditional",
+      "status": "candidate",
+      "reason": "Определитель матрицы Якоби нужен для многомерной замены переменных."
+    },
+    {
+      "prerequisite_id": "linalg.topic.t3",
+      "target_id": "analysis.topic.expanded_67",
+      "level": "topic",
+      "relation": "recommended",
+      "status": "candidate",
+      "reason": "Матричная запись производной отображения и цепного правила."
+    },
+    {
+      "prerequisite_id": "analysis.topic.derivative",
+      "target_id": "analysis.topic.integration_methods",
+      "level": "topic",
+      "relation": "recommended",
+      "status": "candidate",
+      "reason": "Замена переменной и интегрирование по частям опираются на правила дифференцирования."
+    }
+  ]
+}
