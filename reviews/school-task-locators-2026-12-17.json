@@ -1,0 +1,791 @@
+{
+  "document_type": "school_task_locator_review_not_exercise_bank",
+  "date": "2026-12-17",
+  "map_ref": "ccdcf0b64ac6f978d30984da69caf53502d9f781",
+  "scope": "Целевая выборка, неполные главы; не полная инвентаризация. Никаких оригинальных условий, ответов, авторских решений или изображений. Не подключать к учебному экспорту.",
+  "rights": {
+    "openstax": "CC BY-NC-SA 4.0; актуальные страницы отдельно требуют предварительное письменное разрешение для включения в LLM/AI offerings; до выяснения не передавать полный текст наставнику.",
+    "sch57": "Лицензия на перепубликацию и использование в ИИ не установлена; только локаторы и собственные аналитические метаданные."
+  },
+  "sources": {
+    "pre": {
+      "title": "Prealgebra 2e",
+      "author": "Lynn Marecek; MaryAnne Anthony-Smith; Andrea Honeycutt Mathis",
+      "chapter": 6,
+      "url": "https://openstax.org/books/prealgebra-2e/pages/6-5-solve-proportions-and-their-applications",
+      "key": "https://openstax.org/books/prealgebra-2e/pages/chapter-6",
+      "block": "§6.5 Everyday Math"
+    },
+    "ia": {
+      "title": "Intermediate Algebra 2e",
+      "author": "Lynn Marecek; Andrea Honeycutt Mathis",
+      "chapter": 2,
+      "url": "https://openstax.org/books/intermediate-algebra-2e/pages/2-review-exercises",
+      "key": "https://openstax.org/books/intermediate-algebra-2e/pages/chapter-2",
+      "block": "Review Exercises"
+    },
+    "pc": {
+      "title": "Precalculus 2e",
+      "author": "Jay Abramson",
+      "chapter": 4,
+      "url": "https://openstax.org/books/precalculus-2e/pages/4-review-exercises",
+      "key": "https://openstax.org/books/precalculus-2e/pages/chapter-4",
+      "block": "Review Exercises"
+    },
+    "g": {
+      "title": "Задачи по геометрии, листок Г.1, класс Б выпуска 1986",
+      "author": "Архив 57-й школы; авторство отдельного листка не установлено",
+      "chapter": null,
+      "url": "https://sch57.ru/files/pub/math/1986/geometry/01-geometry-start.pdf",
+      "key": null,
+      "block": "Г.1, PDF с. 1"
+    }
+  },
+  "entries": [
+    {
+      "locator_id": "openstax-prealgebra-2e-6-5-327",
+      "source": "pre",
+      "number": 327,
+      "locator": "§6.5 Everyday Math, № 327",
+      "difficulty_candidate": 1,
+      "difficulty_basis": "Масштабирование отношения и сложение; метод непосредственно освоен в §6.5.",
+      "selection": "excluded_l1",
+      "review_status": "metadata_only_not_for_ls",
+      "solution_check": "self_solved_and_answer_key_matched",
+      "direct_candidate": [
+        "arithmetic.ratios.ratios_scale"
+      ],
+      "support_candidate": [
+        "arithmetic.ratios.proportions"
+      ],
+      "partial_candidate": [],
+      "parts": []
+    },
+    {
+      "locator_id": "openstax-intermediate-algebra-2e-02-review-545",
+      "source": "ia",
+      "number": 545,
+      "locator": "Review Exercises, № 545",
+      "difficulty_candidate": 2,
+      "difficulty_basis": "Связать геометрическое условие с линейной моделью; решение уравнения само по себе прямое.",
+      "selection": "candidate_l2_l3",
+      "review_status": "metadata_only_not_for_ls",
+      "solution_check": "self_solved_and_answer_key_matched",
+      "direct_candidate": [
+        "algebra.linear.equation_modeling",
+        "geometry.triangles.angles_sides"
+      ],
+      "support_candidate": [
+        "algebra.linear.isolate_unknown"
+      ],
+      "partial_candidate": [],
+      "parts": []
+    },
+    {
+      "locator_id": "openstax-intermediate-algebra-2e-02-review-559",
+      "source": "ia",
+      "number": 559,
+      "locator": "Review Exercises, № 559",
+      "difficulty_candidate": 2,
+      "difficulty_basis": "Согласовать массу и стоимость единицы, построить линейную модель взвешивания.",
+      "selection": "candidate_l2_l3",
+      "review_status": "metadata_only_not_for_ls",
+      "solution_check": "self_solved_and_answer_key_matched",
+      "direct_candidate": [
+        "algebra.linear.equation_modeling",
+        "arithmetic.measure.dimensions_modeling"
+      ],
+      "support_candidate": [
+        "algebra.linear.isolate_unknown"
+      ],
+      "partial_candidate": [],
+      "parts": []
+    },
+    {
+      "locator_id": "openstax-intermediate-algebra-2e-02-review-561",
+      "source": "ia",
+      "number": 561,
+      "locator": "Review Exercises, № 561",
+      "difficulty_candidate": 2,
+      "difficulty_basis": "Выбрать взвешенную, а не невзвешенную среднюю ставку; учесть округление.",
+      "selection": "candidate_l2_l3",
+      "review_status": "metadata_only_not_for_ls",
+      "solution_check": "self_solved_and_answer_key_matched",
+      "direct_candidate": [
+        "arithmetic.percent.find_part",
+        "arithmetic.percent.find_rate"
+      ],
+      "support_candidate": [
+        "arithmetic.round.rounding_error"
+      ],
+      "partial_candidate": [],
+      "parts": []
+    },
+    {
+      "locator_id": "openstax-intermediate-algebra-2e-02-review-565",
+      "source": "ia",
+      "number": 565,
+      "locator": "Review Exercises, № 565",
+      "difficulty_candidate": 2,
+      "difficulty_basis": "Построить равенство пройденных расстояний при разных временах; согласовать единицы.",
+      "selection": "candidate_l2_l3",
+      "review_status": "metadata_only_not_for_ls",
+      "solution_check": "self_solved_and_answer_key_matched",
+      "direct_candidate": [
+        "algebra.linear.equation_modeling",
+        "arithmetic.measure.dimensions_modeling"
+      ],
+      "support_candidate": [
+        "algebra.linear.isolate_unknown"
+      ],
+      "partial_candidate": [],
+      "parts": []
+    },
+    {
+      "locator_id": "openstax-intermediate-algebra-2e-02-review-501",
+      "source": "ia",
+      "number": 501,
+      "locator": "Review Exercises, № 501",
+      "difficulty_candidate": 1,
+      "difficulty_basis": "Прямое решение линейного уравнения после раскрытия скобок.",
+      "selection": "excluded_l1",
+      "review_status": "metadata_only_not_for_ls",
+      "solution_check": "self_solved_and_answer_key_matched",
+      "direct_candidate": [
+        "algebra.linear.isolate_unknown"
+      ],
+      "support_candidate": [],
+      "partial_candidate": [],
+      "parts": []
+    },
+    {
+      "locator_id": "openstax-precalculus-2e-04-review-45",
+      "source": "pc",
+      "number": 45,
+      "locator": "Review Exercises, № 45",
+      "difficulty_candidate": 1,
+      "difficulty_basis": "Типовая замена экспоненты в разделе экспоненциальных уравнений; не повышать только за квадратное уравнение.",
+      "selection": "excluded_l1",
+      "review_status": "metadata_only_not_for_ls",
+      "solution_check": "self_solved_and_answer_key_matched",
+      "direct_candidate": [
+        "algebra.exp_eq.substitution"
+      ],
+      "support_candidate": [
+        "algebra.quadratic.reducible_equations"
+      ],
+      "partial_candidate": [],
+      "parts": []
+    },
+    {
+      "locator_id": "openstax-precalculus-2e-04-review-49",
+      "source": "pc",
+      "number": 49,
+      "locator": "Review Exercises, № 49",
+      "difficulty_candidate": 2,
+      "difficulty_basis": "Сочетать логарифмическое преобразование, решение квадратного условия и проверку области; метод логарифмов уже указан, граница L1/L2 требует сверки образцов.",
+      "selection": "candidate_l2_l3",
+      "review_status": "metadata_only_not_for_ls",
+      "solution_check": "self_solved_and_answer_key_matched",
+      "direct_candidate": [
+        "algebra.log_eq.equations",
+        "algebra.logarithm.properties_change"
+      ],
+      "support_candidate": [
+        "algebra.quadratic.reducible_equations"
+      ],
+      "partial_candidate": [],
+      "parts": []
+    },
+    {
+      "locator_id": "openstax-precalculus-2e-04-review-53",
+      "source": "pc",
+      "number": 53,
+      "locator": "Review Exercises, № 53",
+      "difficulty_candidate": 2,
+      "difficulty_basis": "Инверсия композиции логарифма и степенного выражения в обратном порядке; проверить допустимость. Пограничный L1/L2, зависит от образцов.",
+      "selection": "candidate_l2_l3",
+      "review_status": "metadata_only_not_for_ls",
+      "solution_check": "self_solved_and_answer_key_matched",
+      "direct_candidate": [
+        "analysis.functions.inverse"
+      ],
+      "support_candidate": [
+        "algebra.logarithm.definition_domain"
+      ],
+      "partial_candidate": [
+        "analysis.functions.domain"
+      ],
+      "parts": []
+    },
+    {
+      "locator_id": "openstax-precalculus-2e-04-review-63",
+      "source": "pc",
+      "number": 63,
+      "locator": "Review Exercises, № 63",
+      "difficulty_candidate": 2,
+      "difficulty_basis": "Восстановить параметры экспоненциальной модели из двух точек и перейти к основанию e.",
+      "selection": "candidate_l2_l3",
+      "review_status": "metadata_only_not_for_ls",
+      "solution_check": "self_solved_and_answer_key_matched",
+      "direct_candidate": [
+        "algebra.function_exponential.graphs_models",
+        "algebra.logarithm.special_bases_conversion"
+      ],
+      "support_candidate": [
+        "algebra.exp_eq.equations"
+      ],
+      "partial_candidate": [],
+      "parts": []
+    },
+    {
+      "locator_id": "openstax-precalculus-2e-04-review-65",
+      "source": "pc",
+      "number": 65,
+      "locator": "Review Exercises, № 65",
+      "difficulty_candidate": 2,
+      "difficulty_basis": "Связать долю предельного значения логистической модели с обратным экспоненциальным расчётом; логистическая модель дана.",
+      "selection": "candidate_l2_l3",
+      "review_status": "metadata_only_not_for_ls",
+      "solution_check": "self_solved_and_answer_key_matched",
+      "direct_candidate": [
+        "algebra.exp_eq.equations",
+        "arithmetic.percent.find_part"
+      ],
+      "support_candidate": [
+        "arithmetic.round.rounding_error"
+      ],
+      "partial_candidate": [
+        "algebra.function_exponential.graphs_models"
+      ],
+      "parts": []
+    },
+    {
+      "locator_id": "sch57-1986-g1-8",
+      "source": "g",
+      "number": 8,
+      "locator": "Г.1, PDF с. 1, № 8",
+      "difficulty_candidate": 3,
+      "difficulty_basis": "Самостоятельно выбрать вспомогательное построение для неравенства медианы; L3 только если такой ход ранее не показан.",
+      "selection": "candidate_l2_l3",
+      "review_status": "metadata_only_not_for_ls",
+      "solution_check": "self_solved_no_author_key_checked",
+      "direct_candidate": [
+        "geometry.triangles.angles_sides"
+      ],
+      "support_candidate": [
+        "geometry.triangles.special_lines",
+        "geometry.triangles.congruence"
+      ],
+      "partial_candidate": [],
+      "parts": []
+    },
+    {
+      "locator_id": "sch57-1986-g1-9",
+      "source": "g",
+      "number": 9,
+      "locator": "Г.1, PDF с. 1, № 9",
+      "difficulty_candidate": 2,
+      "difficulty_basis": "Согласовать углы из прямоугольной конфигурации и биссектрисы, затем получить равенство сторон.",
+      "selection": "candidate_l2_l3",
+      "review_status": "metadata_only_not_for_ls",
+      "solution_check": "self_solved_no_author_key_checked",
+      "direct_candidate": [
+        "geometry.triangles.angles_sides",
+        "geometry.triangles.isosceles"
+      ],
+      "support_candidate": [
+        "geometry.triangles.special_lines"
+      ],
+      "partial_candidate": [],
+      "parts": []
+    },
+    {
+      "locator_id": "sch57-1986-g1-11",
+      "source": "g",
+      "number": 11,
+      "locator": "Г.1, PDF с. 1, № 11",
+      "difficulty_candidate": 3,
+      "difficulty_basis": "Две самостоятельные идеи: экстремальный аргумент для цикла и противоречие для пересечения; оба обязательных подпункта.",
+      "selection": "candidate_l2_l3",
+      "review_status": "metadata_only_not_for_ls",
+      "solution_check": "self_solved_no_author_key_checked",
+      "direct_candidate": [
+        "logic.contradiction.derive",
+        "geometry.triangles.angles_sides"
+      ],
+      "support_candidate": [
+        "logic.contradiction.assume"
+      ],
+      "partial_candidate": [],
+      "parts": [
+        {
+          "part": "а",
+          "difficulty": 3
+        },
+        {
+          "part": "б",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "locator_id": "sch57-1986-g1-14",
+      "source": "g",
+      "number": 14,
+      "locator": "Г.1, PDF с. 1, № 14",
+      "difficulty_candidate": 2,
+      "difficulty_basis": "Выделить плоский треугольник в пространственной конфигурации; не путать угол между отрезками с двугранным.",
+      "selection": "candidate_l2_l3",
+      "review_status": "metadata_only_not_for_ls",
+      "solution_check": "self_solved_no_author_key_checked",
+      "direct_candidate": [
+        "geometry.triangles.angles_sides"
+      ],
+      "support_candidate": [
+        "geometry.pythagoras.apply"
+      ],
+      "partial_candidate": [
+        "geometry.solid_rel.perpendicular_projections"
+      ],
+      "parts": []
+    }
+  ],
+  "coverage": {
+    "selected": 12,
+    "excluded_l1": 3,
+    "L2": 10,
+    "L3": 2,
+    "direct_distinct": 13,
+    "support_distinct": 9,
+    "partial_distinct": 3,
+    "skill_matrix": {
+      "arithmetic.ratios.ratios_scale": {
+        "category": "math.arithmetic",
+        "topic": "arithmetic.topic.ratios",
+        "criterion": "Составлять отношения, пользоваться масштабом и делением в заданном отношении.",
+        "direct": [],
+        "support": [],
+        "partial": []
+      },
+      "arithmetic.ratios.proportions": {
+        "category": "math.arithmetic",
+        "topic": "arithmetic.topic.ratios",
+        "criterion": "По равенству двух отношений с ненулевыми знаменателями найти неизвестное допустимое значение, обосновать равносильность перемножения крест-накрест и проверить исходное равенство.",
+        "direct": [],
+        "support": [],
+        "partial": []
+      },
+      "algebra.linear.equation_modeling": {
+        "category": "math.algebra",
+        "topic": "algebra.topic.linear",
+        "criterion": "Составлять линейное уравнение по тексту и интерпретировать корень.",
+        "direct": [
+          "openstax-intermediate-algebra-2e-02-review-545",
+          "openstax-intermediate-algebra-2e-02-review-559",
+          "openstax-intermediate-algebra-2e-02-review-565"
+        ],
+        "support": [],
+        "partial": []
+      },
+      "geometry.triangles.angles_sides": {
+        "category": "math.geometry",
+        "topic": "geometry.topic.triangles",
+        "criterion": "Применять сумму углов, внешние углы, неравенство треугольника.",
+        "direct": [
+          "openstax-intermediate-algebra-2e-02-review-545",
+          "sch57-1986-g1-8",
+          "sch57-1986-g1-9",
+          "sch57-1986-g1-11",
+          "sch57-1986-g1-14"
+        ],
+        "support": [],
+        "partial": []
+      },
+      "algebra.linear.isolate_unknown": {
+        "category": "math.algebra",
+        "topic": "algebra.topic.linear",
+        "criterion": "Изолировать неизвестную с помощью равносильных операций.",
+        "direct": [],
+        "support": [
+          "openstax-intermediate-algebra-2e-02-review-545",
+          "openstax-intermediate-algebra-2e-02-review-559",
+          "openstax-intermediate-algebra-2e-02-review-565"
+        ],
+        "partial": []
+      },
+      "arithmetic.measure.dimensions_modeling": {
+        "category": "math.arithmetic",
+        "topic": "arithmetic.topic.measure",
+        "criterion": "Согласовывать единицы в формулах скорости, работы, стоимости и измерений.",
+        "direct": [
+          "openstax-intermediate-algebra-2e-02-review-559",
+          "openstax-intermediate-algebra-2e-02-review-565"
+        ],
+        "support": [],
+        "partial": []
+      },
+      "arithmetic.percent.find_part": {
+        "category": "math.arithmetic",
+        "topic": "arithmetic.topic.percent",
+        "criterion": "Перевести процентную ставку в дробь и вычислить долю исходного значения.",
+        "direct": [
+          "openstax-intermediate-algebra-2e-02-review-561",
+          "openstax-precalculus-2e-04-review-65"
+        ],
+        "support": [],
+        "partial": []
+      },
+      "arithmetic.percent.find_rate": {
+        "category": "math.arithmetic",
+        "topic": "arithmetic.topic.percent",
+        "criterion": "Разделить часть на ненулевое целое и выразить отношение в процентах.",
+        "direct": [
+          "openstax-intermediate-algebra-2e-02-review-561"
+        ],
+        "support": [],
+        "partial": []
+      },
+      "arithmetic.round.rounding_error": {
+        "category": "math.arithmetic",
+        "topic": "arithmetic.topic.round",
+        "criterion": "Выполнить округление до заданного разряда по оговорённому правилу (включая случай середины); указать точность результата.",
+        "direct": [],
+        "support": [
+          "openstax-intermediate-algebra-2e-02-review-561",
+          "openstax-precalculus-2e-04-review-65"
+        ],
+        "partial": []
+      },
+      "algebra.exp_eq.substitution": {
+        "category": "math.algebra",
+        "topic": "algebra.topic.exp_eq",
+        "criterion": "Сводить к алгебраическому условию, учитывая положительность экспоненты.",
+        "direct": [],
+        "support": [],
+        "partial": []
+      },
+      "algebra.quadratic.reducible_equations": {
+        "category": "math.algebra",
+        "topic": "algebra.topic.quadratic",
+        "criterion": "Выполнять замену переменной и проверять возвращение к исходной.",
+        "direct": [],
+        "support": [
+          "openstax-precalculus-2e-04-review-49"
+        ],
+        "partial": []
+      },
+      "algebra.log_eq.equations": {
+        "category": "math.algebra",
+        "topic": "algebra.topic.log_eq",
+        "criterion": "Решать с учетом основания, аргумента и ОДЗ.",
+        "direct": [
+          "openstax-precalculus-2e-04-review-49"
+        ],
+        "support": [],
+        "partial": []
+      },
+      "algebra.logarithm.properties_change": {
+        "category": "math.algebra",
+        "topic": "algebra.topic.logarithm",
+        "criterion": "Применять логарифм произведения, частного и степени с сохранением ограничений.",
+        "direct": [
+          "openstax-precalculus-2e-04-review-49"
+        ],
+        "support": [],
+        "partial": []
+      },
+      "analysis.functions.inverse": {
+        "category": "math.analysis",
+        "topic": "analysis.topic.functions",
+        "criterion": "Указать область обратимости и проверить композиции",
+        "direct": [
+          "openstax-precalculus-2e-04-review-53"
+        ],
+        "support": [],
+        "partial": []
+      },
+      "algebra.logarithm.definition_domain": {
+        "category": "math.algebra",
+        "topic": "algebra.topic.logarithm",
+        "criterion": "Переходить между log_a(b)=c и a^c=b, учитывать a>0, a≠1, b>0.",
+        "direct": [],
+        "support": [
+          "openstax-precalculus-2e-04-review-53"
+        ],
+        "partial": []
+      },
+      "analysis.functions.domain": {
+        "category": "math.analysis",
+        "topic": "analysis.topic.functions",
+        "criterion": "Учесть все ограничения выражения",
+        "direct": [],
+        "support": [],
+        "partial": [
+          "openstax-precalculus-2e-04-review-53"
+        ]
+      },
+      "algebra.function_exponential.graphs_models": {
+        "category": "math.algebra",
+        "topic": "algebra.topic.function_exponential",
+        "criterion": "Строить графики a^x и e^x, интерпретировать экспоненциальный рост и спад.",
+        "direct": [
+          "openstax-precalculus-2e-04-review-63"
+        ],
+        "support": [],
+        "partial": [
+          "openstax-precalculus-2e-04-review-65"
+        ]
+      },
+      "algebra.logarithm.special_bases_conversion": {
+        "category": "math.algebra",
+        "topic": "algebra.topic.logarithm",
+        "criterion": "Работать с ln, lg, числом e как основанием и формулой смены основания.",
+        "direct": [
+          "openstax-precalculus-2e-04-review-63"
+        ],
+        "support": [],
+        "partial": []
+      },
+      "algebra.exp_eq.equations": {
+        "category": "math.algebra",
+        "topic": "algebra.topic.exp_eq",
+        "criterion": "Приводить к общему основанию или применять логарифм при необходимости.",
+        "direct": [
+          "openstax-precalculus-2e-04-review-65"
+        ],
+        "support": [
+          "openstax-precalculus-2e-04-review-63"
+        ],
+        "partial": []
+      },
+      "geometry.triangles.special_lines": {
+        "category": "math.geometry",
+        "topic": "geometry.topic.triangles",
+        "criterion": "Работать с медианой, биссектрисой, высотой и их свойствами.",
+        "direct": [],
+        "support": [
+          "sch57-1986-g1-8",
+          "sch57-1986-g1-9"
+        ],
+        "partial": []
+      },
+      "geometry.triangles.congruence": {
+        "category": "math.geometry",
+        "topic": "geometry.topic.triangles",
+        "criterion": "Выбирать признак равенства, доказывать равенство элементов.",
+        "direct": [],
+        "support": [
+          "sch57-1986-g1-8"
+        ],
+        "partial": []
+      },
+      "geometry.triangles.isosceles": {
+        "category": "math.geometry",
+        "topic": "geometry.topic.triangles",
+        "criterion": "По равным сторонам вывести равенство углов при основании или по равным углам установить равные стороны; корректно определить основание.",
+        "direct": [
+          "sch57-1986-g1-9"
+        ],
+        "support": [],
+        "partial": []
+      },
+      "logic.contradiction.derive": {
+        "category": "math.logic",
+        "topic": "logic.topic.contradiction",
+        "criterion": "Вывести несовместимые утверждения или противоречие известному факту из предположения от противного.",
+        "direct": [
+          "sch57-1986-g1-11"
+        ],
+        "support": [],
+        "partial": []
+      },
+      "logic.contradiction.assume": {
+        "category": "math.logic",
+        "topic": "logic.topic.contradiction",
+        "criterion": "Отрицать доказываемое утверждение, сохраняя заданные предпосылки и область.",
+        "direct": [],
+        "support": [
+          "sch57-1986-g1-11"
+        ],
+        "partial": []
+      },
+      "geometry.pythagoras.apply": {
+        "category": "math.geometry",
+        "topic": "geometry.topic.pythagoras",
+        "criterion": "По двум сторонам прямоугольного треугольника вычислить третью, правильно определить гипотенузу и проверить допустимость длины.",
+        "direct": [],
+        "support": [
+          "sch57-1986-g1-14"
+        ],
+        "partial": []
+      },
+      "geometry.solid_rel.perpendicular_projections": {
+        "category": "math.geometry",
+        "topic": "geometry.topic.solid_rel",
+        "criterion": "Применять признаки, определять углы и расстояния в пространстве.",
+        "direct": [],
+        "support": [],
+        "partial": [
+          "sch57-1986-g1-14"
+        ]
+      }
+    },
+    "candidate_edge_checks": [
+      {
+        "locator_id": "openstax-intermediate-algebra-2e-02-review-545",
+        "target_id": "algebra.linear.equation_modeling",
+        "prerequisite_id": "algebra.linear.isolate_unknown",
+        "existing_direct_candidate": false,
+        "interpretation": "co_occurrence_only_not_dependency_validation"
+      },
+      {
+        "locator_id": "openstax-intermediate-algebra-2e-02-review-545",
+        "target_id": "geometry.triangles.angles_sides",
+        "prerequisite_id": "algebra.linear.isolate_unknown",
+        "existing_direct_candidate": false,
+        "interpretation": "co_occurrence_only_not_dependency_validation"
+      },
+      {
+        "locator_id": "openstax-intermediate-algebra-2e-02-review-559",
+        "target_id": "algebra.linear.equation_modeling",
+        "prerequisite_id": "algebra.linear.isolate_unknown",
+        "existing_direct_candidate": false,
+        "interpretation": "co_occurrence_only_not_dependency_validation"
+      },
+      {
+        "locator_id": "openstax-intermediate-algebra-2e-02-review-559",
+        "target_id": "arithmetic.measure.dimensions_modeling",
+        "prerequisite_id": "algebra.linear.isolate_unknown",
+        "existing_direct_candidate": false,
+        "interpretation": "co_occurrence_only_not_dependency_validation"
+      },
+      {
+        "locator_id": "openstax-intermediate-algebra-2e-02-review-561",
+        "target_id": "arithmetic.percent.find_part",
+        "prerequisite_id": "arithmetic.round.rounding_error",
+        "existing_direct_candidate": false,
+        "interpretation": "co_occurrence_only_not_dependency_validation"
+      },
+      {
+        "locator_id": "openstax-intermediate-algebra-2e-02-review-561",
+        "target_id": "arithmetic.percent.find_rate",
+        "prerequisite_id": "arithmetic.round.rounding_error",
+        "existing_direct_candidate": false,
+        "interpretation": "co_occurrence_only_not_dependency_validation"
+      },
+      {
+        "locator_id": "openstax-intermediate-algebra-2e-02-review-565",
+        "target_id": "algebra.linear.equation_modeling",
+        "prerequisite_id": "algebra.linear.isolate_unknown",
+        "existing_direct_candidate": false,
+        "interpretation": "co_occurrence_only_not_dependency_validation"
+      },
+      {
+        "locator_id": "openstax-intermediate-algebra-2e-02-review-565",
+        "target_id": "arithmetic.measure.dimensions_modeling",
+        "prerequisite_id": "algebra.linear.isolate_unknown",
+        "existing_direct_candidate": false,
+        "interpretation": "co_occurrence_only_not_dependency_validation"
+      },
+      {
+        "locator_id": "openstax-precalculus-2e-04-review-49",
+        "target_id": "algebra.log_eq.equations",
+        "prerequisite_id": "algebra.quadratic.reducible_equations",
+        "existing_direct_candidate": false,
+        "interpretation": "co_occurrence_only_not_dependency_validation"
+      },
+      {
+        "locator_id": "openstax-precalculus-2e-04-review-49",
+        "target_id": "algebra.logarithm.properties_change",
+        "prerequisite_id": "algebra.quadratic.reducible_equations",
+        "existing_direct_candidate": false,
+        "interpretation": "co_occurrence_only_not_dependency_validation"
+      },
+      {
+        "locator_id": "openstax-precalculus-2e-04-review-53",
+        "target_id": "analysis.functions.inverse",
+        "prerequisite_id": "algebra.logarithm.definition_domain",
+        "existing_direct_candidate": false,
+        "interpretation": "co_occurrence_only_not_dependency_validation"
+      },
+      {
+        "locator_id": "openstax-precalculus-2e-04-review-63",
+        "target_id": "algebra.function_exponential.graphs_models",
+        "prerequisite_id": "algebra.exp_eq.equations",
+        "existing_direct_candidate": false,
+        "interpretation": "co_occurrence_only_not_dependency_validation"
+      },
+      {
+        "locator_id": "openstax-precalculus-2e-04-review-63",
+        "target_id": "algebra.logarithm.special_bases_conversion",
+        "prerequisite_id": "algebra.exp_eq.equations",
+        "existing_direct_candidate": false,
+        "interpretation": "co_occurrence_only_not_dependency_validation"
+      },
+      {
+        "locator_id": "openstax-precalculus-2e-04-review-65",
+        "target_id": "algebra.exp_eq.equations",
+        "prerequisite_id": "arithmetic.round.rounding_error",
+        "existing_direct_candidate": false,
+        "interpretation": "co_occurrence_only_not_dependency_validation"
+      },
+      {
+        "locator_id": "openstax-precalculus-2e-04-review-65",
+        "target_id": "arithmetic.percent.find_part",
+        "prerequisite_id": "arithmetic.round.rounding_error",
+        "existing_direct_candidate": false,
+        "interpretation": "co_occurrence_only_not_dependency_validation"
+      },
+      {
+        "locator_id": "sch57-1986-g1-8",
+        "target_id": "geometry.triangles.angles_sides",
+        "prerequisite_id": "geometry.triangles.special_lines",
+        "existing_direct_candidate": false,
+        "interpretation": "co_occurrence_only_not_dependency_validation"
+      },
+      {
+        "locator_id": "sch57-1986-g1-8",
+        "target_id": "geometry.triangles.angles_sides",
+        "prerequisite_id": "geometry.triangles.congruence",
+        "existing_direct_candidate": false,
+        "interpretation": "co_occurrence_only_not_dependency_validation"
+      },
+      {
+        "locator_id": "sch57-1986-g1-9",
+        "target_id": "geometry.triangles.angles_sides",
+        "prerequisite_id": "geometry.triangles.special_lines",
+        "existing_direct_candidate": false,
+        "interpretation": "co_occurrence_only_not_dependency_validation"
+      },
+      {
+        "locator_id": "sch57-1986-g1-9",
+        "target_id": "geometry.triangles.isosceles",
+        "prerequisite_id": "geometry.triangles.special_lines",
+        "existing_direct_candidate": false,
+        "interpretation": "co_occurrence_only_not_dependency_validation"
+      },
+      {
+        "locator_id": "sch57-1986-g1-11",
+        "target_id": "logic.contradiction.derive",
+        "prerequisite_id": "logic.contradiction.assume",
+        "existing_direct_candidate": true,
+        "interpretation": "co_occurrence_only_not_dependency_validation"
+      },
+      {
+        "locator_id": "sch57-1986-g1-11",
+        "target_id": "geometry.triangles.angles_sides",
+        "prerequisite_id": "logic.contradiction.assume",
+        "existing_direct_candidate": false,
+        "interpretation": "co_occurrence_only_not_dependency_validation"
+      },
+      {
+        "locator_id": "sch57-1986-g1-14",
+        "target_id": "geometry.triangles.angles_sides",
+        "prerequisite_id": "geometry.pythagoras.apply",
+        "existing_direct_candidate": false,
+        "interpretation": "co_occurrence_only_not_dependency_validation"
+      }
+    ]
+  }
+}
