@@ -40,4 +40,8 @@ class MultidisciplineDraftTest(unittest.TestCase):
         embedded = re.search(r'<script id="skillMap" type="application/json">(.*?)</script>', html, re.S)
         self.assertIsNotNone(embedded)
         self.assertEqual(json.loads(embedded.group(1)), data)
-        self.assertIn('id="disciplineSelect"', html)
+        self.assertIn('id="disciplineTiles"', html)
+        self.assertIn('data-discipline=', html)
+        self.assertIn('id="exportBookPackage"', html)
+        for obsolete in ('id="disciplineSelect"', 'id="allMath"', 'id="otherDomains"', 'id="books"', 'Карта навыков · новая структура'):
+            self.assertNotIn(obsolete, html)
