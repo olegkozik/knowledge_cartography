@@ -5,7 +5,7 @@
   "author": "Siyavula and volunteers",
   "edition": "English CAPS LaTeX source snapshot a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c (not the renumbered current web edition)",
   "chapter": 3,
-  "chapter_title": "Exponentials",
+  "chapter_title": "Exponents",
   "language": "en",
   "solution_language": "ru",
   "license": "CC BY 3.0 Unported",
@@ -14,21 +14,89 @@
   "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L1",
   "coverage": {
     "status": "partial",
-    "map_ref": "7b12be8338074083cd729d68165a96a128e2e739",
-    "selection": "verified L2–L3 originals from the reviewed partial chapter; all obligatory parts retained",
+    "map_ref": "18c6cfe04d84ec448052ec044989576ff5680806",
+    "selection": "verified L2–L3 originals from complete inventory of pinned printed chapter; all obligatory parts retained",
     "review_ref": "reviews/school-siyavula-grade10-ch03-review.md",
     "review_index": "reviews/school-siyavula-grade10-ch03-index.json",
     "counts": {
-      "exercises": 2,
-      "parts": 27,
+      "exercises": 3,
+      "parts": 45,
       "L1": 0,
-      "L2": 2,
+      "L2": 3,
       "L3": 0,
-      "verified": 2,
+      "verified": 3,
       "disputed": 0,
-      "eligible_l2_l3": 2
+      "eligible_l2_l3": 3
     },
     "excluded": [
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_03:exercise_3_1:1",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_03:exercise_3_1:2",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_03:exercise_3_1:3",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_03:exercise_3_1:4",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_03:exercise_3_1:5",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_03:exercise_3_1:6",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_03:exercise_3_1:7",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_03:exercise_3_1:8",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_03:exercise_3_1:9",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_03:exercise_3_1:10",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_03:exercise_3_1:11",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_03:exercise_3_1:12",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_03:exercise_3_2:1",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_03:exercise_3_2:2",
+        "reason": "disputed"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_03:exercise_3_2:3",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_03:exercise_3_2:4",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_03:exercise_3_2:5",
+        "reason": "disputed"
+      },
       {
         "exercise_id": "siyavula_grade10_caps:chapter_03:exercise_3_3:2",
         "reason": "L1"
@@ -36,7 +104,7 @@
     ]
   },
   "limitations": [
-    "Адресная выборка проверенных оригиналов L2–L3, не полная глава и не активный учебник. Полный индекс сохранён в reviews; L1 и спорные оригиналы исключены из обнаруживаемого банка.",
+    "Адресная выборка проверенных оригиналов L2–L3; полный индекс печатной главы находится в reviews. Не активный учебник. L1 и спорные оригиналы исключены из обнаруживаемого банка.",
     "Сверка с ключом закреплённой версии LaTeX, независимой рецензии нет. Структура и ведомость проверены программно; штатный CI отдельно."
   ],
   "exercises": [
@@ -384,6 +452,436 @@
         }
       ],
       "limitations": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_03:end:1",
+      "section": "end_of_chapter",
+      "section_title": "End of chapter exercises",
+      "number": "1",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 1",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L609-L629",
+      "statement": "Simplify:\n(a) $ t^3 \\times 2t^0 $\n(b) $ 5^{2x+y} 5^{3(x+z)} $\n(c) $ (b^{k+1})^k $\n(d) $ \\dfrac{6^{5p}}{9^p} $\n(e) $ m^{-2t} \\times (3m^t)^3 $\n(f) $\\dfrac{3{x}^{-3}}{{(3x)}^{2}}$\n(g) $\\dfrac{{5}^{b-3}}{{5}^{b+1}}$\n(h) $\\dfrac{{2}^{a-2} {3}^{a+3}}{{6}^{a}}$\n(i) $\\dfrac{{3}^{n} {9}^{n-3}}{{27}^{n-1}}$\n(j) ${\\left(\\dfrac{2{x}^{2a}}{{y}^{-b}}\\right)}^{3}$\n(k) $\\dfrac{{2}^{3x-1} {8}^{x+1}}{{4}^{2x-2}}$\n(l) $\\dfrac{{6}^{2x} {11}^{2x}}{{22}^{2x-1} {3}^{2x}}$\n(m) $\\dfrac{{(-3)}^{-3} {(-3)}^{2}}{{(-3)}^{-4}}$\n(n) ${({3}^{-1}+{2}^{-1})}^{-1}$\n(o) $\\dfrac{{9}^{n-1} {27}^{3-2n}}{{81}^{2-n}}$\n(p) $\\dfrac{{2}^{3n+2} {8}^{n-3}}{{4}^{3n-2}}$\n(q) $\\dfrac{3^{t+3} + 3^t}{2 \\times 3^t} $\n(r) $\\dfrac{2^{3p} +1}{2^p + 1} $",
+      "categories": [
+        "math.arithmetic",
+        "math.algebra"
+      ],
+      "topics": [
+        "Степени",
+        "Свойства степеней"
+      ],
+      "answer": "(a) 2t³, t≠0\n(b) 5^(5x+y+3z)\n(c) b^(k²+k)\n(d) 864^p\n(e) 27m^t\n(f) 1/(3x⁵), x≠0\n(g) 1/625\n(h) 27/4\n(i) 1/27\n(j) 8x^(6a)y^(3b)\n(k) 4^(x+3)\n(l) 22\n(m) −27\n(n) 6/5\n(o) 1/3\n(p) 1/8\n(q) 14\n(r) 2^(2p)−2^p+1",
+      "solution": "(a) t⁰=1 при t≠0; умножаем на 2t³.\n\n(b) Складываем 2x+y+3(x+z)=5x+y+3z.\n\n(c) Умножаем показатели: k(k+1)=k²+k. Для произвольного вещественного k стандартная область b>0; сохраняем ОДЗ исходных степеней.\n\n(d) 6^(5p)/9^p=(6⁵/9)^p=864^p.\n\n(e) m^(−2t)·(3m^t)³=27m^(−2t+3t)=27m^t; для произвольного вещественного t берём m>0, при целых показателях сохраняем ОДЗ.\n\n(f) 3x⁻³/(9x²)=(1/3)x⁻⁵.\n\n(g) 5^(b−3−b−1)=5⁻⁴=1/625.\n\n(h) 6^a=2^a3^a; сокращаем, получаем 2⁻²·3³=27/4.\n\n(i) 9=3² и 27=3³; n+2(n−3)−3(n−1)=−3.\n\n(j) Возводим множители в куб и используем 1/y^(−b)=y^b. Для произвольных вещественных a,b берём x,y>0; на более широкой области сохраняем ограничения исходного выражения.\n\n(k) Переходим к основанию 2: 3x−1+3(x+1)−2(2x−2)=2x+6 ⇒ 2^(2x+6)=4^(x+3).\n\n(l) 6=2·3, 22=2·11; числитель (22·3)^(2x), знаменатель 22^(2x−1)·3^(2x); сокращаем до 22.\n\n(m) Складываем и вычитаем показатели: −3+2−(−4)=3, получаем (−3)³=−27.\n\n(n) 3⁻¹+2⁻¹=1/3+1/2=5/6; обращаем ненулевую дробь.\n\n(o) Переходим к основанию 3: 2(n−1)+3(3−2n)−4(2−n)=−1; 3⁻¹=1/3.\n\n(p) Переходим к основанию 2: 3n+2+3(n−3)−2(3n−2)=−3 ⇒ 1/8.\n\n(q) Выносим 3^t: (27+1)·3^t/(2·3^t)=14; 3^t>0.\n\n(r) Пусть z=2^p>0. По формуле суммы кубов z³+1=(z+1)(z²−z+1); z+1>0, сокращаем и возвращаемся к p.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L826-L843",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Максимум обязательных подпунктов: r: Перенести образец разности квадратов на сумму кубов; распознать степенную замену и обосновать сокращение.",
+      "parts": [
+        {
+          "part_id": "a",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 1 (a)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L612",
+          "statement": "$ t^3 \\times 2t^0 $",
+          "categories": [
+            "math.arithmetic",
+            "math.algebra"
+          ],
+          "topics": [
+            "Степени",
+            "Свойства степеней"
+          ],
+          "answer": "2t³, t≠0",
+          "solution": "t⁰=1 при t≠0; умножаем на 2t³.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L826",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение разобранных законов степеней, в том числе приведения к простым основаниям.",
+          "limitations": []
+        },
+        {
+          "part_id": "b",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 1 (b)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L613",
+          "statement": "$ 5^{2x+y} 5^{3(x+z)} $",
+          "categories": [
+            "math.arithmetic",
+            "math.algebra"
+          ],
+          "topics": [
+            "Степени",
+            "Свойства степеней"
+          ],
+          "answer": "5^(5x+y+3z)",
+          "solution": "Складываем 2x+y+3(x+z)=5x+y+3z.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L827",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение разобранных законов степеней, в том числе приведения к простым основаниям.",
+          "limitations": []
+        },
+        {
+          "part_id": "c",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 1 (c)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L614",
+          "statement": "$ (b^{k+1})^k $",
+          "categories": [
+            "math.arithmetic",
+            "math.algebra"
+          ],
+          "topics": [
+            "Степени",
+            "Свойства степеней"
+          ],
+          "answer": "b^(k²+k)",
+          "solution": "Умножаем показатели: k(k+1)=k²+k. Для произвольного вещественного k стандартная область b>0; сохраняем ОДЗ исходных степеней.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L828",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение разобранных законов степеней, в том числе приведения к простым основаниям.",
+          "limitations": []
+        },
+        {
+          "part_id": "d",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 1 (d)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L615",
+          "statement": "$ \\dfrac{6^{5p}}{9^p} $",
+          "categories": [
+            "math.arithmetic",
+            "math.algebra"
+          ],
+          "topics": [
+            "Степени",
+            "Свойства степеней"
+          ],
+          "answer": "864^p",
+          "solution": "6^(5p)/9^p=(6⁵/9)^p=864^p.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L829",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение разобранных законов степеней, в том числе приведения к простым основаниям.",
+          "limitations": []
+        },
+        {
+          "part_id": "e",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 1 (e)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L616",
+          "statement": "$ m^{-2t} \\times (3m^t)^3 $",
+          "categories": [
+            "math.arithmetic",
+            "math.algebra"
+          ],
+          "topics": [
+            "Степени",
+            "Свойства степеней"
+          ],
+          "answer": "27m^t",
+          "solution": "m^(−2t)·(3m^t)³=27m^(−2t+3t)=27m^t; для произвольного вещественного t берём m>0, при целых показателях сохраняем ОДЗ.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L830",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение разобранных законов степеней, в том числе приведения к простым основаниям.",
+          "limitations": []
+        },
+        {
+          "part_id": "f",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 1 (f)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L617",
+          "statement": "$\\dfrac{3{x}^{-3}}{{(3x)}^{2}}$",
+          "categories": [
+            "math.arithmetic",
+            "math.algebra"
+          ],
+          "topics": [
+            "Степени",
+            "Свойства степеней"
+          ],
+          "answer": "1/(3x⁵), x≠0",
+          "solution": "3x⁻³/(9x²)=(1/3)x⁻⁵.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L831",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение разобранных законов степеней, в том числе приведения к простым основаниям.",
+          "limitations": []
+        },
+        {
+          "part_id": "g",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 1 (g)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L618",
+          "statement": "$\\dfrac{{5}^{b-3}}{{5}^{b+1}}$",
+          "categories": [
+            "math.arithmetic",
+            "math.algebra"
+          ],
+          "topics": [
+            "Степени",
+            "Свойства степеней"
+          ],
+          "answer": "1/625",
+          "solution": "5^(b−3−b−1)=5⁻⁴=1/625.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L832",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение разобранных законов степеней, в том числе приведения к простым основаниям.",
+          "limitations": []
+        },
+        {
+          "part_id": "h",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 1 (h)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L619",
+          "statement": "$\\dfrac{{2}^{a-2} {3}^{a+3}}{{6}^{a}}$",
+          "categories": [
+            "math.arithmetic",
+            "math.algebra"
+          ],
+          "topics": [
+            "Степени",
+            "Свойства степеней"
+          ],
+          "answer": "27/4",
+          "solution": "6^a=2^a3^a; сокращаем, получаем 2⁻²·3³=27/4.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L833",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение разобранных законов степеней, в том числе приведения к простым основаниям.",
+          "limitations": []
+        },
+        {
+          "part_id": "i",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 1 (i)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L620",
+          "statement": "$\\dfrac{{3}^{n} {9}^{n-3}}{{27}^{n-1}}$",
+          "categories": [
+            "math.arithmetic",
+            "math.algebra"
+          ],
+          "topics": [
+            "Степени",
+            "Свойства степеней"
+          ],
+          "answer": "1/27",
+          "solution": "9=3² и 27=3³; n+2(n−3)−3(n−1)=−3.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L834",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение разобранных законов степеней, в том числе приведения к простым основаниям.",
+          "limitations": [
+            "Совпадает с 3-1 № 12; повтор находится внутри другого целого оригинала, сохранён обязательный подпункт."
+          ]
+        },
+        {
+          "part_id": "j",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 1 (j)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L621",
+          "statement": "${\\left(\\dfrac{2{x}^{2a}}{{y}^{-b}}\\right)}^{3}$",
+          "categories": [
+            "math.arithmetic",
+            "math.algebra"
+          ],
+          "topics": [
+            "Степени",
+            "Свойства степеней"
+          ],
+          "answer": "8x^(6a)y^(3b)",
+          "solution": "Возводим множители в куб и используем 1/y^(−b)=y^b. Для произвольных вещественных a,b берём x,y>0; на более широкой области сохраняем ограничения исходного выражения.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L835",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение разобранных законов степеней, в том числе приведения к простым основаниям.",
+          "limitations": []
+        },
+        {
+          "part_id": "k",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 1 (k)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L622",
+          "statement": "$\\dfrac{{2}^{3x-1} {8}^{x+1}}{{4}^{2x-2}}$",
+          "categories": [
+            "math.arithmetic",
+            "math.algebra"
+          ],
+          "topics": [
+            "Степени",
+            "Свойства степеней"
+          ],
+          "answer": "4^(x+3)",
+          "solution": "Переходим к основанию 2: 3x−1+3(x+1)−2(2x−2)=2x+6 ⇒ 2^(2x+6)=4^(x+3).",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L836",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение разобранных законов степеней, в том числе приведения к простым основаниям.",
+          "limitations": []
+        },
+        {
+          "part_id": "l",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 1 (l)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L623",
+          "statement": "$\\dfrac{{6}^{2x} {11}^{2x}}{{22}^{2x-1} {3}^{2x}}$",
+          "categories": [
+            "math.arithmetic",
+            "math.algebra"
+          ],
+          "topics": [
+            "Степени",
+            "Свойства степеней"
+          ],
+          "answer": "22",
+          "solution": "6=2·3, 22=2·11; числитель (22·3)^(2x), знаменатель 22^(2x−1)·3^(2x); сокращаем до 22.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L837",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение разобранных законов степеней, в том числе приведения к простым основаниям.",
+          "limitations": []
+        },
+        {
+          "part_id": "m",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 1 (m)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L624",
+          "statement": "$\\dfrac{{(-3)}^{-3} {(-3)}^{2}}{{(-3)}^{-4}}$",
+          "categories": [
+            "math.arithmetic",
+            "math.algebra"
+          ],
+          "topics": [
+            "Степени",
+            "Свойства степеней"
+          ],
+          "answer": "−27",
+          "solution": "Складываем и вычитаем показатели: −3+2−(−4)=3, получаем (−3)³=−27.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L838",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение разобранных законов степеней, в том числе приведения к простым основаниям.",
+          "limitations": []
+        },
+        {
+          "part_id": "n",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 1 (n)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L625",
+          "statement": "${({3}^{-1}+{2}^{-1})}^{-1}$",
+          "categories": [
+            "math.arithmetic",
+            "math.algebra"
+          ],
+          "topics": [
+            "Степени",
+            "Свойства степеней"
+          ],
+          "answer": "6/5",
+          "solution": "3⁻¹+2⁻¹=1/3+1/2=5/6; обращаем ненулевую дробь.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L839",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение разобранных законов степеней, в том числе приведения к простым основаниям.",
+          "limitations": []
+        },
+        {
+          "part_id": "o",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 1 (o)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L626",
+          "statement": "$\\dfrac{{9}^{n-1} {27}^{3-2n}}{{81}^{2-n}}$",
+          "categories": [
+            "math.arithmetic",
+            "math.algebra"
+          ],
+          "topics": [
+            "Степени",
+            "Свойства степеней"
+          ],
+          "answer": "1/3",
+          "solution": "Переходим к основанию 3: 2(n−1)+3(3−2n)−4(2−n)=−1; 3⁻¹=1/3.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L840",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение разобранных законов степеней, в том числе приведения к простым основаниям.",
+          "limitations": []
+        },
+        {
+          "part_id": "p",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 1 (p)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L627",
+          "statement": "$\\dfrac{{2}^{3n+2} {8}^{n-3}}{{4}^{3n-2}}$",
+          "categories": [
+            "math.arithmetic",
+            "math.algebra"
+          ],
+          "topics": [
+            "Степени",
+            "Свойства степеней"
+          ],
+          "answer": "1/8",
+          "solution": "Переходим к основанию 2: 3n+2+3(n−3)−2(3n−2)=−3 ⇒ 1/8.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L841",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение разобранных законов степеней, в том числе приведения к простым основаниям.",
+          "limitations": []
+        },
+        {
+          "part_id": "q",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 1 (q)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L628",
+          "statement": "$\\dfrac{3^{t+3} + 3^t}{2 \\times 3^t} $",
+          "categories": [
+            "math.arithmetic",
+            "math.algebra"
+          ],
+          "topics": [
+            "Степени",
+            "Свойства степеней"
+          ],
+          "answer": "14",
+          "solution": "Выносим 3^t: (27+1)·3^t/(2·3^t)=14; 3^t>0.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L842",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение разобранных законов степеней, в том числе приведения к простым основаниям.",
+          "limitations": []
+        },
+        {
+          "part_id": "r",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 1 (r)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L629",
+          "statement": "$\\dfrac{2^{3p} +1}{2^p + 1} $",
+          "categories": [
+            "math.arithmetic",
+            "math.algebra"
+          ],
+          "topics": [
+            "Степени",
+            "Свойства степеней"
+          ],
+          "answer": "2^(2p)−2^p+1",
+          "solution": "Пусть z=2^p>0. По формуле суммы кубов z³+1=(z+1)(z²−z+1); z+1>0, сокращаем и возвращаемся к p.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L843",
+          "solution_status": "verified_against_author",
+          "difficulty": 2,
+          "difficulty_basis": "Перенести образец разности квадратов на сумму кубов; распознать степенную замену и обосновать сокращение.",
+          "limitations": []
+        }
+      ],
+      "limitations": [
+        "Подпункт (i) повторяет 3-1 № 12; он оставлен как обязательная часть другого целого оригинала, отдельного дубликата в рабочем банке нет.",
+        "(i) Совпадает с 3-1 № 12; повтор находится внутри другого целого оригинала, сохранён обязательный подпункт."
+      ]
     },
     {
       "exercise_id": "siyavula_grade10_caps:chapter_03:end:2",

@@ -1,0 +1,72 @@
+{
+  "document_type": "school_task_skill_review_not_bank",
+  "map_ref": "18c6cfe04d84ec448052ec044989576ff5680806",
+  "source_commit": "a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c",
+  "rows": [
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_5:3",
+      "target_candidates": [
+        "algebra.rational_eq.solving_on_domain",
+        "algebra.equivalence.equivalent_transformations"
+      ],
+      "support_candidates": [
+        "algebra.rational.domain"
+      ],
+      "scope": "hypothesis from worked strategy; no learner evidence; not prerequisite validation"
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_5:9",
+      "target_candidates": [
+        "algebra.poly_eq.factoring_substitution"
+      ],
+      "support_candidates": [
+        "algebra.equivalence.equivalent_transformations"
+      ],
+      "scope": "hypothesis from worked strategy; no learner evidence; not prerequisite validation"
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_5:10",
+      "target_candidates": [
+        "algebra.radical_eq.exponentiation"
+      ],
+      "support_candidates": [
+        "algebra.equivalence.equivalent_transformations"
+      ],
+      "scope": "hypothesis from worked strategy; no learner evidence; not prerequisite validation"
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_5:11",
+      "target_candidates": [
+        "algebra.rational_eq.transformation_choice"
+      ],
+      "support_candidates": [
+        "algebra.rational.add_sub",
+        "algebra.rational.domain"
+      ],
+      "scope": "hypothesis from worked strategy; no learner evidence; not prerequisite validation"
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:end:3",
+      "target_candidates": [
+        "algebra.systems.elimination"
+      ],
+      "support_candidates": [
+        "algebra.equivalence.equivalent_transformations"
+      ],
+      "scope": "hypothesis from worked strategy; no learner evidence; not prerequisite validation"
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_03:end:1",
+      "target_candidates": [
+        "arithmetic.powers.product_quotient",
+        "arithmetic.powers.power_power",
+        "algebra.rational.cancel"
+      ],
+      "support_candidates": [
+        "arithmetic.powers.zero_negative"
+      ],
+      "scope": "hypothesis from worked strategy; no learner evidence; not prerequisite validation"
+    }
+  ],
+  "limitations": "Соответствия в выбранных стратегиях, не доказанное покрытие критериев, не новые рёбра и не личные наблюдения. Для составных оригиналов отдельные подпункты проверяют разные действия."
+}

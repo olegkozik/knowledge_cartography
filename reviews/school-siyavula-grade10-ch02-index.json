@@ -13,8 +13,8 @@
   "attribution": "Everything Maths Grade 10 by Siyavula and volunteers, CC BY 3.0; original statements from https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex. LaTeX whitespace normalized, solutions independently prepared in Russian by the indexer; no change to mathematical conditions.",
   "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex",
   "coverage": {
-    "status": "partial",
-    "map_ref": "7b12be8338074083cd729d68165a96a128e2e739",
+    "status": "complete",
+    "map_ref": "18c6cfe04d84ec448052ec044989576ff5680806",
     "blocks": [
       {
         "section": "2.1 / Exercise 2-1",
@@ -123,562 +123,101 @@
       },
       {
         "section": "2.5 / Exercise 2-5",
-        "status": "deferred"
+        "status": "complete_block",
+        "source_lines": [
+          1044,
+          1068
+        ],
+        "expected_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
       },
       {
         "section": "2.6 / Exercise 2-6",
-        "status": "deferred"
+        "status": "complete_block",
+        "source_lines": [
+          1329,
+          1354
+        ],
+        "expected_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
       },
       {
         "section": "End of chapter exercises",
-        "status": "partial",
-        "included_numbers": [
-          4
-        ],
-        "deferred_numbers": [
-          1,
-          2,
-          3
-        ],
+        "status": "complete_block",
         "source_lines": [
           1374,
           1438
+        ],
+        "expected_numbers": [
+          1,
+          2,
+          3,
+          4
         ]
       }
     ],
     "counts": {
-      "exercises": 66,
-      "parts": 15,
-      "L1": 56,
-      "L2": 10,
+      "exercises": 96,
+      "parts": 43,
+      "L1": 79,
+      "L2": 17,
       "L3": 0,
-      "verified": 56,
-      "disputed": 10,
-      "eligible_l2_l3": 9
+      "verified": 79,
+      "disputed": 17,
+      "eligible_l2_l3": 14
     },
     "eligible_l2_l3": [
+      "siyavula_grade10_caps:chapter_02:exercise_2_1:30",
+      "siyavula_grade10_caps:chapter_02:exercise_2_2:19",
+      "siyavula_grade10_caps:chapter_02:exercise_2_2:20",
+      "siyavula_grade10_caps:chapter_02:exercise_2_3:1",
       "siyavula_grade10_caps:chapter_02:exercise_2_4:1",
       "siyavula_grade10_caps:chapter_02:exercise_2_4:3",
       "siyavula_grade10_caps:chapter_02:exercise_2_4:9",
       "siyavula_grade10_caps:chapter_02:exercise_2_4:13",
-      "siyavula_grade10_caps:chapter_02:end:4",
-      "siyavula_grade10_caps:chapter_02:exercise_2_1:30",
-      "siyavula_grade10_caps:chapter_02:exercise_2_2:19",
-      "siyavula_grade10_caps:chapter_02:exercise_2_2:20",
-      "siyavula_grade10_caps:chapter_02:exercise_2_3:1"
+      "siyavula_grade10_caps:chapter_02:exercise_2_5:3",
+      "siyavula_grade10_caps:chapter_02:exercise_2_5:9",
+      "siyavula_grade10_caps:chapter_02:exercise_2_5:10",
+      "siyavula_grade10_caps:chapter_02:exercise_2_5:11",
+      "siyavula_grade10_caps:chapter_02:end:3",
+      "siyavula_grade10_caps:chapter_02:end:4"
     ],
-    "inventory_ref": "school-siyavula-grade10-ch02-inventory.json"
+    "inventory_ref": "school-siyavula-grade10-ch02-inventory.json",
+    "scope": "all printed exercise blocks in pinned LaTeX chapter; external linked interactive materials not indexed"
   },
   "limitations": [
-    "Частичный индекс главы 2: 2-1–2-4 целиком, итоговый № 4 целиком. 2-5, 2-6, итоговые № 1–3 не индексированы.",
-    "Исходники закреплённого LaTeX, не текущая веб-редакция. Авторские ключи сверены; disputed исключены из практики. Самостоятельные решения, независимой рецензии не было.",
-    "Проверена структурная согласованность и ведомость в JS; штатная проверка в CI отдельно. Исходные условия сохранены с удалением типографских команд, комментариев и нормализацией пробелов."
+    "Все самостоятельные номера печатных блоков закреплённого исходника внесены; разобранные образцы и закомментированные/удалённые задания исключены. Внешние интерактивные задания и видео не индексировались.",
+    "Авторские ответы сверены; disputed сохранены только в ревью. Самостоятельные решения, независимой рецензии не было. Структура и ведомость проверены программно; штатный check_book.py и независимая рецензия отдельно.",
+    "Условия из LaTeX, нормализация пробелов/типографских команд. Для графических заданий решение описывает точки и интервалы, без рендера авторских рисунков."
   ],
   "exercises": [
-    {
-      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:1",
-      "section": 4,
-      "section_title": "Word problems",
-      "number": "1",
-      "printed_page": null,
-      "pdf_page": null,
-      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 1",
-      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L974",
-      "categories": [
-        "math.algebra",
-        "math.arithmetic"
-      ],
-      "topics": [
-        "Линейное моделирование",
-        "Скорость, время, расстояние"
-      ],
-      "statement": "Two jets are flying towards each other from airports that are $1~200$ km apart. One jet is flying at $250$ km/h and the other jet at $350$ km/h. If they took off at the same time, how long will it take for the jets to pass each other?",
-      "answer": "2 часа",
-      "solution": "При встречном движении за время $t$ суммарный путь равен $250t+350t=1200$. Отсюда $t=1200/600=2$ ч. Проверка: $500+700=1200$ км.",
-      "solution_origin": "independent",
-      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L650",
-      "solution_status": "verified_against_author",
-      "difficulty": 2,
-      "difficulty_basis": "Нужно самостоятельно построить модель относительной скорости; в разобранных примерах раздела такого движения нет.",
-      "parts": [],
-      "limitations": []
-    },
-    {
-      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:2",
-      "section": 4,
-      "section_title": "Word problems",
-      "number": "2",
-      "printed_page": null,
-      "pdf_page": null,
-      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 2",
-      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L975",
-      "categories": [
-        "math.algebra"
-      ],
-      "topics": [
-        "Линейные системы",
-        "Линейное моделирование"
-      ],
-      "statement": "Kadesh bought $20$ shirts at a total cost of R$~980$. If the large shirts cost R$~50$ and the small shirts cost R$~40$. How many of each size did he buy?",
-      "answer": "18 больших, 2 маленьких",
-      "solution": "Пусть $L,S$ — числа больших и маленьких рубашек. $L+S=20$, $50L+40S=980$. Подставим $S=20-L$: $10L=180$, откуда $L=18$, $S=2$. Обе величины целые неотрицательные; $900+80=980$.",
-      "solution_origin": "independent",
-      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L651",
-      "solution_status": "verified_against_author",
-      "difficulty": 1,
-      "difficulty_basis": "Прямой перенос образца о двух типах объектов и их суммарной стоимости/количестве.",
-      "parts": [],
-      "limitations": []
-    },
-    {
-      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:3",
-      "section": 4,
-      "section_title": "Word problems",
-      "number": "3",
-      "printed_page": null,
-      "pdf_page": null,
-      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 3",
-      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L978",
-      "categories": [
-        "math.algebra",
-        "math.geometry"
-      ],
-      "topics": [
-        "Квадратные уравнения",
-        "Теорема Пифагора",
-        "Моделирование"
-      ],
-      "statement": "The diagonal of a rectangle is $25~$cm more than its width. The length of the rectangle is $17~$cm more than its width. What are the dimensions of the rectangle?",
-      "answer": "Ширина 28 см, длина 45 см, диагональ 53 см",
-      "solution": "При ширине $w>0$ длина равна $w+17$, диагональ $w+25$. По Пифагору $w^2+(w+17)^2=(w+25)^2$, то есть $w^2-16w-336=0=(w-28)(w+12)$. Отрицательный корень исключаем. $w=28$, длина 45, диагональ 53; $28^2+45^2=53^2$.",
-      "solution_origin": "independent",
-      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L652",
-      "solution_status": "verified_against_author",
-      "difficulty": 2,
-      "difficulty_basis": "Нужно выбрать геометрическое соотношение, составить квадратное уравнение и отобрать физически допустимый корень.",
-      "parts": [],
-      "limitations": []
-    },
-    {
-      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:4",
-      "section": 4,
-      "section_title": "Word problems",
-      "number": "4",
-      "printed_page": null,
-      "pdf_page": null,
-      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 4",
-      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L979",
-      "categories": [
-        "math.algebra"
-      ],
-      "topics": [
-        "Линейные уравнения"
-      ],
-      "statement": "The sum of $27$ and $12$ is equal to $73$ more than an unknown number. Find the unknown number.",
-      "answer": "$-34$",
-      "solution": "$27+12=x+73$, значит $x=39-73=-34$. Проверка: $-34+73=39$.",
-      "solution_origin": "independent",
-      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L653",
-      "solution_status": "verified_against_author",
-      "difficulty": 1,
-      "difficulty_basis": "Одно прямое линейное уравнение по тексту.",
-      "parts": [],
-      "limitations": []
-    },
-    {
-      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:5",
-      "section": 4,
-      "section_title": "Word problems",
-      "number": "5",
-      "printed_page": null,
-      "pdf_page": null,
-      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 5",
-      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L980",
-      "categories": [
-        "math.geometry",
-        "math.arithmetic"
-      ],
-      "topics": [
-        "Углы треугольника",
-        "Отношения"
-      ],
-      "statement": "The two smaller angles in a right-angled triangle are in the ratio of $1:2$. What are the sizes of the two angles?",
-      "answer": "30° и 60°",
-      "solution": "Острые углы прямоугольного треугольника в сумме дают $90^\\circ$. Пусть они $a$ и $2a$. Тогда $3a=90^\\circ$, $a=30^\\circ$; второй угол $60^\\circ$.",
-      "solution_origin": "independent",
-      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L654",
-      "solution_status": "verified_against_author",
-      "difficulty": 1,
-      "difficulty_basis": "Стандартное деление известной суммы в заданном отношении; нет выбора неочевидного метода.",
-      "parts": [],
-      "limitations": []
-    },
-    {
-      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:6",
-      "section": 4,
-      "section_title": "Word problems",
-      "number": "6",
-      "printed_page": null,
-      "pdf_page": null,
-      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 6",
-      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L981",
-      "categories": [
-        "math.algebra",
-        "math.geometry"
-      ],
-      "topics": [
-        "Площадь прямоугольника",
-        "Квадратные уравнения"
-      ],
-      "statement": "The length of a rectangle is twice the breadth. If the area is $128$ cm$^{2}$, determine the length and the breadth.",
-      "answer": "16 см и 8 см",
-      "solution": "При ширине $b>0$ длина $2b$. Площадь $2b^2=128$, значит $b^2=64$, $b=8$; длина 16 см. Проверка: $16\\cdot8=128$.",
-      "solution_origin": "independent",
-      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L655",
-      "solution_status": "verified_against_author",
-      "difficulty": 1,
-      "difficulty_basis": "Прямая подстановка в формулу площади и стандартное извлечение корня.",
-      "parts": [],
-      "limitations": []
-    },
-    {
-      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:7",
-      "section": 4,
-      "section_title": "Word problems",
-      "number": "7",
-      "printed_page": null,
-      "pdf_page": null,
-      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 7",
-      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L982",
-      "categories": [
-        "math.algebra"
-      ],
-      "topics": [
-        "Квадратные уравнения"
-      ],
-      "statement": "If $4$ times a number is increased by $6$, the result is $15$ less than the square of the number. Find the number.",
-      "answer": "$7$ или $-3$",
-      "solution": "По исходному условию $4x+6=x^2-15$, откуда $x^2-4x-21=(x-7)(x+3)=0$. Проверка: при $7$ обе части равны 34; при $-3$ обе равны -6.",
-      "solution_origin": "independent",
-      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L656",
-      "solution_status": "verified_against_author",
-      "difficulty": 1,
-      "difficulty_basis": "Прямой перевод текста в квадратное уравнение и разложение на множители.",
-      "parts": [],
-      "limitations": [
-        "В комментарии файла ключа стоит 7 вместо 6, но сам ответ 7 или −3 соответствует исходному условию с 6. Условие не исправлялось."
-      ]
-    },
-    {
-      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:8",
-      "section": 4,
-      "section_title": "Word problems",
-      "number": "8",
-      "printed_page": null,
-      "pdf_page": null,
-      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 8",
-      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L983",
-      "categories": [
-        "math.algebra",
-        "math.geometry"
-      ],
-      "topics": [
-        "Периметр прямоугольника",
-        "Линейные уравнения"
-      ],
-      "statement": "The length of a rectangle is $2~$cm more than the width of the rectangle. The perimeter of the rectangle is $20~$cm. Find the length and the width of the rectangle.",
-      "answer": "Длина 6 см, ширина 4 см",
-      "solution": "Пусть ширина $w>0$, длина $w+2$. $2(w+w+2)=20$, то есть $4w=16$, $w=4$. Длина 6; периметр $2(6+4)=20$.",
-      "solution_origin": "independent",
-      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L657",
-      "solution_status": "verified_against_author",
-      "difficulty": 1,
-      "difficulty_basis": "Стандартная формула периметра и линейная подстановка.",
-      "parts": [],
-      "limitations": []
-    },
-    {
-      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:9",
-      "section": 4,
-      "section_title": "Word problems",
-      "number": "9",
-      "printed_page": null,
-      "pdf_page": null,
-      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 9",
-      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L984",
-      "categories": [
-        "math.algebra",
-        "math.arithmetic"
-      ],
-      "topics": [
-        "Процентные смеси",
-        "Линейное моделирование"
-      ],
-      "statement": "Stephen has $1~\\ell{}$ of a mixture containing $69\\%$ salt. How much water must Stephen add to make the mixture $50\\%$ salt? Write your answer as a fraction of a litre.",
-      "answer": "$19/50$ л",
-      "solution": "В принятой школьной модели объёмы складываются, количество соли неизменно и выражено в одинаковых единицах. После добавления $w$ литров воды имеем $0.69/(1+w)=0.50$. Значит $1+w=1.38$, $w=0.38=19/50$ л. Проверка: $0.69/1.38=0.5$.",
-      "solution_origin": "independent",
-      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L658",
-      "solution_status": "verified_against_author",
-      "difficulty": 2,
-      "difficulty_basis": "Нужно выделить сохраняемую величину и учесть изменение знаменателя процентной доли.",
-      "parts": [],
-      "limitations": [
-        "Предполагается школьная модель аддитивности объёмов и сохранения соли; физико-химическая интерпретация не заявляется."
-      ]
-    },
-    {
-      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:10",
-      "section": 4,
-      "section_title": "Word problems",
-      "number": "10",
-      "printed_page": null,
-      "pdf_page": null,
-      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 10",
-      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L985",
-      "categories": [
-        "math.algebra"
-      ],
-      "topics": [
-        "Линейные уравнения",
-        "Последовательные нечётные числа"
-      ],
-      "statement": "The sum of two consecutive odd numbers is $20$ and their difference is $2$. Find the two numbers.",
-      "answer": "9 и 11",
-      "solution": "Пусть меньший нечётный $n$, второй $n+2$. $n+(n+2)=20$, откуда $n=9$, второе число 11. Оба нечётные; сумма 20 и разность 2.",
-      "solution_origin": "independent",
-      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L659",
-      "solution_status": "verified_against_author",
-      "difficulty": 1,
-      "difficulty_basis": "Шаблон последовательных чисел разобран непосредственно перед упражнениями.",
-      "parts": [],
-      "limitations": []
-    },
-    {
-      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:11",
-      "section": 4,
-      "section_title": "Word problems",
-      "number": "11",
-      "printed_page": null,
-      "pdf_page": null,
-      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 11",
-      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L986",
-      "categories": [
-        "math.algebra",
-        "math.arithmetic"
-      ],
-      "topics": [
-        "Дробно-рациональные уравнения",
-        "Обратное число",
-        "Область допустимых значений"
-      ],
-      "statement": "The denominator of a fraction is 1 more than the numerator. The sum of the fraction and its reciprocal is $\\frac{5}{2}$. Find the fraction.",
-      "answer": "$1/2$ и $2$, если разрешены отрицательные числитель и знаменатель; только $1/2$ при положительных числителе и знаменателе.",
-      "solution": "Обозначим дробь $r=n/(n+1)$, где $n\\ne0,-1$. Тогда $r+1/r=5/2$ даёт $2r^2-5r+2=(2r-1)(r-2)=0$, откуда $r=1/2$ или $r=2$. Первая реализуется $n=1$, вторая $n=-2$ (знаменатель $-1$). Обе удовлетворяют алгебраическим условиям. Если дополнительно потребовать положительный числитель и знаменатель либо правильную дробь, остаётся $1/2$.",
-      "solution_origin": "independent",
-      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L660",
-      "solution_status": "disputed",
-      "difficulty": 2,
-      "difficulty_basis": "Выбрать замену дробью, решить квадратное уравнение, восстановить исходные числитель и знаменатель и различить области допустимости.",
-      "parts": [],
-      "limitations": [
-        "Авторский ключ: 1/2. Условие не ограничивает знаки числителя и знаменателя; решение 2 также возможно. Исключить из практики до предметного разрешения."
-      ]
-    },
-    {
-      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:12",
-      "section": 4,
-      "section_title": "Word problems",
-      "number": "12",
-      "printed_page": null,
-      "pdf_page": null,
-      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 12",
-      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L988",
-      "categories": [
-        "math.algebra"
-      ],
-      "topics": [
-        "Линейное моделирование"
-      ],
-      "statement": "Masindi is 21 years older than her daughter, Mulivhu. The sum of their ages is 37. How old is Mulivhu?",
-      "answer": "8 лет",
-      "solution": "Пусть дочери $d$ лет, матери $d+21$. $2d+21=37$, $d=8$. Матери 29 лет; сумма 37.",
-      "solution_origin": "independent",
-      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L661",
-      "solution_status": "verified_against_author",
-      "difficulty": 1,
-      "difficulty_basis": "Прямая модель суммы и разности, аналогичная разобранному примеру.",
-      "parts": [],
-      "limitations": [
-        "Имена в комментарии ключа и условии могут различаться; числовое содержание и ответы сверены по закреплённому исходнику."
-      ]
-    },
-    {
-      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:13",
-      "section": 4,
-      "section_title": "Word problems",
-      "number": "13",
-      "printed_page": null,
-      "pdf_page": null,
-      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 13",
-      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L989",
-      "categories": [
-        "math.algebra"
-      ],
-      "topics": [
-        "Линейное моделирование",
-        "Задачи на возраст"
-      ],
-      "statement": "Tshamano is now five times as old as his son Murunwa. Seven years from now, Tshamano will be three times as old as his son. Find their ages now.",
-      "answer": "Tshamano — 35 лет, Murunwa — 7 лет",
-      "solution": "Пусть нынешний возраст сына $s$, отца $5s$. Через семь лет $5s+7=3(s+7)$, откуда $2s=14$, $s=7$, отец 35. Проверка: через семь лет 42 и 14, отношение 3.",
-      "solution_origin": "independent",
-      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L662",
-      "solution_status": "verified_against_author",
-      "difficulty": 2,
-      "difficulty_basis": "Нужно построить две временные модели и сохранить одинаковый сдвиг возрастов.",
-      "parts": [],
-      "limitations": [
-        "Имена в комментарии ключа и условии могут различаться; числовое содержание и ответы сверены по закреплённому исходнику."
-      ]
-    },
-    {
-      "exercise_id": "siyavula_grade10_caps:chapter_02:end:4",
-      "section": "end_of_chapter",
-      "section_title": "End of chapter exercises",
-      "number": "4",
-      "printed_page": null,
-      "pdf_page": null,
-      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 4",
-      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1423-L1431",
-      "categories": [
-        "math.algebra",
-        "math.arithmetic"
-      ],
-      "topics": [
-        "Дроби",
-        "Линейное моделирование",
-        "Системы линейных уравнений",
-        "Скорость, время, расстояние",
-        "Встречное движение",
-        "Дробно-рациональные уравнения",
-        "Моделирование цены"
-      ],
-      "statement": "Find the solutions to the following word problems:\n(a) $\\frac{7}{8}$ of a certain number is $5$ more than of $\\frac{1}{3}$ of the number. Find the number.\n(b) Three rulers and two pens have a total cost of R $21,00$. One ruler and one pen have a total cost of R $8,00$. How much does a ruler cost and how much does a pen cost?\n(c) A man runs to the bus stop and back in $15$ minutes. His speed on the way to the bus stop is $5$ km/h and his speed on the way back is $4$ km/h. Find the distance to the bus stop.\n(d) Zanele and Piet skate towards each other on a straight path. They set off $20$ km apart. Zanele skates at $15$ km/h and Piet at $10$ km/h. How far will Piet have skated when they reach each other?\n(e) When the price of chocolates is increased by R $10$, we can buy five fewer chocolates for R $300$. What was the price of each chocolate before the price was increased?",
-      "answer": "(a) $120/13$\n(b) Линейка R5, ручка R3\n(c) $5/9$ км\n(d) 8 км\n(e) R20",
-      "solution": "(a) $\\frac78x-\\frac13x=5$. Тогда $\\frac{13}{24}x=5$, $x=120/13$.\n\n(b) $3r+2p=21$, $r+p=8$. Вычтем удвоенное второе уравнение из первого: $r=5$, $p=3$. Проверка: $15+6=21$, $5+3=8$.\n\n(c) Расстояние в одну сторону $d>0$. Времена $d/5$ и $d/4$ часов; $15$ минут = $1/4$ часа. $\\frac d5+\\frac d4=\\frac14$, значит $\\frac9{20}d=\\frac14$, $d=5/9$ км. Проверка: $1/9+5/36=1/4$ ч.\n\n(d) Время до встречи $t=20/(15+10)=4/5$ ч; путь Piet $10t=8$ км. Zanele проходит 12 км; сумма 20.\n\n(e) Пусть первоначальная цена $p>0$. Числа покупаемых шоколадок: $300/p$ и $300/(p+10)$. По условию $300/p-300/(p+10)=5$, значит $p(p+10)=600$, $(p-20)(p+30)=0$. Допустимо $p=20$. Проверка: 15 штук до и 10 после повышения.",
-      "solution_origin": "independent",
-      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L755-L765",
-      "solution_status": "verified_against_author",
-      "difficulty": 2,
-      "difficulty_basis": "Максимум обязательных подпунктов (c), (e): модель времени для двух скоростей и рациональная модель цены. Остальные подпункты L1; это один оригинал.",
-      "parts": [
-        {
-          "part_id": "a",
-          "statement": "$\\frac{7}{8}$ of a certain number is $5$ more than of $\\frac{1}{3}$ of the number. Find the number.",
-          "answer": "$120/13$",
-          "solution": "$\\frac78x-\\frac13x=5$. Тогда $\\frac{13}{24}x=5$, $x=120/13$.",
-          "difficulty": 1,
-          "difficulty_basis": "Прямое линейное уравнение с дробными коэффициентами.",
-          "categories": [
-            "math.algebra",
-            "math.arithmetic"
-          ],
-          "topics": [
-            "Дроби",
-            "Линейное моделирование"
-          ],
-          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 4(a)",
-          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1426",
-          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L758",
-          "solution_origin": "independent",
-          "solution_status": "verified_against_author"
-        },
-        {
-          "part_id": "b",
-          "statement": "Three rulers and two pens have a total cost of R $21,00$. One ruler and one pen have a total cost of R $8,00$. How much does a ruler cost and how much does a pen cost?",
-          "answer": "Линейка R5, ручка R3",
-          "solution": "$3r+2p=21$, $r+p=8$. Вычтем удвоенное второе уравнение из первого: $r=5$, $p=3$. Проверка: $15+6=21$, $5+3=8$.",
-          "difficulty": 1,
-          "difficulty_basis": "Типовой метод составления и решения системы по покупкам.",
-          "categories": [
-            "math.algebra"
-          ],
-          "topics": [
-            "Системы линейных уравнений"
-          ],
-          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 4(b)",
-          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1427",
-          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L759",
-          "solution_origin": "independent",
-          "solution_status": "verified_against_author"
-        },
-        {
-          "part_id": "c",
-          "statement": "A man runs to the bus stop and back in $15$ minutes. His speed on the way to the bus stop is $5$ km/h and his speed on the way back is $4$ km/h. Find the distance to the bus stop.",
-          "answer": "$5/9$ км",
-          "solution": "Расстояние в одну сторону $d>0$. Времена $d/5$ и $d/4$ часов; $15$ минут = $1/4$ часа. $\\frac d5+\\frac d4=\\frac14$, значит $\\frac9{20}d=\\frac14$, $d=5/9$ км. Проверка: $1/9+5/36=1/4$ ч.",
-          "difficulty": 2,
-          "difficulty_basis": "Нужно сложить времена, а не скорости, используя равенство расстояний и перевод единиц.",
-          "categories": [
-            "math.algebra",
-            "math.arithmetic"
-          ],
-          "topics": [
-            "Скорость, время, расстояние",
-            "Линейное моделирование"
-          ],
-          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 4(c)",
-          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1428",
-          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L760",
-          "solution_origin": "independent",
-          "solution_status": "verified_against_author"
-        },
-        {
-          "part_id": "d",
-          "statement": "Zanele and Piet skate towards each other on a straight path. They set off $20$ km apart. Zanele skates at $15$ km/h and Piet at $10$ km/h. How far will Piet have skated when they reach each other?",
-          "answer": "8 км",
-          "solution": "Время до встречи $t=20/(15+10)=4/5$ ч; путь Piet $10t=8$ км. Zanele проходит 12 км; сумма 20.",
-          "difficulty": 1,
-          "difficulty_basis": "После Exercise 2-4 № 1 аналогичная модель встречного движения; нет новой стратегии.",
-          "categories": [
-            "math.algebra",
-            "math.arithmetic"
-          ],
-          "topics": [
-            "Встречное движение"
-          ],
-          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 4(d)",
-          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1429",
-          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L761",
-          "solution_origin": "independent",
-          "solution_status": "verified_against_author"
-        },
-        {
-          "part_id": "e",
-          "statement": "When the price of chocolates is increased by R $10$, we can buy five fewer chocolates for R $300$. What was the price of each chocolate before the price was increased?",
-          "answer": "R20",
-          "solution": "Пусть первоначальная цена $p>0$. Числа покупаемых шоколадок: $300/p$ и $300/(p+10)$. По условию $300/p-300/(p+10)=5$, значит $p(p+10)=600$, $(p-20)(p+30)=0$. Допустимо $p=20$. Проверка: 15 штук до и 10 после повышения.",
-          "difficulty": 2,
-          "difficulty_basis": "Нужно выразить обратную зависимость количества от цены и отобрать положительный корень.",
-          "categories": [
-            "math.algebra"
-          ],
-          "topics": [
-            "Дробно-рациональные уравнения",
-            "Моделирование цены"
-          ],
-          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 4(e)",
-          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1430",
-          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L762",
-          "solution_origin": "independent",
-          "solution_status": "verified_against_author"
-        }
-      ],
-      "limitations": [
-        "Ключ (d) содержит также путь второго участника; ответ на заданный вопрос — 8 км."
-      ]
-    },
     {
       "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:1",
       "section": 1,
@@ -2341,6 +1880,1954 @@
         "Графические решения описаны точками построения и пересечения; авторские рисунки не рендерились. Спорный (b) исключает целую задачу.",
         "(b) Ключ меняет координаты местами: x=7/2, y=3/2; его график соответствует другому уравнению.",
         "(e) Ответ совпадает, подписи авторского кода рисунка содержат ошибки. Собственные уравнения прямых восстановлены из условия; рисунок не рендерился."
+      ]
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:1",
+      "section": 4,
+      "section_title": "Word problems",
+      "number": "1",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 1",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L974",
+      "categories": [
+        "math.algebra",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "Линейное моделирование",
+        "Скорость, время, расстояние"
+      ],
+      "statement": "Two jets are flying towards each other from airports that are $1~200$ km apart. One jet is flying at $250$ km/h and the other jet at $350$ km/h. If they took off at the same time, how long will it take for the jets to pass each other?",
+      "answer": "2 часа",
+      "solution": "При встречном движении за время $t$ суммарный путь равен $250t+350t=1200$. Отсюда $t=1200/600=2$ ч. Проверка: $500+700=1200$ км.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L650",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно самостоятельно построить модель относительной скорости; в разобранных примерах раздела такого движения нет.",
+      "parts": [],
+      "limitations": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:2",
+      "section": 4,
+      "section_title": "Word problems",
+      "number": "2",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 2",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L975",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные системы",
+        "Линейное моделирование"
+      ],
+      "statement": "Kadesh bought $20$ shirts at a total cost of R$~980$. If the large shirts cost R$~50$ and the small shirts cost R$~40$. How many of each size did he buy?",
+      "answer": "18 больших, 2 маленьких",
+      "solution": "Пусть $L,S$ — числа больших и маленьких рубашек. $L+S=20$, $50L+40S=980$. Подставим $S=20-L$: $10L=180$, откуда $L=18$, $S=2$. Обе величины целые неотрицательные; $900+80=980$.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L651",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямой перенос образца о двух типах объектов и их суммарной стоимости/количестве.",
+      "parts": [],
+      "limitations": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:3",
+      "section": 4,
+      "section_title": "Word problems",
+      "number": "3",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 3",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L978",
+      "categories": [
+        "math.algebra",
+        "math.geometry"
+      ],
+      "topics": [
+        "Квадратные уравнения",
+        "Теорема Пифагора",
+        "Моделирование"
+      ],
+      "statement": "The diagonal of a rectangle is $25~$cm more than its width. The length of the rectangle is $17~$cm more than its width. What are the dimensions of the rectangle?",
+      "answer": "Ширина 28 см, длина 45 см, диагональ 53 см",
+      "solution": "При ширине $w>0$ длина равна $w+17$, диагональ $w+25$. По Пифагору $w^2+(w+17)^2=(w+25)^2$, то есть $w^2-16w-336=0=(w-28)(w+12)$. Отрицательный корень исключаем. $w=28$, длина 45, диагональ 53; $28^2+45^2=53^2$.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L652",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно выбрать геометрическое соотношение, составить квадратное уравнение и отобрать физически допустимый корень.",
+      "parts": [],
+      "limitations": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:4",
+      "section": 4,
+      "section_title": "Word problems",
+      "number": "4",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 4",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L979",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения"
+      ],
+      "statement": "The sum of $27$ and $12$ is equal to $73$ more than an unknown number. Find the unknown number.",
+      "answer": "$-34$",
+      "solution": "$27+12=x+73$, значит $x=39-73=-34$. Проверка: $-34+73=39$.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L653",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Одно прямое линейное уравнение по тексту.",
+      "parts": [],
+      "limitations": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:5",
+      "section": 4,
+      "section_title": "Word problems",
+      "number": "5",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 5",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L980",
+      "categories": [
+        "math.geometry",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "Углы треугольника",
+        "Отношения"
+      ],
+      "statement": "The two smaller angles in a right-angled triangle are in the ratio of $1:2$. What are the sizes of the two angles?",
+      "answer": "30° и 60°",
+      "solution": "Острые углы прямоугольного треугольника в сумме дают $90^\\circ$. Пусть они $a$ и $2a$. Тогда $3a=90^\\circ$, $a=30^\\circ$; второй угол $60^\\circ$.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L654",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Стандартное деление известной суммы в заданном отношении; нет выбора неочевидного метода.",
+      "parts": [],
+      "limitations": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:6",
+      "section": 4,
+      "section_title": "Word problems",
+      "number": "6",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 6",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L981",
+      "categories": [
+        "math.algebra",
+        "math.geometry"
+      ],
+      "topics": [
+        "Площадь прямоугольника",
+        "Квадратные уравнения"
+      ],
+      "statement": "The length of a rectangle is twice the breadth. If the area is $128$ cm$^{2}$, determine the length and the breadth.",
+      "answer": "16 см и 8 см",
+      "solution": "При ширине $b>0$ длина $2b$. Площадь $2b^2=128$, значит $b^2=64$, $b=8$; длина 16 см. Проверка: $16\\cdot8=128$.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L655",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямая подстановка в формулу площади и стандартное извлечение корня.",
+      "parts": [],
+      "limitations": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:7",
+      "section": 4,
+      "section_title": "Word problems",
+      "number": "7",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 7",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L982",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Квадратные уравнения"
+      ],
+      "statement": "If $4$ times a number is increased by $6$, the result is $15$ less than the square of the number. Find the number.",
+      "answer": "$7$ или $-3$",
+      "solution": "По исходному условию $4x+6=x^2-15$, откуда $x^2-4x-21=(x-7)(x+3)=0$. Проверка: при $7$ обе части равны 34; при $-3$ обе равны -6.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L656",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямой перевод текста в квадратное уравнение и разложение на множители.",
+      "parts": [],
+      "limitations": [
+        "В комментарии файла ключа стоит 7 вместо 6, но сам ответ 7 или −3 соответствует исходному условию с 6. Условие не исправлялось."
+      ]
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:8",
+      "section": 4,
+      "section_title": "Word problems",
+      "number": "8",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 8",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L983",
+      "categories": [
+        "math.algebra",
+        "math.geometry"
+      ],
+      "topics": [
+        "Периметр прямоугольника",
+        "Линейные уравнения"
+      ],
+      "statement": "The length of a rectangle is $2~$cm more than the width of the rectangle. The perimeter of the rectangle is $20~$cm. Find the length and the width of the rectangle.",
+      "answer": "Длина 6 см, ширина 4 см",
+      "solution": "Пусть ширина $w>0$, длина $w+2$. $2(w+w+2)=20$, то есть $4w=16$, $w=4$. Длина 6; периметр $2(6+4)=20$.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L657",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Стандартная формула периметра и линейная подстановка.",
+      "parts": [],
+      "limitations": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:9",
+      "section": 4,
+      "section_title": "Word problems",
+      "number": "9",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 9",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L984",
+      "categories": [
+        "math.algebra",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "Процентные смеси",
+        "Линейное моделирование"
+      ],
+      "statement": "Stephen has $1~\\ell{}$ of a mixture containing $69\\%$ salt. How much water must Stephen add to make the mixture $50\\%$ salt? Write your answer as a fraction of a litre.",
+      "answer": "$19/50$ л",
+      "solution": "В принятой школьной модели объёмы складываются, количество соли неизменно и выражено в одинаковых единицах. После добавления $w$ литров воды имеем $0.69/(1+w)=0.50$. Значит $1+w=1.38$, $w=0.38=19/50$ л. Проверка: $0.69/1.38=0.5$.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L658",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно выделить сохраняемую величину и учесть изменение знаменателя процентной доли.",
+      "parts": [],
+      "limitations": [
+        "Предполагается школьная модель аддитивности объёмов и сохранения соли; физико-химическая интерпретация не заявляется."
+      ]
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:10",
+      "section": 4,
+      "section_title": "Word problems",
+      "number": "10",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 10",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L985",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Последовательные нечётные числа"
+      ],
+      "statement": "The sum of two consecutive odd numbers is $20$ and their difference is $2$. Find the two numbers.",
+      "answer": "9 и 11",
+      "solution": "Пусть меньший нечётный $n$, второй $n+2$. $n+(n+2)=20$, откуда $n=9$, второе число 11. Оба нечётные; сумма 20 и разность 2.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L659",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Шаблон последовательных чисел разобран непосредственно перед упражнениями.",
+      "parts": [],
+      "limitations": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:11",
+      "section": 4,
+      "section_title": "Word problems",
+      "number": "11",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 11",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L986",
+      "categories": [
+        "math.algebra",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "Дробно-рациональные уравнения",
+        "Обратное число",
+        "Область допустимых значений"
+      ],
+      "statement": "The denominator of a fraction is 1 more than the numerator. The sum of the fraction and its reciprocal is $\\frac{5}{2}$. Find the fraction.",
+      "answer": "$1/2$ и $2$, если разрешены отрицательные числитель и знаменатель; только $1/2$ при положительных числителе и знаменателе.",
+      "solution": "Обозначим дробь $r=n/(n+1)$, где $n\\ne0,-1$. Тогда $r+1/r=5/2$ даёт $2r^2-5r+2=(2r-1)(r-2)=0$, откуда $r=1/2$ или $r=2$. Первая реализуется $n=1$, вторая $n=-2$ (знаменатель $-1$). Обе удовлетворяют алгебраическим условиям. Если дополнительно потребовать положительный числитель и знаменатель либо правильную дробь, остаётся $1/2$.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L660",
+      "solution_status": "disputed",
+      "difficulty": 2,
+      "difficulty_basis": "Выбрать замену дробью, решить квадратное уравнение, восстановить исходные числитель и знаменатель и различить области допустимости.",
+      "parts": [],
+      "limitations": [
+        "Авторский ключ: 1/2. Условие не ограничивает знаки числителя и знаменателя; решение 2 также возможно. Исключить из практики до предметного разрешения."
+      ]
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:12",
+      "section": 4,
+      "section_title": "Word problems",
+      "number": "12",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 12",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L988",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейное моделирование"
+      ],
+      "statement": "Masindi is 21 years older than her daughter, Mulivhu. The sum of their ages is 37. How old is Mulivhu?",
+      "answer": "8 лет",
+      "solution": "Пусть дочери $d$ лет, матери $d+21$. $2d+21=37$, $d=8$. Матери 29 лет; сумма 37.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L661",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямая модель суммы и разности, аналогичная разобранному примеру.",
+      "parts": [],
+      "limitations": [
+        "Имена в комментарии ключа и условии могут различаться; числовое содержание и ответы сверены по закреплённому исходнику."
+      ]
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:13",
+      "section": 4,
+      "section_title": "Word problems",
+      "number": "13",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-4, no. 13",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L989",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейное моделирование",
+        "Задачи на возраст"
+      ],
+      "statement": "Tshamano is now five times as old as his son Murunwa. Seven years from now, Tshamano will be three times as old as his son. Find their ages now.",
+      "answer": "Tshamano — 35 лет, Murunwa — 7 лет",
+      "solution": "Пусть нынешний возраст сына $s$, отца $5s$. Через семь лет $5s+7=3(s+7)$, откуда $2s=14$, $s=7$, отец 35. Проверка: через семь лет 42 и 14, отношение 3.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L662",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно построить две временные модели и сохранить одинаковый сдвиг возрастов.",
+      "parts": [],
+      "limitations": [
+        "Имена в комментарии ключа и условии могут различаться; числовое содержание и ответы сверены по закреплённому исходнику."
+      ]
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_5:1",
+      "section": 5,
+      "section_title": "Literal equations",
+      "number": "1",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-5, no. 1",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1047",
+      "statement": "Make $a$ the subject of the formula: $s=ut+\\frac{1}{2}at^{2}$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Буквенные уравнения",
+        "Выражение переменной"
+      ],
+      "answer": "a=2(s−ut)/t², t≠0",
+      "solution": "2(s−ut)=at². При t≠0 делим на t². При t=0 исходное условие требует s=0; тогда любое a, иначе решений нет.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L668",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое выражение переменной по разобранным правилам с оговоркой допустимости деления.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_5:2",
+      "section": 5,
+      "section_title": "Literal equations",
+      "number": "2",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-5, no. 2",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1048",
+      "statement": "Solve for $n$: $pV=nRT$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Буквенные уравнения",
+        "Выражение переменной"
+      ],
+      "answer": "n=pV/(RT), RT≠0",
+      "solution": "Делим pV=nRT на RT. Если RT=0, при pV=0 любое n, иначе решений нет.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L669",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое выражение переменной по разобранным правилам с оговоркой допустимости деления.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_5:3",
+      "section": 5,
+      "section_title": "Literal equations",
+      "number": "3",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-5, no. 3",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1049",
+      "statement": "Make $x$ the subject of the formula: $\\dfrac{1}{b}+\\dfrac{2b}{x}=2$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Буквенные уравнения",
+        "Выражение переменной",
+        "Дробно-рациональные уравнения",
+        "Область допустимых значений"
+      ],
+      "answer": "x=2b²/(2b−1), b≠0,1/2",
+      "solution": "ОДЗ: b≠0, x≠0. Умножаем на bx: x+2b²=2bx, значит (2b−1)x=2b². При b=1/2 получаем 0=1/2, решений нет. Иначе формула даёт ненулевой x.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L670",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Сочетать параметрическую ОДЗ и устранение двух переменных знаменателей; выявить значение параметра, при котором деление невозможно.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_5:4",
+      "section": 5,
+      "section_title": "Literal equations",
+      "number": "4",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-5, no. 4",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1050",
+      "statement": "Solve for $r$: $V = \\pi r^{2} h$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Буквенные уравнения",
+        "Выражение переменной"
+      ],
+      "answer": "r=±√(V/(πh)), если h≠0 и V/(πh)≥0",
+      "solution": "При h≠0 получаем r²=V/(πh), откуда обе вещественные ветви при неотрицательной правой части. При отрицательной правой части решений нет; при h=0 любое r, если V=0, иначе нет. Если r физический радиус, остаётся неотрицательная ветвь.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L671",
+      "solution_status": "disputed",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое выражение переменной по разобранным правилам с оговоркой допустимости деления.",
+      "limitations": [
+        "Авторская запись \\sqrt{V}{\\pi h} не задаёт корректно отношение под корнем и не указывает ветви. Условие не задаёт область r."
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_5:5",
+      "section": 5,
+      "section_title": "Literal equations",
+      "number": "5",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-5, no. 5",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1051",
+      "statement": "Solve for $h$: $E=\\dfrac{hc}{\\lambda}$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Буквенные уравнения",
+        "Выражение переменной"
+      ],
+      "answer": "h=Eλ/c, λ≠0, c≠0",
+      "solution": "ОДЗ λ≠0. Eλ=hc. При c≠0 делим на c. Если c=0, любое h при E=0, иначе нет.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L672",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое выражение переменной по разобранным правилам с оговоркой допустимости деления.",
+      "limitations": [
+        "В ключе C вместо c; формула совпадает при чтении этой буквы как c."
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_5:6",
+      "section": 5,
+      "section_title": "Literal equations",
+      "number": "6",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-5, no. 6",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1053",
+      "statement": "Solve for $h$: $A=2\\pi rh + 2 \\pi r$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Буквенные уравнения",
+        "Выражение переменной"
+      ],
+      "answer": "h=(A−2πr)/(2πr), r≠0",
+      "solution": "A−2πr=2πrh. Делим на 2πr. Если r=0, любое h при A=0, иначе решений нет.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L674",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое выражение переменной по разобранным правилам с оговоркой допустимости деления.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_5:7",
+      "section": 5,
+      "section_title": "Literal equations",
+      "number": "7",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-5, no. 7",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1054",
+      "statement": "Make $\\lambda$ the subject of the formula: $t=\\dfrac{D}{f \\lambda}$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Буквенные уравнения",
+        "Выражение переменной"
+      ],
+      "answer": "λ=D/(ft), f,t,D≠0",
+      "solution": "ОДЗ f≠0, λ≠0. t f λ=D. Если t≠0 и D≠0, получаем указанную ненулевую λ. Если t=0, D=0, допустима любая ненулевая λ; иначе при t=0 или D=0 решений нет.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L675",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое выражение переменной по разобранным правилам с оговоркой допустимости деления.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_5:8",
+      "section": 5,
+      "section_title": "Literal equations",
+      "number": "8",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-5, no. 8",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1055",
+      "statement": "Solve for $m$: $E=mgh + \\frac{1}{2}mv^{2}$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Буквенные уравнения",
+        "Выражение переменной"
+      ],
+      "answer": "m=E/(gh+v²/2), gh+v²/2≠0",
+      "solution": "Выносим m: E=m(gh+v²/2). Делим на ненулевой множитель. При нулевом множителе любое m, если E=0, иначе нет.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L676",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое выражение переменной по разобранным правилам с оговоркой допустимости деления.",
+      "limitations": [
+        "Ключ использует V вместо v; смысл формулы совпадает."
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_5:9",
+      "section": 5,
+      "section_title": "Literal equations",
+      "number": "9",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-5, no. 9",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1056",
+      "statement": "Solve for $x$: $x^2+x(a+b)+ab=0$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Буквенные уравнения",
+        "Выражение переменной",
+        "Квадратные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "x=−a или x=−b",
+      "solution": "Замечаем, что x²+x(a+b)+ab=(x+a)(x+b). По свойству нулевого произведения x=−a или x=−b; при a=b один различный корень.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L677",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Распознать параметрическую факторизацию, не подставляя числовые коэффициенты; учесть совпадение корней.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_5:10",
+      "section": 5,
+      "section_title": "Literal equations",
+      "number": "10",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-5, no. 10",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1057",
+      "statement": "Solve for $b$: $c=\\sqrt{a^2+b^2}$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Буквенные уравнения",
+        "Выражение переменной",
+        "Иррациональные уравнения",
+        "Область допустимых значений"
+      ],
+      "answer": "b=±√(c²−a²), если c≥0 и c²≥a²; иначе нет решений",
+      "solution": "Так как правая часть — неотрицательный корень, необходимо c≥0. Возводим в квадрат: b²=c²−a². При неотрицательной правой части обе ветви допустимы; подстановка даёт √(c²)=c именно при c≥0. При c²=a² корень один.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L678",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Контролировать знак исходного радикала и допустимость возведения в квадрат при буквенных параметрах.",
+      "limitations": [
+        "Авторский ключ даёт обе ветви без явной ОДЗ; формула совпадает в допустимой области."
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_5:11",
+      "section": 5,
+      "section_title": "Literal equations",
+      "number": "11",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-5, no. 11",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1058",
+      "statement": "Make $u$ the subject of the formula: $\\frac{1}{v}=\\frac{1}{u}+\\frac{1}{w}$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Буквенные уравнения",
+        "Выражение переменной",
+        "Дробно-рациональные уравнения",
+        "Область допустимых значений"
+      ],
+      "answer": "u=vw/(w−v), v,w≠0, w≠v",
+      "solution": "ОДЗ u,v,w≠0. 1/u=1/v−1/w=(w−v)/(vw). При w=v получаем 1/u=0, решений нет. Иначе обращаем дробь; результат ненулевой.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L679",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Выбрать общее знаменательное выражение, выполнить обращение и исключить вырожденный случай.",
+      "limitations": [
+        "В комментарии ключа дважды написано u; сам ответ соответствует исходному w."
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_5:12",
+      "section": 5,
+      "section_title": "Literal equations",
+      "number": "12",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-5, no. 12",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1059",
+      "statement": "Solve for $r$: $A=\\pi R^2 -\\pi r^2$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Буквенные уравнения",
+        "Выражение переменной"
+      ],
+      "answer": "r=±√(R²−A/π), если R²−A/π≥0; иначе нет решений",
+      "solution": "πr²=πR²−A ⇒ r²=R²−A/π. Берём обе вещественные ветви при неотрицательном подкоренном выражении; для геометрического радиуса только неотрицательную.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L680",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое выражение переменной по разобранным правилам с оговоркой допустимости деления.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_5:13",
+      "section": 5,
+      "section_title": "Literal equations",
+      "number": "13",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-5, no. 13",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1060",
+      "statement": "$F=\\frac{9}{5}C + 32^\\circ$ is the formula for converting temperature in degrees Celsius to degrees Fahrenheit. Derive a formula for converting degrees Fahrenheit to degrees Celsius.",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Буквенные уравнения",
+        "Выражение переменной"
+      ],
+      "answer": "C=(5/9)(F−32)",
+      "solution": "F−32=(9/5)C. Умножаем на 5/9. Проверка: при F=32 получается C=0.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L681",
+      "solution_status": "disputed",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое выражение переменной по разобранным правилам с оговоркой допустимости деления.",
+      "limitations": [
+        "Авторский ключ C=160/9−5F/9 имеет противоположный знак; при F=212 даёт −100 вместо 100."
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_5:14",
+      "section": 5,
+      "section_title": "Literal equations",
+      "number": "14",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-5, no. 14",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1061",
+      "statement": "$V=\\frac{4}{3}\\pi r^3$ is the formula for determining the volume of a soccer ball. Express the radius in terms of the volume.",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Буквенные уравнения",
+        "Выражение переменной"
+      ],
+      "answer": "r=∛(3V/(4π))",
+      "solution": "Умножаем V=(4/3)πr³ на 3/(4π), затем извлекаем единственный вещественный кубический корень. Для объёма мяча V≥0, r≥0.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L682",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое выражение переменной по разобранным правилам с оговоркой допустимости деления.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_6:1",
+      "section": 6,
+      "section_title": "Solving linear inequalities",
+      "number": "1",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-6, no. 1",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1333",
+      "statement": "Solve for $x$ and represent the answer on a number line and in interval notation:\n$3x+4>5x+8$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные неравенства",
+        "Интервалы и числовая прямая"
+      ],
+      "answer": "x<−2; (−∞;−2)",
+      "solution": "3x+4>5x+8 ⇒ −2x>4 ⇒ x<−2. Интервал (−∞;−2). Числовая прямая: пустая точка −2, луч влево.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L691",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Применение образцов линейных и двойных неравенств, смены знака и интервальной записи.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_6:2",
+      "section": 6,
+      "section_title": "Solving linear inequalities",
+      "number": "2",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-6, no. 2",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1334",
+      "statement": "Solve for $x$ and represent the answer on a number line and in interval notation:\n$3(x-1)-2\\leq 6x+4$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные неравенства",
+        "Интервалы и числовая прямая"
+      ],
+      "answer": "x≥−3; [−3;+∞)",
+      "solution": "3x−5≤6x+4 ⇒ −3x≤9 ⇒ x≥−3. Интервал [−3;+∞). Числовая прямая: закрашенная точка −3, луч вправо.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L692",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Применение образцов линейных и двойных неравенств, смены знака и интервальной записи.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_6:3",
+      "section": 6,
+      "section_title": "Solving linear inequalities",
+      "number": "3",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-6, no. 3",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1335",
+      "statement": "Solve for $x$ and represent the answer on a number line and in interval notation:\n$\\dfrac{x-7}{3}>\\dfrac{2x-3}{2}$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные неравенства",
+        "Интервалы и числовая прямая"
+      ],
+      "answer": "x<−5/4; (−∞;−5/4)",
+      "solution": "Умножаем на 6: 2x−14>6x−9 ⇒ −5>4x ⇒ x<−5/4. Интервал (−∞;−5/4). Числовая прямая: пустая точка −5/4, луч влево.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L693",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Применение образцов линейных и двойных неравенств, смены знака и интервальной записи.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_6:4",
+      "section": 6,
+      "section_title": "Solving linear inequalities",
+      "number": "4",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-6, no. 4",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1336",
+      "statement": "Solve for $x$ and represent the answer on a number line and in interval notation:\n$-4(x-1)<x+2$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные неравенства",
+        "Интервалы и числовая прямая"
+      ],
+      "answer": "x>2/5; (2/5;+∞)",
+      "solution": "−4x+4<x+2 ⇒ 2<5x ⇒ x>2/5. Интервал (2/5;+∞). Числовая прямая: пустая точка 2/5, луч вправо.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L694",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Применение образцов линейных и двойных неравенств, смены знака и интервальной записи.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_6:5",
+      "section": 6,
+      "section_title": "Solving linear inequalities",
+      "number": "5",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-6, no. 5",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1337",
+      "statement": "Solve for $x$ and represent the answer on a number line and in interval notation:\n$\\dfrac{1}{2}x+\\dfrac{1}{3}(x-1)\\geq \\dfrac{5}{6}x-\\dfrac{1}{3}$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные неравенства",
+        "Интервалы и числовая прямая"
+      ],
+      "answer": "Все действительные x; (−∞;+∞)",
+      "solution": "Левая часть равна 5x/6−1/3, то есть правой части. Получаем 0≥0. Интервал (−∞;+∞). Числовая прямая: вся числовая прямая.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L695",
+      "solution_status": "disputed",
+      "difficulty": 2,
+      "difficulty_basis": "Распознать исчезновение переменной и истинное тождество, а не механически выдавать единственный корень.",
+      "limitations": [
+        "Ключ: 0; неравенство истинно при любом x."
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_6:6",
+      "section": 6,
+      "section_title": "Solving linear inequalities",
+      "number": "6",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-6, no. 6",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1338",
+      "statement": "Solve for $x$ and represent the answer on a number line and in interval notation:\n$-2\\leq x-1<3$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные неравенства",
+        "Интервалы и числовая прямая"
+      ],
+      "answer": "−1≤x<4; [−1;4)",
+      "solution": "Прибавляем 1 ко всем частям. Интервал [−1;4). Числовая прямая: отрезок с закрашенной точкой −1 и пустой точкой 4.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L696",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Применение образцов линейных и двойных неравенств, смены знака и интервальной записи.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_6:7",
+      "section": 6,
+      "section_title": "Solving linear inequalities",
+      "number": "7",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-6, no. 7",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1339",
+      "statement": "Solve for $x$ and represent the answer on a number line and in interval notation:\n$-5<2x-3\\leq7$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные неравенства",
+        "Интервалы и числовая прямая"
+      ],
+      "answer": "−1<x≤5; (−1;5]",
+      "solution": "Прибавляем 3: −2<2x≤10; делим на 2. Интервал (−1;5]. Числовая прямая: отрезок с пустой точкой −1 и закрашенной точкой 5.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L697",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Применение образцов линейных и двойных неравенств, смены знака и интервальной записи.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_6:8",
+      "section": 6,
+      "section_title": "Solving linear inequalities",
+      "number": "8",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-6, no. 8",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1340",
+      "statement": "Solve for $x$ and represent the answer on a number line and in interval notation:\n$7(3x+2)-5(2x-3)>7$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные неравенства",
+        "Интервалы и числовая прямая"
+      ],
+      "answer": "x>−2; (−2;+∞)",
+      "solution": "21x+14−10x+15>7 ⇒ 11x>−22 ⇒ x>−2. Интервал (−2;+∞). Числовая прямая: пустая точка −2, луч вправо.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L698",
+      "solution_status": "disputed",
+      "difficulty": 1,
+      "difficulty_basis": "Применение образцов линейных и двойных неравенств, смены знака и интервальной записи.",
+      "limitations": [
+        "Ключ: x>2, например x=0 удовлетворяет исходному."
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_6:9",
+      "section": 6,
+      "section_title": "Solving linear inequalities",
+      "number": "9",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-6, no. 9",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1341",
+      "statement": "Solve for $x$ and represent the answer on a number line and in interval notation:\n$\\dfrac{5x - 1}{-6} \\leq \\dfrac{1-2x}{3}$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные неравенства",
+        "Интервалы и числовая прямая"
+      ],
+      "answer": "x≥−1; [−1;+∞)",
+      "solution": "Умножаем на −6 и меняем знак: 5x−1≥−2(1−2x)=4x−2 ⇒ x≥−1. Интервал [−1;+∞). Числовая прямая: закрашенная точка −1, луч вправо.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L700",
+      "solution_status": "disputed",
+      "difficulty": 1,
+      "difficulty_basis": "Применение образцов линейных и двойных неравенств, смены знака и интервальной записи.",
+      "limitations": [
+        "Ключ: x≥1. При x=0 исходное неравенство истинно."
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_6:10",
+      "section": 6,
+      "section_title": "Solving linear inequalities",
+      "number": "10",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-6, no. 10",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1342",
+      "statement": "Solve for $x$ and represent the answer on a number line and in interval notation:\n$3 \\leq 4 - x \\leq 16$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные неравенства",
+        "Интервалы и числовая прямая"
+      ],
+      "answer": "−12≤x≤1; [−12;1]",
+      "solution": "Вычитаем 4: −1≤−x≤12. Умножаем на −1, переставляем границы. Интервал [−12;1]. Числовая прямая: отрезок с обеими закрашенными точками.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L701",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Применение образцов линейных и двойных неравенств, смены знака и интервальной записи.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_6:11",
+      "section": 6,
+      "section_title": "Solving linear inequalities",
+      "number": "11",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-6, no. 11",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1343",
+      "statement": "Solve for $x$ and represent the answer on a number line and in interval notation:\n$\\dfrac{-7y}{3} - 5 > -7$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные неравенства",
+        "Интервалы и числовая прямая"
+      ],
+      "answer": "y<6/7; (−∞;6/7)",
+      "solution": "−7y/3>−2 ⇒ y<6/7 после умножения на −3/7. Интервал (−∞;6/7). Числовая прямая: пустая точка 6/7, луч влево.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L702",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Применение образцов линейных и двойных неравенств, смены знака и интервальной записи.",
+      "limitations": [
+        "Общая инструкция говорит x, но в условии y; решена переменная y."
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_6:12",
+      "section": 6,
+      "section_title": "Solving linear inequalities",
+      "number": "12",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-6, no. 12",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1344",
+      "statement": "Solve for $x$ and represent the answer on a number line and in interval notation:\n$1 \\leq 1 - 2y < 9$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные неравенства",
+        "Интервалы и числовая прямая"
+      ],
+      "answer": "−4<y≤0; (−4;0]",
+      "solution": "0≤−2y<8 ⇒ 0≥y>−4. Интервал (−4;0]. Числовая прямая: пустая точка −4, закрашенная 0.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L703",
+      "solution_status": "disputed",
+      "difficulty": 1,
+      "difficulty_basis": "Применение образцов линейных и двойных неравенств, смены знака и интервальной записи.",
+      "limitations": [
+        "Ключ включает −4, хотя при y=−4 выражение равно 9 и строгое неравенство нарушено.",
+        "Общая инструкция говорит x, но в условии y."
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_6:13",
+      "section": 6,
+      "section_title": "Solving linear inequalities",
+      "number": "13",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-6, no. 13",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1345",
+      "statement": "Solve for $x$ and represent the answer on a number line and in interval notation:\n$-2 < \\dfrac{x-1}{-3}<7$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные неравенства",
+        "Интервалы и числовая прямая"
+      ],
+      "answer": "−20<x<7; (−20;7)",
+      "solution": "Умножаем три части на −3: 6>x−1>−21. Прибавляем 1 и меняем порядок. Интервал (−20;7). Числовая прямая: отрезок с обеими пустыми точками.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L704",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Применение образцов линейных и двойных неравенств, смены знака и интервальной записи.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:end:1",
+      "section": "end_of_chapter",
+      "section_title": "End of chapter exercises",
+      "number": "1",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 1",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1378-L1399",
+      "statement": "Solve:\n(a) $2(p-1) = 3(p+2)$\n(b) $3-6k = 2k-1$\n(c) $m + 6(-m+1) + 5m = 0$\n(d) $2k + 3 = 2-3(k+3)$\n(e) $5t-1=t^{2}-(t+2)(t-2)$\n(f) $3+\\dfrac{q}{5} = \\dfrac{q}{2}$\n(g) $5-\\dfrac{2(m+4)}{m} = \\dfrac{7}{m}$\n(h) $\\dfrac{2}{t} - 2 - \\dfrac{1}{2} = \\dfrac{1}{2}\\left(1+\\dfrac{2}{t}\\right)$\n(i) $x^{2} - 3x + 2=0$\n(j) $y^{2} + y = 6$\n(k) $0=2x^{2} - 5x - 18$\n(l) $(d+4)(d-3)-d\\\\=(3d-2)^{2} - 8d(d-1)$\n(m) $5x+2\\leq4(2x-1)$\n(n) $\\dfrac{4x-2}{6} > 2x+1$\n(o) $\\dfrac{x}{3} - 14 > 14 - \\dfrac{x}{7}$\n(p) $\\dfrac{1-a}{2} - \\dfrac{2-a}{3} \\geq 1$\n(q) $-5 \\leq 2k + 1 < 5$\n(r) $x-1=\\dfrac{42}{x}$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования",
+        "Квадратные уравнения",
+        "Линейные неравенства",
+        "Интервалы и числовая прямая"
+      ],
+      "answer": "(a) −8\n(b) 1/2\n(c) Нет решений\n(d) −2\n(e) 1\n(f) 10\n(g) 5\n(h) 1/3\n(i) 1; 2\n(j) 2; −3\n(k) 9/2; −2\n(l) 4\n(m) x≥2\n(n) x<−1\n(o) x>294/5\n(p) a≤−7\n(q) −3≤k<2\n(r) 7; −6",
+      "solution": "(a) 2p−2=3p+6 ⇒ p=−8.\n\n(b) 3−6k=2k−1 ⇒ 4=8k ⇒ k=1/2.\n\n(c) m−6m+6+5m=6, получаем 6=0.\n\n(d) 2k+3=−3k−7 ⇒ 5k=−10 ⇒ k=−2.\n\n(e) t²−(t+2)(t−2)=4 ⇒ 5t−1=4 ⇒ t=1.\n\n(f) Умножаем на 10: 30+2q=5q ⇒ q=10.\n\n(g) m≠0. Умножаем на m: 5m−2(m+4)=7 ⇒ 3m=15 ⇒ m=5.\n\n(h) t≠0. 2/t−5/2=1/2+1/t ⇒ 1/t=3 ⇒ t=1/3.\n\n(i) (x−1)(x−2)=0.\n\n(j) y²+y−6=(y−2)(y+3)=0.\n\n(k) 2x²−5x−18=(2x−9)(x+2)=0.\n\n(l) Левая часть d²−12, правая d²−4d+4; −12=−4d+4 ⇒ d=4.\n\n(m) 5x+2≤8x−4 ⇒ 6≤3x ⇒ x≥2.\n\n(n) 4x−2>12x+6 ⇒ −8>8x ⇒ x<−1.\n\n(o) Умножаем на 21: 7x−294>294−3x ⇒ 10x>588 ⇒ x>294/5.\n\n(p) Умножаем на 6: 3(1−a)−2(2−a)≥6 ⇒ −1−a≥6 ⇒ a≤−7.\n\n(q) Вычитаем 1 и делим на 2: −6≤2k<4 ⇒ −3≤k<2.\n\n(r) x≠0. Умножаем на x: x²−x−42=(x−7)(x+6)=0. Оба корня допустимы.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L715-L732",
+      "solution_status": "disputed",
+      "difficulty": 2,
+      "difficulty_basis": "Максимум обязательных подпунктов: c: Распознать противоречие после полного сокращения переменной.",
+      "parts": [
+        {
+          "part_id": "a",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 1 (a)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1382",
+          "statement": "$2(p-1) = 3(p+2)$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Линейные уравнения",
+            "Равносильные преобразования"
+          ],
+          "answer": "−8",
+          "solution": "2p−2=3p+6 ⇒ p=−8.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L715",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямые методы решения уравнений и неравенств из главы.",
+          "limitations": []
+        },
+        {
+          "part_id": "b",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 1 (b)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1383",
+          "statement": "$3-6k = 2k-1$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Линейные уравнения",
+            "Равносильные преобразования"
+          ],
+          "answer": "1/2",
+          "solution": "3−6k=2k−1 ⇒ 4=8k ⇒ k=1/2.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L716",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямые методы решения уравнений и неравенств из главы.",
+          "limitations": []
+        },
+        {
+          "part_id": "c",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 1 (c)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1384",
+          "statement": "$m + 6(-m+1) + 5m = 0$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Линейные уравнения",
+            "Равносильные преобразования"
+          ],
+          "answer": "Нет решений",
+          "solution": "m−6m+6+5m=6, получаем 6=0.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L717",
+          "solution_status": "verified_against_author",
+          "difficulty": 2,
+          "difficulty_basis": "Распознать противоречие после полного сокращения переменной.",
+          "limitations": []
+        },
+        {
+          "part_id": "d",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 1 (d)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1385",
+          "statement": "$2k + 3 = 2-3(k+3)$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Линейные уравнения",
+            "Равносильные преобразования"
+          ],
+          "answer": "−2",
+          "solution": "2k+3=−3k−7 ⇒ 5k=−10 ⇒ k=−2.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L718",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямые методы решения уравнений и неравенств из главы.",
+          "limitations": []
+        },
+        {
+          "part_id": "e",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 1 (e)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1386",
+          "statement": "$5t-1=t^{2}-(t+2)(t-2)$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Линейные уравнения",
+            "Равносильные преобразования"
+          ],
+          "answer": "1",
+          "solution": "t²−(t+2)(t−2)=4 ⇒ 5t−1=4 ⇒ t=1.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L719",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямые методы решения уравнений и неравенств из главы.",
+          "limitations": []
+        },
+        {
+          "part_id": "f",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 1 (f)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1387",
+          "statement": "$3+\\dfrac{q}{5} = \\dfrac{q}{2}$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Линейные уравнения",
+            "Равносильные преобразования"
+          ],
+          "answer": "10",
+          "solution": "Умножаем на 10: 30+2q=5q ⇒ q=10.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L720",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямые методы решения уравнений и неравенств из главы.",
+          "limitations": []
+        },
+        {
+          "part_id": "g",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 1 (g)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1388",
+          "statement": "$5-\\dfrac{2(m+4)}{m} = \\dfrac{7}{m}$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Линейные уравнения",
+            "Равносильные преобразования"
+          ],
+          "answer": "5",
+          "solution": "m≠0. Умножаем на m: 5m−2(m+4)=7 ⇒ 3m=15 ⇒ m=5.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L721",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямые методы решения уравнений и неравенств из главы.",
+          "limitations": []
+        },
+        {
+          "part_id": "h",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 1 (h)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1389",
+          "statement": "$\\dfrac{2}{t} - 2 - \\dfrac{1}{2} = \\dfrac{1}{2}\\left(1+\\dfrac{2}{t}\\right)$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Линейные уравнения",
+            "Равносильные преобразования"
+          ],
+          "answer": "1/3",
+          "solution": "t≠0. 2/t−5/2=1/2+1/t ⇒ 1/t=3 ⇒ t=1/3.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L722",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямые методы решения уравнений и неравенств из главы.",
+          "limitations": []
+        },
+        {
+          "part_id": "i",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 1 (i)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1390",
+          "statement": "$x^{2} - 3x + 2=0$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Квадратные уравнения",
+            "Равносильные преобразования"
+          ],
+          "answer": "1; 2",
+          "solution": "(x−1)(x−2)=0.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L723",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямые методы решения уравнений и неравенств из главы.",
+          "limitations": []
+        },
+        {
+          "part_id": "j",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 1 (j)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1391",
+          "statement": "$y^{2} + y = 6$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Квадратные уравнения",
+            "Равносильные преобразования"
+          ],
+          "answer": "2; −3",
+          "solution": "y²+y−6=(y−2)(y+3)=0.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L724",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямые методы решения уравнений и неравенств из главы.",
+          "limitations": []
+        },
+        {
+          "part_id": "k",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 1 (k)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1392",
+          "statement": "$0=2x^{2} - 5x - 18$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Квадратные уравнения",
+            "Равносильные преобразования"
+          ],
+          "answer": "9/2; −2",
+          "solution": "2x²−5x−18=(2x−9)(x+2)=0.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L725",
+          "solution_status": "disputed",
+          "difficulty": 1,
+          "difficulty_basis": "Прямые методы решения уравнений и неравенств из главы.",
+          "limitations": [
+            "Ключ: 2 и −9/2; оба не являются корнями."
+          ]
+        },
+        {
+          "part_id": "l",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 1 (l)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1393",
+          "statement": "$(d+4)(d-3)-d\\\\=(3d-2)^{2} - 8d(d-1)$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Квадратные уравнения",
+            "Равносильные преобразования"
+          ],
+          "answer": "4",
+          "solution": "Левая часть d²−12, правая d²−4d+4; −12=−4d+4 ⇒ d=4.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L726",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямые методы решения уравнений и неравенств из главы.",
+          "limitations": []
+        },
+        {
+          "part_id": "m",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 1 (m)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1394",
+          "statement": "$5x+2\\leq4(2x-1)$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Линейные неравенства",
+            "Интервалы и числовая прямая"
+          ],
+          "answer": "x≥2",
+          "solution": "5x+2≤8x−4 ⇒ 6≤3x ⇒ x≥2.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L727",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямые методы решения уравнений и неравенств из главы.",
+          "limitations": []
+        },
+        {
+          "part_id": "n",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 1 (n)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1395",
+          "statement": "$\\dfrac{4x-2}{6} > 2x+1$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Линейные неравенства",
+            "Интервалы и числовая прямая"
+          ],
+          "answer": "x<−1",
+          "solution": "4x−2>12x+6 ⇒ −8>8x ⇒ x<−1.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L728",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямые методы решения уравнений и неравенств из главы.",
+          "limitations": []
+        },
+        {
+          "part_id": "o",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 1 (o)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1396",
+          "statement": "$\\dfrac{x}{3} - 14 > 14 - \\dfrac{x}{7}$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Линейные неравенства",
+            "Интервалы и числовая прямая"
+          ],
+          "answer": "x>294/5",
+          "solution": "Умножаем на 21: 7x−294>294−3x ⇒ 10x>588 ⇒ x>294/5.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L729",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямые методы решения уравнений и неравенств из главы.",
+          "limitations": []
+        },
+        {
+          "part_id": "p",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 1 (p)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1397",
+          "statement": "$\\dfrac{1-a}{2} - \\dfrac{2-a}{3} \\geq 1$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Линейные неравенства",
+            "Интервалы и числовая прямая"
+          ],
+          "answer": "a≤−7",
+          "solution": "Умножаем на 6: 3(1−a)−2(2−a)≥6 ⇒ −1−a≥6 ⇒ a≤−7.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L730",
+          "solution_status": "disputed",
+          "difficulty": 1,
+          "difficulty_basis": "Прямые методы решения уравнений и неравенств из главы.",
+          "limitations": [
+            "Ключ: a≤−7/5; при a=−2 левая часть 1/6, меньше 1."
+          ]
+        },
+        {
+          "part_id": "q",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 1 (q)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1398",
+          "statement": "$-5 \\leq 2k + 1 < 5$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Линейные неравенства",
+            "Интервалы и числовая прямая"
+          ],
+          "answer": "−3≤k<2",
+          "solution": "Вычитаем 1 и делим на 2: −6≤2k<4 ⇒ −3≤k<2.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L731",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямые методы решения уравнений и неравенств из главы.",
+          "limitations": []
+        },
+        {
+          "part_id": "r",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 1 (r)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1399",
+          "statement": "$x-1=\\dfrac{42}{x}$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Квадратные уравнения",
+            "Равносильные преобразования"
+          ],
+          "answer": "7; −6",
+          "solution": "x≠0. Умножаем на x: x²−x−42=(x−7)(x+6)=0. Оба корня допустимы.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L732",
+          "solution_status": "disputed",
+          "difficulty": 1,
+          "difficulty_basis": "Прямые методы решения уравнений и неравенств из главы.",
+          "limitations": [
+            "Ключ: 7 и 6, но 6 не удовлетворяет условию."
+          ]
+        }
+      ],
+      "limitations": [
+        "(k) Ключ: 2 и −9/2; оба не являются корнями.",
+        "(p) Ключ: a≤−7/5; при a=−2 левая часть 1/6, меньше 1.",
+        "(r) Ключ: 7 и 6, но 6 не удовлетворяет условию."
+      ]
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:end:2",
+      "section": "end_of_chapter",
+      "section_title": "End of chapter exercises",
+      "number": "2",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 2",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1403-L1411",
+      "statement": "Consider the following literal equations:\n(a) Solve for $I$: $P = VI$\n(b) Make $m$ the subject of the formula: $E=mc^{2}$\n(c) Solve for $t$: $v = u + at$\n(d) Make $f$ the subject of the formula: $\\dfrac{1}{u} + \\dfrac{1}{v} = \\dfrac{1}{f}$\n(e) Make $C$ the subject of the formula: $F=\\frac{9}{5}C + 32$\n(f) Solve for $y$: $m = \\dfrac{y-c}{x}$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Буквенные уравнения",
+        "Выражение переменной"
+      ],
+      "answer": "(a) I=P/V, V≠0\n(b) m=E/c², c≠0\n(c) t=(v−u)/a, a≠0\n(d) f=uv/(u+v), u,v≠0, u+v≠0\n(e) C=5(F−32)/9\n(f) y=mx+c, x≠0",
+      "solution": "(a) Делим на V. При V=0 любое I, если P=0, иначе нет.\n\n(b) Делим на c². При c=0 любое m, если E=0, иначе нет.\n\n(c) v−u=at; при a≠0 делим. Если a=0, любое t при v=u, иначе нет.\n\n(d) ОДЗ u,v,f≠0. 1/f=(u+v)/(uv). При u+v=0 решений нет; иначе обращаем дробь.\n\n(e) F−32=(9/5)C; умножаем на 5/9.\n\n(f) При x≠0 умножаем на x: mx=y−c ⇒ y=mx+c.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L739-L744",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое выражение переменной по разобранным правилам с оговоркой допустимости деления.",
+      "parts": [
+        {
+          "part_id": "a",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 2 (a)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1406",
+          "statement": "Solve for $I$: $P = VI$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Буквенные уравнения",
+            "Выражение переменной"
+          ],
+          "answer": "I=P/V, V≠0",
+          "solution": "Делим на V. При V=0 любое I, если P=0, иначе нет.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L739",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое выражение переменной по разобранным правилам с оговоркой допустимости деления.",
+          "limitations": []
+        },
+        {
+          "part_id": "b",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 2 (b)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1407",
+          "statement": "Make $m$ the subject of the formula: $E=mc^{2}$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Буквенные уравнения",
+            "Выражение переменной"
+          ],
+          "answer": "m=E/c², c≠0",
+          "solution": "Делим на c². При c=0 любое m, если E=0, иначе нет.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L740",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое выражение переменной по разобранным правилам с оговоркой допустимости деления.",
+          "limitations": []
+        },
+        {
+          "part_id": "c",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 2 (c)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1408",
+          "statement": "Solve for $t$: $v = u + at$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Буквенные уравнения",
+            "Выражение переменной"
+          ],
+          "answer": "t=(v−u)/a, a≠0",
+          "solution": "v−u=at; при a≠0 делим. Если a=0, любое t при v=u, иначе нет.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L741",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое выражение переменной по разобранным правилам с оговоркой допустимости деления.",
+          "limitations": []
+        },
+        {
+          "part_id": "d",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 2 (d)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1409",
+          "statement": "Make $f$ the subject of the formula: $\\dfrac{1}{u} + \\dfrac{1}{v} = \\dfrac{1}{f}$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Буквенные уравнения",
+            "Выражение переменной"
+          ],
+          "answer": "f=uv/(u+v), u,v≠0, u+v≠0",
+          "solution": "ОДЗ u,v,f≠0. 1/f=(u+v)/(uv). При u+v=0 решений нет; иначе обращаем дробь.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L742",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое выражение переменной по разобранным правилам с оговоркой допустимости деления.",
+          "limitations": [
+            "Ключ содержит t вместо f, но правая часть совпадает."
+          ]
+        },
+        {
+          "part_id": "e",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 2 (e)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1410",
+          "statement": "Make $C$ the subject of the formula: $F=\\frac{9}{5}C + 32$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Буквенные уравнения",
+            "Выражение переменной"
+          ],
+          "answer": "C=5(F−32)/9",
+          "solution": "F−32=(9/5)C; умножаем на 5/9.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L743",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое выражение переменной по разобранным правилам с оговоркой допустимости деления.",
+          "limitations": []
+        },
+        {
+          "part_id": "f",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 2 (f)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1411",
+          "statement": "Solve for $y$: $m = \\dfrac{y-c}{x}$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Буквенные уравнения",
+            "Выражение переменной"
+          ],
+          "answer": "y=mx+c, x≠0",
+          "solution": "При x≠0 умножаем на x: mx=y−c ⇒ y=mx+c.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L744",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое выражение переменной по разобранным правилам с оговоркой допустимости деления.",
+          "limitations": []
+        }
+      ],
+      "limitations": [
+        "(d) Ключ содержит t вместо f, но правая часть совпадает."
+      ]
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:end:3",
+      "section": "end_of_chapter",
+      "section_title": "End of chapter exercises",
+      "number": "3",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 3",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1414-L1420",
+      "statement": "Solve the following simultaneous equations:\n(a) $7x+3y=13$\\\\$2x-3y=-4$\n(b) $10=2x+y$\\\\$y=x-2$\n(c) $7x-41=3y$\\\\$17=3x-y$\n(d) $2y=x+8$\\\\$4y=2x-44$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Системы линейных уравнений"
+      ],
+      "answer": "(a) x=1; y=2\n(b) x=4; y=2\n(c) x=5; y=−2\n(d) Нет решений",
+      "solution": "(a) Складываем уравнения: 9x=9 ⇒ x=1; 7+3y=13 ⇒ y=2.\n\n(b) 10=2x+x−2 ⇒ 3x=12 ⇒ x=4, y=2.\n\n(c) y=3x−17; 7x−41=9x−51 ⇒ x=5, y=−2.\n\n(d) Умножаем первое на 2: 4y=2x+16; второе требует 4y=2x−44. Противоречие 16=−44.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L749-L752",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Максимум обязательных подпунктов: d: Распознать несовместимость системы при пропорциональных левых частях.",
+      "parts": [
+        {
+          "part_id": "a",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 3 (a)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1417",
+          "statement": "$7x+3y=13$\\\\$2x-3y=-4$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Системы линейных уравнений"
+          ],
+          "answer": "x=1; y=2",
+          "solution": "Складываем уравнения: 9x=9 ⇒ x=1; 7+3y=13 ⇒ y=2.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L749",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Применение подстановки или исключения.",
+          "limitations": []
+        },
+        {
+          "part_id": "b",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 3 (b)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1418",
+          "statement": "$10=2x+y$\\\\$y=x-2$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Системы линейных уравнений"
+          ],
+          "answer": "x=4; y=2",
+          "solution": "10=2x+x−2 ⇒ 3x=12 ⇒ x=4, y=2.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L750",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Применение подстановки или исключения.",
+          "limitations": []
+        },
+        {
+          "part_id": "c",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 3 (c)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1419",
+          "statement": "$7x-41=3y$\\\\$17=3x-y$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Системы линейных уравнений"
+          ],
+          "answer": "x=5; y=−2",
+          "solution": "y=3x−17; 7x−41=9x−51 ⇒ x=5, y=−2.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L751",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Применение подстановки или исключения.",
+          "limitations": []
+        },
+        {
+          "part_id": "d",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 3 (d)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1420",
+          "statement": "$2y=x+8$\\\\$4y=2x-44$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Системы линейных уравнений"
+          ],
+          "answer": "Нет решений",
+          "solution": "Умножаем первое на 2: 4y=2x+16; второе требует 4y=2x−44. Противоречие 16=−44.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L752",
+          "solution_status": "verified_against_author",
+          "difficulty": 2,
+          "difficulty_basis": "Распознать несовместимость системы при пропорциональных левых частях.",
+          "limitations": []
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:end:4",
+      "section": "end_of_chapter",
+      "section_title": "End of chapter exercises",
+      "number": "4",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 4",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1423-L1431",
+      "categories": [
+        "math.algebra",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "Дроби",
+        "Линейное моделирование",
+        "Системы линейных уравнений",
+        "Скорость, время, расстояние",
+        "Встречное движение",
+        "Дробно-рациональные уравнения",
+        "Моделирование цены"
+      ],
+      "statement": "Find the solutions to the following word problems:\n(a) $\\frac{7}{8}$ of a certain number is $5$ more than of $\\frac{1}{3}$ of the number. Find the number.\n(b) Three rulers and two pens have a total cost of R $21,00$. One ruler and one pen have a total cost of R $8,00$. How much does a ruler cost and how much does a pen cost?\n(c) A man runs to the bus stop and back in $15$ minutes. His speed on the way to the bus stop is $5$ km/h and his speed on the way back is $4$ km/h. Find the distance to the bus stop.\n(d) Zanele and Piet skate towards each other on a straight path. They set off $20$ km apart. Zanele skates at $15$ km/h and Piet at $10$ km/h. How far will Piet have skated when they reach each other?\n(e) When the price of chocolates is increased by R $10$, we can buy five fewer chocolates for R $300$. What was the price of each chocolate before the price was increased?",
+      "answer": "(a) $120/13$\n(b) Линейка R5, ручка R3\n(c) $5/9$ км\n(d) 8 км\n(e) R20",
+      "solution": "(a) $\\frac78x-\\frac13x=5$. Тогда $\\frac{13}{24}x=5$, $x=120/13$.\n\n(b) $3r+2p=21$, $r+p=8$. Вычтем удвоенное второе уравнение из первого: $r=5$, $p=3$. Проверка: $15+6=21$, $5+3=8$.\n\n(c) Расстояние в одну сторону $d>0$. Времена $d/5$ и $d/4$ часов; $15$ минут = $1/4$ часа. $\\frac d5+\\frac d4=\\frac14$, значит $\\frac9{20}d=\\frac14$, $d=5/9$ км. Проверка: $1/9+5/36=1/4$ ч.\n\n(d) Время до встречи $t=20/(15+10)=4/5$ ч; путь Piet $10t=8$ км. Zanele проходит 12 км; сумма 20.\n\n(e) Пусть первоначальная цена $p>0$. Числа покупаемых шоколадок: $300/p$ и $300/(p+10)$. По условию $300/p-300/(p+10)=5$, значит $p(p+10)=600$, $(p-20)(p+30)=0$. Допустимо $p=20$. Проверка: 15 штук до и 10 после повышения.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L755-L765",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Максимум обязательных подпунктов (c), (e): модель времени для двух скоростей и рациональная модель цены. Остальные подпункты L1; это один оригинал.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "$\\frac{7}{8}$ of a certain number is $5$ more than of $\\frac{1}{3}$ of the number. Find the number.",
+          "answer": "$120/13$",
+          "solution": "$\\frac78x-\\frac13x=5$. Тогда $\\frac{13}{24}x=5$, $x=120/13$.",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое линейное уравнение с дробными коэффициентами.",
+          "categories": [
+            "math.algebra",
+            "math.arithmetic"
+          ],
+          "topics": [
+            "Дроби",
+            "Линейное моделирование"
+          ],
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 4(a)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1426",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L758",
+          "solution_origin": "independent",
+          "solution_status": "verified_against_author"
+        },
+        {
+          "part_id": "b",
+          "statement": "Three rulers and two pens have a total cost of R $21,00$. One ruler and one pen have a total cost of R $8,00$. How much does a ruler cost and how much does a pen cost?",
+          "answer": "Линейка R5, ручка R3",
+          "solution": "$3r+2p=21$, $r+p=8$. Вычтем удвоенное второе уравнение из первого: $r=5$, $p=3$. Проверка: $15+6=21$, $5+3=8$.",
+          "difficulty": 1,
+          "difficulty_basis": "Типовой метод составления и решения системы по покупкам.",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Системы линейных уравнений"
+          ],
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 4(b)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1427",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L759",
+          "solution_origin": "independent",
+          "solution_status": "verified_against_author"
+        },
+        {
+          "part_id": "c",
+          "statement": "A man runs to the bus stop and back in $15$ minutes. His speed on the way to the bus stop is $5$ km/h and his speed on the way back is $4$ km/h. Find the distance to the bus stop.",
+          "answer": "$5/9$ км",
+          "solution": "Расстояние в одну сторону $d>0$. Времена $d/5$ и $d/4$ часов; $15$ минут = $1/4$ часа. $\\frac d5+\\frac d4=\\frac14$, значит $\\frac9{20}d=\\frac14$, $d=5/9$ км. Проверка: $1/9+5/36=1/4$ ч.",
+          "difficulty": 2,
+          "difficulty_basis": "Нужно сложить времена, а не скорости, используя равенство расстояний и перевод единиц.",
+          "categories": [
+            "math.algebra",
+            "math.arithmetic"
+          ],
+          "topics": [
+            "Скорость, время, расстояние",
+            "Линейное моделирование"
+          ],
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 4(c)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1428",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L760",
+          "solution_origin": "independent",
+          "solution_status": "verified_against_author"
+        },
+        {
+          "part_id": "d",
+          "statement": "Zanele and Piet skate towards each other on a straight path. They set off $20$ km apart. Zanele skates at $15$ km/h and Piet at $10$ km/h. How far will Piet have skated when they reach each other?",
+          "answer": "8 км",
+          "solution": "Время до встречи $t=20/(15+10)=4/5$ ч; путь Piet $10t=8$ км. Zanele проходит 12 км; сумма 20.",
+          "difficulty": 1,
+          "difficulty_basis": "После Exercise 2-4 № 1 аналогичная модель встречного движения; нет новой стратегии.",
+          "categories": [
+            "math.algebra",
+            "math.arithmetic"
+          ],
+          "topics": [
+            "Встречное движение"
+          ],
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 4(d)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1429",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L761",
+          "solution_origin": "independent",
+          "solution_status": "verified_against_author"
+        },
+        {
+          "part_id": "e",
+          "statement": "When the price of chocolates is increased by R $10$, we can buy five fewer chocolates for R $300$. What was the price of each chocolate before the price was increased?",
+          "answer": "R20",
+          "solution": "Пусть первоначальная цена $p>0$. Числа покупаемых шоколадок: $300/p$ и $300/(p+10)$. По условию $300/p-300/(p+10)=5$, значит $p(p+10)=600$, $(p-20)(p+30)=0$. Допустимо $p=20$. Проверка: 15 штук до и 10 после повышения.",
+          "difficulty": 2,
+          "difficulty_basis": "Нужно выразить обратную зависимость количества от цены и отобрать положительный корень.",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Дробно-рациональные уравнения",
+            "Моделирование цены"
+          ],
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, End of chapter exercises, no. 4(e)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L1430",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L762",
+          "solution_origin": "independent",
+          "solution_status": "verified_against_author"
+        }
+      ],
+      "limitations": [
+        "Ключ (d) содержит также путь второго участника; ответ на заданный вопрос — 8 км."
       ]
     }
   ]
