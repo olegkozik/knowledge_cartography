@@ -13,4 +13,4 @@
 
 Непроверенные описания не являются обязательным запретом на оценку сложности в личном обучении.
 
-Полное сравнение Imaginesis, официальный прямой Learning Commons и диагностика Eedi пока не завершены; актуальный статус — [PROJECT_CONTEXT](../docs/PROJECT_CONTEXT.md) и [ROADMAP](../docs/ROADMAP.md).
+Полное сравнение Imaginesis, официальный прямой Learning Commons и диагностика Eedi пока не завершены; актуальный статус — [PROJECT_CONTEXT](../../docs/PROJECT_CONTEXT.md) и [ROADMAP](../../docs/ROADMAP.md).
