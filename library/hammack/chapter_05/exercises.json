@@ -1,0 +1,817 @@
+{
+  "schema_version": 1,
+  "source_id": "hammack",
+  "title": "Книга доказательств. Хаммак",
+  "author": "Richard Hammack",
+  "edition": "3.4 (Third Edition)",
+  "chapter": 5,
+  "chapter_title": "Доказательство контрапозицией",
+  "language": "ru",
+  "coverage": {
+    "status": "partial",
+    "scope": "Номерные упражнения основного источника",
+    "source_file": "Хаммак EN.pdf",
+    "source_sha256": "e0e471ca794ddda7bc46704b22885e1582350b7fc5881f8ba9a61b3747ec79fd",
+    "printed_pages": [
+      128,
+      136
+    ],
+    "pdf_pages": [
+      140,
+      148
+    ],
+    "kc_commit": "36b891bff434d88031b9b62717bf769a58c0ab26",
+    "kc_map_blob": "cf934af84b836779e3a5500f93edf32f113a1633",
+    "blocks": [
+      {
+        "section": "5",
+        "pdf_page": 148,
+        "printed_page": 136,
+        "included_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ]
+      }
+    ],
+    "inventory_count": 32,
+    "indexed_count": 32,
+    "missing_ids": []
+  },
+  "limitations": [
+    "Охват только номерных упражнений основного английского учебника; самостоятельные задания внутри теории и сопутствующие PDF/курс не исчерпывающе проверены.",
+    "Независимый второй решатель не привлекался; оценки сложности предварительные.",
+    "Русский перевод/переформулировка; исходные обозначения и требования сохранены по мере сверки.",
+    "CC BY-NC-ND 4.0: личный черновик, не для публичного распространения адаптаций без разрешения.",
+    "Авторский ключ сверялся только для явно отмеченных записей; остальные не являются внешне верифицированными."
+  ],
+  "exercises": [
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №1, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "1",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:01",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Чётность"
+      ],
+      "statement": "Докажите контрапозицией (также обдумайте прямое доказательство). Пусть n∈Z. Если n² чётно, то n чётно.",
+      "answer": "Утверждение доказано.",
+      "solution": "Если n=2k+1, то n²=2(2k²+2k)+1 нечётно. Получена контрапозиция.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение освоенного метода к теме «Чётность»: Если n=2k+1, то n²=2(2k²+2k)+1 нечётно",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №2, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "2",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:02",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Чётность"
+      ],
+      "statement": "Докажите контрапозицией (также обдумайте прямое доказательство). Пусть n∈Z. Если n² нечётно, то n нечётно.",
+      "answer": "Утверждение доказано.",
+      "solution": "Если n=2k, то n²=2(2k²) чётно.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение освоенного метода к теме «Чётность»: Если n=2k, то n²=2(2k²) чётно.",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №3, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "3",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:03",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Чётность"
+      ],
+      "statement": "Докажите контрапозицией (также обдумайте прямое доказательство). Пусть a,b∈Z. Если a²(b²−2b) нечётно, то a и b нечётны.",
+      "answer": "Утверждение доказано.",
+      "solution": "Если a чётно, чётен множитель a²; если b чётно, чётен b(b−2). В любом из двух случаев произведение чётно.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно выбрать или адаптировать приём для темы «Чётность»: Если a чётно, чётен множитель a²; если b чётно, чётен b(b−2)",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №4, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "4",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:04",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Делимость целых чисел"
+      ],
+      "statement": "Докажите контрапозицией (также обдумайте прямое доказательство). Пусть a,b,c∈Z. Если a∤bc, то a∤b.",
+      "answer": "Утверждение доказано.",
+      "solution": "Если a делит b, то b=ak для некоторого k∈Z, откуда bc=a(kc) и a делит bc.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение освоенного метода к теме «Делимость целых чисел»: Если a делит b, то b=ak для некоторого k∈Z, откуда bc=a(kc) и a делит bc.",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №5, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "5",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:05",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Квадратичные неравенства"
+      ],
+      "statement": "Докажите контрапозицией (также обдумайте прямое доказательство). Пусть x∈R. Если x²+5x<0, то x<0.",
+      "answer": "Утверждение доказано.",
+      "solution": "При x≥0 оба слагаемых x² и 5x неотрицательны, поэтому сумма ≥0.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение освоенного метода к теме «Квадратичные неравенства»: При x≥0 оба слагаемых x² и 5x неотрицательны, поэтому сумма ≥0.",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №6, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "6",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:06",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Многочлены и разложение на множители"
+      ],
+      "statement": "Докажите контрапозицией (также обдумайте прямое доказательство). Пусть x∈R. Если x³−x>0, то x>−1.",
+      "answer": "Утверждение доказано.",
+      "solution": "При x≤−1 имеем x³−x=x(x²−1)≤0, поскольку x≤0 и x²−1≥0.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение освоенного метода к теме «Многочлены и разложение на множители»: При x≤−1 имеем x³−x=x(x²−1)≤0, поскольку x≤0 и x²−1≥0.",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №7, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "7",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:07",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Чётность"
+      ],
+      "statement": "Докажите контрапозицией (также обдумайте прямое доказательство). Пусть a,b∈Z. Если ab и a+b чётны, то a и b чётны.",
+      "answer": "Утверждение доказано.",
+      "solution": "Если хотя бы одно нечётно, то либо второе нечётно и ab нечётно, либо второе чётно и a+b нечётно.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно выбрать или адаптировать приём для темы «Чётность»: Если хотя бы одно нечётно, то либо второе нечётно и ab нечётно, либо второе чётно и a+b нечётно.",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №8, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "8",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:08",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Знаки степеней"
+      ],
+      "statement": "Докажите контрапозицией (также обдумайте прямое доказательство). Пусть x∈R. Если x⁵−4x⁴+3x³−x²+3x−4≥0, то x≥0.",
+      "answer": "Утверждение доказано.",
+      "solution": "При x<0 нечётные степени отрицательны, чётные положительны. Все слагаемые с их знаками отрицательны, поэтому сумма <0.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение освоенного метода к теме «Знаки степеней»: При x<0 нечётные степени отрицательны, чётные положительны",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №9, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "9",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:09",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Делимость целых чисел"
+      ],
+      "statement": "Докажите контрапозицией (также обдумайте прямое доказательство). Пусть n∈Z. Если 3∤n², то 3∤n.",
+      "answer": "Утверждение доказано.",
+      "solution": "Если n=3k, то n²=3(3k²), что делится на 3.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение освоенного метода к теме «Делимость целых чисел»: Если n=3k, то n²=3(3k²), что делится на 3.",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №10, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "10",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:10",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Делимость целых чисел"
+      ],
+      "statement": "Докажите контрапозицией (также обдумайте прямое доказательство). Пусть x,y,z∈Z, x≠0. Если x∤yz, то x∤y и x∤z.",
+      "answer": "Утверждение доказано.",
+      "solution": "Если x делит y или z, то соответствующий множитель равен xk с целым k; значит yz тоже делится на x.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение освоенного метода к теме «Делимость целых чисел»: Если x делит y или z, то соответствующий множитель равен xk с целым k; значит yz тоже делится на x.",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №11, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "11",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:11",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Чётность"
+      ],
+      "statement": "Докажите контрапозицией (также обдумайте прямое доказательство). Пусть x,y∈Z. Если x²(y+3) чётно, то x чётно или y нечётно.",
+      "answer": "Утверждение доказано.",
+      "solution": "Если x нечётно и y чётно, то x² и y+3 нечётны, следовательно произведение нечётно.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно выбрать или адаптировать приём для темы «Чётность»: Если x нечётно и y чётно, то x² и y+3 нечётны, следовательно произведение нечётно.",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №12, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "12",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:12",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Делимость целых чисел"
+      ],
+      "statement": "Докажите контрапозицией (также обдумайте прямое доказательство). Пусть a∈Z. Если a² не делится на 4, то a нечётно.",
+      "answer": "Утверждение доказано.",
+      "solution": "Если a=2k, то a²=4k².",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение освоенного метода к теме «Делимость целых чисел»: Если a=2k, то a²=4k².",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №13, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "13",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:13",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Знаки степеней"
+      ],
+      "statement": "Докажите контрапозицией (также обдумайте прямое доказательство). Пусть x∈R. Если x⁵+7x³+5x≥x⁴+x²+8, то x≥0.",
+      "answer": "Утверждение доказано.",
+      "solution": "При x<0 левая часть отрицательна, правая строго положительна, поэтому исходное неравенство не выполняется.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение освоенного метода к теме «Знаки степеней»: При x<0 левая часть отрицательна, правая строго положительна, поэтому исходное неравенство не выполняется.",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №14, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "14",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:14",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Чётность"
+      ],
+      "statement": "Докажите прямо или контрапозицией. Если a,b∈Z имеют одинаковую чётность, то 3a+7 и 7b−4 имеют разную чётность.",
+      "answer": "Утверждение доказано.",
+      "solution": "По модулю 2 первая величина сравнима с a+1, вторая с b. При a≡b их остатки различны.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение освоенного метода к теме «Чётность»: По модулю 2 первая величина сравнима с a+1, вторая с b",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №15, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "15",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:15",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Чётность"
+      ],
+      "statement": "Докажите прямо или контрапозицией. Пусть x∈Z. Если x³−1 чётно, то x нечётно.",
+      "answer": "Утверждение доказано.",
+      "solution": "При чётном x его куб чётен, а x³−1 нечётно. Это контрапозиция.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение освоенного метода к теме «Чётность»: При чётном x его куб чётен, а x³−1 нечётно",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №16, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "16",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:16",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Чётность"
+      ],
+      "statement": "Докажите прямо или контрапозицией. Пусть x,y∈Z. Если x+y чётно, то x,y имеют одинаковую чётность.",
+      "answer": "Утверждение доказано.",
+      "solution": "При разных остатках по модулю 2 сумма имеет остаток 1, что даёт контрапозицию.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение освоенного метода к теме «Чётность»: При разных остатках по модулю 2 сумма имеет остаток 1, что даёт контрапозицию.",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №17, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "17",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:17",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Делимость целых чисел"
+      ],
+      "statement": "Докажите прямо или контрапозицией. Если n нечётное целое, то 8 делит n²−1.",
+      "answer": "Утверждение доказано.",
+      "solution": "Пусть n=2k+1. Тогда n²−1=4k(k+1). Из двух соседних целых одно чётно, так что произведение делится на 8.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно выбрать или адаптировать приём для темы «Делимость целых чисел»: Пусть n=2k+1",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №18, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "18",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:18",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Сравнения по модулю"
+      ],
+      "statement": "Докажите прямо или контрапозицией. Если a,b∈Z, то (a+b)³≡a³+b³ (mod 3).",
+      "answer": "Утверждение доказано.",
+      "solution": "Разность равна 3a²b+3ab²=3ab(a+b), кратна 3.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение освоенного метода к теме «Сравнения по модулю»: Разность равна 3a²b+3ab²=3ab(a+b), кратна 3.",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №19, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "19",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:19",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Сравнения по модулю"
+      ],
+      "statement": "Докажите прямо или контрапозицией. Пусть a,b,c∈Z, n∈N. Если a≡b (mod n) и a≡c (mod n), то c≡b (mod n).",
+      "answer": "Утверждение доказано.",
+      "solution": "a−b=nk и a−c=nl для целых k,l. Вычитая, получаем c−b=n(k−l).",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение освоенного метода к теме «Сравнения по модулю»: a−b=nk и a−c=nl для целых k,l",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №20, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "20",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:20",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Сравнения по модулю"
+      ],
+      "statement": "Докажите прямо или контрапозицией. Если a∈Z и a≡1 (mod 5), то a²≡1 (mod 5).",
+      "answer": "Утверждение доказано.",
+      "solution": "a=5k+1, значит a²−1=5(5k²+2k).",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение освоенного метода к теме «Сравнения по модулю»: a=5k+1, значит a²−1=5(5k²+2k).",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №21, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "21",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:21",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Сравнения по модулю"
+      ],
+      "statement": "Докажите прямо или контрапозицией. Пусть a,b∈Z, n∈N. Если a≡b (mod n), то a³≡b³ (mod n).",
+      "answer": "Утверждение доказано.",
+      "solution": "a³−b³=(a−b)(a²+ab+b²). Первый множитель кратен n, значит кратно и произведение.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение освоенного метода к теме «Сравнения по модулю»: a³−b³=(a−b)(a²+ab+b²)",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №22, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "22",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:22",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Деление с остатком"
+      ],
+      "statement": "Докажите прямо или контрапозицией. Пусть a∈Z, n∈N. Если остаток от деления a на n равен r, то a≡r (mod n).",
+      "answer": "Утверждение доказано.",
+      "solution": "По алгоритму деления a=nq+r, откуда n делит a−r.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение освоенного метода к теме «Деление с остатком»: По алгоритму деления a=nq+r, откуда n делит a−r.",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №23, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "23",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:23",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Сравнения по модулю"
+      ],
+      "statement": "Докажите прямо или контрапозицией. Пусть a,b∈Z, n∈N. Если a≡b (mod n), то a²≡ab (mod n).",
+      "answer": "Утверждение доказано.",
+      "solution": "a²−ab=a(a−b) кратно n.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение освоенного метода к теме «Сравнения по модулю»: a²−ab=a(a−b) кратно n.",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №24, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "24",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:24",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Сравнения по модулю"
+      ],
+      "statement": "Докажите прямо или контрапозицией. Если a≡b (mod n) и c≡d (mod n) для целых a,b,c,d и n∈N, то ac≡bd (mod n).",
+      "answer": "Утверждение доказано.",
+      "solution": "ac−bd=c(a−b)+b(c−d). Оба слагаемых кратны n.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно выбрать или адаптировать приём для темы «Сравнения по модулю»: ac−bd=c(a−b)+b(c−d)",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №25, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "25",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:25",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Простые числа"
+      ],
+      "statement": "Докажите прямо или контрапозицией. Пусть n∈N. Если 2ⁿ−1 простое, то n простое.",
+      "answer": "Утверждение доказано.",
+      "solution": "При n=1 число 2ⁿ−1=1 не простое. Если n=ab с a,b>1, то 2ⁿ−1=(2ᵃ−1)(1+2ᵃ+⋯+2^{a(b−1)}); оба множителя >1.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно выбрать или адаптировать приём для темы «Простые числа»: При n=1 число 2ⁿ−1=1 не простое",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №26, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "26",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:26",
+      "categories": [
+        "math.combinatorics",
+        "math.number_theory"
+      ],
+      "topics": [
+        "Бином Ньютона и чётность коэффициентов"
+      ],
+      "statement": "Докажите прямо или контрапозицией. Если n=2ᵏ−1, k∈N, то все числа в строке n треугольника Паскаля нечётны.",
+      "answer": "Утверждение доказано.",
+      "solution": "Работаем с коэффициентами по модулю 2. (1+X)^{2ᵏ}≡1+X^{2ᵏ}, поскольку возведение в квадрат убирает смешанные члены. Также (1+X)(1+X+⋯+X^{2ᵏ−1})≡1+X^{2ᵏ}. Сокращаем ненулевой многочлен 1+X в F₂[X], получаем (1+X)^{2ᵏ−1}≡1+X+⋯+X^{2ᵏ−1}. По биному Ньютона все коэффициенты нечётны.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 3,
+      "difficulty_basis": "Ключевую конструкцию для темы «Бином Ньютона и чётность коэффициентов» требуется найти самостоятельно: Работаем с коэффициентами по модулю 2",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №27, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "27",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:27",
+      "categories": [
+        "math.combinatorics",
+        "math.number_theory"
+      ],
+      "topics": [
+        "Сочетания и сравнения по модулю"
+      ],
+      "statement": "Докажите прямо или контрапозицией. Если a≡0 (mod 4) или a≡1 (mod 4), то биномиальный коэффициент C(a,2) чётен (для допустимых натуральных a).",
+      "answer": "Утверждение доказано.",
+      "solution": "C(a,2)=a(a−1)/2. По условию один из соседних множителей делится на 4, поэтому частное делится на 2.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно выбрать или адаптировать приём для темы «Сочетания и сравнения по модулю»: C(a,2)=a(a−1)/2",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №28, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "28",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:28",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Квадратичные остатки"
+      ],
+      "statement": "Докажите прямо или контрапозицией. Если n∈Z, то 4∤(n²−3).",
+      "answer": "Утверждение доказано.",
+      "solution": "Квадрат целого сравним с 0 или 1 по модулю 4 (рассмотреть n чётное и нечётное). Поэтому n²−3 имеет остаток 1 или 2.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение освоенного метода к теме «Квадратичные остатки»: Квадрат целого сравним с 0 или 1 по модулю 4 (рассмотреть n чётное и нечётное)",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №29, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "29",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:29",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Наибольший общий делитель"
+      ],
+      "statement": "Докажите прямо или контрапозицией. Если целые a,b не оба нулевые, то gcd(a,b)=gcd(a−b,b).",
+      "answer": "Утверждение доказано.",
+      "solution": "Любой общий делитель a,b делит a−b; любой общий делитель a−b,b делит (a−b)+b=a. Множества общих положительных делителей совпадают, значит их максимумы равны.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно выбрать или адаптировать приём для темы «Наибольший общий делитель»: Любой общий делитель a,b делит a−b; любой общий делитель a−b,b делит (a−b)+b=a",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №30, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "30",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:30",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Наибольший общий делитель"
+      ],
+      "statement": "Докажите прямо или контрапозицией. Если a≡b (mod n), то gcd(a,n)=gcd(b,n).",
+      "answer": "Утверждение доказано.",
+      "solution": "a=b+kn. Общий делитель a,n делит b=a−kn, и общий делитель b,n делит a=b+kn. Следовательно НОД совпадают.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение освоенного метода к теме «Наибольший общий делитель»: a=b+kn",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №31, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "31",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:31",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Алгоритм Евклида"
+      ],
+      "statement": "Докажите прямо или контрапозицией. Пусть алгоритм деления a на b даёт a=qb+r. Докажите gcd(a,b)=gcd(r,b).",
+      "answer": "Утверждение доказано.",
+      "solution": "Общий делитель a,b делит r=a−qb. Общий делитель r,b делит a=qb+r. Следовательно максимальные положительные общие делители равны.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение освоенного метода к теме «Алгоритм Евклида»: Общий делитель a,b делит r=a−qb",
+      "parts": []
+    },
+    {
+      "source_ref": "Book of Proof 3.4 (Хаммак EN.pdf), глава 5, Exercises for Chapter 5, №32, печ. с. 136, PDF с. 148",
+      "section": "5",
+      "number": "32",
+      "printed_page": 136,
+      "pdf_page": 148,
+      "exercise_id": "hammack:5:32",
+      "categories": [
+        "math.number_theory"
+      ],
+      "topics": [
+        "Деление с остатком"
+      ],
+      "statement": "Докажите прямо или контрапозицией. Если a≡b (mod n), то a,b дают одинаковый остаток при делении на n.",
+      "answer": "Утверждение доказано.",
+      "solution": "Запишем a=nq+r, b=np+s, 0≤r,s<n. Тогда n делит r−s, а |r−s|<n. Значит r−s=0.",
+      "solution_origin": "Самостоятельное решение в текущей сессии",
+      "solution_ref": null,
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно выбрать или адаптировать приём для темы «Деление с остатком»: Запишем a=nq+r, b=np+s, 0≤r,s<n",
+      "parts": []
+    }
+  ]
+}
