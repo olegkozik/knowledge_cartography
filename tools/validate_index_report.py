@@ -196,14 +196,16 @@ def validate_flat_exercise_bank(bank, category_ids):
     return seen
 
 def validate_exercise_registry(catalog):
-    """Discover every JSON bank under exercises/<discipline>/, without a manifest."""
+    """Match both bank locations discovered by Learning System."""
     current=json.loads((ROOT/'data/skill-map-v2.json').read_text(encoding='utf-8'))
     category_ids={c['id'] for c in current['discipline']['categories']}
     ids=set();paths={}
-    for file in sorted((ROOT/'exercises').rglob('*.json')):
+    files = list((ROOT/'exercises').rglob('*.json'))
+    files.extend((ROOT/'library').rglob('exercises.json'))
+    for file in sorted(files):
         path=file.relative_to(ROOT).as_posix()
         if path=='exercises/manifest.json':continue  # legacy snapshot, not authoritative
-        require(re.fullmatch(r'exercises/(?:[A-Za-z0-9_-]+/)+[A-Za-z0-9_-]+\.json',path) is not None,'invalid exercise bank path: '+path)
+        require(re.fullmatch(r'exercises/(?:[A-Za-z0-9_-]+/)+[A-Za-z0-9_-]+\.json|library/[A-Za-z0-9][A-Za-z0-9_.-]*/chapter_\d{2,}/exercises\.json',path) is not None and '..' not in path,'invalid exercise bank path: '+path)
         bank=json.loads(file.read_text(encoding='utf-8'))
         if bank.get('package_type')=='knowledge_cartography_area_exercises':
             new_ids=validate_area_exercise_bank(bank,catalog)
@@ -218,7 +220,10 @@ def validate_bank_reference(idx,paths):
     if ref is None:return
     require('exercise_bank' not in idx,'duplicate inline and external exercise bank')
     bank=paths.get(ref['path'])
-    require(bank is not None and bank['area_id']==ref['area_id'],'unknown referenced exercise bank')
+    # Legacy index predates the move to library/. Keep its scope and count checks.
+    if bank is None and ref['path']=='exercises/mathematics/probability.json' and ref['source_id']=='blitzstein' and ref['chapter']==1:
+        bank=paths.get('library/blitzstein/chapter_01/exercises.json')
+    require(bank is not None and bank.get('area_id')==ref['area_id'],'unknown referenced exercise bank')
     require(ref['source_id']==idx['source_id'] and ref['chapter']==idx['chapter'],'bank reference scope mismatch')
     selected=[e for e in bank['exercises'] if e['source_id']==idx['source_id'] and e['chapter']==idx['chapter']]
     require(type(ref['count']) is int and len(selected)==ref['count'],'bank reference count mismatch')
