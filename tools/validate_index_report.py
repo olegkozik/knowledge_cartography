@@ -198,7 +198,7 @@ def validate_flat_exercise_bank(bank, category_ids):
 def validate_exercise_registry(catalog):
     """Match both bank locations discovered by Learning System."""
     current=json.loads((ROOT/'data/skill-map-v2.json').read_text(encoding='utf-8'))
-    category_ids={c['id'] for c in current['discipline']['categories']}
+    category_ids={c['id'] for d in [current['discipline'], *current.get('additional_disciplines', [])] for c in d['categories']}
     ids=set();paths={}
     files = list((ROOT/'exercises').rglob('*.json'))
     files.extend((ROOT/'library').rglob('exercises.json'))

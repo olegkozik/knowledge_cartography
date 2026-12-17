@@ -57,4 +57,4 @@ if __name__ == '__main__':
     current = json.loads((ROOT/'data/skill-map-v2.json').read_text(encoding='utf-8'))
     print(json.dumps(check(json.loads(args.bank.read_text(encoding='utf-8-sig')),
                            json.loads(args.inventory.read_text(encoding='utf-8-sig')),
-                           {c['id'] for c in current['discipline']['categories']}), ensure_ascii=False))
+                           {c['id'] for d in [current['discipline'], *current.get('additional_disciplines', [])] for c in d['categories']}), ensure_ascii=False))
