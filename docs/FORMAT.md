@@ -1,5 +1,7 @@
 # Формат 1
 
+В корне library/<source_id>/ необязательные Markdown-файлы pedagogical_profile.md (исследование) и pedagogical_policy.md (применение). [Протокол профиля](../prompts/PEDAGOGICAL_PROFILE_PROTOCOL.md) описывает их содержимое. Приоритет в LS имеет политика, при отсутствии — прежний профиль. Наличие этих файлов не меняет source.json и формат банка.
+
 ## Оригиналы учебных заданий · 17.12.2026
 
 [BOOK_PROTOCOL](../prompts/BOOK_PROTOCOL.md) задаёт поля плоского банка и этапы проверки. Схема 1 / "1.0" прежняя. section, number и source_ref задают физический адрес. chapter — одна основная учебная глава. В coverage можно перечислить дополнительные главы с exercise_id для ревью. LS не использует эти примечания как индекс. categories допускает несколько ID из текущего discipline.categories или [] с объяснением в limitations. topics содержит названия. Значения disputed и unverified описывают нерешённые вопросы проверки. Старая структура с area_id и sources сохраняет собственную валидацию.
