@@ -1,0 +1,7 @@
+# Siyavula Grade 10 CAPS, глава 3 — показательные уравнения
+
+17.12.2026. [Исходник](https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L1) · [Ключ](https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L799-L864) · [Лицензия CC BY 3.0](https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/license.txt). Снимок карты `7b12be8338074083cd729d68165a96a128e2e739`. [Индекс](school-siyavula-grade10-ch03-index.json) · [Ведомость](school-siyavula-grade10-ch03-inventory.json).
+
+Выполнена индексация всего Exercise 3-3 (№ 1 — 15 подпунктов, № 2 — самостоятельная задача) и итогового № 2 (12 подпунктов). Всего 3 оригинала и 27 подпунктов; 2 оригинала L2 опубликованы в [рабочем банке](../exercises/mathematics/siyavula_grade10_caps/chapter_03.json), один L1 оставлен в ревью. L3 не назначался. Ответы сверены с ключом; полной независимой рецензии не было. L2 обоснован заменой взаимно обратных степеней, выбором отношения оснований, контролем допустимости отрицательных дробных показателей. Обязательные L1 подпункты сохранены внутри целого оригинала. Блоки 3-1, 3-2 и итоговый № 1 отложены; возможные повторы последнего с 3-1 подлежат проверке.
+
+[Кандидатные соответствия навыкам](school-siyavula-skills-batch-02-2026-12-17.json) — материал аудита, не новое поле банка и не обновление карты. Штатные проверки отдельно; статус реальной интеграции LS не изменён.

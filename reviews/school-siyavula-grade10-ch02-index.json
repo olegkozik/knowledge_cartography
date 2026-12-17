@@ -14,19 +14,89 @@
   "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex",
   "coverage": {
     "status": "partial",
-    "map_ref": "5fad7319dc230829463ee984afb03f1f55c0f8de",
+    "map_ref": "7b12be8338074083cd729d68165a96a128e2e739",
     "blocks": [
       {
         "section": "2.1 / Exercise 2-1",
-        "status": "deferred"
+        "status": "complete_block",
+        "source_lines": [
+          230,
+          272
+        ],
+        "expected_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ]
       },
       {
         "section": "2.2 / Exercise 2-2",
-        "status": "deferred"
+        "status": "complete_block",
+        "source_lines": [
+          392,
+          423
+        ],
+        "expected_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ]
       },
       {
         "section": "2.3 / Exercise 2-3",
-        "status": "deferred"
+        "status": "complete_block",
+        "source_lines": [
+          763,
+          790
+        ],
+        "expected_numbers": [
+          1,
+          2
+        ]
       },
       {
         "section": "2.4 / Exercise 2-4",
@@ -77,29 +147,32 @@
       }
     ],
     "counts": {
-      "exercises": 14,
-      "parts": 5,
-      "L1": 8,
-      "L2": 6,
+      "exercises": 66,
+      "parts": 15,
+      "L1": 56,
+      "L2": 10,
       "L3": 0,
-      "verified": 13,
-      "disputed": 1,
-      "eligible_l2_l3": 5
+      "verified": 56,
+      "disputed": 10,
+      "eligible_l2_l3": 9
     },
     "eligible_l2_l3": [
       "siyavula_grade10_caps:chapter_02:exercise_2_4:1",
       "siyavula_grade10_caps:chapter_02:exercise_2_4:3",
       "siyavula_grade10_caps:chapter_02:exercise_2_4:9",
       "siyavula_grade10_caps:chapter_02:exercise_2_4:13",
-      "siyavula_grade10_caps:chapter_02:end:4"
+      "siyavula_grade10_caps:chapter_02:end:4",
+      "siyavula_grade10_caps:chapter_02:exercise_2_1:30",
+      "siyavula_grade10_caps:chapter_02:exercise_2_2:19",
+      "siyavula_grade10_caps:chapter_02:exercise_2_2:20",
+      "siyavula_grade10_caps:chapter_02:exercise_2_3:1"
     ],
     "inventory_ref": "school-siyavula-grade10-ch02-inventory.json"
   },
   "limitations": [
-    "Рабочий индекс для ревью, не опубликованный банк LS. Не выбирать L1 для адресной практики; disputed № 11 исключён. Остальные блоки главы не индексировались; полнота главы не заявляется.",
-    "Нумерация только по закреплённой редакции CAPS LaTeX: текущие онлайн-версии могут иметь другие номера глав/задач.",
-    "Ответы сверены с файлом ключа того же снимка. Самостоятельные решения, не независимая рецензия другого проверяющего. Уровни предварительно проверены по образцам раздела; L3 не назначался.",
-    "Проверка структуры, совпадения отдельной ведомости и отсутствия коллизий выполнена в JS. Штатные Python-валидаторы и LS не запускались: локальный GitHub checkout недоступен. Публикация в автоматическом дереве банков после отдельной приёмки."
+    "Частичный индекс главы 2: 2-1–2-4 целиком, итоговый № 4 целиком. 2-5, 2-6, итоговые № 1–3 не индексированы.",
+    "Исходники закреплённого LaTeX, не текущая веб-редакция. Авторские ключи сверены; disputed исключены из практики. Самостоятельные решения, независимой рецензии не было.",
+    "Проверена структурная согласованность и ведомость в JS; штатная проверка в CI отдельно. Исходные условия сохранены с удалением типографских команд, комментариев и нормализацией пробелов."
   ],
   "exercises": [
     {
@@ -604,6 +677,1670 @@
       ],
       "limitations": [
         "Ключ (d) содержит также путь второго участника; ответ на заданный вопрос — 8 км."
+      ]
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:1",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "1",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 1",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L235",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$2y-3=7$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "5",
+      "solution": "2y=10 ⇒ y=5.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L455",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:2",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "2",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 2",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L236",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$-3y=0$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "0",
+      "solution": "−3y=0 ⇒ y=0.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L456",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:3",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "3",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 3",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L237",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$16y+4=-10$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "−7/8",
+      "solution": "16y=−14 ⇒ y=−7/8.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L457",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:4",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "4",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 4",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L238",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$12y+0=144$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "12",
+      "solution": "12y=144 ⇒ y=12.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L458",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:5",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "5",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 5",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L239",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$7+5y=62$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "11",
+      "solution": "5y=55 ⇒ y=11.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L459",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:6",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "6",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 6",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L240",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$55=5x+\\dfrac{3}{4}$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "217/20",
+      "solution": "5x=55−3/4=217/4 ⇒ x=217/20. Проверка: 217/4+3/4=55.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L460",
+      "solution_status": "disputed",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [
+        "Ключ: 117/20; при подстановке левая часть равна 30, а не 55."
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:7",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "7",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 7",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L241",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$5x=2x+45$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "15",
+      "solution": "3x=45 ⇒ x=15.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L461",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:8",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "8",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 8",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L242",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$23x-12=6+3x$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "9/10",
+      "solution": "20x=18 ⇒ x=9/10.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L462",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:9",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "9",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 9",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L243",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$12-6x+34x=2x-24-64$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "−50/13",
+      "solution": "12+28x=2x−88 ⇒ 26x=−100 ⇒ x=−50/13.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L463",
+      "solution_status": "disputed",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [
+        "Ключ: +100/26. Перенос свободных членов даёт −100."
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:10",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "10",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 10",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L244",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$6x+3x=4-5(2x-3)$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "1",
+      "solution": "9x=19−10x ⇒ 19x=19 ⇒ x=1.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L464",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:11",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "11",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 11",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L245",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$18-2p=p+9$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "3",
+      "solution": "3p=9 ⇒ p=3.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L465",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:12",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "12",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 12",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L246",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$\\dfrac{4}{p}=\\dfrac{16}{24}$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования",
+        "Дробно-рациональные уравнения",
+        "Область допустимых значений"
+      ],
+      "answer": "6",
+      "solution": "p≠0; 4·24=16p ⇒ p=6, допустимо.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L466",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:13",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "13",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 13",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L247",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$-(-16-p)=13p-1$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "17/12",
+      "solution": "16+p=13p−1 ⇒ 12p=17 ⇒ p=17/12.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L467",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:14",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "14",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 14",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L248",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$3f-10=10$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "20/3",
+      "solution": "3f=20 ⇒ f=20/3.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L468",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:15",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "15",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 15",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L249",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$3f+16=4f-10$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "26",
+      "solution": "3f+16=4f−10 ⇒ f=26.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L469",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:16",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "16",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 16",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L250",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$10f+5=-2f-3f+80$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "5",
+      "solution": "15f=75 ⇒ f=5.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L470",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:17",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "17",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 17",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L251",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$8(f-4)=5(f-4)$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "4",
+      "solution": "3(f−4)=0 ⇒ f=4.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L471",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:18",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "18",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 18",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L252",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$6=6(f+7)+5f$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "−36/11",
+      "solution": "6=11f+42 ⇒ 11f=−36 ⇒ f=−36/11.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L472",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:19",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "19",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 19",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L253",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$(a-1)^{2} - 2a = (a+3)(a-2) - 3$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "2",
+      "solution": "a²−4a+1=a²+a−9 ⇒ 5a=10 ⇒ a=2.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L473",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:20",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "20",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 20",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L254",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$-7x = x+8(1-x)$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "Нет решений",
+      "solution": "Правая часть равна 8−7x; получается 0=8.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L474",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:21",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "21",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 21",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L255",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$5-\\dfrac{7}{b} = \\dfrac{2(b+4)}{b}$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования",
+        "Дробно-рациональные уравнения",
+        "Область допустимых значений"
+      ],
+      "answer": "5",
+      "solution": "b≠0; 5b−7=2b+8 ⇒ 3b=15 ⇒ b=5.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L475",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:22",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "22",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 22",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L256",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$\\dfrac{x+2}{4} - \\dfrac{x-6}{3} = \\dfrac{1}{2}$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "24",
+      "solution": "Умножаем на 12: 3(x+2)−4(x−6)=6 ⇒ −x+30=6 ⇒ x=24.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L476",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:23",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "23",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 23",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L257",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$ 3 - \\dfrac{y-2}{4} = 4$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "−2",
+      "solution": "3−(y−2)/4=4 ⇒ −(y−2)=4 ⇒ y=−2. Проверка: 3−(−4)/4=4.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L477",
+      "solution_status": "disputed",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [
+        "Ключ: −6; при этом левая часть равна 5."
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:24",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "24",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 24",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L258",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$ \\dfrac{a+1}{a+2} = \\dfrac{a-3}{a+1}$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования",
+        "Дробно-рациональные уравнения",
+        "Область допустимых значений"
+      ],
+      "answer": "−7/3",
+      "solution": "a≠−2,−1. (a+1)²=(a−3)(a+2) ⇒ 3a=−7 ⇒ a=−7/3, допустимо.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L478",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:25",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "25",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 25",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L259",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$(x-3)(x+2)=x(x-4)$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "2",
+      "solution": "x²−x−6=x²−4x ⇒ 3x=6 ⇒ x=2.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L479",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:26",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "26",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 26",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L260",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$1,5x+3,125=1,25x$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "−25/2",
+      "solution": "0,25x=−3,125 ⇒ x=−12,5=−25/2.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L480",
+      "solution_status": "disputed",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [
+        "Ключ: −17/13; значение −12,5 находится в следующей строке."
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:27",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "27",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 27",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L261",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$\\frac{1}{3}P + \\frac{1}{2}P - 10 = 0$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "12",
+      "solution": "(1/3+1/2)P=10 ⇒ (5/6)P=10 ⇒ P=12.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L481",
+      "solution_status": "disputed",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [
+        "Ключ: −12,5, не удовлетворяет условию."
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:28",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "28",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 28",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L262",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$1 \\frac{1}{4} (x-1)-1\\frac{1}{2}(3x+2)=0$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования"
+      ],
+      "answer": "−17/13",
+      "solution": "Умножаем на 4: 5(x−1)−6(3x+2)=0 ⇒ −13x−17=0 ⇒ x=−17/13.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L482",
+      "solution_status": "disputed",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [
+        "Ключ: −17/3, не удовлетворяет условию."
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:29",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "29",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 29",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L263",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$\\frac{5}{2a}+\\frac{1}{6a}-\\frac{3}{a}=2$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования",
+        "Дробно-рациональные уравнения",
+        "Область допустимых значений"
+      ],
+      "answer": "−1/6",
+      "solution": "a≠0; умножаем на 6a: 15+1−18=12a ⇒ a=−1/6.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L483",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение разобранного алгоритма линейного уравнения, раскрытия скобок или устранения знаменателей; объём вычислений не повышает L.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:30",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "30",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 30",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L264",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$\\frac{3}{2x^2}+\\frac{4}{3x}-\\frac{5}{6x}=0$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования",
+        "Дробно-рациональные уравнения",
+        "Область допустимых значений"
+      ],
+      "answer": "−3",
+      "solution": "x≠0; умножаем на 6x²: 9+8x−5x=0 ⇒ x=−3, допустимо.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L484",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Выбрать общий знаменатель с разными степенями переменной, сохранить ОДЗ и свести внешне нелинейное уравнение к линейному. Образцы дают устранение одного переменного знаменателя или постоянных знаменателей.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:1",
+      "section": 2,
+      "section_title": "Solving quadratic equations",
+      "number": "1",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-2, no. 1",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L396",
+      "statement": "Solve the following equations:\n$9x^{2}-6x-8=0$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Квадратные уравнения",
+        "Разложение многочленов на множители"
+      ],
+      "answer": "−2/3; 4/3",
+      "solution": "(3x+2)(3x−4)=0. Из нулевого произведения (или извлечения квадратного корня) получаем указанные корни. Преобразования равносильны.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L494",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Алгоритм приведения к квадратному уравнению, факторизации и нулевого произведения явно разобран.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:2",
+      "section": 2,
+      "section_title": "Solving quadratic equations",
+      "number": "2",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-2, no. 2",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L397",
+      "statement": "Solve the following equations:\n$5x^{2}-21x-54=0$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Квадратные уравнения",
+        "Разложение многочленов на множители"
+      ],
+      "answer": "−9/5; 6",
+      "solution": "(5x+9)(x−6)=0. Из нулевого произведения (или извлечения квадратного корня) получаем указанные корни. Преобразования равносильны.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L495",
+      "solution_status": "disputed",
+      "difficulty": 1,
+      "difficulty_basis": "Алгоритм приведения к квадратному уравнению, факторизации и нулевого произведения явно разобран.",
+      "limitations": [
+        "Ключ: 9/5 и −6; его комментарий относится к другому коэффициенту при x."
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:3",
+      "section": 2,
+      "section_title": "Solving quadratic equations",
+      "number": "3",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-2, no. 3",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L398",
+      "statement": "Solve the following equations:\n$4y^{2}-9=0$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Квадратные уравнения",
+        "Разложение многочленов на множители"
+      ],
+      "answer": "−3/2; 3/2",
+      "solution": "(2y−3)(2y+3)=0. Из нулевого произведения (или извлечения квадратного корня) получаем указанные корни. Преобразования равносильны.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L496",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Алгоритм приведения к квадратному уравнению, факторизации и нулевого произведения явно разобран.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:4",
+      "section": 2,
+      "section_title": "Solving quadratic equations",
+      "number": "4",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-2, no. 4",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L399",
+      "statement": "Solve the following equations:\n$4x^{2}-16x-9=0$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Квадратные уравнения",
+        "Разложение многочленов на множители"
+      ],
+      "answer": "−1/2; 9/2",
+      "solution": "(2x+1)(2x−9)=0. Из нулевого произведения (или извлечения квадратного корня) получаем указанные корни. Преобразования равносильны.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L497",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Алгоритм приведения к квадратному уравнению, факторизации и нулевого произведения явно разобран.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:5",
+      "section": 2,
+      "section_title": "Solving quadratic equations",
+      "number": "5",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-2, no. 5",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L400",
+      "statement": "Solve the following equations:\n$4x^{2}-12x=-9$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Квадратные уравнения",
+        "Разложение многочленов на множители"
+      ],
+      "answer": "3/2",
+      "solution": "4x²−12x+9=(2x−3)²=0. Из нулевого произведения (или извлечения квадратного корня) получаем указанные корни. Преобразования равносильны.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L498",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Алгоритм приведения к квадратному уравнению, факторизации и нулевого произведения явно разобран.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:6",
+      "section": 2,
+      "section_title": "Solving quadratic equations",
+      "number": "6",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-2, no. 6",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L401",
+      "statement": "Solve the following equations:\n$20m+25{m}^{2}=0$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Квадратные уравнения",
+        "Разложение многочленов на множители"
+      ],
+      "answer": "0; −4/5",
+      "solution": "5m(4+5m)=0. Из нулевого произведения (или извлечения квадратного корня) получаем указанные корни. Преобразования равносильны.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L499",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Алгоритм приведения к квадратному уравнению, факторизации и нулевого произведения явно разобран.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:7",
+      "section": 2,
+      "section_title": "Solving quadratic equations",
+      "number": "7",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-2, no. 7",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L402",
+      "statement": "Solve the following equations:\n$2{x}^{2}-5x-12=0$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Квадратные уравнения",
+        "Разложение многочленов на множители"
+      ],
+      "answer": "4; −3/2",
+      "solution": "(2x+3)(x−4)=0. Из нулевого произведения (или извлечения квадратного корня) получаем указанные корни. Преобразования равносильны.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L500",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Алгоритм приведения к квадратному уравнению, факторизации и нулевого произведения явно разобран.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:8",
+      "section": 2,
+      "section_title": "Solving quadratic equations",
+      "number": "8",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-2, no. 8",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L403",
+      "statement": "Solve the following equations:\n$-75{x}^{2}+290x=240$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Квадратные уравнения",
+        "Разложение многочленов на множители"
+      ],
+      "answer": "6/5; 8/3",
+      "solution": "15x²−58x+48=(5x−6)(3x−8)=0. Из нулевого произведения (или извлечения квадратного корня) получаем указанные корни. Преобразования равносильны.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L501",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Алгоритм приведения к квадратному уравнению, факторизации и нулевого произведения явно разобран.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:9",
+      "section": 2,
+      "section_title": "Solving quadratic equations",
+      "number": "9",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-2, no. 9",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L404",
+      "statement": "Solve the following equations:\n$2x=\\frac{1}{3}{x}^{2}-3x+14\\frac{2}{3}$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Квадратные уравнения",
+        "Разложение многочленов на множители"
+      ],
+      "answer": "4; 11",
+      "solution": "Умножаем на 3 и переносим: x²−15x+44=(x−4)(x−11)=0. Из нулевого произведения (или извлечения квадратного корня) получаем указанные корни. Преобразования равносильны.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L502",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Алгоритм приведения к квадратному уравнению, факторизации и нулевого произведения явно разобран.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:10",
+      "section": 2,
+      "section_title": "Solving quadratic equations",
+      "number": "10",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-2, no. 10",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L405",
+      "statement": "Solve the following equations:\n${x}^{2}-4x=-4$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Квадратные уравнения",
+        "Разложение многочленов на множители"
+      ],
+      "answer": "2",
+      "solution": "(x−2)²=0. Из нулевого произведения (или извлечения квадратного корня) получаем указанные корни. Преобразования равносильны.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L503",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Алгоритм приведения к квадратному уравнению, факторизации и нулевого произведения явно разобран.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:11",
+      "section": 2,
+      "section_title": "Solving quadratic equations",
+      "number": "11",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-2, no. 11",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L406",
+      "statement": "Solve the following equations:\n$-{x}^{2}+4x-6=4{x}^{2}-14x+3$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Квадратные уравнения",
+        "Разложение многочленов на множители"
+      ],
+      "answer": "3/5; 3",
+      "solution": "5x²−18x+9=(5x−3)(x−3)=0. Из нулевого произведения (или извлечения квадратного корня) получаем указанные корни. Преобразования равносильны.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L504",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Алгоритм приведения к квадратному уравнению, факторизации и нулевого произведения явно разобран.",
+      "limitations": [
+        "В комментарии ключа иной коэффициент (−5x вместо −14x), однако ответ соответствует исходному уравнению."
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:12",
+      "section": 2,
+      "section_title": "Solving quadratic equations",
+      "number": "12",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-2, no. 12",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L407",
+      "statement": "Solve the following equations:\n${t}^{2}=3t$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Квадратные уравнения",
+        "Разложение многочленов на множители"
+      ],
+      "answer": "0; 3",
+      "solution": "t(t−3)=0. Из нулевого произведения (или извлечения квадратного корня) получаем указанные корни. Преобразования равносильны.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L505",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Алгоритм приведения к квадратному уравнению, факторизации и нулевого произведения явно разобран.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:13",
+      "section": 2,
+      "section_title": "Solving quadratic equations",
+      "number": "13",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-2, no. 13",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L408",
+      "statement": "Solve the following equations:\n${x}^{2}-10x=-25$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Квадратные уравнения",
+        "Разложение многочленов на множители"
+      ],
+      "answer": "5",
+      "solution": "(x−5)²=0. Из нулевого произведения (или извлечения квадратного корня) получаем указанные корни. Преобразования равносильны.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L506",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Алгоритм приведения к квадратному уравнению, факторизации и нулевого произведения явно разобран.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:14",
+      "section": 2,
+      "section_title": "Solving quadratic equations",
+      "number": "14",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-2, no. 14",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L409",
+      "statement": "Solve the following equations:\n${x}^{2}=18$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Квадратные уравнения",
+        "Разложение многочленов на множители"
+      ],
+      "answer": "−√18; √18",
+      "solution": "x²=18 ⇒ x=±√18. Из нулевого произведения (или извлечения квадратного корня) получаем указанные корни. Преобразования равносильны.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L507",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Алгоритм приведения к квадратному уравнению, факторизации и нулевого произведения явно разобран.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:15",
+      "section": 2,
+      "section_title": "Solving quadratic equations",
+      "number": "15",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-2, no. 15",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L410",
+      "statement": "Solve the following equations:\n${p}^{2}-6p=7$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Квадратные уравнения",
+        "Разложение многочленов на множители"
+      ],
+      "answer": "−1; 7",
+      "solution": "(p+1)(p−7)=0. Из нулевого произведения (или извлечения квадратного корня) получаем указанные корни. Преобразования равносильны.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L508",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Алгоритм приведения к квадратному уравнению, факторизации и нулевого произведения явно разобран.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:16",
+      "section": 2,
+      "section_title": "Solving quadratic equations",
+      "number": "16",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-2, no. 16",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L411",
+      "statement": "Solve the following equations:\n$4{x}^{2}-17x-77=0$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Квадратные уравнения",
+        "Разложение многочленов на множители"
+      ],
+      "answer": "7; −11/4",
+      "solution": "(4x+11)(x−7)=0. Из нулевого произведения (или извлечения квадратного корня) получаем указанные корни. Преобразования равносильны.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L509",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Алгоритм приведения к квадратному уравнению, факторизации и нулевого произведения явно разобран.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:17",
+      "section": 2,
+      "section_title": "Solving quadratic equations",
+      "number": "17",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-2, no. 17",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L412",
+      "statement": "Solve the following equations:\n$14{x}^{2}+5x=6$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Квадратные уравнения",
+        "Разложение многочленов на множители"
+      ],
+      "answer": "1/2; −6/7",
+      "solution": "14x²+5x−6=(2x−1)(7x+6)=0. Из нулевого произведения (или извлечения квадратного корня) получаем указанные корни. Преобразования равносильны.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L510",
+      "solution_status": "disputed",
+      "difficulty": 1,
+      "difficulty_basis": "Алгоритм приведения к квадратному уравнению, факторизации и нулевого произведения явно разобран.",
+      "limitations": [
+        "Ключ: 3/7 и −1/2; подстановка не даёт ноль."
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:18",
+      "section": 2,
+      "section_title": "Solving quadratic equations",
+      "number": "18",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-2, no. 18",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L413",
+      "statement": "Solve the following equations:\n$2{x}^{2}-2x=12$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Квадратные уравнения",
+        "Разложение многочленов на множители"
+      ],
+      "answer": "−2; 3",
+      "solution": "Делим на 2: x²−x−6=(x+2)(x−3)=0. Из нулевого произведения (или извлечения квадратного корня) получаем указанные корни. Преобразования равносильны.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L511",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Алгоритм приведения к квадратному уравнению, факторизации и нулевого произведения явно разобран.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:19",
+      "section": 2,
+      "section_title": "Solving quadratic equations",
+      "number": "19",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-2, no. 19",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L414",
+      "statement": "Solve the following equations:\n$\\dfrac{a+1}{3a-4}+\\dfrac{9}{2a+5}+\\dfrac{2a+3}{2a+5}=0$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Квадратные уравнения",
+        "Разложение многочленов на множители",
+        "Дробно-рациональные уравнения",
+        "Область допустимых значений"
+      ],
+      "answer": "1; −43/8",
+      "solution": "a≠4/3,−5/2. Объединяем вторую и третью дроби: (2a+12)/(2a+5). Умножаем на (3a−4)(2a+5): (a+1)(2a+5)+(2a+12)(3a−4)=0. Получаем 8a²+35a−43=(a−1)(8a+43)=0; оба корня допустимы.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L513",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Сочетать сложение дробей, ОДЗ и факторизацию квадратного уравнения, а не только применить разобранный алгоритм к готовому многочлену.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:20",
+      "section": 2,
+      "section_title": "Solving quadratic equations",
+      "number": "20",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-2, no. 20",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L415",
+      "statement": "Solve the following equations:\n$\\dfrac{3}{9a^2-3a+1}-\\dfrac{3a+4}{27a^3+1} =\\dfrac{1}{9a^2-1}$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Квадратные уравнения",
+        "Разложение многочленов на множители",
+        "Дробно-рациональные уравнения",
+        "Область допустимых значений"
+      ],
+      "answer": "0; 2/3",
+      "solution": "Q=9a²−3a+1>0 (дискриминант −27). 27a³+1=(3a+1)Q; 9a²−1=(3a−1)(3a+1); a≠±1/3. Левая часть равна (6a−1)/((3a+1)Q). Умножаем на допустимые знаменатели: (6a−1)(3a−1)=Q ⇒ 9a²−6a=3a(3a−2)=0. Оба корня допустимы.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L514",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Распознать разложение суммы кубов и разности квадратов, выбрать общий знаменатель и контролировать ОДЗ перед квадратным уравнением.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_3:1",
+      "section": 3,
+      "section_title": "Solving simultaneous equations",
+      "number": "1",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-3, no. 1",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L767-L773",
+      "statement": "Solve for $x$ and $y$:\n(a) $3x-14y=0$ and $x-4y+1=0$\n(b) $x+y=8$ and $3x + 2y = 21$\n(c) $y=2x+1$ and $x + 2y + 3 = 0$\n(d) $\\frac{a}{2}+b=4$ and $\\frac{a}{4} -\\frac{b}{4}=1$\n(e) $\\frac{1}{x}+\\frac{1}{y}=3$ and $\\frac{1}{x}-\\frac{1}{y}=11$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Системы линейных уравнений",
+        "Дробно-рациональные уравнения",
+        "Область допустимых значений",
+        "Замена переменных"
+      ],
+      "answer": "(a) x=−7; y=−3/2\n(b) x=5; y=3\n(c) x=−1; y=−1\n(d) a=16/3; b=4/3\n(e) x=1/7; y=−1/4",
+      "solution": "(a) x=4y−1; 3(4y−1)−14y=0 ⇒ −2y=3 ⇒ y=−3/2, x=−7.\n\n(b) y=8−x; 3x+2(8−x)=21 ⇒ x=5, y=3.\n\n(c) x+2(2x+1)+3=0 ⇒ 5x=−5 ⇒ x=−1, y=−1.\n\n(d) Умножаем первое уравнение на 2, второе на 4: a+2b=8, a−b=4. Вычитание даёт 3b=4, затем a=16/3.\n\n(e) x,y≠0. Вводим u=1/x, v=1/y: u+v=3, u−v=11. Складываем: u=7, v=−4. Возвращаемся: x=1/7, y=−1/4. Проверка: 7−4=3, 7+4=11.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L526-L530",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Максимум обязательных подпунктов: e: Адаптировать методы линейных систем: самостоятельно ввести обратные переменные, решить систему и восстановить допустимые значения.",
+      "parts": [
+        {
+          "part_id": "a",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-3, no. 1 (a)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L769",
+          "statement": "$3x-14y=0$ and $x-4y+1=0$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Системы линейных уравнений"
+          ],
+          "answer": "x=−7; y=−3/2",
+          "solution": "x=4y−1; 3(4y−1)−14y=0 ⇒ −2y=3 ⇒ y=−3/2, x=−7.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L526",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Методы подстановки и исключения подробно разобраны в разделе.",
+          "limitations": []
+        },
+        {
+          "part_id": "b",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-3, no. 1 (b)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L770",
+          "statement": "$x+y=8$ and $3x + 2y = 21$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Системы линейных уравнений"
+          ],
+          "answer": "x=5; y=3",
+          "solution": "y=8−x; 3x+2(8−x)=21 ⇒ x=5, y=3.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L527",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Методы подстановки и исключения подробно разобраны в разделе.",
+          "limitations": []
+        },
+        {
+          "part_id": "c",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-3, no. 1 (c)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L771",
+          "statement": "$y=2x+1$ and $x + 2y + 3 = 0$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Системы линейных уравнений"
+          ],
+          "answer": "x=−1; y=−1",
+          "solution": "x+2(2x+1)+3=0 ⇒ 5x=−5 ⇒ x=−1, y=−1.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L528",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Методы подстановки и исключения подробно разобраны в разделе.",
+          "limitations": []
+        },
+        {
+          "part_id": "d",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-3, no. 1 (d)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L772",
+          "statement": "$\\frac{a}{2}+b=4$ and $\\frac{a}{4} -\\frac{b}{4}=1$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Системы линейных уравнений"
+          ],
+          "answer": "a=16/3; b=4/3",
+          "solution": "Умножаем первое уравнение на 2, второе на 4: a+2b=8, a−b=4. Вычитание даёт 3b=4, затем a=16/3.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L529",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Методы подстановки и исключения подробно разобраны в разделе.",
+          "limitations": []
+        },
+        {
+          "part_id": "e",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-3, no. 1 (e)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L773",
+          "statement": "$\\frac{1}{x}+\\frac{1}{y}=3$ and $\\frac{1}{x}-\\frac{1}{y}=11$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Системы линейных уравнений",
+            "Дробно-рациональные уравнения",
+            "Область допустимых значений",
+            "Замена переменных"
+          ],
+          "answer": "x=1/7; y=−1/4",
+          "solution": "x,y≠0. Вводим u=1/x, v=1/y: u+v=3, u−v=11. Складываем: u=7, v=−4. Возвращаемся: x=1/7, y=−1/4. Проверка: 7−4=3, 7+4=11.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L530",
+          "solution_status": "verified_against_author",
+          "difficulty": 2,
+          "difficulty_basis": "Адаптировать методы линейных систем: самостоятельно ввести обратные переменные, решить систему и восстановить допустимые значения.",
+          "limitations": []
+        }
+      ],
+      "limitations": [
+        "(d) использует a,b вместо x,y в общей инструкции; решены именно переменные исходных уравнений."
+      ]
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_3:2",
+      "section": 3,
+      "section_title": "Solving simultaneous equations",
+      "number": "2",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-3, no. 2",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L776-L782",
+      "statement": "Solve graphically and check your answer algebraically:\n(a) $x+2y=1$ and $\\frac{x}{3} + \\frac{y}{2} = 1$\n(b) $5= x+y$ and $x = y-2$\n(c) $3x - 2y = 0$ and $x - 4y + 1 = 0$\n(d) $\\frac{x}{4}=\\frac{y}{2}-1$ and $\\frac{y}{4}+\\frac{x}{2}=1$\n(e) $2x+y=5$ and $3x-2y=4$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Системы линейных уравнений",
+        "Графическое решение систем",
+        "Линейные функции"
+      ],
+      "answer": "(a) x=9; y=−4\n(b) x=3/2; y=7/2\n(c) x=1/5; y=3/10\n(d) x=4/5; y=12/5\n(e) x=2; y=1",
+      "solution": "(a) Построить y=(1−x)/2 через (1,0),(−1,1) и y=2−2x/3 через (0,2),(3,0). Пересечение (9,−4). Алгебраически: 3x+6y=3, 2x+3y=6; удвоить второе и вычесть первое: x=9, y=−4.\n\n(b) Построить y=5−x через (0,5),(5,0) и y=x+2 через (0,2),(−2,0). Пересечение (3/2,7/2). Проверка: 5−x=x+2 ⇒ 2x=3, y=7/2.\n\n(c) Построить y=3x/2 через (0,0),(2,3) и y=(x+1)/4 через (−1,0),(3,1). Пересечение (1/5,3/10). Алгебраически: 6x=x+1 ⇒ x=1/5, y=3/10.\n\n(d) Построить y=x/2+2 через (0,2),(2,3) и y=4−2x через (0,4),(2,0). Пересечение (4/5,12/5). Проверка: x/2+2=4−2x ⇒ 5x/2=2, x=4/5, y=12/5.\n\n(e) Построить y=5−2x через (0,5),(2,1) и y=(3x−4)/2 через (0,−2),(2,1). Проверка: 10−4x=3x−4 ⇒ 7x=14, x=2, y=1.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L537-L620",
+      "solution_status": "disputed",
+      "difficulty": 1,
+      "difficulty_basis": "Построение двух прямых и алгебраическая проверка даны как образец.",
+      "parts": [
+        {
+          "part_id": "a",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-3, no. 2 (a)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L778",
+          "statement": "$x+2y=1$ and $\\frac{x}{3} + \\frac{y}{2} = 1$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Системы линейных уравнений",
+            "Графическое решение систем",
+            "Линейные функции"
+          ],
+          "answer": "x=9; y=−4",
+          "solution": "Построить y=(1−x)/2 через (1,0),(−1,1) и y=2−2x/3 через (0,2),(3,0). Пересечение (9,−4). Алгебраически: 3x+6y=3, 2x+3y=6; удвоить второе и вычесть первое: x=9, y=−4.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L537",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Построение двух прямых и алгебраическая проверка даны как образец.",
+          "limitations": []
+        },
+        {
+          "part_id": "b",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-3, no. 2 (b)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L779",
+          "statement": "$5= x+y$ and $x = y-2$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Системы линейных уравнений",
+            "Графическое решение систем",
+            "Линейные функции"
+          ],
+          "answer": "x=3/2; y=7/2",
+          "solution": "Построить y=5−x через (0,5),(5,0) и y=x+2 через (0,2),(−2,0). Пересечение (3/2,7/2). Проверка: 5−x=x+2 ⇒ 2x=3, y=7/2.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L559",
+          "solution_status": "disputed",
+          "difficulty": 1,
+          "difficulty_basis": "Построение двух прямых и алгебраическая проверка даны как образец.",
+          "limitations": [
+            "Ключ меняет координаты местами: x=7/2, y=3/2; его график соответствует другому уравнению."
+          ]
+        },
+        {
+          "part_id": "c",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-3, no. 2 (c)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L780",
+          "statement": "$3x - 2y = 0$ and $x - 4y + 1 = 0$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Системы линейных уравнений",
+            "Графическое решение систем",
+            "Линейные функции"
+          ],
+          "answer": "x=1/5; y=3/10",
+          "solution": "Построить y=3x/2 через (0,0),(2,3) и y=(x+1)/4 через (−1,0),(3,1). Пересечение (1/5,3/10). Алгебраически: 6x=x+1 ⇒ x=1/5, y=3/10.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L579",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Построение двух прямых и алгебраическая проверка даны как образец.",
+          "limitations": []
+        },
+        {
+          "part_id": "d",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-3, no. 2 (d)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L781",
+          "statement": "$\\frac{x}{4}=\\frac{y}{2}-1$ and $\\frac{y}{4}+\\frac{x}{2}=1$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Системы линейных уравнений",
+            "Графическое решение систем",
+            "Линейные функции"
+          ],
+          "answer": "x=4/5; y=12/5",
+          "solution": "Построить y=x/2+2 через (0,2),(2,3) и y=4−2x через (0,4),(2,0). Пересечение (4/5,12/5). Проверка: x/2+2=4−2x ⇒ 5x/2=2, x=4/5, y=12/5.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L599",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Построение двух прямых и алгебраическая проверка даны как образец.",
+          "limitations": []
+        },
+        {
+          "part_id": "e",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-3, no. 2 (e)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L782",
+          "statement": "$2x+y=5$ and $3x-2y=4$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Системы линейных уравнений",
+            "Графическое решение систем",
+            "Линейные функции"
+          ],
+          "answer": "x=2; y=1",
+          "solution": "Построить y=5−2x через (0,5),(2,1) и y=(3x−4)/2 через (0,−2),(2,1). Проверка: 10−4x=3x−4 ⇒ 7x=14, x=2, y=1.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L620",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Построение двух прямых и алгебраическая проверка даны как образец.",
+          "limitations": [
+            "Ответ совпадает, подписи авторского кода рисунка содержат ошибки. Собственные уравнения прямых восстановлены из условия; рисунок не рендерился."
+          ]
+        }
+      ],
+      "limitations": [
+        "Графические решения описаны точками построения и пересечения; авторские рисунки не рендерились. Спорный (b) исключает целую задачу.",
+        "(b) Ключ меняет координаты местами: x=7/2, y=3/2; его график соответствует другому уравнению.",
+        "(e) Ответ совпадает, подписи авторского кода рисунка содержат ошибки. Собственные уравнения прямых восстановлены из условия; рисунок не рендерился."
       ]
     }
   ]

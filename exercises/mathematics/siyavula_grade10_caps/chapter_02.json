@@ -14,16 +14,19 @@
   "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex",
   "coverage": {
     "status": "partial",
-    "map_ref": "5fad7319dc230829463ee984afb03f1f55c0f8de",
+    "map_ref": "7b12be8338074083cd729d68165a96a128e2e739",
     "selection": "verified L2–L3 originals from the reviewed partial chapter; all obligatory parts retained",
     "review_ref": "reviews/school-siyavula-grade10-ch02-review.md",
     "review_index": "reviews/school-siyavula-grade10-ch02-index.json",
     "counts": {
-      "exercises": 5,
-      "parts": 5,
+      "exercises": 9,
+      "parts": 10,
       "L1": 0,
-      "L2": 5,
-      "L3": 0
+      "L2": 9,
+      "L3": 0,
+      "verified": 9,
+      "disputed": 0,
+      "eligible_l2_l3": 9
     },
     "excluded": [
       {
@@ -61,13 +64,204 @@
       {
         "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_4:12",
         "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:1",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:2",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:3",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:4",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:5",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:6",
+        "reason": "disputed"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:7",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:8",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:9",
+        "reason": "disputed"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:10",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:11",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:12",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:13",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:14",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:15",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:16",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:17",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:18",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:19",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:20",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:21",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:22",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:23",
+        "reason": "disputed"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:24",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:25",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:26",
+        "reason": "disputed"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:27",
+        "reason": "disputed"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:28",
+        "reason": "disputed"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:29",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:1",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:2",
+        "reason": "disputed"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:3",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:4",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:5",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:6",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:7",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:8",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:9",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:10",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:11",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:12",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:13",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:14",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:15",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:16",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:17",
+        "reason": "disputed"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:18",
+        "reason": "L1"
+      },
+      {
+        "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_3:2",
+        "reason": "disputed"
       }
     ]
   },
   "limitations": [
-    "Частичная адресная выборка главы 2; не полная инвентаризация главы и не активный учебник. Полный индекс, включая L1 и спорный № 11, сохранён в reviews как материал ревью, не второй обнаруживаемый банк.",
-    "Оригиналы L2 сверены с авторским ключом того же снимка, решения составлены самостоятельно. Независимая экспертиза не выполнена. Нумерация только по закреплённой версии исходников CAPS LaTeX.",
-    "Проверены структура, категории, отсутствие коллизий и соответствие исходному индексу. Штатные Python-валидаторы и реальный экспорт LS не запускались."
+    "Адресная выборка проверенных оригиналов L2–L3, не полная глава и не активный учебник. Полный индекс сохранён в reviews; L1 и спорные оригиналы исключены из обнаруживаемого банка.",
+    "Сверка с ключом закреплённой версии LaTeX, независимой рецензии нет. Структура и ведомость проверены программно; штатный CI отдельно."
   ],
   "exercises": [
     {
@@ -321,6 +515,228 @@
       ],
       "limitations": [
         "Ключ (d) содержит также путь второго участника; ответ на заданный вопрос — 8 км."
+      ]
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_1:30",
+      "section": 1,
+      "section_title": "Solving linear equations",
+      "number": "30",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-1, no. 30",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L264",
+      "statement": "Solve the following equations (assume all denominators are non-zero):\n$\\frac{3}{2x^2}+\\frac{4}{3x}-\\frac{5}{6x}=0$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Линейные уравнения",
+        "Равносильные преобразования",
+        "Дробно-рациональные уравнения",
+        "Область допустимых значений"
+      ],
+      "answer": "−3",
+      "solution": "x≠0; умножаем на 6x²: 9+8x−5x=0 ⇒ x=−3, допустимо.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L484",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Выбрать общий знаменатель с разными степенями переменной, сохранить ОДЗ и свести внешне нелинейное уравнение к линейному. Образцы дают устранение одного переменного знаменателя или постоянных знаменателей.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:19",
+      "section": 2,
+      "section_title": "Solving quadratic equations",
+      "number": "19",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-2, no. 19",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L414",
+      "statement": "Solve the following equations:\n$\\dfrac{a+1}{3a-4}+\\dfrac{9}{2a+5}+\\dfrac{2a+3}{2a+5}=0$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Квадратные уравнения",
+        "Разложение многочленов на множители",
+        "Дробно-рациональные уравнения",
+        "Область допустимых значений"
+      ],
+      "answer": "1; −43/8",
+      "solution": "a≠4/3,−5/2. Объединяем вторую и третью дроби: (2a+12)/(2a+5). Умножаем на (3a−4)(2a+5): (a+1)(2a+5)+(2a+12)(3a−4)=0. Получаем 8a²+35a−43=(a−1)(8a+43)=0; оба корня допустимы.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L513",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Сочетать сложение дробей, ОДЗ и факторизацию квадратного уравнения, а не только применить разобранный алгоритм к готовому многочлену.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_2:20",
+      "section": 2,
+      "section_title": "Solving quadratic equations",
+      "number": "20",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-2, no. 20",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L415",
+      "statement": "Solve the following equations:\n$\\dfrac{3}{9a^2-3a+1}-\\dfrac{3a+4}{27a^3+1} =\\dfrac{1}{9a^2-1}$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Квадратные уравнения",
+        "Разложение многочленов на множители",
+        "Дробно-рациональные уравнения",
+        "Область допустимых значений"
+      ],
+      "answer": "0; 2/3",
+      "solution": "Q=9a²−3a+1>0 (дискриминант −27). 27a³+1=(3a+1)Q; 9a²−1=(3a−1)(3a+1); a≠±1/3. Левая часть равна (6a−1)/((3a+1)Q). Умножаем на допустимые знаменатели: (6a−1)(3a−1)=Q ⇒ 9a²−6a=3a(3a−2)=0. Оба корня допустимы.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L514",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Распознать разложение суммы кубов и разности квадратов, выбрать общий знаменатель и контролировать ОДЗ перед квадратным уравнением.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_02:exercise_2_3:1",
+      "section": 3,
+      "section_title": "Solving simultaneous equations",
+      "number": "1",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-3, no. 1",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L767-L773",
+      "statement": "Solve for $x$ and $y$:\n(a) $3x-14y=0$ and $x-4y+1=0$\n(b) $x+y=8$ and $3x + 2y = 21$\n(c) $y=2x+1$ and $x + 2y + 3 = 0$\n(d) $\\frac{a}{2}+b=4$ and $\\frac{a}{4} -\\frac{b}{4}=1$\n(e) $\\frac{1}{x}+\\frac{1}{y}=3$ and $\\frac{1}{x}-\\frac{1}{y}=11$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Системы линейных уравнений",
+        "Дробно-рациональные уравнения",
+        "Область допустимых значений",
+        "Замена переменных"
+      ],
+      "answer": "(a) x=−7; y=−3/2\n(b) x=5; y=3\n(c) x=−1; y=−1\n(d) a=16/3; b=4/3\n(e) x=1/7; y=−1/4",
+      "solution": "(a) x=4y−1; 3(4y−1)−14y=0 ⇒ −2y=3 ⇒ y=−3/2, x=−7.\n\n(b) y=8−x; 3x+2(8−x)=21 ⇒ x=5, y=3.\n\n(c) x+2(2x+1)+3=0 ⇒ 5x=−5 ⇒ x=−1, y=−1.\n\n(d) Умножаем первое уравнение на 2, второе на 4: a+2b=8, a−b=4. Вычитание даёт 3b=4, затем a=16/3.\n\n(e) x,y≠0. Вводим u=1/x, v=1/y: u+v=3, u−v=11. Складываем: u=7, v=−4. Возвращаемся: x=1/7, y=−1/4. Проверка: 7−4=3, 7+4=11.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L526-L530",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Максимум обязательных подпунктов: e: Адаптировать методы линейных систем: самостоятельно ввести обратные переменные, решить систему и восстановить допустимые значения.",
+      "parts": [
+        {
+          "part_id": "a",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-3, no. 1 (a)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L769",
+          "statement": "$3x-14y=0$ and $x-4y+1=0$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Системы линейных уравнений"
+          ],
+          "answer": "x=−7; y=−3/2",
+          "solution": "x=4y−1; 3(4y−1)−14y=0 ⇒ −2y=3 ⇒ y=−3/2, x=−7.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L526",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Методы подстановки и исключения подробно разобраны в разделе.",
+          "limitations": []
+        },
+        {
+          "part_id": "b",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-3, no. 1 (b)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L770",
+          "statement": "$x+y=8$ and $3x + 2y = 21$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Системы линейных уравнений"
+          ],
+          "answer": "x=5; y=3",
+          "solution": "y=8−x; 3x+2(8−x)=21 ⇒ x=5, y=3.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L527",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Методы подстановки и исключения подробно разобраны в разделе.",
+          "limitations": []
+        },
+        {
+          "part_id": "c",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-3, no. 1 (c)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L771",
+          "statement": "$y=2x+1$ and $x + 2y + 3 = 0$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Системы линейных уравнений"
+          ],
+          "answer": "x=−1; y=−1",
+          "solution": "x+2(2x+1)+3=0 ⇒ 5x=−5 ⇒ x=−1, y=−1.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L528",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Методы подстановки и исключения подробно разобраны в разделе.",
+          "limitations": []
+        },
+        {
+          "part_id": "d",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-3, no. 1 (d)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L772",
+          "statement": "$\\frac{a}{2}+b=4$ and $\\frac{a}{4} -\\frac{b}{4}=1$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Системы линейных уравнений"
+          ],
+          "answer": "a=16/3; b=4/3",
+          "solution": "Умножаем первое уравнение на 2, второе на 4: a+2b=8, a−b=4. Вычитание даёт 3b=4, затем a=16/3.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L529",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Методы подстановки и исключения подробно разобраны в разделе.",
+          "limitations": []
+        },
+        {
+          "part_id": "e",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 2, Exercise 2-3, no. 1 (e)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex#L773",
+          "statement": "$\\frac{1}{x}+\\frac{1}{y}=3$ and $\\frac{1}{x}-\\frac{1}{y}=11$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Системы линейных уравнений",
+            "Дробно-рациональные уравнения",
+            "Область допустимых значений",
+            "Замена переменных"
+          ],
+          "answer": "x=1/7; y=−1/4",
+          "solution": "x,y≠0. Вводим u=1/x, v=1/y: u+v=3, u−v=11. Складываем: u=7, v=−4. Возвращаемся: x=1/7, y=−1/4. Проверка: 7−4=3, 7+4=11.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L530",
+          "solution_status": "verified_against_author",
+          "difficulty": 2,
+          "difficulty_basis": "Адаптировать методы линейных систем: самостоятельно ввести обратные переменные, решить систему и восстановить допустимые значения.",
+          "limitations": []
+        }
+      ],
+      "limitations": [
+        "(d) использует a,b вместо x,y в общей инструкции; решены именно переменные исходных уравнений."
       ]
     }
   ]

@@ -1,0 +1,738 @@
+{
+  "schema_version": 1,
+  "source_id": "siyavula_grade10_caps",
+  "title": "Everything Maths Grade 10 (CAPS)",
+  "author": "Siyavula and volunteers",
+  "edition": "English CAPS LaTeX source snapshot a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c (not the renumbered current web edition)",
+  "chapter": 3,
+  "chapter_title": "Exponentials",
+  "language": "en",
+  "solution_language": "ru",
+  "license": "CC BY 3.0 Unported",
+  "license_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/license.txt",
+  "attribution": "Everything Maths Grade 10 by Siyavula and volunteers, CC BY 3.0; original statements from https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L1. LaTeX whitespace normalized; independent Russian solutions.",
+  "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L1",
+  "coverage": {
+    "status": "partial",
+    "map_ref": "7b12be8338074083cd729d68165a96a128e2e739",
+    "blocks": [
+      {
+        "section": "3-1 Laws of exponents",
+        "status": "deferred"
+      },
+      {
+        "section": "3-2 Rational exponents",
+        "status": "deferred"
+      },
+      {
+        "section": "3-3 Exponential equations",
+        "status": "complete_block",
+        "source_lines": [
+          554,
+          584
+        ],
+        "expected_numbers": [
+          1,
+          2
+        ]
+      },
+      {
+        "section": "End of chapter exercises",
+        "status": "partial",
+        "included_numbers": [
+          2
+        ],
+        "deferred_numbers": [
+          1
+        ],
+        "source_lines": [
+          607,
+          656
+        ]
+      }
+    ],
+    "counts": {
+      "exercises": 3,
+      "parts": 27,
+      "L1": 1,
+      "L2": 2,
+      "L3": 0,
+      "verified": 3,
+      "disputed": 0,
+      "eligible_l2_l3": 2
+    },
+    "eligible_l2_l3": [
+      "siyavula_grade10_caps:chapter_03:exercise_3_3:1",
+      "siyavula_grade10_caps:chapter_03:end:2"
+    ],
+    "inventory_ref": "school-siyavula-grade10-ch03-inventory.json"
+  },
+  "limitations": [
+    "Частичный индекс: 3-3 целиком и итоговый № 2. Остальные блоки не индексированы; повторы итогового № 1 с 3-1 требуют сверки.",
+    "Ответы сверены с авторским ключом того же снимка. Самостоятельные решения, без независимой рецензии."
+  ],
+  "exercises": [
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_03:exercise_3_3:1",
+      "section": 3,
+      "section_title": "Exponential equations",
+      "number": "1",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, Exercise 3-3, no. 1",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L556-L573",
+      "statement": "Solve for the variable:\n(a) $ 2^{x+5} = 32 $\n(b) $ 5^{2x+2} = \\frac{1}{125} $\n(c) $ 64^{y+1} = 16^{2y+5} $\n(d) $ 3^{9x-2} = 27 $\n(e) $ 81^{k+2} = 27^{k+4} $\n(f) $ 25^{(1-2x)}-5^4 = 0 $\n(g) $ 27^x \\times 9^{x-2} = 1 $\n(h) $ 2^t + 2^{t+2} = 40 $\n(i) $ 2 \\times 5^{2-x} = 5+ 5^x $\n(j) $ 9^m + 3^{3-2m} = 28 $\n(k) $ y - 2y^{\\frac{1}{2}} + 1 = 0 $\n(l) $4^{x+3} = 0,5$\n(m) $2^a = 0,125$\n(n) $10^x = 0,001$\n(o) $2^{x^2-2x-3} = 1$",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Показательные уравнения",
+        "Свойства степеней",
+        "Иррациональные уравнения",
+        "Рациональные показатели"
+      ],
+      "answer": "(a) 0\n(b) −5/2\n(c) −7\n(d) 5/9\n(e) 4\n(f) −1/2\n(g) 4/5\n(h) 3\n(i) 1\n(j) 0; 3/2\n(k) 1\n(l) −7/2\n(m) −3\n(n) −3\n(o) −1; 3",
+      "solution": "(a) 2^(x+5)=2^5 ⇒ x+5=5 ⇒ x=0.\n\n(b) 5^(2x+2)=5^(−3) ⇒ 2x+2=−3 ⇒ x=−5/2.\n\n(c) 2^[6(y+1)]=2^[4(2y+5)] ⇒ 6y+6=8y+20 ⇒ y=−7.\n\n(d) 3^(9x−2)=3³ ⇒ 9x=5 ⇒ x=5/9.\n\n(e) 3^[4(k+2)]=3^[3(k+4)] ⇒ 4k+8=3k+12 ⇒ k=4.\n\n(f) 5^[2(1−2x)]=5⁴ ⇒ 2−4x=4 ⇒ x=−1/2.\n\n(g) 3^[3x+2(x−2)]=3⁰ ⇒ 5x−4=0 ⇒ x=4/5.\n\n(h) 2^t(1+4)=40 ⇒ 2^t=8=2³ ⇒ t=3.\n\n(i) u=5^x>0. Тогда 50/u=5+u ⇒ u²+5u−50=(u−5)(u+10)=0. Только u=5>0, значит x=1. Проверка: 2·5=5+5.\n\n(j) u=3^(2m)>0. Тогда u+27/u=28 ⇒ (u−1)(u−27)=0. Оба корня положительны. 3^(2m)=1 даёт m=0; 3^(2m)=27 даёт m=3/2.\n\n(k) y≥0, u=√y≥0. (u−1)²=0 ⇒ u=1 ⇒ y=1.\n\n(l) 2^[2(x+3)]=2^(−1) ⇒ 2x+6=−1 ⇒ x=−7/2.\n\n(m) 0,125=1/8=2^(−3) ⇒ a=−3.\n\n(n) 0,001=10^(−3) ⇒ x=−3.\n\n(o) 2^(x²−2x−3)=2⁰ ⇒ (x+1)(x−3)=0 ⇒ x=−1 или 3.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L803-L817",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Максимум обязательных подпунктов: i: Выбрать положительную замену, в которой отрицательный показатель превращается в обратную величину, исключить отрицательный корень. j: Распознать взаимно обратные степени при разных базах, свести к квадратному уравнению и восстановить обе ветви.",
+      "parts": [
+        {
+          "part_id": "a",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, Exercise 3-3, no. 1 (a)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L559",
+          "statement": "$ 2^{x+5} = 32 $",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Показательные уравнения",
+            "Свойства степеней"
+          ],
+          "answer": "0",
+          "solution": "2^(x+5)=2^5 ⇒ x+5=5 ⇒ x=0.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L803",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение преобразования к общему основанию, вынесения общего множителя или замены из образцов.",
+          "limitations": []
+        },
+        {
+          "part_id": "b",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, Exercise 3-3, no. 1 (b)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L560",
+          "statement": "$ 5^{2x+2} = \\frac{1}{125} $",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Показательные уравнения",
+            "Свойства степеней"
+          ],
+          "answer": "−5/2",
+          "solution": "5^(2x+2)=5^(−3) ⇒ 2x+2=−3 ⇒ x=−5/2.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L804",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение преобразования к общему основанию, вынесения общего множителя или замены из образцов.",
+          "limitations": []
+        },
+        {
+          "part_id": "c",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, Exercise 3-3, no. 1 (c)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L561",
+          "statement": "$ 64^{y+1} = 16^{2y+5} $",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Показательные уравнения",
+            "Свойства степеней"
+          ],
+          "answer": "−7",
+          "solution": "2^[6(y+1)]=2^[4(2y+5)] ⇒ 6y+6=8y+20 ⇒ y=−7.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L805",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение преобразования к общему основанию, вынесения общего множителя или замены из образцов.",
+          "limitations": []
+        },
+        {
+          "part_id": "d",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, Exercise 3-3, no. 1 (d)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L562",
+          "statement": "$ 3^{9x-2} = 27 $",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Показательные уравнения",
+            "Свойства степеней"
+          ],
+          "answer": "5/9",
+          "solution": "3^(9x−2)=3³ ⇒ 9x=5 ⇒ x=5/9.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L806",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение преобразования к общему основанию, вынесения общего множителя или замены из образцов.",
+          "limitations": []
+        },
+        {
+          "part_id": "e",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, Exercise 3-3, no. 1 (e)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L563",
+          "statement": "$ 81^{k+2} = 27^{k+4} $",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Показательные уравнения",
+            "Свойства степеней"
+          ],
+          "answer": "4",
+          "solution": "3^[4(k+2)]=3^[3(k+4)] ⇒ 4k+8=3k+12 ⇒ k=4.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L807",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение преобразования к общему основанию, вынесения общего множителя или замены из образцов.",
+          "limitations": []
+        },
+        {
+          "part_id": "f",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, Exercise 3-3, no. 1 (f)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L564",
+          "statement": "$ 25^{(1-2x)}-5^4 = 0 $",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Показательные уравнения",
+            "Свойства степеней"
+          ],
+          "answer": "−1/2",
+          "solution": "5^[2(1−2x)]=5⁴ ⇒ 2−4x=4 ⇒ x=−1/2.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L808",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение преобразования к общему основанию, вынесения общего множителя или замены из образцов.",
+          "limitations": []
+        },
+        {
+          "part_id": "g",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, Exercise 3-3, no. 1 (g)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L565",
+          "statement": "$ 27^x \\times 9^{x-2} = 1 $",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Показательные уравнения",
+            "Свойства степеней"
+          ],
+          "answer": "4/5",
+          "solution": "3^[3x+2(x−2)]=3⁰ ⇒ 5x−4=0 ⇒ x=4/5.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L809",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение преобразования к общему основанию, вынесения общего множителя или замены из образцов.",
+          "limitations": []
+        },
+        {
+          "part_id": "h",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, Exercise 3-3, no. 1 (h)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L566",
+          "statement": "$ 2^t + 2^{t+2} = 40 $",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Показательные уравнения",
+            "Свойства степеней"
+          ],
+          "answer": "3",
+          "solution": "2^t(1+4)=40 ⇒ 2^t=8=2³ ⇒ t=3.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L810",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение преобразования к общему основанию, вынесения общего множителя или замены из образцов.",
+          "limitations": []
+        },
+        {
+          "part_id": "i",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, Exercise 3-3, no. 1 (i)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L567",
+          "statement": "$ 2 \\times 5^{2-x} = 5+ 5^x $",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Показательные уравнения",
+            "Свойства степеней"
+          ],
+          "answer": "1",
+          "solution": "u=5^x>0. Тогда 50/u=5+u ⇒ u²+5u−50=(u−5)(u+10)=0. Только u=5>0, значит x=1. Проверка: 2·5=5+5.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L811",
+          "solution_status": "verified_against_author",
+          "difficulty": 2,
+          "difficulty_basis": "Выбрать положительную замену, в которой отрицательный показатель превращается в обратную величину, исключить отрицательный корень.",
+          "limitations": []
+        },
+        {
+          "part_id": "j",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, Exercise 3-3, no. 1 (j)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L568",
+          "statement": "$ 9^m + 3^{3-2m} = 28 $",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Показательные уравнения",
+            "Свойства степеней"
+          ],
+          "answer": "0; 3/2",
+          "solution": "u=3^(2m)>0. Тогда u+27/u=28 ⇒ (u−1)(u−27)=0. Оба корня положительны. 3^(2m)=1 даёт m=0; 3^(2m)=27 даёт m=3/2.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L812",
+          "solution_status": "verified_against_author",
+          "difficulty": 2,
+          "difficulty_basis": "Распознать взаимно обратные степени при разных базах, свести к квадратному уравнению и восстановить обе ветви.",
+          "limitations": []
+        },
+        {
+          "part_id": "k",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, Exercise 3-3, no. 1 (k)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L569",
+          "statement": "$ y - 2y^{\\frac{1}{2}} + 1 = 0 $",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Иррациональные уравнения",
+            "Рациональные показатели"
+          ],
+          "answer": "1",
+          "solution": "y≥0, u=√y≥0. (u−1)²=0 ⇒ u=1 ⇒ y=1.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L813",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение преобразования к общему основанию, вынесения общего множителя или замены из образцов.",
+          "limitations": []
+        },
+        {
+          "part_id": "l",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, Exercise 3-3, no. 1 (l)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L570",
+          "statement": "$4^{x+3} = 0,5$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Показательные уравнения",
+            "Свойства степеней"
+          ],
+          "answer": "−7/2",
+          "solution": "2^[2(x+3)]=2^(−1) ⇒ 2x+6=−1 ⇒ x=−7/2.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L814",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение преобразования к общему основанию, вынесения общего множителя или замены из образцов.",
+          "limitations": []
+        },
+        {
+          "part_id": "m",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, Exercise 3-3, no. 1 (m)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L571",
+          "statement": "$2^a = 0,125$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Показательные уравнения",
+            "Свойства степеней"
+          ],
+          "answer": "−3",
+          "solution": "0,125=1/8=2^(−3) ⇒ a=−3.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L815",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение преобразования к общему основанию, вынесения общего множителя или замены из образцов.",
+          "limitations": []
+        },
+        {
+          "part_id": "n",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, Exercise 3-3, no. 1 (n)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L572",
+          "statement": "$10^x = 0,001$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Показательные уравнения",
+            "Свойства степеней"
+          ],
+          "answer": "−3",
+          "solution": "0,001=10^(−3) ⇒ x=−3.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L816",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение преобразования к общему основанию, вынесения общего множителя или замены из образцов.",
+          "limitations": []
+        },
+        {
+          "part_id": "o",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, Exercise 3-3, no. 1 (o)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L573",
+          "statement": "$2^{x^2-2x-3} = 1$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Показательные уравнения",
+            "Свойства степеней"
+          ],
+          "answer": "−1; 3",
+          "solution": "2^(x²−2x−3)=2⁰ ⇒ (x+1)(x−3)=0 ⇒ x=−1 или 3.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L817",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение преобразования к общему основанию, вынесения общего множителя или замены из образцов.",
+          "limitations": []
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_03:exercise_3_3:2",
+      "section": 3,
+      "section_title": "Exponential equations",
+      "number": "2",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, Exercise 3-3, no. 2",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L577",
+      "statement": "The growth of algae can be modelled by the function $f(t) = 2^t$. Find the value of $t$ such that $f(t)=128$.",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Показательные уравнения",
+        "Показательная функция"
+      ],
+      "answer": "7",
+      "solution": "2^t=128=2⁷ ⇒ t=7.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L819",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Модель дана; прямое приравнивание показателей.",
+      "limitations": [],
+      "parts": []
+    },
+    {
+      "exercise_id": "siyavula_grade10_caps:chapter_03:end:2",
+      "section": "end_of_chapter",
+      "section_title": "End of chapter exercises",
+      "number": "2",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 2",
+      "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L633-L648",
+      "statement": "Solve:\n(a) $ 3^x = \\dfrac{1}{27} $\n(b) $ 5^{t-1} = 1 $\n(c) $ 2 \\times 7^{3x} = 98 $\n(d) $ 2^{m+1} = (0,5)^{m-2}$\n(e) $ 3^{y+1} = 5^{y+1} $\n(f) $ z^{\\frac{3}{2}} = 64 $\n(g) $ 16x^{\\frac{1}{2}} - 4 = 0 $\n(h) $ m^0 + m^{-1} = 0 $\n(i) $ t^{\\frac{1}{2}} - 3t^{\\frac{1}{4}} + 2 = 0 $\n(j) $ 3^p + 3^p + 3^p = 27 $\n(k) $ k^{-1} - 7k^{-\\frac{1}{2}} -18 = 0 $\n(l) $ x^{\\frac{1}{2}}+3x^{\\frac{1}{4}}-18 = 0 $",
+      "categories": [
+        "math.algebra"
+      ],
+      "topics": [
+        "Показательные уравнения",
+        "Свойства степеней",
+        "Иррациональные уравнения",
+        "Рациональные показатели",
+        "Замена переменных"
+      ],
+      "answer": "(a) −3\n(b) 1\n(c) 2/3\n(d) 1/2\n(e) −1\n(f) 16\n(g) 1/16\n(h) −1\n(i) 1; 16\n(j) 2\n(k) 1/81\n(l) 81",
+      "solution": "(a) 1/27=3^(−3) ⇒ x=−3.\n\n(b) 5^(t−1)=5⁰ ⇒ t−1=0 ⇒ t=1.\n\n(c) 7^(3x)=49=7² ⇒ 3x=2 ⇒ x=2/3.\n\n(d) (0,5)^(m−2)=2^(2−m) ⇒ m+1=2−m ⇒ m=1/2.\n\n(e) Делим на положительное 5^(y+1): (3/5)^(y+1)=1. Основание положительно и не равно 1, значит y+1=0 ⇒ y=−1.\n\n(f) z≥0; (√z)³=64=4³ ⇒ √z=4 ⇒ z=16.\n\n(g) x≥0; √x=1/4 ⇒ x=1/16.\n\n(h) m≠0; 1+1/m=0 ⇒ m=−1, допустимо.\n\n(i) t≥0; u=t^(1/4)≥0. u²−3u+2=(u−1)(u−2)=0 ⇒ t=1⁴=1 или 2⁴=16.\n\n(j) 3·3^p=27 ⇒ 3^p=9 ⇒ p=2.\n\n(k) k>0; u=1/√k>0. u²−7u−18=(u−9)(u+2)=0. Только u=9 ⇒ k=1/81. Проверка: 81−63−18=0.\n\n(l) x≥0; u=x^(1/4)≥0. (u+6)(u−3)=0 ⇒ u=3 ⇒ x=81.",
+      "solution_origin": "independent",
+      "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L847-L858",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Максимум обязательных подпунктов: e: Выбрать переход к отношению оснований: 3 и 5 нельзя непосредственно привести к общему степенному основанию. k: Выбрать замену с отрицательной дробной степенью, учесть положительность, исключить отрицательный корень и выполнить обратное преобразование.",
+      "parts": [
+        {
+          "part_id": "a",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 2 (a)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L637",
+          "statement": "$ 3^x = \\dfrac{1}{27} $",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Показательные уравнения",
+            "Свойства степеней"
+          ],
+          "answer": "−3",
+          "solution": "1/27=3^(−3) ⇒ x=−3.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L847",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение преобразований степеней и подстановки.",
+          "limitations": []
+        },
+        {
+          "part_id": "b",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 2 (b)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L638",
+          "statement": "$ 5^{t-1} = 1 $",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Показательные уравнения",
+            "Свойства степеней"
+          ],
+          "answer": "1",
+          "solution": "5^(t−1)=5⁰ ⇒ t−1=0 ⇒ t=1.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L848",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение преобразований степеней и подстановки.",
+          "limitations": []
+        },
+        {
+          "part_id": "c",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 2 (c)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L639",
+          "statement": "$ 2 \\times 7^{3x} = 98 $",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Показательные уравнения",
+            "Свойства степеней"
+          ],
+          "answer": "2/3",
+          "solution": "7^(3x)=49=7² ⇒ 3x=2 ⇒ x=2/3.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L849",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение преобразований степеней и подстановки.",
+          "limitations": []
+        },
+        {
+          "part_id": "d",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 2 (d)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L640",
+          "statement": "$ 2^{m+1} = (0,5)^{m-2}$",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Показательные уравнения",
+            "Свойства степеней"
+          ],
+          "answer": "1/2",
+          "solution": "(0,5)^(m−2)=2^(2−m) ⇒ m+1=2−m ⇒ m=1/2.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L850",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение преобразований степеней и подстановки.",
+          "limitations": []
+        },
+        {
+          "part_id": "e",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 2 (e)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L641",
+          "statement": "$ 3^{y+1} = 5^{y+1} $",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Показательные уравнения",
+            "Свойства степеней"
+          ],
+          "answer": "−1",
+          "solution": "Делим на положительное 5^(y+1): (3/5)^(y+1)=1. Основание положительно и не равно 1, значит y+1=0 ⇒ y=−1.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L851",
+          "solution_status": "verified_against_author",
+          "difficulty": 2,
+          "difficulty_basis": "Выбрать переход к отношению оснований: 3 и 5 нельзя непосредственно привести к общему степенному основанию.",
+          "limitations": []
+        },
+        {
+          "part_id": "f",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 2 (f)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L642",
+          "statement": "$ z^{\\frac{3}{2}} = 64 $",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Иррациональные уравнения",
+            "Рациональные показатели",
+            "Замена переменных"
+          ],
+          "answer": "16",
+          "solution": "z≥0; (√z)³=64=4³ ⇒ √z=4 ⇒ z=16.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L852",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение преобразований степеней и подстановки.",
+          "limitations": []
+        },
+        {
+          "part_id": "g",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 2 (g)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L643",
+          "statement": "$ 16x^{\\frac{1}{2}} - 4 = 0 $",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Иррациональные уравнения",
+            "Рациональные показатели",
+            "Замена переменных"
+          ],
+          "answer": "1/16",
+          "solution": "x≥0; √x=1/4 ⇒ x=1/16.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L853",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение преобразований степеней и подстановки.",
+          "limitations": []
+        },
+        {
+          "part_id": "h",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 2 (h)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L644",
+          "statement": "$ m^0 + m^{-1} = 0 $",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Показательные уравнения",
+            "Свойства степеней"
+          ],
+          "answer": "−1",
+          "solution": "m≠0; 1+1/m=0 ⇒ m=−1, допустимо.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L854",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение преобразований степеней и подстановки.",
+          "limitations": []
+        },
+        {
+          "part_id": "i",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 2 (i)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L645",
+          "statement": "$ t^{\\frac{1}{2}} - 3t^{\\frac{1}{4}} + 2 = 0 $",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Иррациональные уравнения",
+            "Рациональные показатели",
+            "Замена переменных"
+          ],
+          "answer": "1; 16",
+          "solution": "t≥0; u=t^(1/4)≥0. u²−3u+2=(u−1)(u−2)=0 ⇒ t=1⁴=1 или 2⁴=16.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L855",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение преобразований степеней и подстановки.",
+          "limitations": []
+        },
+        {
+          "part_id": "j",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 2 (j)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L646",
+          "statement": "$ 3^p + 3^p + 3^p = 27 $",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Показательные уравнения",
+            "Свойства степеней"
+          ],
+          "answer": "2",
+          "solution": "3·3^p=27 ⇒ 3^p=9 ⇒ p=2.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L856",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение преобразований степеней и подстановки.",
+          "limitations": []
+        },
+        {
+          "part_id": "k",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 2 (k)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L647",
+          "statement": "$ k^{-1} - 7k^{-\\frac{1}{2}} -18 = 0 $",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Иррациональные уравнения",
+            "Рациональные показатели",
+            "Замена переменных"
+          ],
+          "answer": "1/81",
+          "solution": "k>0; u=1/√k>0. u²−7u−18=(u−9)(u+2)=0. Только u=9 ⇒ k=1/81. Проверка: 81−63−18=0.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L857",
+          "solution_status": "verified_against_author",
+          "difficulty": 2,
+          "difficulty_basis": "Выбрать замену с отрицательной дробной степенью, учесть положительность, исключить отрицательный корень и выполнить обратное преобразование.",
+          "limitations": []
+        },
+        {
+          "part_id": "l",
+          "source_ref": "Everything Maths Grade 10 (CAPS LaTeX a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c), chapter 3, End of chapter exercises, no. 2 (l)",
+          "source_url": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex#L648",
+          "statement": "$ x^{\\frac{1}{2}}+3x^{\\frac{1}{4}}-18 = 0 $",
+          "categories": [
+            "math.algebra"
+          ],
+          "topics": [
+            "Иррациональные уравнения",
+            "Рациональные показатели",
+            "Замена переменных"
+          ],
+          "answer": "81",
+          "solution": "x≥0; u=x^(1/4)≥0. (u+6)(u−3)=0 ⇒ u=3 ⇒ x=81.",
+          "solution_origin": "independent",
+          "solution_ref": "https://github.com/Siyavula/siyavula-books/blob/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex#L858",
+          "solution_status": "verified_against_author",
+          "difficulty": 1,
+          "difficulty_basis": "Прямое применение преобразований степеней и подстановки.",
+          "limitations": []
+        }
+      ],
+      "limitations": [
+        "Команда setcounter в исходном LaTeX относится к внешнему счётчику; внутренние буквенные подпункты a–l сохранены."
+      ]
+    }
+  ]
+}
