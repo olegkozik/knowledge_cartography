@@ -1,0 +1,1029 @@
+{
+  "document_type": "school_open_sources_topic_review_not_bank",
+  "date": "2026-12-17",
+  "map_ref": "25cb5b80b7e68a4a1f77f360ebaa545975e09a58",
+  "limits": "Тематические ориентиры по оглавлениям и названиям блоков, не доказанное покрытие каждого навыка, не результаты ученика. Никаких полных условий и изображений.",
+  "stats": {
+    "school_topics": 72,
+    "school_topics_with_preliminary_locator": 47,
+    "school_topics_not_mapped": 25,
+    "all_topics_with_preliminary_locator": 48,
+    "sample": 12,
+    "L1": 9,
+    "L2": 3,
+    "L3": 0,
+    "ready_for_bank": 0
+  },
+  "coverage": {
+    "algebra.topic.absolute_value": {
+      "category": "math.algebra",
+      "title": "Абсолютная величина",
+      "skills": 7,
+      "sources": [
+        {
+          "source": "im_ms_2019",
+          "locator": "Grade 6, Units 2–7",
+          "url": "https://im.kendallhunt.com/MS/teachers/1/index.html"
+        },
+        {
+          "source": "lippman_rasmussen",
+          "locator": "2.3, Ch. 1–9",
+          "url": "https://www.opentextbookstore.com/precalc/"
+        }
+      ]
+    },
+    "algebra.topic.exp_eq": {
+      "category": "math.algebra",
+      "title": "Показательные уравнения и неравенства",
+      "skills": 3,
+      "sources": [
+        {
+          "source": "siyavula",
+          "locator": "Grade 10, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-10"
+        },
+        {
+          "source": "lippman_rasmussen",
+          "locator": "2.3, Ch. 1–9",
+          "url": "https://www.opentextbookstore.com/precalc/"
+        }
+      ]
+    },
+    "algebra.topic.expr": {
+      "category": "math.algebra",
+      "title": "Переменные и алгебраические выражения",
+      "skills": 3,
+      "sources": [
+        {
+          "source": "im_ms_2019",
+          "locator": "Grade 6, Units 2–7",
+          "url": "https://im.kendallhunt.com/MS/teachers/1/index.html"
+        }
+      ]
+    },
+    "algebra.topic.function_definition": {
+      "category": "math.algebra",
+      "title": "Функция как отображение",
+      "skills": 3,
+      "sources": [
+        {
+          "source": "lippman_rasmussen",
+          "locator": "2.3, Ch. 1–9",
+          "url": "https://www.opentextbookstore.com/precalc/"
+        }
+      ]
+    },
+    "algebra.topic.function_exponential": {
+      "category": "math.algebra",
+      "title": "Показательная функция",
+      "skills": 1,
+      "sources": [
+        {
+          "source": "siyavula",
+          "locator": "Grade 10, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-10"
+        },
+        {
+          "source": "lippman_rasmussen",
+          "locator": "2.3, Ch. 1–9",
+          "url": "https://www.opentextbookstore.com/precalc/"
+        }
+      ]
+    },
+    "algebra.topic.function_linear": {
+      "category": "math.algebra",
+      "title": "Линейные и аффинные функции",
+      "skills": 2,
+      "sources": [
+        {
+          "source": "siyavula",
+          "locator": "Grade 10, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-10"
+        },
+        {
+          "source": "lippman_rasmussen",
+          "locator": "2.3, Ch. 1–9",
+          "url": "https://www.opentextbookstore.com/precalc/"
+        }
+      ]
+    },
+    "algebra.topic.function_logarithmic": {
+      "category": "math.algebra",
+      "title": "Логарифмическая функция",
+      "skills": 1,
+      "sources": [
+        {
+          "source": "lippman_rasmussen",
+          "locator": "2.3, Ch. 1–9",
+          "url": "https://www.opentextbookstore.com/precalc/"
+        }
+      ]
+    },
+    "algebra.topic.function_quadratic": {
+      "category": "math.algebra",
+      "title": "Квадратичная функция",
+      "skills": 2,
+      "sources": [
+        {
+          "source": "siyavula",
+          "locator": "Grade 10, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-10"
+        }
+      ]
+    },
+    "algebra.topic.function_rational": {
+      "category": "math.algebra",
+      "title": "Обратная пропорциональность и дробно-рациональные функции",
+      "skills": 2,
+      "sources": [
+        {
+          "source": "siyavula",
+          "locator": "Grade 10, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-10"
+        },
+        {
+          "source": "lippman_rasmussen",
+          "locator": "2.3, Ch. 1–9",
+          "url": "https://www.opentextbookstore.com/precalc/"
+        }
+      ]
+    },
+    "algebra.topic.ineq": {
+      "category": "math.algebra",
+      "title": "Линейные неравенства",
+      "skills": 6,
+      "sources": [
+        {
+          "source": "im_ms_2019",
+          "locator": "Grade 6, Units 2–7",
+          "url": "https://im.kendallhunt.com/MS/teachers/1/index.html"
+        },
+        {
+          "source": "siyavula",
+          "locator": "Grade 10, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-10"
+        }
+      ]
+    },
+    "algebra.topic.linear": {
+      "category": "math.algebra",
+      "title": "Линейные уравнения",
+      "skills": 3,
+      "sources": [
+        {
+          "source": "im_ms_2019",
+          "locator": "Grade 6, Units 2–7",
+          "url": "https://im.kendallhunt.com/MS/teachers/1/index.html"
+        },
+        {
+          "source": "siyavula",
+          "locator": "Grade 10, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-10"
+        }
+      ]
+    },
+    "algebra.topic.log_eq": {
+      "category": "math.algebra",
+      "title": "Логарифмические уравнения и неравенства",
+      "skills": 3,
+      "sources": [
+        {
+          "source": "lippman_rasmussen",
+          "locator": "2.3, Ch. 1–9",
+          "url": "https://www.opentextbookstore.com/precalc/"
+        }
+      ]
+    },
+    "algebra.topic.logarithm": {
+      "category": "math.algebra",
+      "title": "Логарифмы",
+      "skills": 4,
+      "sources": [
+        {
+          "source": "lippman_rasmussen",
+          "locator": "2.3, Ch. 1–9",
+          "url": "https://www.opentextbookstore.com/precalc/"
+        }
+      ]
+    },
+    "algebra.topic.nonlinear_systems": {
+      "category": "math.algebra",
+      "title": "Нелинейные системы уравнений",
+      "skills": 1,
+      "sources": [
+        {
+          "source": "siyavula",
+          "locator": "Grade 11, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-11"
+        }
+      ]
+    },
+    "algebra.topic.polynomials": {
+      "category": "math.algebra",
+      "title": "Многочлены и разложение на множители",
+      "skills": 11,
+      "sources": [
+        {
+          "source": "siyavula",
+          "locator": "Grade 10, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-10"
+        },
+        {
+          "source": "lippman_rasmussen",
+          "locator": "2.3, Ch. 1–9",
+          "url": "https://www.opentextbookstore.com/precalc/"
+        }
+      ]
+    },
+    "algebra.topic.quadratic": {
+      "category": "math.algebra",
+      "title": "Квадратные уравнения",
+      "skills": 4,
+      "sources": [
+        {
+          "source": "siyavula",
+          "locator": "Grade 10, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-10"
+        },
+        {
+          "source": "siyavula",
+          "locator": "Grade 11, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-11"
+        }
+      ]
+    },
+    "algebra.topic.radical_eq": {
+      "category": "math.algebra",
+      "title": "Иррациональные уравнения",
+      "skills": 2,
+      "sources": [
+        {
+          "source": "siyavula",
+          "locator": "Grade 11, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-11"
+        }
+      ]
+    },
+    "algebra.topic.radicals": {
+      "category": "math.algebra",
+      "title": "Иррациональные выражения",
+      "skills": 4,
+      "sources": [
+        {
+          "source": "siyavula",
+          "locator": "Grade 11, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-11"
+        }
+      ]
+    },
+    "algebra.topic.rational": {
+      "category": "math.algebra",
+      "title": "Алгебраические дроби",
+      "skills": 4,
+      "sources": [
+        {
+          "source": "siyavula",
+          "locator": "Grade 10, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-10"
+        }
+      ]
+    },
+    "algebra.topic.sign_chart": {
+      "category": "math.algebra",
+      "title": "Метод интервалов",
+      "skills": 3,
+      "sources": [
+        {
+          "source": "siyavula",
+          "locator": "Grade 11, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-11"
+        }
+      ]
+    },
+    "algebra.topic.systems": {
+      "category": "math.algebra",
+      "title": "Системы линейных уравнений",
+      "skills": 2,
+      "sources": [
+        {
+          "source": "siyavula",
+          "locator": "Grade 10, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-10"
+        }
+      ]
+    },
+    "algebra.topic.trig_basics": {
+      "category": "math.algebra",
+      "title": "Тригонометрические функции: вычисления",
+      "skills": 3,
+      "sources": [
+        {
+          "source": "siyavula",
+          "locator": "Grade 10, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-10"
+        },
+        {
+          "source": "lippman_rasmussen",
+          "locator": "2.3, Ch. 1–9",
+          "url": "https://www.opentextbookstore.com/precalc/"
+        }
+      ]
+    },
+    "algebra.topic.trig_equations": {
+      "category": "math.algebra",
+      "title": "Тригонометрические уравнения и неравенства",
+      "skills": 3,
+      "sources": [
+        {
+          "source": "siyavula",
+          "locator": "Grade 10, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-10"
+        },
+        {
+          "source": "siyavula",
+          "locator": "Grade 11, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-11"
+        },
+        {
+          "source": "lippman_rasmussen",
+          "locator": "2.3, Ch. 1–9",
+          "url": "https://www.opentextbookstore.com/precalc/"
+        }
+      ]
+    },
+    "algebra.topic.trig_identities": {
+      "category": "math.algebra",
+      "title": "Тригонометрические тождества",
+      "skills": 5,
+      "sources": [
+        {
+          "source": "siyavula",
+          "locator": "Grade 11, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-11"
+        },
+        {
+          "source": "lippman_rasmussen",
+          "locator": "2.3, Ch. 1–9",
+          "url": "https://www.opentextbookstore.com/precalc/"
+        }
+      ]
+    },
+    "analysis.topic.functions": {
+      "category": "math.analysis",
+      "title": "Функции и способы их представления",
+      "skills": 10,
+      "sources": [
+        {
+          "source": "lippman_rasmussen",
+          "locator": "2.3, Ch. 1–9",
+          "url": "https://www.opentextbookstore.com/precalc/"
+        }
+      ]
+    },
+    "arithmetic.topic.decimals": {
+      "category": "math.arithmetic",
+      "title": "Десятичные дроби",
+      "skills": 6,
+      "sources": [
+        {
+          "source": "im_ms_2019",
+          "locator": "Grade 6, Units 2–7",
+          "url": "https://im.kendallhunt.com/MS/teachers/1/index.html"
+        }
+      ]
+    },
+    "arithmetic.topic.divisibility": {
+      "category": "math.arithmetic",
+      "title": "Делимость целых чисел",
+      "skills": 7,
+      "sources": [
+        {
+          "source": "im_ms_2019",
+          "locator": "Grade 6, Units 2–7",
+          "url": "https://im.kendallhunt.com/MS/teachers/1/index.html"
+        }
+      ]
+    },
+    "arithmetic.topic.fractions": {
+      "category": "math.arithmetic",
+      "title": "Обыкновенные дроби",
+      "skills": 13,
+      "sources": [
+        {
+          "source": "im_ms_2019",
+          "locator": "Grade 6, Units 2–7",
+          "url": "https://im.kendallhunt.com/MS/teachers/1/index.html"
+        }
+      ]
+    },
+    "arithmetic.topic.measure": {
+      "category": "math.arithmetic",
+      "title": "Величины и единицы измерения",
+      "skills": 2,
+      "sources": [
+        {
+          "source": "im_ms_2019",
+          "locator": "Grade 6, Units 2–7",
+          "url": "https://im.kendallhunt.com/MS/teachers/1/index.html"
+        }
+      ]
+    },
+    "arithmetic.topic.percent": {
+      "category": "math.arithmetic",
+      "title": "Проценты",
+      "skills": 4,
+      "sources": [
+        {
+          "source": "im_ms_2019",
+          "locator": "Grade 6, Units 2–7",
+          "url": "https://im.kendallhunt.com/MS/teachers/1/index.html"
+        }
+      ]
+    },
+    "arithmetic.topic.powers": {
+      "category": "math.arithmetic",
+      "title": "Степени",
+      "skills": 5,
+      "sources": [
+        {
+          "source": "siyavula",
+          "locator": "Grade 10, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-10"
+        },
+        {
+          "source": "siyavula",
+          "locator": "Grade 11, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-11"
+        }
+      ]
+    },
+    "arithmetic.topic.ratios": {
+      "category": "math.arithmetic",
+      "title": "Отношения и пропорции",
+      "skills": 4,
+      "sources": [
+        {
+          "source": "im_ms_2019",
+          "locator": "Grade 6, Units 2–7",
+          "url": "https://im.kendallhunt.com/MS/teachers/1/index.html"
+        }
+      ]
+    },
+    "arithmetic.topic.real": {
+      "category": "math.arithmetic",
+      "title": "Действительные числа",
+      "skills": 1,
+      "sources": [
+        {
+          "source": "siyavula",
+          "locator": "Grade 10, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-10"
+        }
+      ]
+    },
+    "arithmetic.topic.roots": {
+      "category": "math.arithmetic",
+      "title": "Корни",
+      "skills": 3,
+      "sources": [
+        {
+          "source": "siyavula",
+          "locator": "Grade 11, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-11"
+        }
+      ]
+    },
+    "arithmetic.topic.round": {
+      "category": "math.arithmetic",
+      "title": "Приближения и порядок величины",
+      "skills": 4,
+      "sources": [
+        {
+          "source": "siyavula",
+          "locator": "Grade 10, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-10"
+        }
+      ]
+    },
+    "arithmetic.topic.signed": {
+      "category": "math.arithmetic",
+      "title": "Целые числа и знаки",
+      "skills": 3,
+      "sources": [
+        {
+          "source": "im_ms_2019",
+          "locator": "Grade 6, Units 2–7",
+          "url": "https://im.kendallhunt.com/MS/teachers/1/index.html"
+        }
+      ]
+    },
+    "geometry.topic.area": {
+      "category": "math.geometry",
+      "title": "Площади плоских фигур",
+      "skills": 4,
+      "sources": [
+        {
+          "source": "im_hs_2019",
+          "locator": "Geometry, Units 1–7",
+          "url": "https://im.kendallhunt.com/HS/teachers/2/index.html"
+        }
+      ]
+    },
+    "geometry.topic.circle": {
+      "category": "math.geometry",
+      "title": "Окружность и круг",
+      "skills": 11,
+      "sources": [
+        {
+          "source": "im_hs_2019",
+          "locator": "Geometry, Units 1–7",
+          "url": "https://im.kendallhunt.com/HS/teachers/2/index.html"
+        },
+        {
+          "source": "siyavula",
+          "locator": "Grade 11, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-11"
+        }
+      ]
+    },
+    "geometry.topic.construction": {
+      "category": "math.geometry",
+      "title": "Геометрические построения и места точек",
+      "skills": 4,
+      "sources": [
+        {
+          "source": "im_hs_2019",
+          "locator": "Geometry, Units 1–7",
+          "url": "https://im.kendallhunt.com/HS/teachers/2/index.html"
+        }
+      ]
+    },
+    "geometry.topic.coord": {
+      "category": "math.geometry",
+      "title": "Координатная геометрия",
+      "skills": 7,
+      "sources": [
+        {
+          "source": "im_hs_2019",
+          "locator": "Geometry, Units 1–7",
+          "url": "https://im.kendallhunt.com/HS/teachers/2/index.html"
+        },
+        {
+          "source": "siyavula",
+          "locator": "Grade 10, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-10"
+        },
+        {
+          "source": "siyavula",
+          "locator": "Grade 11, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-11"
+        }
+      ]
+    },
+    "geometry.topic.polyhedra": {
+      "category": "math.geometry",
+      "title": "Многогранники",
+      "skills": 6,
+      "sources": [
+        {
+          "source": "im_hs_2019",
+          "locator": "Geometry, Units 1–7",
+          "url": "https://im.kendallhunt.com/HS/teachers/2/index.html"
+        },
+        {
+          "source": "siyavula",
+          "locator": "Grade 11, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-11"
+        }
+      ]
+    },
+    "geometry.topic.pythagoras": {
+      "category": "math.geometry",
+      "title": "Теорема Пифагора",
+      "skills": 4,
+      "sources": [
+        {
+          "source": "im_hs_2019",
+          "locator": "Geometry, Units 1–7",
+          "url": "https://im.kendallhunt.com/HS/teachers/2/index.html"
+        }
+      ]
+    },
+    "geometry.topic.quadrilaterals": {
+      "category": "math.geometry",
+      "title": "Четырехугольники и многоугольники",
+      "skills": 8,
+      "sources": [
+        {
+          "source": "im_hs_2019",
+          "locator": "Geometry, Units 1–7",
+          "url": "https://im.kendallhunt.com/HS/teachers/2/index.html"
+        },
+        {
+          "source": "siyavula",
+          "locator": "Grade 10, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-10"
+        }
+      ]
+    },
+    "geometry.topic.similarity": {
+      "category": "math.geometry",
+      "title": "Подобие и гомотетия",
+      "skills": 5,
+      "sources": [
+        {
+          "source": "im_hs_2019",
+          "locator": "Geometry, Units 1–7",
+          "url": "https://im.kendallhunt.com/HS/teachers/2/index.html"
+        }
+      ]
+    },
+    "geometry.topic.solids_round": {
+      "category": "math.geometry",
+      "title": "Тела вращения",
+      "skills": 7,
+      "sources": [
+        {
+          "source": "im_hs_2019",
+          "locator": "Geometry, Units 1–7",
+          "url": "https://im.kendallhunt.com/HS/teachers/2/index.html"
+        },
+        {
+          "source": "siyavula",
+          "locator": "Grade 11, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-11"
+        }
+      ]
+    },
+    "geometry.topic.transforms": {
+      "category": "math.geometry",
+      "title": "Движения плоскости",
+      "skills": 4,
+      "sources": [
+        {
+          "source": "im_hs_2019",
+          "locator": "Geometry, Units 1–7",
+          "url": "https://im.kendallhunt.com/HS/teachers/2/index.html"
+        }
+      ]
+    },
+    "geometry.topic.triangles": {
+      "category": "math.geometry",
+      "title": "Треугольники и равенство",
+      "skills": 11,
+      "sources": [
+        {
+          "source": "im_hs_2019",
+          "locator": "Geometry, Units 1–7",
+          "url": "https://im.kendallhunt.com/HS/teachers/2/index.html"
+        },
+        {
+          "source": "siyavula",
+          "locator": "Grade 10, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-10"
+        }
+      ]
+    },
+    "geometry.topic.trig_triangle": {
+      "category": "math.geometry",
+      "title": "Тригонометрия треугольника",
+      "skills": 6,
+      "sources": [
+        {
+          "source": "im_hs_2019",
+          "locator": "Geometry, Units 1–7",
+          "url": "https://im.kendallhunt.com/HS/teachers/2/index.html"
+        },
+        {
+          "source": "siyavula",
+          "locator": "Grade 11, Ch. 1–8",
+          "url": "https://www.siyavula.com/read/za/mathematics/grade-11"
+        },
+        {
+          "source": "lippman_rasmussen",
+          "locator": "2.3, Ch. 1–9",
+          "url": "https://www.opentextbookstore.com/precalc/"
+        }
+      ]
+    }
+  },
+  "unmapped_school_topics": [
+    {
+      "id": "arithmetic.topic.natural",
+      "category": "math.arithmetic",
+      "title": "Натуральные числа и ноль",
+      "skills": 4
+    },
+    {
+      "id": "arithmetic.topic.numeral_systems",
+      "category": "math.arithmetic",
+      "title": "Системы счисления",
+      "skills": 3
+    },
+    {
+      "id": "arithmetic.topic.add_sub",
+      "category": "math.arithmetic",
+      "title": "Сложение и вычитание",
+      "skills": 3
+    },
+    {
+      "id": "arithmetic.topic.mul_div",
+      "category": "math.arithmetic",
+      "title": "Умножение и деление",
+      "skills": 3
+    },
+    {
+      "id": "arithmetic.topic.order_ops",
+      "category": "math.arithmetic",
+      "title": "Числовые выражения",
+      "skills": 2
+    },
+    {
+      "id": "arithmetic.topic.rational",
+      "category": "math.arithmetic",
+      "title": "Рациональные числа",
+      "skills": 1
+    },
+    {
+      "id": "arithmetic.topic.modular",
+      "category": "math.arithmetic",
+      "title": "Остатки и сравнения по модулю",
+      "skills": 2
+    },
+    {
+      "id": "arithmetic.topic.intervals",
+      "category": "math.arithmetic",
+      "title": "Числовые промежутки",
+      "skills": 2
+    },
+    {
+      "id": "algebra.topic.expand",
+      "category": "math.algebra",
+      "title": "Раскрытие скобок и подобные слагаемые",
+      "skills": 2
+    },
+    {
+      "id": "algebra.topic.equivalence",
+      "category": "math.algebra",
+      "title": "Равносильность и тождества",
+      "skills": 2
+    },
+    {
+      "id": "algebra.topic.identities",
+      "category": "math.algebra",
+      "title": "Формулы сокращенного умножения",
+      "skills": 3
+    },
+    {
+      "id": "algebra.topic.rational_eq",
+      "category": "math.algebra",
+      "title": "Дробно-рациональные уравнения",
+      "skills": 2
+    },
+    {
+      "id": "algebra.topic.geom_progression",
+      "category": "math.algebra",
+      "title": "Геометрическая прогрессия",
+      "skills": 1
+    },
+    {
+      "id": "algebra.topic.sigma",
+      "category": "math.algebra",
+      "title": "Суммы и произведения с индексами",
+      "skills": 2
+    },
+    {
+      "id": "algebra.topic.arith_progression",
+      "category": "math.algebra",
+      "title": "Арифметическая прогрессия",
+      "skills": 1
+    },
+    {
+      "id": "algebra.topic.poly_eq",
+      "category": "math.algebra",
+      "title": "Уравнения высших степеней",
+      "skills": 2
+    },
+    {
+      "id": "algebra.topic.param",
+      "category": "math.algebra",
+      "title": "Уравнения и неравенства с параметрами",
+      "skills": 2
+    },
+    {
+      "id": "algebra.topic.complex",
+      "category": "math.algebra",
+      "title": "Комплексные числа",
+      "skills": 3
+    },
+    {
+      "id": "algebra.topic.function_graph",
+      "category": "math.algebra",
+      "title": "Графики и координаты",
+      "skills": 2
+    },
+    {
+      "id": "geometry.topic.radial",
+      "category": "math.geometry",
+      "title": "Расстояние и радиальные области",
+      "skills": 1
+    },
+    {
+      "id": "geometry.topic.basics",
+      "category": "math.geometry",
+      "title": "Точки, прямые, углы",
+      "skills": 4
+    },
+    {
+      "id": "geometry.topic.parallel",
+      "category": "math.geometry",
+      "title": "Параллельность и перпендикулярность",
+      "skills": 3
+    },
+    {
+      "id": "geometry.topic.solid_rel",
+      "category": "math.geometry",
+      "title": "Прямые и плоскости в пространстве",
+      "skills": 15
+    },
+    {
+      "id": "geometry.topic.spatial_coord",
+      "category": "math.geometry",
+      "title": "Координаты в пространстве",
+      "skills": 4
+    },
+    {
+      "id": "geometry.topic.vector_method",
+      "category": "math.geometry",
+      "title": "Векторный метод в геометрии",
+      "skills": 3
+    }
+  ],
+  "practice_sample": [
+    {
+      "source": "im_ms_2019",
+      "locator": "Grade 6, Unit 3, Lesson 14, Practice 1",
+      "number": 1,
+      "level": 1,
+      "ids": [
+        "arithmetic.percent.find_rate",
+        "arithmetic.percent.find_part"
+      ],
+      "note": "Три прямых действия; исходное целое восстанавливается делением. Не три отдельных оригинала.",
+      "url": "https://im.kendallhunt.com/MS/teachers/1/3/14/practice.html",
+      "review_status": "preliminary_locator_only",
+      "author_solution": "login_required_not_checked"
+    },
+    {
+      "source": "im_ms_2019",
+      "locator": "Grade 6, Unit 3, Lesson 14, Practice 2",
+      "number": 2,
+      "level": 1,
+      "ids": [
+        "arithmetic.fractions.whole_from_part"
+      ],
+      "note": "Прямое обратное действие с известной долей от целого. Критерий percentage_change/original_value не проверен: дана величина скидки, а не цена после скидки.",
+      "url": "https://im.kendallhunt.com/MS/teachers/1/3/14/practice.html",
+      "review_status": "preliminary_locator_only",
+      "author_solution": "login_required_not_checked"
+    },
+    {
+      "source": "im_ms_2019",
+      "locator": "Grade 6, Unit 3, Lesson 14, Practice 3",
+      "number": 3,
+      "level": 1,
+      "ids": [
+        "arithmetic.percent.find_rate"
+      ],
+      "note": "Прямой расчёт доли известного целого.",
+      "url": "https://im.kendallhunt.com/MS/teachers/1/3/14/practice.html",
+      "review_status": "preliminary_locator_only",
+      "author_solution": "login_required_not_checked"
+    },
+    {
+      "source": "im_ms_2019",
+      "locator": "Grade 6, Unit 3, Lesson 14, Practice 4",
+      "number": 4,
+      "level": 1,
+      "ids": [
+        "arithmetic.percent.find_part"
+      ],
+      "note": "Проверка нескольких выражений не повышает уровень сама по себе.",
+      "url": "https://im.kendallhunt.com/MS/teachers/1/3/14/practice.html",
+      "review_status": "preliminary_locator_only",
+      "author_solution": "login_required_not_checked"
+    },
+    {
+      "source": "im_ms_2019",
+      "locator": "Grade 6, Unit 3, Lesson 14, Practice 5",
+      "number": 5,
+      "level": 1,
+      "ids": [
+        "arithmetic.ratios.ratios_scale",
+        "arithmetic.measure.dimensions_modeling"
+      ],
+      "note": "Два обратных удельных отношения; после предыдущих уроков типовое действие, полезно для различения величин.",
+      "url": "https://im.kendallhunt.com/MS/teachers/1/3/14/practice.html",
+      "review_status": "preliminary_locator_only",
+      "author_solution": "login_required_not_checked"
+    },
+    {
+      "source": "im_ms_2019",
+      "locator": "Grade 6, Unit 3, Lesson 14, Practice 6",
+      "number": 6,
+      "level": 1,
+      "ids": [
+        "arithmetic.measure.dimensions_modeling"
+      ],
+      "note": "Прямое преобразование единиц; коэффициент дан.",
+      "url": "https://im.kendallhunt.com/MS/teachers/1/3/14/practice.html",
+      "review_status": "preliminary_locator_only",
+      "author_solution": "login_required_not_checked"
+    },
+    {
+      "source": "im_ms_2019",
+      "locator": "Grade 6, Unit 3, Lesson 14, Practice 7",
+      "number": 7,
+      "level": 1,
+      "ids": [],
+      "note": "Оценивание подходящей единицы по порядку величины; точный ID не утверждён, требуется предметная сверка.",
+      "url": "https://im.kendallhunt.com/MS/teachers/1/3/14/practice.html",
+      "review_status": "preliminary_locator_only",
+      "author_solution": "login_required_not_checked"
+    },
+    {
+      "source": "im_hs_2019",
+      "locator": "Geometry, Unit 2, Lesson 10, Practice 3",
+      "number": 3,
+      "level": 2,
+      "ids": [
+        "geometry.quadrilaterals.parallelogram_test",
+        "geometry.triangles.congruence"
+      ],
+      "note": "Кандидат: доказательство по признаку/равенству треугольников; уровень зависит от ранее освоенного признака и рисунка. Разметка изображения не проверена визуально.",
+      "diagram_pending": true,
+      "url": "https://im.kendallhunt.com/HS/teachers/2/2/10/practice.html",
+      "review_status": "preliminary_locator_only",
+      "author_solution": "login_required_not_checked"
+    },
+    {
+      "source": "im_hs_2019",
+      "locator": "Geometry, Unit 2, Lesson 10, Practice 4",
+      "number": 4,
+      "level": 1,
+      "ids": [
+        "geometry.triangles.congruence"
+      ],
+      "note": "Равенство треугольников уже доказано, остаётся прямое следствие о соответствующих углах; рисунок не проверен визуально.",
+      "diagram_pending": true,
+      "url": "https://im.kendallhunt.com/HS/teachers/2/2/10/practice.html",
+      "review_status": "preliminary_locator_only",
+      "author_solution": "login_required_not_checked"
+    },
+    {
+      "source": "im_hs_2019",
+      "locator": "Geometry, Unit 2, Lesson 10, Practice 5",
+      "number": 5,
+      "level": 2,
+      "ids": [
+        "geometry.quadrilaterals.polygon_angles",
+        "geometry.triangles.congruence"
+      ],
+      "note": "Кандидат: сочетание суммы углов и симметрии/равенства треугольников; проверить, не дан ли этот алгоритм в предыдущем уроке. Рисунок не проверен визуально.",
+      "diagram_pending": true,
+      "url": "https://im.kendallhunt.com/HS/teachers/2/2/10/practice.html",
+      "review_status": "preliminary_locator_only",
+      "author_solution": "login_required_not_checked"
+    },
+    {
+      "source": "im_hs_2019",
+      "locator": "Geometry, Unit 2, Lesson 10, Practice 6",
+      "number": 6,
+      "level": 1,
+      "ids": [
+        "geometry.transforms.symmetry_proof",
+        "geometry.triangles.isosceles"
+      ],
+      "note": "Шаблон доказательства уже задан; заполнение пропусков не подтверждает самостоятельный выбор стратегии.",
+      "diagram_pending": true,
+      "url": "https://im.kendallhunt.com/HS/teachers/2/2/10/practice.html",
+      "review_status": "preliminary_locator_only",
+      "author_solution": "login_required_not_checked"
+    },
+    {
+      "source": "im_hs_2019",
+      "locator": "Geometry, Unit 2, Lesson 10, Practice 7",
+      "number": 7,
+      "level": 2,
+      "ids": [
+        "logic.direct_proof.review",
+        "geometry.triangles.congruence"
+      ],
+      "note": "Самостоятельно обнаружить необоснованный переход: условие о биссектрисе относится только к одной вершине, а не к обеим. Полный рисунок не проверен визуально.",
+      "diagram_pending": true,
+      "url": "https://im.kendallhunt.com/HS/teachers/2/2/10/practice.html",
+      "review_status": "preliminary_locator_only",
+      "author_solution": "login_required_not_checked"
+    }
+  ]
+}
