@@ -30,7 +30,7 @@ document.addEventListener('click',e=>{const d=e.target.closest('[data-discipline
 $('clearFilters').onclick=reset;$('q').oninput=render;$('branch').onchange=render;
 function renderStats(){ $('stats').innerHTML=[[cats.length,'категорий'],[cats.filter(c=>c.topics.some(t=>t.skills.length)).length,'заполненных категорий'],[cats.reduce((n,c)=>n+c.topics.length,0),'тем'],[rows.filter(s=>s.discipline.id===discipline).length,'навыков']].map(([n,t])=>'<div class="stat"><strong>'+n+'</strong><span>'+t+'</span></div>').join(''); }
 $('policies').innerHTML='<p>Только навык является оцениваемым узлом. Категории и темы нужны для группировки. Сложность принадлежит задаче, не навыку. Первичные диалоги — основание для повторной индексации; личная база является производной.</p>';
-$('sources').innerHTML='<p>Учебники и внешние каталоги используются как источники и ориентиры. <a href="https://github.com/olegkozik/knowledge_cartography/blob/main/docs/MISCONCEPTIONS_RESEARCH.md">Сравнение внешних каталогов</a>. Независимая экспертная валидация не выполнена.</p>';
+$('sources').innerHTML='<p>Учебники и внешние каталоги используются как источники и ориентиры. <a href="https://github.com/olegkozik/knowledge_cartography/blob/main/docs/FORMAT.md#внешние-каталоги-и-лицензии">Сравнение внешних каталогов</a>. Независимая экспертная валидация не выполнена.</p>';
 $('exportBookPackage').onclick=()=>{const blob=new Blob([JSON.stringify(map,null,2)+'\n'],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='kc-skill-map-v2.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
 $('skillSource').addEventListener('change',renderDisciplines);
 renderDisciplines();renderAreas();renderStats();render();

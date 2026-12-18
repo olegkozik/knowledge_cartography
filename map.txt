@@ -1,6 +1,0 @@
-Перед началом нового занятия получи актуальную глобальную карту Knowledge Cartography из репозитория olegkozik/knowledge_cartography, ветка main, файл exports/book-analysis-pilot.json.
-
-Источник:
-https://raw.githubusercontent.com/olegkozik/knowledge_cartography/main/exports/book-analysis-pilot.json
-
-Сверь версию и контрольную сумму карты с переданным учебным контекстом. 

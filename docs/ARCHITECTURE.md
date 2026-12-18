@@ -9,14 +9,14 @@
 
 [Указатель](#указатель) · [Потоки](#потоки) · [Хранение](#хранение) · [Обмен](#обмен-между-репозиториями) · [Проверки](#проверки)
 
-KC хранит общую карту знаний, описания источников, индексы и банки оригиналов. Основные точки входа — [готовый просмотрщик](../index.html), [сборщик](../tools/build.py) и [протокол главы](../prompts/core/BOOK_PROTOCOL.md). Персональные оценки и журнал находятся за границей проекта.
+KC хранит общую карту знаний, описания источников, индексы и банки оригиналов. Навигация документации актуализирована после исходного аудита; результаты проверок ниже относятся к указанным снимкам. Основные точки входа — [готовый просмотрщик](../index.html), [сборщик](../tools/build.py) и [протокол главы](../prompts/core/BOOK_PROTOCOL.md). Персональные оценки и журнал находятся за границей проекта.
 
 ## Указатель
 
 | Задача | Файлы и функции |
 |---|---|
-| Уточнить решения и границы работы | [AGENTS](../prompts/AGENTS.md), [контекст](PROJECT_CONTEXT.md), [цели](VISION.md), [план](ROADMAP.md), [история](../CHANGELOG.md) |
-| Проверить смысл навыка и критерия | [Концепция](CONCEPT.md), [определения](DEFINITIONS.md), [форматы](FORMAT.md), [карта v2](../data/skill-map-v2.json) |
+| Уточнить решения и границы работы | [AGENTS](../AGENTS.md), [цели](VISION.md), [план](ROADMAP.md), история Git |
+| Проверить смысл навыка и критерия | [Концепция](VISION.md), [определения](DEFINITIONS.md), [форматы](FORMAT.md), [карта v2](../data/skill-map-v2.json) |
 | Найти предпосылки | `prerequisites` карты, [граф для обучения](../data/learning-dependencies.json), материалы анализа в [reviews](../reviews/) |
 | Изменить представление карты | [web/template.html](../web/template.html) · `renderDisciplines`, `selectDiscipline`, `renderAreas`, `filtered`, `render` |
 | Разобрать внешний каталог | [web/external.js](../web/external.js) · `loadExternal`, `parseCSV`, `parseEedi`, `parseCoherence`, `parseMathua`, `renderExternal` |
@@ -24,7 +24,7 @@ KC хранит общую карту знаний, описания источ�
 | Найти источники и банки | [library](../library/), [exercises](../exercises/), [tools/check_book.py](../tools/check_book.py) · `inventory/check` |
 | Проверить индекс, отчёт, ссылку на банк | [tools/validate_index_report.py](../tools/validate_index_report.py) · `shape`, `validate_report`, `validate_section`, `validate_exercise_registry`, `validate_bank_reference` |
 | Разобрать предложение ревью | [web/review.js](../web/review.js) · `freshWorkspace/importBookReport/acceptProposal`, [tools/apply_review.py](../tools/apply_review.py) · `prepare/main` |
-| Найти инструкции автору | [Каталог промптов](../prompts/README.md), [ревью](../prompts/core/REVIEW.md), [профиль преподавателя](../prompts/core/PEDAGOGICAL_PROFILE_PROTOCOL.md), [правила участия](../CONTRIBUTING.md) |
+| Найти инструкции автору | [Протокол главы](../prompts/core/BOOK_PROTOCOL.md), [ревью](../prompts/core/REVIEW.md), [профиль преподавателя](../prompts/core/PEDAGOGICAL_PROFILE_PROTOCOL.md), [AGENTS](../AGENTS.md) |
 
 ## Потоки
 
@@ -73,7 +73,7 @@ KC хранит общую карту знаний, описания источ�
 | `indexes/manifest.json` → JSON разделов | Прежний индекс, результаты и предпосылки, ссылки на банк | `kc_sections.registry/get_index`, резервные названия в `kc_lesson_chapters` |
 | `tools/validate_index_report.py`, `schemas/chapter-index-report.schema.json` | Проверка отчёта об индексации | `kc_index.request` передаёт URL валидатора и встраивает локальную `schemas/kc_chapter_index_report.schema.json`. Схемы различаются, в KC есть дополнительные поля сложности и отбора |
 
-LS обращается к GitHub API и raw-файлам. Обнаружение банков использует дерево одного коммита. Ссылки на `main` разрешаются отдельно. В частности, обычная загрузка материалов в `app.py` заново определяет SHA, а прогноз использует `idx['commit']`. Личные результаты остаются в LS. В проверенных цепочках нет автоматической записи в KC.
+LS обращается к GitHub API и raw-файлам. Обнаружение банков использует дерево одного коммита. Ссылки на `main` разрешаются отдельно. В частности, обычная загрузка материалов в `app.py` заново определяет SHA, а прогноз использует `idx['commit']`. Личные результаты остаются в LS. В проверенных цепочках нет автоматической записи в KC. Планируемый переход на `chapter_index.json` и отдельный контекст главы ещё не реализованы в проверенном коде; см. [ROADMAP](ROADMAP.md).
 
 Контроль на 18.12.2026 в изолированных копиях с локальной подстановкой ответов GitHub и пустой историей для экспорта. LS прочитал каталог `mathematics-0.1.14` и 1 452 навыка v2. По дереву и JSON обнаружены 14 книжных глав. В 16 банках 874 уникальных ID. После `solution_eligible` проекции 871 оригинала совпали в JSON и ZIP без вложений. Это проверка формата, содержательная экспертиза решений не проводилась.
 
@@ -85,7 +85,7 @@ LS обращается к GitHub API и raw-файлам. Обнаружени�
 |---|---|
 | `python tools/validate.py` | Структура математического каталога совместимости прошла проверку |
 | `python tools/validate_provenance.py` | Связи с источниками происхождения прошли проверку |
-| `python tools/validate_index_report.py` | Реестр банков прочитан. На ссылке из Blitzstein, глава 1, получено `unknown referenced exercise bank` |
+| `python tools/validate_index_report.py` | Реестр банков прочитан. На ссылке из Blitzstein, глава 1, получено `unknown referenced exercise bank`: владелец намеренно удалил старый банк для переиндексации по новому формату. Не восстанавливать автоматически |
 | `python -m unittest discover -s tests -v` | Все 24 теста прошли. [tests](../tests/) содержит проверки каталога, дерева, нескольких дисциплин, протокола и индекса |
 | `node tests/test_external_parsers.js` | Локальные проверки парсеров прошли |
 | `python tools/build.py` | В копии SHA-256 обоих выходов совпали с исходными. В полном Git checkout эквивалентная проверка — `git diff --exit-code -- exports/book-analysis-pilot.json index.html` |
@@ -94,3 +94,4 @@ LS обращается к GitHub API и raw-файлам. Обнаружени�
 Проверки запускались независимо. Их результаты не устанавливают экспертную корректность материалов или статус удалённого CI. Живые внешние каталоги, браузерный интерфейс и закрытые материалы не проверялись.
 
 История для навигации по Git — семантические ID `aba5ebf08`, упрощение просмотрщика `327bb8a1c`, единый индекс главы в протоколе `1abf91b2d`. Проверены пути сборки и JS-вставок, обходы файлов, CLI, схемы, workflow и чтение со стороны LS. Потребители за пределами этих проектов не исследовались.
+
