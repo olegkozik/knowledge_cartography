@@ -1,0 +1,3966 @@
+{
+  "schema_version": 1,
+  "source_id": "blitzstein",
+  "title": "Introduction to Probability",
+  "author": "Joseph K. Blitzstein; Jessica Hwang",
+  "edition": "First edition, 2015 (PDF dated 2014-06-09); companion course Stat 110, Fall 2011",
+  "chapter": 1,
+  "chapter_title": "Probability and counting",
+  "language": "en",
+  "map_commit": "66d76e922c17a1eba9342be891a0627cd9a57399",
+  "sources": {
+    "P": {
+      "title": "Introduction to Probability",
+      "edition": "First edition, 2015 (PDF dated 2014-06-09)",
+      "pagination": "printed"
+    },
+    "S": {
+      "title": "Selected Solutions to Exercises Marked with s",
+      "edition": "Blitzstein & Hwang, 2014",
+      "pagination": "PDF"
+    },
+    "H": {
+      "title": "Stat 110 Strategic Practice 1",
+      "edition": "Fall 2011",
+      "pagination": "printed"
+    },
+    "HS": {
+      "title": "Stat 110 Strategic Practice 1 Solutions",
+      "edition": "Fall 2011",
+      "pagination": "PDF unless printed page explicitly available"
+    },
+    "HH": {
+      "title": "Stat 110 Homework 1 Solutions",
+      "edition": "Fall 2011",
+      "pagination": "PDF"
+    }
+  },
+  "personal_extensions": {
+    "topics": [
+      {
+        "id": "cs.programming.topic.r",
+        "title": "Программирование на R",
+        "discipline_id": "computer_science",
+        "category_id": "cs.programming"
+      },
+      {
+        "id": "algebra.topic.inequalities",
+        "title": "Алгебраические неравенства",
+        "discipline_id": "mathematics",
+        "category_id": "math.algebra"
+      }
+    ],
+    "skill_ids": [
+      "skill.cs.programming.r.create_transform_vectors",
+      "skill.cs.programming.r.handle_factorial_overflow",
+      "skill.cs.programming.r.aggregate_vector_functions",
+      "skill.cs.programming.r.compute_birthday_probability_threshold",
+      "analysis.taylor_series.approximate_exp_factorial_sum",
+      "sets.mappings.encode_finite_function",
+      "sets.mappings.encode_injective_function",
+      "algebra.inequalities.apply_am_gm_smoothing",
+      "skill.prob.axioms.probability_frequency.construct_dutch_book",
+      "skill.prob.count.combinatorial_probability.extremize_multiset_probability",
+      "algebra.polynomial.decompose_elementary_symmetric"
+    ]
+  },
+  "skills": [
+    {
+      "id": "skill.prob.space.thinking.compare_models",
+      "title": "Сравнивать вероятностные модели",
+      "criterion": "Для одной ситуации построить две модели с различными предпосылками и объяснить различие вероятностей.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.1, pp.1–3"
+      ]
+    },
+    {
+      "id": "skill.prob.simulation.event_frequency.validate_simulation_estimate",
+      "title": "Сопоставлять имитационную оценку с точным значением или проверяемым ориентиром, анализировать изменение при числе повторений",
+      "criterion": "Сопоставлять имитационную оценку с точным значением или проверяемым ориентиром, анализировать изменение при числе повторений.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.1, pp.1–3",
+        "P §1.8, pp.27–30"
+      ]
+    },
+    {
+      "id": "skill.prob.space.experiment_model.construct_sample_space",
+      "title": "Строить пространство исходов, учитывая порядок, ограничения и все допустимые результаты опыта",
+      "criterion": "Строить пространство исходов, учитывая порядок, ограничения и все допустимые результаты опыта; проверять полноту, когда она требуется.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.2, pp.3–6 (Definition 1.2.1, Examples 1.2.2–3)"
+      ]
+    },
+    {
+      "id": "skill.prob.space.experiment_model.encode_outcomes",
+      "title": "Выбирать однозначное обозначение исходов опыта и интерпретировать его компоненты",
+      "criterion": "Выбирать однозначное обозначение исходов опыта и интерпретировать его компоненты; не смешивать различные исходы.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.2, pp.3–6 (Definition 1.2.1, Examples 1.2.2–3)"
+      ]
+    },
+    {
+      "id": "skill.prob.space.event_operations.translate_event_conditions",
+      "title": "Переводить составные словесные условия о наступлении событий в выражения с объединением, пересечением и дополнением, различая логические условия",
+      "criterion": "Переводить составные словесные условия о наступлении событий в выражения с объединением, пересечением и дополнением, различая логические условия.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.2, pp.3–6 (Definition 1.2.1, Examples 1.2.2–3)"
+      ]
+    },
+    {
+      "id": "skill.prob.space.experiment_model.define_event_from_condition",
+      "title": "Задавать событие как подмножество выбранного пространства исходов по условию, включая все и только удовлетворяющие ему исходы",
+      "criterion": "Задавать событие как подмножество выбранного пространства исходов по условию, включая все и только удовлетворяющие ему исходы.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.2, pp.3–6 (Definition 1.2.1, Examples 1.2.2–3)"
+      ]
+    },
+    {
+      "id": "skill.prob.space.event_operations.represent_event_operations",
+      "title": "Представлять результат объединения, пересечения и дополнения заданных событий в одном пространстве исходов",
+      "criterion": "Представлять результат объединения, пересечения и дополнения заданных событий в одном пространстве исходов.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.2, pp.3–6 (Definition 1.2.1, Examples 1.2.2–3)"
+      ]
+    },
+    {
+      "id": "skill.prob.space.experiment_model.assign_finite_weights",
+      "title": "Задавать вероятностные веса элементарных исходов по условиям модели, проверять нормировку",
+      "criterion": "Задавать вероятностные веса элементарных исходов по условиям модели, проверять нормировку.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.2, pp.3–6 (Definition 1.2.1, Examples 1.2.2–3)",
+        "P §1.6, pp.20–25 (Definition 1.6.1, Theorems 1.6.2–3; Example 1.6.4)"
+      ]
+    },
+    {
+      "id": "sets.identities.diagram",
+      "title": "Изображать операции диаграммой Венна",
+      "criterion": "Корректно выделить все области, соответствующие выражению.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.2, pp.3–6 (Definition 1.2.1, Examples 1.2.2–3)"
+      ]
+    },
+    {
+      "id": "sets.identities.rewrite",
+      "title": "Преобразовывать выражения законами множеств",
+      "criterion": "Получить эквивалентное выражение, обосновав применяемые законы, включая де Моргана.",
+      "roles": [
+        "taught",
+        "prerequisite"
+      ],
+      "source_refs": [
+        "P §1.2, pp.3–6 (Definition 1.2.1, Examples 1.2.2–3)",
+        "P §1.2, pp.3–6, Appendix A.1"
+      ]
+    },
+    {
+      "id": "skill.prob.total.partition.verify_partition",
+      "title": "Проверять полноту и несовместность частей по их определениям",
+      "criterion": "Проверять полноту и несовместность частей по их определениям.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.2, pp.3–6 (Definition 1.2.1, Examples 1.2.2–3)"
+      ]
+    },
+    {
+      "id": "skill.prob.count.equiprobable_model.count_probability_ratio",
+      "title": "Вычислять вероятность события как отношение числа благоприятных элементарных исходов к общему числу исходов в заданной конечной равновозможной модели",
+      "criterion": "Вычислять вероятность события как отношение числа благоприятных элементарных исходов к общему числу исходов в заданной конечной равновозможной модели.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.3, pp.6–8 (Definition 1.3.1)",
+        "P §1.7, pp.25–26"
+      ]
+    },
+    {
+      "id": "skill.prob.count.equiprobable_model.justify_equiprobability",
+      "title": "Обосновывать равные вероятности элементарных исходов выбранной конечной модели по механизму эксперимента",
+      "criterion": "Обосновывать равные вероятности элементарных исходов выбранной конечной модели по механизму эксперимента.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.3, pp.6–8 (Definition 1.3.1)",
+        "P §1.7, pp.25–26"
+      ]
+    },
+    {
+      "id": "skill.prob.count.equiprobable_model.reject_unequal_aggregation",
+      "title": "Распознавать неравновозможность агрегированных исходов по различным кратностям или весам и при необходимости заменять ошибочную равновозможную модель корректной",
+      "criterion": "Распознавать неравновозможность агрегированных исходов по различным кратностям или весам и при необходимости заменять ошибочную равновозможную модель корректной.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.3, pp.6–8 (Definition 1.3.1)",
+        "P §1.4.1, pp.8–13 (Theorems 1.4.1, 1.4.5–6; Examples 1.4.4, 1.4.7–8, 1.4.10)"
+      ]
+    },
+    {
+      "id": "skill.prob.count.combinatorial_probability.choose_counting_representation",
+      "title": "Выбирать согласованное представление исходов и благоприятных результатов для комбинаторной вероятности",
+      "criterion": "Выбирать согласованное представление исходов и благоприятных результатов для комбинаторной вероятности.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.3, pp.6–8 (Definition 1.3.1)",
+        "P §1.4.1, pp.8–13 (Theorems 1.4.1, 1.4.5–6; Examples 1.4.4, 1.4.7–8, 1.4.10)"
+      ]
+    },
+    {
+      "id": "skill.prob.count.combinatorial_probability.count_event_outcomes",
+      "title": "Строить подсчёт благоприятных исходов с учётом ограничения события в выбранном пространстве",
+      "criterion": "Строить подсчёт благоприятных исходов с учётом ограничения события в выбранном пространстве.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.3, pp.6–8 (Definition 1.3.1)"
+      ]
+    },
+    {
+      "id": "skill.prob.count.combinatorial_probability.check_counting_consistency",
+      "title": "Проверять, что числитель и знаменатель относятся к одному пространству и результаты не переучтены",
+      "criterion": "Проверять, что числитель и знаменатель относятся к одному пространству и результаты не переучтены.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.3, pp.6–8 (Definition 1.3.1)",
+        "P §1.7, pp.25–26"
+      ]
+    },
+    {
+      "id": "skill.comb.rules.product_rule.multiply_stage_counts",
+      "title": "Вычислять число результатов произведением корректно определённых количеств вариантов этапов",
+      "criterion": "Вычислять число результатов произведением корректно определённых количеств вариантов этапов.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.4.1, pp.8–13 (Theorems 1.4.1, 1.4.5–6; Examples 1.4.4, 1.4.7–8, 1.4.10)"
+      ]
+    },
+    {
+      "id": "skill.comb.rules.product_rule.check_uniform_continuations",
+      "title": "Проверять, одинаково ли число допустимых продолжений на каждом шаге для всех допустимых префиксов этой длины",
+      "criterion": "Проверять, одинаково ли число допустимых продолжений на каждом шаге для всех допустимых префиксов этой длины; при неоднородном ветвлении не применять одно произведение без разбиения.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.4.1, pp.8–13 (Theorems 1.4.1, 1.4.5–6; Examples 1.4.4, 1.4.7–8, 1.4.10)"
+      ]
+    },
+    {
+      "id": "skill.comb.rules.product_rule.identify_sequential_stages",
+      "title": "Выделять последовательные этапы, которые совместно задают один допустимый результат",
+      "criterion": "Выделять последовательные этапы, которые совместно задают один допустимый результат.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.4.1, pp.8–13 (Theorems 1.4.1, 1.4.5–6; Examples 1.4.4, 1.4.7–8, 1.4.10)"
+      ]
+    },
+    {
+      "id": "skill.comb.rules.product_rule.verify_unique_encoding",
+      "title": "Проверять однозначное соответствие допустимых результатов и последовательностей выборов",
+      "criterion": "Проверять однозначное соответствие допустимых результатов и последовательностей выборов.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.4.1, pp.8–13 (Theorems 1.4.1, 1.4.5–6; Examples 1.4.4, 1.4.7–8, 1.4.10)"
+      ]
+    },
+    {
+      "id": "skill.comb.rules.product_rule.distinguish_sum_and_product",
+      "title": "Различать альтернативные классы полных результатов и последовательные этапы формирования одного результата, обосновывая выбор правила суммы или произведения",
+      "criterion": "Различать альтернативные классы полных результатов и последовательные этапы формирования одного результата, обосновывая выбор правила суммы или произведения.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.4.1, pp.8–13 (Theorems 1.4.1, 1.4.5–6; Examples 1.4.4, 1.4.7–8, 1.4.10)"
+      ]
+    },
+    {
+      "id": "sets.powerset.count",
+      "title": "Вычислять мощность булеана",
+      "criterion": "Обосновать число 2^n подмножеств конечного множества независимым выбором включения элементов.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.4.1, pp.8–13 (Theorems 1.4.1, 1.4.5–6; Examples 1.4.4, 1.4.7–8, 1.4.10)"
+      ]
+    },
+    {
+      "id": "skill.comb.permutations.arrangements.count_with_replacement",
+      "title": "Распознавать упорядоченный выбор с возвращением и подсчитывать возможные результаты при свободном повторении элементов, в том числе когда длина выборки превышает количество доступных элементов",
+      "criterion": "Распознавать упорядоченный выбор с возвращением и подсчитывать возможные результаты при свободном повторении элементов, в том числе когда длина выборки превышает количество доступных элементов.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.4.1, pp.8–13 (Theorems 1.4.1, 1.4.5–6; Examples 1.4.4, 1.4.7–8, 1.4.10)"
+      ]
+    },
+    {
+      "id": "skill.comb.permutations.arrangements.count_without_replacement",
+      "title": "Подсчитывать число упорядоченных выборок k различных элементов из n без дополнительных позиционных ограничений по произведению или факториальной формуле для 0≤k≤n",
+      "criterion": "Подсчитывать число упорядоченных выборок k различных элементов из n без дополнительных позиционных ограничений по произведению или факториальной формуле для 0≤k≤n.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.4.1, pp.8–13 (Theorems 1.4.1, 1.4.5–6; Examples 1.4.4, 1.4.7–8, 1.4.10)"
+      ]
+    },
+    {
+      "id": "skill.comb.permutations.arrangements.distinguish_ordered_outcomes",
+      "title": "Различать упорядоченные результаты по последовательности элементов и отличать их равенство от равенства соответствующих множеств",
+      "criterion": "Различать упорядоченные результаты по последовательности элементов и отличать их равенство от равенства соответствующих множеств.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.4.1, pp.8–13 (Theorems 1.4.1, 1.4.5–6; Examples 1.4.4, 1.4.7–8, 1.4.10)"
+      ]
+    },
+    {
+      "id": "skill.comb.permutations.factorial_permutations.count_full_permutations",
+      "title": "Подсчитывать полные упорядочивания различных объектов по n!, учитывая пустое упорядочивание",
+      "criterion": "Подсчитывать полные упорядочивания различных объектов по n!, учитывая пустое упорядочивание.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.4.1, pp.8–13 (Theorems 1.4.1, 1.4.5–6; Examples 1.4.4, 1.4.7–8, 1.4.10)"
+      ]
+    },
+    {
+      "id": "skill.prob.axioms.addition_complement.compute_complement_probability",
+      "title": "Вычислять вероятность дополнения события как единицу минус вероятность события",
+      "criterion": "Вычислять вероятность дополнения события как единицу минус вероятность события.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.4.1, pp.8–13 (Theorems 1.4.1, 1.4.5–6; Examples 1.4.4, 1.4.7–8, 1.4.10)",
+        "P §1.6, pp.20–25 (Definition 1.6.1, Theorems 1.6.2–3; Example 1.6.4)"
+      ]
+    },
+    {
+      "id": "skill.prob.space.experiment_model.probability_preserving_symmetry",
+      "title": "Обосновывать симметрию вероятностной модели: задавать преобразование исходов или переходов, проверять сохранение вероятностей и соответствие событий",
+      "criterion": "Обосновывать симметрию вероятностной модели: задавать преобразование исходов или переходов, проверять сохранение вероятностей и соответствие событий; не считать все траектории равновозможными без основания.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.4.1, pp.8–13 (Theorems 1.4.1, 1.4.5–6; Examples 1.4.4, 1.4.7–8, 1.4.10)",
+        "P §1.6, pp.20–25 (Definition 1.6.1, Theorems 1.6.2–3; Example 1.6.4)"
+      ]
+    },
+    {
+      "id": "skill.comb.rules.sum_rule.sum_disjoint_case_counts",
+      "title": "Разбивать множество допустимых результатов на исчерпывающие непересекающиеся случаи, подсчитывать число результатов каждого случая и складывать их количества",
+      "criterion": "Разбивать множество допустимых результатов на исчерпывающие непересекающиеся случаи, подсчитывать число результатов каждого случая и складывать их количества.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.4.2, pp.13–19 (Examples 1.4.11, 1.4.15–20; Definition 1.4.12; Theorem 1.4.13)",
+        "P §1.5, pp.19–20 (Examples 1.5.1–4)"
+      ]
+    },
+    {
+      "id": "skill.comb.rules.uniform_multiplicity.divide_by_multiplicity",
+      "title": "Получать число результатов делением числа представлений на установленную общую кратность",
+      "criterion": "Получать число результатов делением числа представлений на установленную общую кратность.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.4.2, pp.13–19 (Examples 1.4.11, 1.4.15–20; Definition 1.4.12; Theorem 1.4.13)",
+        "P §1.5, pp.19–20 (Examples 1.5.1–4)"
+      ]
+    },
+    {
+      "id": "skill.comb.rules.uniform_multiplicity.determine_representation_count",
+      "title": "Определять кратность представлений результата и обосновывать её постоянство либо неоднородность",
+      "criterion": "Определять кратность представлений результата и обосновывать её постоянство либо неоднородность.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.4.2, pp.13–19 (Examples 1.4.11, 1.4.15–20; Definition 1.4.12; Theorem 1.4.13)"
+      ]
+    },
+    {
+      "id": "skill.comb.rules.uniform_multiplicity.handle_variable_multiplicity",
+      "title": "При неодинаковой кратности выбирать корректное разбиение или иной метод вместо общего деления",
+      "criterion": "При неодинаковой кратности выбирать корректное разбиение или иной метод вместо общего деления.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.4.2, pp.13–19 (Examples 1.4.11, 1.4.15–20; Definition 1.4.12; Theorem 1.4.13)"
+      ]
+    },
+    {
+      "id": "skill.comb.inclusion.partition_choice.detect_overlap",
+      "title": "Выявлять двойной учёт результата в пересекающихся случаях",
+      "criterion": "Выявлять двойной учёт результата в пересекающихся случаях.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.4.2, pp.13–19 (Examples 1.4.11, 1.4.15–20; Definition 1.4.12; Theorem 1.4.13)"
+      ]
+    },
+    {
+      "id": "skill.comb.combinations.unordered_selection.recognize_unordered_selection",
+      "title": "Распознавать неупорядоченный выбор без повторений, определять параметры выбора и обосновывать несущественность порядка",
+      "criterion": "Распознавать неупорядоченный выбор без повторений, определять параметры выбора и обосновывать несущественность порядка.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.4.2, pp.13–19 (Examples 1.4.11, 1.4.15–20; Definition 1.4.12; Theorem 1.4.13)"
+      ]
+    },
+    {
+      "id": "skill.comb.combinations.unordered_selection.compute_binomial_coefficient",
+      "title": "Вычислять биномиальный коэффициент C(n,k) для целых 0≤k≤n по факториальной формуле или равносильному произведению",
+      "criterion": "Вычислять биномиальный коэффициент C(n,k) для целых 0≤k≤n по факториальной формуле или равносильному произведению.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.4.2, pp.13–19 (Examples 1.4.11, 1.4.15–20; Definition 1.4.12; Theorem 1.4.13)"
+      ]
+    },
+    {
+      "id": "skill.comb.combinations.unordered_selection.check_selection_parameters",
+      "title": "Проверять допустимость параметров неупорядоченного выбора, в том числе невозможность выбора при k>n",
+      "criterion": "Проверять допустимость параметров неупорядоченного выбора, в том числе невозможность выбора при k>n.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.4.2, pp.13–19 (Examples 1.4.11, 1.4.15–20; Definition 1.4.12; Theorem 1.4.13)"
+      ]
+    },
+    {
+      "id": "skill.comb.combinations.unordered_selection.justify_combination_formula",
+      "title": "Обосновывать формулу сочетаний через устранение порядка и равную кратность упорядоченных выборок",
+      "criterion": "Обосновывать формулу сочетаний через устранение порядка и равную кратность упорядоченных выборок.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.4.2, pp.13–19 (Examples 1.4.11, 1.4.15–20; Definition 1.4.12; Theorem 1.4.13)"
+      ]
+    },
+    {
+      "id": "skill.comb.partitions.block_partitions.identify_block_labels",
+      "title": "Различать именованные и неименованные блоки и определять допустимый профиль размеров",
+      "criterion": "Различать именованные и неименованные блоки и определять допустимый профиль размеров.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.4.2, pp.13–19 (Examples 1.4.11, 1.4.15–20; Definition 1.4.12; Theorem 1.4.13)"
+      ]
+    },
+    {
+      "id": "skill.comb.partitions.block_partitions.count_fixed_block_sizes",
+      "title": "Подсчитывать разбиения с заданными размерами, учитывая перестановки внутри и между неразличимыми блоками",
+      "criterion": "Подсчитывать разбиения с заданными размерами, учитывая перестановки внутри и между неразличимыми блоками.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.4.2, pp.13–19 (Examples 1.4.11, 1.4.15–20; Definition 1.4.12; Theorem 1.4.13)",
+        "P §1.5, pp.19–20 (Examples 1.5.1–4)"
+      ]
+    },
+    {
+      "id": "skill.comb.permutations.multiset_permutations.compute",
+      "title": "Вычислять отношение факториалов, учитывать 0! и пустой случай",
+      "criterion": "Вычислять отношение факториалов, учитывать 0! и пустой случай.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.4.2, pp.13–19 (Examples 1.4.11, 1.4.15–20; Definition 1.4.12; Theorem 1.4.13)"
+      ]
+    },
+    {
+      "id": "skill.comb.permutations.multiset_permutations.multiplicities",
+      "title": "Выделять фиксированные кратности и сверять их сумму",
+      "criterion": "Выделять фиксированные кратности и сверять их сумму.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.4.2, pp.13–19 (Examples 1.4.11, 1.4.15–20; Definition 1.4.12; Theorem 1.4.13)"
+      ]
+    },
+    {
+      "id": "skill.comb.combinations.unordered_selection.model_composition_constraints",
+      "title": "Представлять ограничение на состав выборки через допустимые количества элементов различных групп и параметры сочетаний",
+      "criterion": "Представлять ограничение на состав выборки через допустимые количества элементов различных групп и параметры сочетаний.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.4.2, pp.13–19 (Examples 1.4.11, 1.4.15–20; Definition 1.4.12; Theorem 1.4.13)"
+      ]
+    },
+    {
+      "id": "skill.comb.binomial.expansion.expand_binomial",
+      "title": "Строить биномиальное разложение и проверять крайние члены и знаки",
+      "criterion": "Строить биномиальное разложение и проверять крайние члены и знаки.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.4.2, pp.13–19 (Examples 1.4.11, 1.4.15–20; Definition 1.4.12; Theorem 1.4.13)"
+      ]
+    },
+    {
+      "id": "skill.comb.binomial.expansion.model_factor_selection",
+      "title": "Интерпретировать образование монома как выбор одного слагаемого из каждого множителя бинома",
+      "criterion": "Интерпретировать образование монома как выбор одного слагаемого из каждого множителя бинома.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.4.2, pp.13–19 (Examples 1.4.11, 1.4.15–20; Definition 1.4.12; Theorem 1.4.13)"
+      ]
+    },
+    {
+      "id": "skill.comb.binomial.expansion.derive_general_term",
+      "title": "Записывать общий член биномиального разложения с корректным коэффициентом, степенями и диапазоном индекса",
+      "criterion": "Записывать общий член биномиального разложения с корректным коэффициентом, степенями и диапазоном индекса.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.4.2, pp.13–19 (Examples 1.4.11, 1.4.15–20; Definition 1.4.12; Theorem 1.4.13)"
+      ]
+    },
+    {
+      "id": "skill.comb.combinations.multiset_selection.encode_decode",
+      "title": "Строить и обращать кодировку звёздами и чертами",
+      "criterion": "Строить и обращать кодировку звёздами и чертами; обосновывать число позиций.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.4.2, pp.13–19 (Examples 1.4.11, 1.4.15–20; Definition 1.4.12; Theorem 1.4.13)"
+      ]
+    },
+    {
+      "id": "skill.comb.combinations.multiset_selection.recognize_model",
+      "title": "Распознавать неупорядоченный выбор с повторениями, задавать типы и общее число объектов",
+      "criterion": "Распознавать неупорядоченный выбор с повторениями, задавать типы и общее число объектов.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.4.2, pp.13–19 (Examples 1.4.11, 1.4.15–20; Definition 1.4.12; Theorem 1.4.13)"
+      ]
+    },
+    {
+      "id": "skill.comb.combinations.multiset_selection.nondecreasing",
+      "title": "Сопоставлять неубывающие списки с векторами кратностей или разностей и обосновывать обратимость",
+      "criterion": "Сопоставлять неубывающие списки с векторами кратностей или разностей и обосновывать обратимость.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.4.2, pp.13–19 (Examples 1.4.11, 1.4.15–20; Definition 1.4.12; Theorem 1.4.13)"
+      ]
+    },
+    {
+      "id": "skill.comb.proofs.double_counting.model",
+      "title": "Выбирать общий класс или строить биекцию",
+      "criterion": "Выбирать общий класс или строить биекцию.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.5, pp.19–20 (Examples 1.5.1–4)"
+      ]
+    },
+    {
+      "id": "skill.comb.proofs.double_counting.interpret_sides",
+      "title": "Интерпретировать обе части равенства как конечные мощности",
+      "criterion": "Интерпретировать обе части равенства как конечные мощности.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.5, pp.19–20 (Examples 1.5.1–4)"
+      ]
+    },
+    {
+      "id": "skill.comb.proofs.double_counting.verify",
+      "title": "Проверять отсутствие переучёта или явно задавать обратное соответствие",
+      "criterion": "Проверять отсутствие переучёта или явно задавать обратное соответствие.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.5, pp.19–20 (Examples 1.5.1–4)"
+      ]
+    },
+    {
+      "id": "skill.comb.combinations.properties.apply_binomial_symmetry",
+      "title": "Применять равенство C(n,k)=C(n,n−k) при подсчёте или сравнении биномиальных коэффициентов без повторного вычисления",
+      "criterion": "Применять равенство C(n,k)=C(n,n−k) при подсчёте или сравнении биномиальных коэффициентов без повторного вычисления.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.5, pp.19–20 (Examples 1.5.1–4)"
+      ]
+    },
+    {
+      "id": "skill.comb.combinations.properties.apply_marked_element_identity",
+      "title": "Применять kC(n,k)=nC(n−1,k−1) и согласованные варианты при подсчёте с выделенным элементом",
+      "criterion": "Применять kC(n,k)=nC(n−1,k−1) и согласованные варианты при подсчёте с выделенным элементом.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.5, pp.19–20 (Examples 1.5.1–4)"
+      ]
+    },
+    {
+      "id": "skill.comb.binomial.binomial_sums.apply_vandermonde",
+      "title": "Применять свёртку Вандермонда, согласуя пределы суммирования и невозможные выборы",
+      "criterion": "Применять свёртку Вандермонда, согласуя пределы суммирования и невозможные выборы.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.5, pp.19–20 (Examples 1.5.1–4)"
+      ]
+    },
+    {
+      "id": "skill.prob.axioms.probability_frequency.state_probability_axioms",
+      "title": "Формулировать неотрицательность, нормировку и аддитивность вероятностной меры для несовместных событий",
+      "criterion": "Формулировать неотрицательность, нормировку и аддитивность вероятностной меры для несовместных событий.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.6, pp.20–25 (Definition 1.6.1, Theorems 1.6.2–3; Example 1.6.4)"
+      ]
+    },
+    {
+      "id": "skill.prob.axioms.probability_frequency.check_axiom_constraints",
+      "title": "Проверять допустимость заданной вероятностной меры по аксиомам и находить нарушения",
+      "criterion": "Проверять допустимость заданной вероятностной меры по аксиомам и находить нарушения.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.6, pp.20–25 (Definition 1.6.1, Theorems 1.6.2–3; Example 1.6.4)"
+      ]
+    },
+    {
+      "id": "skill.prob.axioms.addition_complement.compute_union_probability",
+      "title": "Вычислять вероятность объединения двух событий по их вероятностям и вероятности пересечения",
+      "criterion": "Вычислять вероятность объединения двух событий по их вероятностям и вероятности пересечения.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.6, pp.20–25 (Definition 1.6.1, Theorems 1.6.2–3; Example 1.6.4)"
+      ]
+    },
+    {
+      "id": "skill.prob.axioms.addition_complement.compute_difference_probability",
+      "title": "Вычислять вероятность разности двух событий, вычитая вероятность их пересечения из вероятности первого события",
+      "criterion": "Вычислять вероятность разности двух событий, вычитая вероятность их пересечения из вероятности первого события.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.6, pp.20–25 (Definition 1.6.1, Theorems 1.6.2–3; Example 1.6.4)"
+      ]
+    },
+    {
+      "id": "skill.prob.axioms.thinking.prove_monotonicity",
+      "title": "Доказывать монотонность вероятности",
+      "criterion": "Разложить B на A и B∖A при A⊆B и использовать неотрицательность.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.6, pp.20–25 (Definition 1.6.1, Theorems 1.6.2–3; Example 1.6.4)"
+      ]
+    },
+    {
+      "id": "skill.prob.axioms.thinking.prove_complement",
+      "title": "Доказывать правило дополнения",
+      "criterion": "Вывести P(Aᶜ)=1−P(A) из нормировки и аддитивности.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.6, pp.20–25 (Definition 1.6.1, Theorems 1.6.2–3; Example 1.6.4)"
+      ]
+    },
+    {
+      "id": "skill.prob.axioms.addition_complement.apply_inclusion_exclusion",
+      "title": "Применять формулу включений–исключений для конечного семейства событий, корректно учитывая кратности пересечений и чередование знаков",
+      "criterion": "Применять формулу включений–исключений для конечного семейства событий, корректно учитывая кратности пересечений и чередование знаков.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.6, pp.20–25 (Definition 1.6.1, Theorems 1.6.2–3; Example 1.6.4)"
+      ]
+    },
+    {
+      "id": "skill.prob.axioms.thinking.prove_inclusion",
+      "title": "Доказывать формулу включений–исключений",
+      "criterion": "Разложить объединение двух событий на непересекающиеся части.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.6, pp.20–25 (Definition 1.6.1, Theorems 1.6.2–3; Example 1.6.4)"
+      ]
+    },
+    {
+      "id": "skill.prob.axioms.addition_complement.justify_overlap_correction",
+      "title": "Объяснять вычитание вероятности пересечения при сложении вероятностей двух событий двойным учётом общих исходов и аддитивностью на непересекающихся частях",
+      "criterion": "Объяснять вычитание вероятности пересечения при сложении вероятностей двух событий двойным учётом общих исходов и аддитивностью на непересекающихся частях.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.6, pp.20–25 (Definition 1.6.1, Theorems 1.6.2–3; Example 1.6.4)"
+      ]
+    },
+    {
+      "id": "skill.prob.total.partition.construct_event_partition",
+      "title": "Строить разбиение события или пространства по существенному условию",
+      "criterion": "Строить разбиение события или пространства по существенному условию.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.6, pp.20–25 (Definition 1.6.1, Theorems 1.6.2–3; Example 1.6.4)"
+      ]
+    },
+    {
+      "id": "skill.prob.axioms.addition_complement.check_probability_consistency",
+      "title": "Проверять совместимость заданных вероятностей событий и пересечений с ограничениями, вытекающими из формул сложения и аксиом вероятности",
+      "criterion": "Проверять совместимость заданных вероятностей событий и пересечений с ограничениями, вытекающими из формул сложения и аксиом вероятности.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.6, pp.20–25 (Definition 1.6.1, Theorems 1.6.2–3; Example 1.6.4)"
+      ]
+    },
+    {
+      "id": "skill.comb.inclusion.two_three_sets.verify_multiplicity",
+      "title": "Обосновывать знаки включений–исключений через кратность учёта элемента",
+      "criterion": "Обосновывать знаки включений–исключений через кратность учёта элемента.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.6, pp.20–25 (Definition 1.6.1, Theorems 1.6.2–3; Example 1.6.4)"
+      ]
+    },
+    {
+      "id": "skill.cs.programming.r.create_transform_vectors",
+      "title": "Создавать и преобразовывать векторы в R",
+      "criterion": "Создаёт векторы через c и :, извлекает и исключает позиции, использует поэлементные операции и объясняет переработку shorter vector (recycling).",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.8, pp.27–30"
+      ],
+      "discipline_id": "computer_science",
+      "category_id": "cs.programming",
+      "topic_id": "cs.programming.topic.r"
+    },
+    {
+      "id": "skill.cs.programming.r.handle_factorial_overflow",
+      "title": "Диагностировать переполнение факториала и использовать логарифмические вычисления в R",
+      "criterion": "Находит последний n, для которого factorial(n) конечен, объясняет переполнение float и выбирает lfactorial или lchoose для устойчивых вычислений.",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.8, pp.27–30"
+      ],
+      "discipline_id": "computer_science",
+      "category_id": "cs.programming",
+      "topic_id": "cs.programming.topic.r"
+    },
+    {
+      "id": "skill.cs.programming.r.aggregate_vector_functions",
+      "title": "Использовать векторные функции R для счёта и агрегирования",
+      "criterion": "Использует sum, prod, min, max, length, factorial, choose, tabulate и логические векторы для подсчёта и вероятностных расчётов с корректной интерпретацией результата.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.8, pp.27–30"
+      ],
+      "discipline_id": "computer_science",
+      "category_id": "cs.programming",
+      "topic_id": "cs.programming.topic.r"
+    },
+    {
+      "id": "skill.cs.programming.r.compute_birthday_probability_threshold",
+      "title": "Вычислять вероятность совпадений и порог числа участников в R",
+      "criterion": "Выбирает pbirthday или qbirthday, задаёт размер группы, вероятность или coincident и правильно интерпретирует совпадение двух или более дней рождения.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.8, pp.27–30"
+      ],
+      "discipline_id": "computer_science",
+      "category_id": "cs.programming",
+      "topic_id": "cs.programming.topic.r"
+    },
+    {
+      "id": "skill.prob.simulation.event_frequency.design_random_generator",
+      "title": "Задавать генератор исходов, сохраняющий вероятностную модель и правила возвращения",
+      "criterion": "Задавать генератор исходов, сохраняющий вероятностную модель и правила возвращения.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.8, pp.27–30"
+      ]
+    },
+    {
+      "id": "skill.prob.simulation.event_frequency.implement_event_indicator",
+      "title": "Определять проверяемое условие события для каждого сгенерированного исхода",
+      "criterion": "Определять проверяемое условие события для каждого сгенерированного исхода.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.8, pp.27–30"
+      ]
+    },
+    {
+      "id": "skill.prob.simulation.event_frequency.run_repeated_simulation",
+      "title": "Выполнять серию повторений и вычислять относительную частоту события",
+      "criterion": "Выполнять серию повторений и вычислять относительную частоту события.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.8, pp.27–30"
+      ]
+    },
+    {
+      "id": "skill.prob.axioms.probability_frequency.interpret_relative_frequency",
+      "title": "Вычислять относительную частоту события по числу его появлений и общему числу испытаний",
+      "criterion": "Вычислять относительную частоту события по числу его появлений и общему числу испытаний; интерпретировать полученную эмпирическую долю, не отождествляя её с теоретической вероятностью.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.8, pp.27–30"
+      ]
+    },
+    {
+      "id": "skill.prob.axioms.probability_frequency.distinguish_probability_frequency",
+      "title": "Различать вероятность как характеристику модели и случайную относительную частоту в серии испытаний",
+      "criterion": "Различать вероятность как характеристику модели и случайную относительную частоту в серии испытаний.",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P §1.8, pp.27–30"
+      ]
+    },
+    {
+      "id": "sets.inclusion.membership",
+      "title": "Проверять принадлежность",
+      "criterion": "Установить x∈A или x∉A по записи либо условию, в том числе при вложенных множествах.",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "P §1.2, pp.3–6, Appendix A.1"
+      ]
+    },
+    {
+      "id": "sets.inclusion.subset",
+      "title": "Проверять включение",
+      "criterion": "Установить A⊆B по принадлежности всех элементов A множеству B.",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "P §1.2, pp.3–6, Appendix A.1"
+      ]
+    },
+    {
+      "id": "sets.operations.union",
+      "title": "Вычислять объединение",
+      "criterion": "Получить все и только элементы хотя бы одного операнда, без повторов.",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "P §1.2, pp.3–6, Appendix A.1"
+      ]
+    },
+    {
+      "id": "sets.operations.intersection",
+      "title": "Вычислять пересечение",
+      "criterion": "Получить все и только общие элементы операндов.",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "P §1.2, pp.3–6, Appendix A.1"
+      ]
+    },
+    {
+      "id": "sets.operations.complement",
+      "title": "Вычислять дополнение",
+      "criterion": "Получить все и только элементы заданного универсума вне множества.",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "P §1.2, pp.3–6, Appendix A.1"
+      ]
+    },
+    {
+      "id": "sets.cartesian.tuples",
+      "title": "Интерпретировать упорядоченные пары и кортежи",
+      "criterion": "Различать порядок, компоненты, вложенные пары и равенство кортежей.",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "P §1.2, pp.3–6, Appendix A.1"
+      ]
+    },
+    {
+      "id": "sets.families.interpret",
+      "title": "Интерпретировать индексированное семейство",
+      "criterion": "По индексному множеству и правилу определить члены семейства.",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "P §1.2, pp.3–6, Appendix A.1"
+      ]
+    },
+    {
+      "id": "sets.families.union",
+      "title": "Вычислять объединение семейства",
+      "criterion": "Найти элементы, принадлежащие хотя бы одному члену конечного или бесконечного семейства.",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "P §1.2, pp.3–6, Appendix A.1"
+      ]
+    },
+    {
+      "id": "sets.families.intersection",
+      "title": "Вычислять пересечение семейства",
+      "criterion": "Найти элементы, принадлежащие каждому члену семейства; для пустого семейства явно оговорить универсум.",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "P §1.2, pp.3–6, Appendix A.1"
+      ]
+    },
+    {
+      "id": "arithmetic.fractions.meaning",
+      "title": "Интерпретировать обыкновенную дробь",
+      "criterion": "Для целых a и b≠0 объяснить a/b как частное и число на прямой; для положительного знаменателя и неотрицательного числителя интерпретировать a долей величины 1/b. Для отрицательных дробей учитывать знак.",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "P §1.3, pp.6–8"
+      ]
+    },
+    {
+      "id": "arithmetic.powers.evaluate",
+      "title": "Вычислять степени с натуральным показателем",
+      "criterion": "Различать основание, показатель и внешний знак; вычислить степень как повторное умножение.",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.4, pp.8–19"
+      ]
+    },
+    {
+      "id": "sets.finite.count_description",
+      "title": "Определять мощность по описанию",
+      "criterion": "Обоснованно подсчитать элементы конечного множества, заданного условием.",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "P §1.4, pp.8–19"
+      ]
+    },
+    {
+      "id": "sets.finite.representation",
+      "title": "Переходить к вектору кратностей и обратно",
+      "criterion": "Построить вектор кратностей по мультимножеству и восстановить мультимножество по вектору.",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "P §1.4, pp.8–19"
+      ]
+    },
+    {
+      "id": "algebra.sigma.indexing",
+      "title": "Работать с индексами сумм и произведений",
+      "criterion": "Разворачивать и сворачивать записи Σ и Π.",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "P §1.5–1.6, pp.19–25"
+      ]
+    },
+    {
+      "id": "algebra.sigma.sum_transformations",
+      "title": "Преобразовывать конечные суммы",
+      "criterion": "Менять индекс, выносить константы, разбивать конечные суммы.",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.5–1.6, pp.19–25"
+      ]
+    },
+    {
+      "id": "analysis.taylor_series.approximate_exp_factorial_sum",
+      "title": "Приближать экспоненту частичной суммой факториального ряда",
+      "criterion": "Распознаёт суммы 1/j! или (-1)^j/j! как частичные суммы e или e⁻¹ и обосновывает точность приближения через сходимость или оценку остатка.",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "P §1.5–1.6, pp.19–25"
+      ],
+      "discipline_id": "mathematics",
+      "category_id": "math.analysis",
+      "topic_id": "analysis.topic.expanded_59"
+    },
+    {
+      "id": "algebra.geom_progression.finite_sum",
+      "title": "Вычислять конечную сумму геометрической прогрессии",
+      "criterion": "Применять формулу суммы с учетом q=1.",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": []
+    },
+    {
+      "id": "sets.mappings.encode_finite_function",
+      "title": "Кодировать конечную функцию набором образов",
+      "criterion": "Для конечной области задания сопоставляет каждой функции ровно один упорядоченный набор значений и объясняет, почему выборы независимы как комбинаторные этапы.",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [],
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.mappings"
+    },
+    {
+      "id": "sets.mappings.encode_injective_function",
+      "title": "Кодировать инъективную функцию выборкой без возвращения",
+      "criterion": "Связывает инъективность с попарно различными образами, задаёт число выборок и проверяет невозможность при |A|>|B|.",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [],
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.mappings"
+    },
+    {
+      "id": "algebra.quadratic.vieta",
+      "title": "Использовать связь корней с коэффициентами",
+      "criterion": "Использовать связь корней с коэффициентами.",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": []
+    },
+    {
+      "id": "analysis.function_limits.standard_limits",
+      "title": "Применять замечательные пределы",
+      "criterion": "Привести выражение к известному пределу с допустимой заменой",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": []
+    },
+    {
+      "id": "algebra.inequalities.apply_am_gm_smoothing",
+      "title": "Применять неравенство среднего арифметического и геометрического при выравнивании",
+      "criterion": "Для двух неотрицательных чисел с фиксированной суммой обосновывает увеличение произведения при сближении значений и условие равенства.",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [],
+      "discipline_id": "mathematics",
+      "category_id": "math.algebra",
+      "topic_id": "algebra.topic.inequalities"
+    },
+    {
+      "id": "sets.finite.count_complement",
+      "title": "Вычислять мощность через исключение",
+      "criterion": "Определить допустимое множество и исключаемое подмножество; проверить вложенность и вычесть мощности.",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": []
+    },
+    {
+      "id": "skill.comb.permutations.arrangements.count_restricted_with_replacement",
+      "title": "Подсчитывать упорядоченные выборки с разрешённым повторением и дополнительными ограничениями на позиции или последовательность",
+      "criterion": "Подсчитывать упорядоченные выборки с разрешённым повторением и дополнительными ограничениями на позиции или последовательность.",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": []
+    },
+    {
+      "id": "skill.comb.combinations.properties.apply_pascal_identity",
+      "title": "Преобразовывать или вычислять коэффициенты посредством тождества Паскаля с корректными индексами",
+      "criterion": "Преобразовывать или вычислять коэффициенты посредством тождества Паскаля с корректными индексами.",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": []
+    },
+    {
+      "id": "skill.comb.partitions.block_partitions.build_partition_recurrence",
+      "title": "Строить рекурсию для числа блоковых разбиений по исчерпывающим случаям",
+      "criterion": "Строить рекурсию для числа блоковых разбиений по исчерпывающим случаям.",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": []
+    },
+    {
+      "id": "skill.comb.existence.pigeonhole.bound",
+      "title": "Доказывать существование класса размера не меньше ceil(n/k) или не больше floor(n/k), не смешивать кванторы",
+      "criterion": "Доказывать существование класса размера не меньше ceil(n/k) или не больше floor(n/k), не смешивать кванторы.",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": []
+    },
+    {
+      "id": "skill.comb.permutations.factorial_permutations.model_relative_order",
+      "title": "Подсчитывать перестановки с заданным относительным порядком выделенных объектов, обосновывать симметрию или соответствие",
+      "criterion": "Подсчитывать перестановки с заданным относительным порядком выделенных объектов, обосновывать симметрию или соответствие.",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": []
+    },
+    {
+      "id": "skill.prob.axioms.addition_complement.compute_symmetric_difference_probability",
+      "title": "Вычислять вероятность наступления ровно одного из двух событий с исключением исходов их одновременного наступления",
+      "criterion": "Вычислять вероятность наступления ровно одного из двух событий с исключением исходов их одновременного наступления.",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": []
+    },
+    {
+      "id": "logic.counterexample.construct",
+      "title": "Опровергать всеобщность контрпримером",
+      "criterion": "Предъявить объект из заданной области, удовлетворяющий предпосылкам и нарушающий заключение.",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": []
+    },
+    {
+      "id": "skill.prob.independence.independence_check.check_product_equality",
+      "title": "Проверять независимость событий сравнением P(A∩B) с P(A)P(B), включая граничные вероятности",
+      "criterion": "Проверять независимость событий сравнением P(A∩B) с P(A)P(B), включая граничные вероятности.",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": []
+    },
+    {
+      "id": "skill.prob.geometric.uniform_model.choose_geometric_space",
+      "title": "Определять геометрическое пространство равномерного выбора и соответствующую меру",
+      "criterion": "Определять геометрическое пространство равномерного выбора и соответствующую меру.",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": []
+    },
+    {
+      "id": "skill.prob.geometric.measure_ratio.compute_geometric_probability",
+      "title": "Получать вероятность как отношение мер в обоснованной равномерной модели",
+      "criterion": "Получать вероятность как отношение мер в обоснованной равномерной модели.",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": []
+    },
+    {
+      "id": "skill.prob.axioms.probability_frequency.construct_dutch_book",
+      "title": "Строить портфель равных выплат для проверки согласованности вероятностей",
+      "criterion": "Для заданных цен сертификатов на несовместные события строит портфель с нулевой совокупной будущей выплатой и гарантированным денежным результатом; связывает возможность арбитража с нарушением аддитивности.",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [],
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.axioms"
+    },
+    {
+      "id": "skill.prob.independence.disjointness_independence.identify_independent_repetitions",
+      "title": "Устанавливать предпосылки независимых повторений, не выводя независимость из одинаковости вероятностей",
+      "criterion": "Устанавливать предпосылки независимых повторений, не выводя независимость из одинаковости вероятностей.",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": []
+    },
+    {
+      "id": "skill.prob.independence.independence_check.finite_weighted_product",
+      "title": "При явно заданной совместной независимости конечных выборов с заданными нормированными весами вычислять вес кортежа произведением вероятностей и суммировать по событию",
+      "criterion": "При явно заданной совместной независимости конечных выборов с заданными нормированными весами вычислять вес кортежа произведением вероятностей и суммировать по событию; не выводить совместную независимость из попарной.",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": []
+    },
+    {
+      "id": "skill.comb.inclusion.two_three_sets.compute_union_cardinality",
+      "title": "Вычислять мощность конечного объединения по известным мощностям пересечений с правильными знаками",
+      "criterion": "Вычислять мощность конечного объединения по известным мощностям пересечений с правильными знаками.",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": []
+    },
+    {
+      "id": "skill.comb.combinations.properties.relate_adjacent_coefficients",
+      "title": "Связывать соседние коэффициенты при фиксированном n посредством отношения (n−k)/(k+1)",
+      "criterion": "Связывать соседние коэффициенты при фиксированном n посредством отношения (n−k)/(k+1).",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": []
+    },
+    {
+      "id": "skill.comb.combinations.multiset_selection.lower_bounds",
+      "title": "Сдвигать нижние границы и проверять остаток",
+      "criterion": "Сдвигать нижние границы и проверять остаток.",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": []
+    },
+    {
+      "id": "skill.prob.count.combinatorial_probability.extremize_multiset_probability",
+      "title": "Сравнивать вероятности неупорядоченных выборок по кратностям",
+      "criterion": "Находит максимум и минимум веса мультимножества через число его различных упорядочиваний при фиксированном размере выборки, включая число экстремальных мультимножеств.",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [],
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.count"
+    },
+    {
+      "id": "algebra.polynomial.decompose_elementary_symmetric",
+      "title": "Разлагать элементарный симметрический многочлен по выделенным переменным",
+      "criterion": "Разбивает k-элементные подмножества индексов на классы по присутствию двух выделенных индексов и выводит формулу разложения; учитывает нулевые и граничные коэффициенты.",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [],
+      "discipline_id": "mathematics",
+      "category_id": "math.algebra",
+      "topic_id": "algebra.topic.polynomials"
+    }
+  ],
+  "exercises": [
+    {
+      "exercise_id": "blitzstein.ch01.ex01",
+      "number": "1",
+      "difficulty": 1,
+      "statement": "Count the distinct arrangements of the letters in MISSISSIPPI.",
+      "categories": [
+        "math.combinatorics"
+      ],
+      "skill_ids": [
+        "skill.comb.permutations.multiset_permutations.compute"
+      ],
+      "source_ref": "P §1.9 ex.1; p.31",
+      "topics": [
+        "topic.comb.permutations"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "$\\frac{11!}{4!4!2!}=34650$",
+      "solution": "There are 11 positions: four I, four S, two P, and one M. Start with 11! labeled permutations; each visible word has 4!4!2! labelings.",
+      "solution_origin": "generated"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex02",
+      "number": "2",
+      "difficulty": 2,
+      "statement": "Consider seven-digit telephone numbers.",
+      "categories": [
+        "math.combinatorics"
+      ],
+      "skill_ids": [
+        "skill.comb.rules.product_rule.multiply_stage_counts",
+        "skill.comb.permutations.arrangements.count_with_replacement",
+        "sets.finite.count_complement"
+      ],
+      "source_ref": "P §1.9 ex.2; p.31",
+      "topics": [
+        "topic.comb.rules",
+        "topic.comb.permutations"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "The first digit is neither 0 nor 1. Count the numbers.",
+          "difficulty": 1,
+          "skill_ids": [
+            "skill.comb.rules.product_rule.multiply_stage_counts",
+            "skill.comb.permutations.arrangements.count_with_replacement"
+          ],
+          "answer": "$8\\cdot10^6$",
+          "solution": "Choose the first digit in 8 ways, each remaining digit in 10 ways.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "b",
+          "statement": "Additionally exclude the prefix 911. Count the remaining numbers.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.comb.permutations.arrangements.count_with_replacement",
+            "sets.finite.count_complement"
+          ],
+          "dependencies": [
+            "a"
+          ],
+          "answer": "$8\\cdot10^6-10^4=7\\,990\\,000$",
+          "solution": "All 10^4 numbers with that prefix were included in (a); subtract them.",
+          "solution_origin": "generated"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex03",
+      "number": "3",
+      "difficulty": 2,
+      "statement": "Fred chooses one of ten restaurants for each dinner from Monday to Friday.",
+      "categories": [
+        "math.combinatorics"
+      ],
+      "skill_ids": [
+        "skill.comb.permutations.arrangements.count_without_replacement",
+        "skill.comb.permutations.arrangements.count_restricted_with_replacement"
+      ],
+      "source_ref": "P §1.9 ex.3; p.31",
+      "topics": [
+        "topic.comb.permutations"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Count schedules without any repeated restaurant.",
+          "difficulty": 1,
+          "skill_ids": [
+            "skill.comb.permutations.arrangements.count_without_replacement"
+          ],
+          "answer": "$10\\cdot9\\cdot8\\cdot7\\cdot6=30240$",
+          "solution": "There are five ordered choices, with one fewer option at each step.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "b",
+          "statement": "Count schedules allowing repeats except on adjacent nights.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.comb.permutations.arrangements.count_restricted_with_replacement"
+          ],
+          "answer": "$10\\cdot9^4=65610$",
+          "solution": "The first night has 10 choices; each later night excludes only the previous restaurant.",
+          "solution_origin": "generated"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex04",
+      "number": "4",
+      "difficulty": 2,
+      "statement": "In a round-robin tennis competition of n players, each pair plays exactly once and each match has a winner.",
+      "categories": [
+        "math.combinatorics"
+      ],
+      "skill_ids": [
+        "skill.comb.combinations.unordered_selection.recognize_unordered_selection",
+        "skill.comb.rules.product_rule.multiply_stage_counts",
+        "skill.comb.permutations.arrangements.count_with_replacement"
+      ],
+      "source_ref": "P §1.9 ex.4; p.31",
+      "topics": [
+        "topic.comb.combinations",
+        "topic.comb.rules",
+        "topic.comb.permutations"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Count possible lists of match winners and losers.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.comb.combinations.unordered_selection.recognize_unordered_selection",
+            "skill.comb.rules.product_rule.multiply_stage_counts",
+            "skill.comb.permutations.arrangements.count_with_replacement"
+          ],
+          "answer": "$2^{\\binom n2}$",
+          "solution": "Fix an ordering of the C(n,2) matches. Independently as a counting choice, either member of each pair can win.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "b",
+          "statement": "Count the matches.",
+          "difficulty": 1,
+          "skill_ids": [
+            "skill.comb.combinations.unordered_selection.recognize_unordered_selection"
+          ],
+          "answer": "$\\binom n2=\\frac{n(n-1)}2$",
+          "solution": "Every match corresponds to one unordered pair of players.",
+          "solution_origin": "generated"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex05",
+      "number": "5",
+      "difficulty": 2,
+      "statement": "A single-elimination tennis tournament starts with 2^n players; each round pairs all survivors, and the losers leave until one remains.",
+      "categories": [
+        "math.algebra",
+        "math.combinatorics"
+      ],
+      "skill_ids": [
+        "arithmetic.powers.evaluate",
+        "algebra.geom_progression.finite_sum",
+        "skill.comb.proofs.double_counting.model"
+      ],
+      "source_ref": "P §1.9 ex.5; p.31",
+      "topics": [
+        "algebra.topic.geom_progression",
+        "topic.comb.proofs"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "How many rounds occur?",
+          "difficulty": 1,
+          "skill_ids": [
+            "arithmetic.powers.evaluate"
+          ],
+          "answer": "$n$",
+          "solution": "After r rounds 2^{n−r} players remain, so r=n.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "b",
+          "statement": "Sum the numbers of matches by round.",
+          "difficulty": 2,
+          "skill_ids": [
+            "algebra.geom_progression.finite_sum"
+          ],
+          "answer": "$2^{n-1}+\\cdots+1=2^n-1$",
+          "solution": "The round sizes form a finite geometric sum.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "c",
+          "statement": "Obtain the same total directly by counting eliminations. Hint: Count the players who must be eliminated.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.comb.proofs.double_counting.model"
+          ],
+          "answer": "$2^n-1$",
+          "solution": "Each match eliminates exactly one player; all but the champion must be eliminated.",
+          "solution_origin": "generated"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex06",
+      "number": "6",
+      "difficulty": 2,
+      "statement": "Twenty chess club members form ten simultaneous games. Count the pairings when the assignment of White and Black within each game matters, but the games are not ordered.",
+      "categories": [
+        "math.combinatorics"
+      ],
+      "skill_ids": [
+        "skill.comb.partitions.block_partitions.count_fixed_block_sizes",
+        "skill.comb.rules.uniform_multiplicity.divide_by_multiplicity"
+      ],
+      "source_ref": "P §1.9 ex.6; p.31",
+      "topics": [
+        "topic.comb.partitions",
+        "topic.comb.rules"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "$\\frac{20!}{10!}$",
+      "solution": "Order all players; positions (1,2), (3,4), etc. encode a White–Black pairing. Exactly 10! permutations of the ten games encode any given result.",
+      "solution_origin": "generated"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex07",
+      "number": "7",
+      "difficulty": 3,
+      "statement": "A and B play chess. A win gives one point, a draw gives each half a point, and a loss gives zero. Game outcomes are ordered.",
+      "categories": [
+        "math.combinatorics"
+      ],
+      "skill_ids": [
+        "skill.comb.permutations.multiset_permutations.compute",
+        "skill.comb.rules.sum_rule.sum_disjoint_case_counts",
+        "skill.prob.space.experiment_model.encode_outcomes"
+      ],
+      "source_ref": "P §1.9 ex.7; p.32",
+      "topics": [
+        "topic.comb.permutations",
+        "topic.comb.rules"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "For seven games, count sequences with A winning 3, drawing 2 and losing 2.",
+          "difficulty": 1,
+          "skill_ids": [
+            "skill.comb.permutations.multiset_permutations.compute"
+          ],
+          "answer": "$\\frac{7!}{3!2!2!}=210$",
+          "solution": "Choose the positions of the three wins and the two draws; remaining positions are losses.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "b",
+          "statement": "For seven games, count sequences ending A 4 points, B 3 points.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.comb.permutations.multiset_permutations.compute",
+            "skill.comb.rules.sum_rule.sum_disjoint_case_counts"
+          ],
+          "answer": "$\\sum_{w=1}^4\\frac{7!}{w!(8-2w)!(w-1)!}=357$",
+          "solution": "If A wins w times, 2w+d=8 and w+d+l=7, hence d=8−2w, l=w−1. Sum the multinomial counts for w=1,2,3,4.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "c",
+          "statement": "Now stop as soon as either player reaches 4 points. Count sequences lasting exactly seven games and ending A 4, B 3.\nNow stop as soon as either player reaches 4 points. Count sequences lasting exactly seven games and ending A 4, B 3. Each individual game has exactly three possible outcomes; a draw gives 0.5 points to each player. For (c) the seventh game is not played if either player reaches 4 in the first six.",
+          "difficulty": 3,
+          "skill_ids": [
+            "skill.comb.permutations.multiset_permutations.compute",
+            "skill.comb.rules.sum_rule.sum_disjoint_case_counts",
+            "skill.prob.space.experiment_model.encode_outcomes"
+          ],
+          "answer": "$\\sum_{w=0}^3\\frac{6!}{w!(6-2w)!w!}+\\sum_{w=1}^3\\frac{6!}{w!(7-2w)!(w-1)!}=267$",
+          "solution": "A must win or draw game seven. Before a final win A has 3 points and B 3; before a draw A has 3.5 and B 2.5. For six games the two possible score equations give the displayed multinomial sums. Scores are nondecreasing, so neither player reached 4 earlier.",
+          "solution_origin": "generated"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex08",
+      "number": "8",
+      "difficulty": 2,
+      "statement": "Partition twelve distinct people into three unlabeled teams.",
+      "categories": [
+        "math.combinatorics"
+      ],
+      "skill_ids": [
+        "skill.comb.partitions.block_partitions.count_fixed_block_sizes",
+        "skill.comb.rules.uniform_multiplicity.divide_by_multiplicity"
+      ],
+      "source_ref": "P §1.9 ex.8; p.32",
+      "topics": [
+        "topic.comb.partitions",
+        "topic.comb.rules"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "One team has size 2 and the other two have size 5.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.comb.partitions.block_partitions.count_fixed_block_sizes",
+            "skill.comb.rules.uniform_multiplicity.divide_by_multiplicity"
+          ],
+          "answer": "$\\frac{12!}{2!5!5!2!}=8316$",
+          "solution": "Choose the two-person team, then split the other ten into two five-person teams. Swapping the equal-size teams changes no partition.",
+          "solution_origin": "verified",
+          "solution_ref": "S ch.1 ex.8, PDF p.3; HH exercise 2, PDF p.9–10 (part a)"
+        },
+        {
+          "part_id": "b",
+          "statement": "All three teams have size 4.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.comb.partitions.block_partitions.count_fixed_block_sizes",
+            "skill.comb.rules.uniform_multiplicity.divide_by_multiplicity"
+          ],
+          "answer": "$\\frac{12!}{(4!)^3 3!}=5775$",
+          "solution": "An ordering of twelve people gives three successive four-person blocks; remove the within-block order and the order of the three blocks.",
+          "solution_origin": "verified",
+          "solution_ref": "S ch.1 ex.8, PDF p.3; HH exercise 2, PDF p.9–10 (part b)"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex09",
+      "number": "9",
+      "difficulty": 2,
+      "statement": "On the integer plane, a path starts at (0,0) and each step is either one unit right or one unit up.",
+      "categories": [
+        "math.combinatorics"
+      ],
+      "skill_ids": [
+        "skill.comb.combinations.unordered_selection.recognize_unordered_selection",
+        "skill.comb.rules.product_rule.verify_unique_encoding",
+        "skill.comb.rules.product_rule.multiply_stage_counts"
+      ],
+      "source_ref": "P §1.9 ex.9; p.32",
+      "topics": [
+        "topic.comb.combinations",
+        "topic.comb.rules"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Count paths ending at (110,111).",
+          "difficulty": 1,
+          "skill_ids": [
+            "skill.comb.combinations.unordered_selection.recognize_unordered_selection",
+            "skill.comb.rules.product_rule.verify_unique_encoding"
+          ],
+          "answer": "$\\binom{221}{110}$",
+          "solution": "A path is a word of length 221 with exactly 110 right steps.",
+          "solution_origin": "verified",
+          "solution_ref": "S ch.1 ex.9, PDF p.3; HS exercise 3, PDF p.4 (part a)"
+        },
+        {
+          "part_id": "b",
+          "statement": "Count paths to (210,211) passing through (110,111).",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.comb.combinations.unordered_selection.recognize_unordered_selection",
+            "skill.comb.rules.product_rule.verify_unique_encoding",
+            "skill.comb.rules.product_rule.multiply_stage_counts"
+          ],
+          "answer": "$\\binom{221}{110}\\binom{200}{100}$",
+          "solution": "Split uniquely at the required point. The second segment has 100 right and 100 up steps.",
+          "solution_origin": "verified",
+          "solution_ref": "S ch.1 ex.9, PDF p.3; HS exercise 3, PDF p.4 (part b)"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex10",
+      "number": "10",
+      "difficulty": 2,
+      "statement": "A degree requires selecting seven of twenty courses, five of which are statistics courses; at least one selected course must be statistics.",
+      "categories": [
+        "math.combinatorics"
+      ],
+      "skill_ids": [
+        "skill.comb.combinations.unordered_selection.recognize_unordered_selection",
+        "sets.finite.count_complement",
+        "skill.comb.rules.uniform_multiplicity.handle_variable_multiplicity"
+      ],
+      "source_ref": "P §1.9 ex.10; p.32",
+      "topics": [
+        "topic.comb.combinations",
+        "topic.comb.rules"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Count valid selections.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.comb.combinations.unordered_selection.recognize_unordered_selection",
+            "sets.finite.count_complement"
+          ],
+          "answer": "$\\binom{20}{7}-\\binom{15}{7}$",
+          "solution": "Subtract selections drawn entirely from the fifteen other courses.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "b",
+          "statement": "Explain why C(5,1)·C(19,6) is not the answer.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.comb.rules.uniform_multiplicity.handle_variable_multiplicity"
+          ],
+          "dependencies": [
+            "a"
+          ],
+          "answer": "It counts a selection with t statistics courses t times.",
+          "solution": "Choosing a distinguished statistics course and then six others represents any valid set once for each statistics course it contains; multiplicity is not constant.",
+          "solution_origin": "generated"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex11",
+      "number": "11",
+      "difficulty": 2,
+      "statement": "Let A and B be finite sets with |A|=n and |B|=m.",
+      "categories": [
+        "math.combinatorics",
+        "math.sets"
+      ],
+      "skill_ids": [
+        "skill.comb.permutations.arrangements.count_with_replacement",
+        "sets.mappings.encode_finite_function",
+        "skill.comb.permutations.arrangements.count_without_replacement",
+        "sets.mappings.encode_injective_function"
+      ],
+      "source_ref": "P §1.9 ex.11; p.32",
+      "topics": [
+        "topic.comb.permutations",
+        "sets.topic.mappings"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Count functions A→B.",
+          "difficulty": 1,
+          "skill_ids": [
+            "skill.comb.permutations.arrangements.count_with_replacement",
+            "sets.mappings.encode_finite_function"
+          ],
+          "answer": "$m^n$ (one empty function when n=0, including the empty-domain edge case).",
+          "solution": "Choose the image of each element of A independently as a counting choice.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "b",
+          "statement": "Count injective functions A→B.\nCount injective functions A→B. See Appendix A.2.1 for injectivity: different domain elements have different images.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.comb.permutations.arrangements.count_without_replacement",
+            "sets.mappings.encode_injective_function"
+          ],
+          "answer": "$\\frac{m!}{(m-n)!}\\quad(n\\le m);\\qquad0\\quad(n>m)$",
+          "solution": "Choose distinct images for the n labeled elements; if n>m there are not enough images.",
+          "solution_origin": "generated"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex12",
+      "number": "12",
+      "difficulty": 2,
+      "statement": "Deal a standard 52-card deck into four 13-card hands for named players A, B, C and D; order inside each hand is irrelevant.",
+      "categories": [
+        "math.combinatorics"
+      ],
+      "skill_ids": [
+        "skill.comb.combinations.unordered_selection.recognize_unordered_selection",
+        "skill.comb.partitions.block_partitions.count_fixed_block_sizes",
+        "skill.comb.rules.product_rule.multiply_stage_counts",
+        "skill.comb.rules.uniform_multiplicity.handle_variable_multiplicity",
+        "skill.comb.partitions.block_partitions.identify_block_labels"
+      ],
+      "source_ref": "P §1.9 ex.12; p.32",
+      "topics": [
+        "topic.comb.combinations",
+        "topic.comb.partitions",
+        "topic.comb.rules"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Count possible hands for A.",
+          "difficulty": 1,
+          "skill_ids": [
+            "skill.comb.combinations.unordered_selection.recognize_unordered_selection"
+          ],
+          "answer": "$\\binom{52}{13}$",
+          "solution": "Select any thirteen distinct cards.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "b",
+          "statement": "Count full deals.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.comb.partitions.block_partitions.count_fixed_block_sizes",
+            "skill.comb.rules.product_rule.multiply_stage_counts"
+          ],
+          "answer": "$\\binom{52}{13}\\binom{39}{13}\\binom{26}{13}=\\frac{52!}{(13!)^4}$",
+          "solution": "Choose A’s hand, then B’s from the remaining cards, then C’s; D is forced.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "c",
+          "statement": "Why is the result not C(52,13)^4?",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.comb.rules.uniform_multiplicity.handle_variable_multiplicity",
+            "skill.comb.partitions.block_partitions.identify_block_labels"
+          ],
+          "dependencies": [
+            "a",
+            "b"
+          ],
+          "answer": "Hands cannot overlap.",
+          "solution": "Four independent choices of 13-card subsets would include deals with the same card assigned to multiple players.",
+          "solution_origin": "generated"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex13",
+      "number": "13",
+      "difficulty": 2,
+      "statement": "A superdeck contains ten copies of each of the 52 ordinary card types. Count distinct 10-card hands, ignoring both the order and which deck a copy came from; express as a binomial coefficient.\nHint: Use the Bose–Einstein multiset model.",
+      "categories": [
+        "math.combinatorics"
+      ],
+      "skill_ids": [
+        "skill.comb.combinations.multiset_selection.encode_decode"
+      ],
+      "source_ref": "P §1.9 ex.13; p.32",
+      "topics": [
+        "topic.comb.combinations"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "$\\binom{61}{10}$",
+      "solution": "A hand is a nonnegative vector of 52 multiplicities totaling 10. The availability cap of 10 per type is automatic. Stars and bars gives C(10+52−1,10).",
+      "solution_origin": "generated"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex14",
+      "number": "14",
+      "difficulty": 2,
+      "statement": "Order two pizzas. Each can have any of four sizes and any subset of eight toppings, including none or all. Count the possible pairs.",
+      "categories": [
+        "math.combinatorics"
+      ],
+      "skill_ids": [
+        "sets.powerset.count",
+        "skill.comb.rules.product_rule.multiply_stage_counts",
+        "skill.comb.combinations.multiset_selection.encode_decode",
+        "skill.comb.partitions.block_partitions.identify_block_labels"
+      ],
+      "source_ref": "P §1.9 ex.14; p.32",
+      "topics": [
+        "topic.comb.rules",
+        "topic.comb.combinations",
+        "topic.comb.partitions"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "issue": "The two pizzas are not explicitly distinguished; both unordered and labeled conventions are retained.",
+      "answer": "$\\binom{1025}{2}=524800\\quad\\text{(unordered)};\\qquad1024^2\\quad\\text{(distinguished)}$",
+      "solution": "One pizza has 4·2^8=1024 types. An unordered pair may use the same type twice, so use combinations with repetition. If the pizzas are distinguished (for example assigned to two people), the answer instead is 1024², since their types are chosen in order.",
+      "solution_origin": "generated"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex15",
+      "number": "15",
+      "difficulty": 2,
+      "statement": "Give a combinatorial proof that Σ_{k=0}^n C(n,k)=2^n.\nFormula: $\\sum_{k=0}^n\\binom nk=2^n$.",
+      "categories": [
+        "math.combinatorics"
+      ],
+      "skill_ids": [
+        "skill.comb.proofs.double_counting.model",
+        "sets.powerset.count",
+        "skill.comb.rules.sum_rule.sum_disjoint_case_counts"
+      ],
+      "source_ref": "P §1.9 ex.15; p.33",
+      "topics": [
+        "topic.comb.proofs",
+        "topic.comb.rules"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "$\\sum_{k=0}^n\\binom nk=2^n$",
+      "solution": "Count subsets of an n-element set. The size-k subsets contribute C(n,k); alternatively each element is either included or excluded.",
+      "solution_origin": "verified",
+      "solution_ref": "S ch.1 ex.15, PDF p.3; HS exercise 5, PDF p.5"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex16",
+      "number": "16",
+      "difficulty": 2,
+      "statement": "For positive integers n≥k, establish C(n,k)+C(n,k−1)=C(n+1,k).",
+      "categories": [
+        "math.combinatorics"
+      ],
+      "skill_ids": [
+        "skill.comb.combinations.unordered_selection.compute_binomial_coefficient",
+        "skill.comb.combinations.properties.apply_pascal_identity",
+        "skill.comb.proofs.double_counting.model",
+        "skill.comb.rules.sum_rule.sum_disjoint_case_counts"
+      ],
+      "source_ref": "P §1.9 ex.16; p.33",
+      "topics": [
+        "topic.comb.combinations",
+        "topic.comb.proofs",
+        "topic.comb.rules"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Use algebra.\nIdentity to prove: $\\binom nk+\\binom n{k-1}=\\binom{n+1}k$.",
+          "difficulty": 1,
+          "skill_ids": [
+            "skill.comb.combinations.unordered_selection.compute_binomial_coefficient",
+            "skill.comb.combinations.properties.apply_pascal_identity"
+          ],
+          "answer": "$\\binom nk+\\binom n{k-1}=\\binom{n+1}k$",
+          "solution": "Put both factorial fractions over k!(n+1−k)!; the numerator becomes n![(n+1−k)+k]=(n+1)!.",
+          "solution_origin": "verified",
+          "solution_ref": "S ch.1 ex.16, PDF p.4; HS exercise 7, PDF p.5–6 (part a)"
+        },
+        {
+          "part_id": "b",
+          "statement": "Use a combinatorial interpretation. Hint: Consider a group of n+1 people with one person designated president.\nIdentity to prove: $\\binom nk+\\binom n{k-1}=\\binom{n+1}k$.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.comb.proofs.double_counting.model",
+            "skill.comb.rules.sum_rule.sum_disjoint_case_counts",
+            "skill.comb.combinations.properties.apply_pascal_identity"
+          ],
+          "answer": "$\\binom nk+\\binom n{k-1}=\\binom{n+1}k$",
+          "solution": "Choose k members from n+1 people with one distinguished person. If that person is excluded choose k of n, and if included choose k−1 of n.",
+          "solution_origin": "verified",
+          "solution_ref": "S ch.1 ex.16, PDF p.4; HS exercise 7, PDF p.5–6 (part b)"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex17",
+      "number": "17",
+      "difficulty": 3,
+      "statement": "For every positive integer n, prove combinatorially that Σ_{k=1}^n k·C(n,k)^2 = n·C(2n−1,n−1).\nHint: Form a committee of n from two groups of n, with only one group eligible to supply its president.\nFormula: $\\sum_{k=1}^n k\\binom nk^2=n\\binom{2n-1}{n-1}$.",
+      "categories": [
+        "math.combinatorics"
+      ],
+      "skill_ids": [
+        "skill.comb.proofs.double_counting.model",
+        "skill.comb.combinations.properties.apply_marked_element_identity",
+        "skill.comb.rules.sum_rule.sum_disjoint_case_counts",
+        "skill.comb.combinations.properties.apply_binomial_symmetry"
+      ],
+      "source_ref": "P §1.9 ex.17; p.33",
+      "topics": [
+        "topic.comb.proofs",
+        "topic.comb.combinations",
+        "topic.comb.rules"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "$\\sum_{k=1}^n k\\binom nk^2=n\\binom{2n-1}{n-1}$",
+      "solution": "From two groups of n, choose an n-person committee with a president from the first group. With k members from that group there are C(n,k)C(n,n−k)k possibilities. Alternatively select the president in n ways and the other n−1 from 2n−1 people.",
+      "solution_origin": "generated"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex18",
+      "number": "18",
+      "difficulty": 3,
+      "statement": "Work with binomial coefficient sums and multisets.",
+      "categories": [
+        "math.algebra",
+        "math.combinatorics"
+      ],
+      "skill_ids": [
+        "skill.comb.proofs.double_counting.model",
+        "skill.comb.rules.sum_rule.sum_disjoint_case_counts",
+        "skill.comb.combinations.multiset_selection.encode_decode",
+        "algebra.sigma.sum_transformations"
+      ],
+      "source_ref": "P §1.9 ex.18; p.33",
+      "topics": [
+        "topic.comb.proofs",
+        "topic.comb.rules",
+        "topic.comb.combinations",
+        "algebra.topic.sigma"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "For positive n≥k, prove Σ_{j=k}^n C(j,k)=C(n+1,k+1) by counting. Hint: Arrange people by age; consider the oldest person chosen.\nIdentity to prove: $\\sum_{j=k}^n\\binom jk=\\binom{n+1}{k+1}$.\nHint: Arrange people by age; consider the oldest person chosen. The five flavors are pineapple, raspberry, orange, strawberry and lemon; the count vectors may have zero in any component.",
+          "difficulty": 3,
+          "skill_ids": [
+            "skill.comb.proofs.double_counting.model",
+            "skill.comb.rules.sum_rule.sum_disjoint_case_counts"
+          ],
+          "answer": "$\\sum_{j=k}^n\\binom jk=\\binom{n+1}{k+1}$",
+          "solution": "Choose k+1 indices from 1 through n+1. If the largest is j+1, the other k are chosen among the first j. Sum these disjoint cases.",
+          "solution_origin": "verified",
+          "solution_ref": "S ch.1 ex.18, PDF p.4–5; HH exercise 7, PDF p.12–13 (part a)"
+        },
+        {
+          "part_id": "b",
+          "statement": "A packet contains 30 to 50 gummy bears inclusive, in five flavors. Count possible flavor-count vectors using only a few binomial coefficients.",
+          "difficulty": 3,
+          "skill_ids": [
+            "skill.comb.combinations.multiset_selection.encode_decode",
+            "algebra.sigma.sum_transformations"
+          ],
+          "dependencies": [
+            "a"
+          ],
+          "answer": "$\\binom{55}{5}-\\binom{34}{5}$",
+          "solution": "For total t there are C(t+4,4) nonnegative count vectors. Sum from t=30 to 50 and use the identity in (a) to subtract the sums through 29 from the sums through 50.",
+          "solution_origin": "verified",
+          "solution_ref": "S ch.1 ex.18, PDF p.4–5; HH exercise 7, PDF p.12–13 (part b)"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex19",
+      "number": "19",
+      "difficulty": 3,
+      "statement": "Let S(n,k) denote the number of partitions of {1,…,n} into k nonempty unlabeled blocks (Stirling numbers of the second kind). For example S(4,2)=7.",
+      "categories": [
+        "math.combinatorics"
+      ],
+      "skill_ids": [
+        "skill.comb.partitions.block_partitions.build_partition_recurrence",
+        "skill.comb.proofs.double_counting.model",
+        "skill.comb.rules.sum_rule.sum_disjoint_case_counts"
+      ],
+      "source_ref": "P §1.9 ex.19; p.33",
+      "topics": [
+        "topic.comb.partitions",
+        "topic.comb.proofs",
+        "topic.comb.rules"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Prove S(n+1,k)=S(n,k−1)+kS(n,k). Hint: Distinguish whether the new person forms a singleton group.\nIdentity to prove: $S(n+1,k)=S(n,k-1)+kS(n,k)$.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.comb.partitions.block_partitions.build_partition_recurrence",
+            "skill.comb.proofs.double_counting.model"
+          ],
+          "answer": "$S(n+1,k)=S(n,k-1)+kS(n,k)$",
+          "solution": "If the new element n+1 is alone, partition the remaining n into k−1 blocks. Otherwise partition them into k blocks and choose the one containing n+1.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "b",
+          "statement": "Prove Σ_{j=k}^n C(n,j)S(j,k)=S(n+1,k+1). Hint: First decide how many people lie outside the new person’s group.\nIdentity to prove: $\\sum_{j=k}^n\\binom njS(j,k)=S(n+1,k+1)$.\nHint: First decide how many people lie outside the new person’s group. For n=4,k=2 the seven partitions consist of four singleton-plus-triple splits and three two-pair splits.",
+          "difficulty": 3,
+          "skill_ids": [
+            "skill.comb.proofs.double_counting.model",
+            "skill.comb.partitions.block_partitions.build_partition_recurrence",
+            "skill.comb.rules.sum_rule.sum_disjoint_case_counts"
+          ],
+          "answer": "$\\sum_{j=k}^n\\binom njS(j,k)=S(n+1,k+1)$",
+          "solution": "In a partition into k+1 blocks, let j count the elements outside the block containing n+1. Select those j from n and partition them into k blocks; all other elements belong to the distinguished block.",
+          "solution_origin": "generated"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex20",
+      "number": "20",
+      "difficulty": 3,
+      "statement": "Seek a counting explanation of 1^3+…+n^3=(1+…+n)^2.",
+      "categories": [
+        "math.combinatorics"
+      ],
+      "skill_ids": [
+        "skill.comb.proofs.double_counting.model",
+        "skill.comb.rules.sum_rule.sum_disjoint_case_counts",
+        "skill.comb.permutations.arrangements.count_with_replacement"
+      ],
+      "source_ref": "P §1.9 ex.20; p.34",
+      "topics": [
+        "topic.comb.proofs",
+        "topic.comb.rules",
+        "topic.comb.permutations"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Prove 1+…+n=C(n+1,2) by counting. Hint: Count matches in a round-robin tournament (exercise 4).\nIdentity to prove: $\\sum_{i=1}^n i=\\binom{n+1}2$.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.comb.proofs.double_counting.model",
+            "skill.comb.rules.sum_rule.sum_disjoint_case_counts"
+          ],
+          "answer": "$\\sum_{i=1}^n i=\\binom{n+1}2$",
+          "solution": "Count unordered pairs from {0,…,n}, grouping by the larger entry i. There are i choices for its smaller partner.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "b",
+          "statement": "Prove Σ_{i=1}^n i^3 = 6C(n+1,4)+6C(n+1,3)+C(n+1,2) combinatorially. Hint: For each i from 1 to n, choose three numbers from 0 to i−1 with replacement and classify by the number of distinct chosen values. Checking the equality of the square in (a) with the right side in (b) algebraically is not required.\nIdentity to prove: $\\sum_{i=1}^n i^3=6\\binom{n+1}4+6\\binom{n+1}3+\\binom{n+1}2$.",
+          "difficulty": 3,
+          "skill_ids": [
+            "skill.comb.proofs.double_counting.model",
+            "skill.comb.rules.sum_rule.sum_disjoint_case_counts",
+            "skill.comb.permutations.arrangements.count_with_replacement"
+          ],
+          "answer": "$\\sum_{i=1}^n i^3=6\\binom{n+1}4+6\\binom{n+1}3+\\binom{n+1}2$",
+          "solution": "Count (i,a,b,c) with 1≤i≤n and 0≤a,b,c<i. There are i^3 for fixed i. If the lower entries use 3 distinct values, select four values including maximum i and arrange the three in 6 ways. If they use 2 values, select three including i and assign both lower values to the three slots in 2^3−2=6 ways. If only one value occurs, select two values; the maximum is i. These cases exhaust all choices.",
+          "solution_origin": "generated"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex21",
+      "number": "21",
+      "difficulty": 2,
+      "statement": "Three people enter an elevator on floor 1 of a ten-story building. Their destination floors are independently uniform among floors 2–10. Find the probability that precisely three consecutive floor buttons are pressed.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.prob.space.experiment_model.encode_outcomes",
+        "skill.comb.combinations.unordered_selection.recognize_unordered_selection",
+        "skill.comb.rules.product_rule.multiply_stage_counts"
+      ],
+      "source_ref": "P §1.9 ex.21; p.34",
+      "topics": [
+        "topic.prob.count",
+        "topic.prob.space",
+        "topic.comb.combinations",
+        "topic.comb.rules"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "$\\frac{7\\cdot3!}{9^3}=\\frac{14}{243}$",
+      "solution": "There are 9^3 ordered destinations. Seven consecutive triples are possible, and each can be assigned to the three people in 3! ways.",
+      "solution_origin": "generated"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex22",
+      "number": "22",
+      "difficulty": 1,
+      "statement": "A family has three boys and three girls, with all birth orders equally likely. Find the probability that its oldest three children are girls.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.comb.combinations.unordered_selection.recognize_unordered_selection"
+      ],
+      "source_ref": "P §1.9 ex.22; p.34",
+      "topics": [
+        "topic.prob.count",
+        "topic.comb.combinations"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "$\\frac1{\\binom63}=\\frac1{20}$",
+      "solution": "The three positions occupied by girls form a uniform three-element subset of six positions; exactly one such subset is the three oldest.",
+      "solution_origin": "verified",
+      "solution_ref": "S ch.1 ex.22, PDF p.5; HH exercise 1, PDF p.9"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex23",
+      "number": "23",
+      "difficulty": 2,
+      "statement": "Six robberies occur in a city divided into six districts. All assignments of robberies to districts are equally likely. Find the probability that some district has at least two robberies.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.prob.axioms.addition_complement.compute_complement_probability",
+        "skill.comb.permutations.arrangements.count_without_replacement"
+      ],
+      "source_ref": "P §1.9 ex.23; p.34",
+      "topics": [
+        "topic.prob.count",
+        "topic.prob.axioms",
+        "topic.comb.permutations"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "$1-\\frac{6!}{6^6}\\approx0.98457$",
+      "solution": "The complement is one robbery per district, so the six labeled robberies must be assigned bijectively to the six districts.",
+      "solution_origin": "verified",
+      "solution_ref": "S ch.1 ex.23, PDF p.5; HH exercise 4, PDF p.10"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex24",
+      "number": "24",
+      "difficulty": 2,
+      "statement": "A city of 1,000,000 residents is surveyed by independently drawing 1000 residents uniformly with replacement.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.space.thinking.compare_models",
+        "skill.comb.permutations.arrangements.count_with_replacement",
+        "skill.comb.permutations.arrangements.count_without_replacement",
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.prob.axioms.addition_complement.compute_complement_probability"
+      ],
+      "source_ref": "P §1.9 ex.24; p.34",
+      "topics": [
+        "topic.prob.space",
+        "topic.comb.permutations",
+        "topic.prob.count",
+        "topic.prob.axioms"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Explain how sampling with and without replacement relates to the birthday problem.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.prob.space.thinking.compare_models",
+            "skill.comb.permutations.arrangements.count_with_replacement",
+            "skill.comb.permutations.arrangements.count_without_replacement"
+          ],
+          "answer": "With replacement there can be collisions; without replacement there cannot.",
+          "solution": "Residents correspond to days in the birthday model and draws to people. Independent uniform draws allow repeat identities; distinct sampling rules them out.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "b",
+          "statement": "Find the probability of at least one repeated resident.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.prob.count.equiprobable_model.count_probability_ratio",
+            "skill.prob.axioms.addition_complement.compute_complement_probability",
+            "skill.comb.permutations.arrangements.count_without_replacement"
+          ],
+          "answer": "$1-\\prod_{i=0}^{999}\\left(1-\\frac{i}{1\\,000\\,000}\\right)$",
+          "solution": "There are N^1000 ordered samples. Exactly N(N−1)…(N−999) have distinct residents; subtract their probability from one.",
+          "solution_origin": "generated"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex25",
+      "number": "25",
+      "difficulty": 2,
+      "statement": "A hash table has n locations. The phone numbers of k distinct people are assigned independently and uniformly to the locations by a random hash model. Find the probability of at least one collision.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.prob.axioms.addition_complement.compute_complement_probability",
+        "skill.comb.permutations.arrangements.count_without_replacement",
+        "skill.comb.existence.pigeonhole.bound"
+      ],
+      "source_ref": "P §1.9 ex.25; p.35",
+      "topics": [
+        "topic.prob.count",
+        "topic.prob.axioms",
+        "topic.comb.permutations",
+        "topic.comb.existence"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "$1-\\frac{n!}{n^k(n-k)!}\\quad(k\\le n);\\qquad1\\quad(k>n)$",
+      "solution": "The complement assigns the k labeled people to distinct locations, giving n(n−1)…(n−k+1) of n^k equally likely assignments. For k>n distinct locations are impossible.",
+      "solution_origin": "generated"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex26",
+      "number": "26",
+      "difficulty": 2,
+      "statement": "A college randomly and independently assigns courses to ten nonoverlapping time slots. A student takes three distinct courses. Find the probability of a scheduling conflict.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.prob.axioms.addition_complement.compute_complement_probability",
+        "skill.comb.permutations.arrangements.count_without_replacement"
+      ],
+      "source_ref": "P §1.9 ex.26; p.35",
+      "topics": [
+        "topic.prob.count",
+        "topic.prob.axioms",
+        "topic.comb.permutations"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "$1-\\frac{10\\cdot9\\cdot8}{10^3}=0.28$",
+      "solution": "With three independent uniform slots, the only conflict-free assignments have three distinct slots.",
+      "solution_origin": "verified",
+      "solution_ref": "S ch.1 ex.26, PDF p.6; HH exercise 3, PDF p.10"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex27",
+      "number": "27",
+      "difficulty": 2,
+      "statement": "Compare probabilities using <, = or >. Explain each result. A word consists of independent uniform lowercase letters from the 26-letter alphabet; palindromes read identically in either direction.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.prob.count.equiprobable_model.reject_unequal_aggregation",
+        "skill.comb.permutations.multiset_permutations.compute",
+        "skill.comb.rules.sum_rule.sum_disjoint_case_counts",
+        "skill.comb.permutations.arrangements.count_with_replacement",
+        "skill.prob.space.experiment_model.encode_outcomes"
+      ],
+      "source_ref": "P §1.9 ex.27; p.35",
+      "topics": [
+        "topic.prob.count",
+        "topic.comb.permutations",
+        "topic.comb.rules",
+        "topic.prob.space"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Compare total 21 versus total 22 from four fair dice.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.prob.count.equiprobable_model.count_probability_ratio",
+            "skill.prob.count.equiprobable_model.reject_unequal_aggregation",
+            "skill.comb.permutations.multiset_permutations.compute",
+            "skill.comb.rules.sum_rule.sum_disjoint_case_counts"
+          ],
+          "answer": "$P(21)=\\frac{20}{6^4}>P(22)=\\frac{10}{6^4}$",
+          "solution": "For 21, the multisets are (6,6,6,3), (6,6,5,4), (6,5,5,5), with 4,12,4 permutations. For 22, they are (6,6,6,4) and (6,6,5,5), with 4,6 permutations.",
+          "solution_origin": "verified",
+          "solution_ref": "S ch.1 ex.27, PDF p.6; HS exercise 1, PDF p.3 (part a)"
+        },
+        {
+          "part_id": "b",
+          "statement": "Compare the probability that a two-letter word is a palindrome with that for a three-letter word.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.prob.count.equiprobable_model.count_probability_ratio",
+            "skill.comb.permutations.arrangements.count_with_replacement",
+            "skill.prob.space.experiment_model.encode_outcomes"
+          ],
+          "answer": "$P(\\text{2-letter palindrome})=P(\\text{3-letter palindrome})=\\frac1{26}$ (equal).",
+          "solution": "In either length the final letter must equal the initial letter, with no restriction on the middle letter if present.",
+          "solution_origin": "verified",
+          "solution_ref": "S ch.1 ex.27, PDF p.6; HS exercise 1, PDF p.3 (part b)"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex28",
+      "number": "28",
+      "difficulty": 2,
+      "statement": "Generate a word of length n by choosing each letter independently and uniformly from the 26 lowercase letters of the English alphabet. A palindrome is a word that reads identically forwards and backwards. Find the probability that the word is a palindrome for n = 7 and for n = 8. Use the alphabet and uniform-word model defined in exercise 27.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.comb.permutations.arrangements.count_with_replacement",
+        "skill.prob.space.experiment_model.encode_outcomes"
+      ],
+      "source_ref": "P §1.9 ex.28; p.35",
+      "topics": [
+        "topic.prob.count",
+        "topic.comb.permutations",
+        "topic.prob.space"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "$n=7:\\ 26^{-3};\\qquad n=8:\\ 26^{-4}$",
+      "solution": "A palindrome of length n is determined by its first ceil(n/2) letters. Thus the probability is 26^{ceil(n/2)−n}.",
+      "solution_origin": "generated"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex29",
+      "number": "29",
+      "difficulty": 2,
+      "statement": "Among N elk, an initial simple random sample of n is tagged and released. A second simple random sample of size m is drawn; prior capture does not affect the sampling probability. Find the chance that exactly k of the second sample were tagged.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.comb.combinations.unordered_selection.model_composition_constraints"
+      ],
+      "source_ref": "P §1.9 ex.29; p.35",
+      "topics": [
+        "topic.prob.count",
+        "topic.comb.combinations"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "$\\frac{\\binom nk\\binom{N-n}{m-k}}{\\binom Nm}$ for feasible k; zero otherwise.",
+      "solution": "Given the tagged set, all m-subsets are equally likely. Select k among n tagged and m−k among N−n untagged. Feasibility requires 0≤k≤n and 0≤m−k≤N−n.",
+      "solution_origin": "verified",
+      "solution_ref": "S ch.1 ex.29, PDF p.6; HH exercise 5, PDF p.10–11"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex30",
+      "number": "30",
+      "difficulty": 2,
+      "statement": "Four face-down cards contain two red and two black cards in a uniformly random arrangement. Guess two positions as red and the other two as black. Find P(exactly j correct guesses) for j=0,1,2,3,4.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.comb.combinations.unordered_selection.model_composition_constraints",
+        "skill.prob.space.event_operations.translate_event_conditions"
+      ],
+      "source_ref": "P §1.9 ex.30; p.35",
+      "topics": [
+        "topic.prob.count",
+        "topic.comb.combinations",
+        "topic.prob.space"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "$P(J=0)=P(J=4)=\\frac16;\\quad P(J=1)=P(J=3)=0;\\quad P(J=2)=\\frac46$",
+      "solution": "Fix the two guessed red positions. Of six possible actual red subsets, one is disjoint from the guesses, four intersect in one position, and one coincides. If the intersection has t positions, exactly 2t guesses are correct.",
+      "solution_origin": "generated"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex31",
+      "number": "31",
+      "difficulty": 3,
+      "statement": "A jar contains positive integer counts r of red balls and g of green balls. Two balls are randomly drawn in succession. Use sampling without replacement, as confirmed by the author solution.",
+      "categories": [
+        "math.algebra",
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.space.experiment_model.probability_preserving_symmetry",
+        "skill.prob.space.experiment_model.construct_sample_space",
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.comb.permutations.arrangements.count_without_replacement",
+        "algebra.quadratic.vieta"
+      ],
+      "source_ref": "P §1.9 ex.31; p.35",
+      "topics": [
+        "topic.prob.space",
+        "topic.prob.count",
+        "topic.comb.permutations",
+        "algebra.topic.quadratic"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "issue": "The book leaves replacement implicit; author solution confirms without replacement.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Give an intuitive reason why the second draw has the same chance of green as the first.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.prob.space.experiment_model.probability_preserving_symmetry"
+          ],
+          "answer": "$\\frac{g}{r+g}$ for either position.",
+          "solution": "Before seeing any result, the two positions of a uniform random ordering are exchangeable.",
+          "solution_origin": "verified",
+          "solution_ref": "S ch.1 ex.31, PDF p.6–7; HH exercise 6, PDF p.11–12 (part a)"
+        },
+        {
+          "part_id": "b",
+          "statement": "Specify a sample space and calculate both probabilities.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.prob.space.experiment_model.construct_sample_space",
+            "skill.prob.count.equiprobable_model.count_probability_ratio",
+            "skill.comb.permutations.arrangements.count_without_replacement"
+          ],
+          "dependencies": [
+            "a"
+          ],
+          "answer": "$P(G_1)=P(G_2)=\\frac{g}{r+g}$",
+          "solution": "Label all N=r+g balls; outcomes are ordered pairs (a,b) with a≠b, equally likely. Each event has g(N−1) outcomes among N(N−1).",
+          "solution_origin": "verified",
+          "solution_ref": "S ch.1 ex.31, PDF p.6–7; HH exercise 6, PDF p.11–12 (part b)"
+        },
+        {
+          "part_id": "c",
+          "statement": "If r+g=16 and equal-color and different-color outcomes have equal probability, list every possible pair (r,g).",
+          "difficulty": 3,
+          "skill_ids": [
+            "skill.prob.count.equiprobable_model.count_probability_ratio",
+            "skill.comb.permutations.arrangements.count_without_replacement",
+            "algebra.quadratic.vieta"
+          ],
+          "answer": "$(r,g)\\in\\{(6,10),(10,6)\\}$",
+          "solution": "Different colors have probability 2rg/(16·15). Equating to 1/2 gives rg=60. The roots of t²−16t+60=0 are 6 and 10; both assignments satisfy the constraints.",
+          "solution_origin": "verified",
+          "solution_ref": "S ch.1 ex.31, PDF p.6–7; HH exercise 6, PDF p.11–12 (part c)"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex32",
+      "number": "32",
+      "difficulty": 2,
+      "statement": "A five-card hand is drawn uniformly from a standard deck. Express the following probabilities using binomial coefficients.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability",
+        "math.sets"
+      ],
+      "skill_ids": [
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.comb.combinations.unordered_selection.recognize_unordered_selection",
+        "sets.finite.count_complement",
+        "skill.comb.combinations.unordered_selection.model_composition_constraints",
+        "skill.comb.rules.product_rule.multiply_stage_counts"
+      ],
+      "source_ref": "P §1.9 ex.32; p.36",
+      "topics": [
+        "topic.prob.count",
+        "topic.comb.combinations",
+        "sets.topic.finite",
+        "topic.comb.rules"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "All five cards have one suit, excluding royal flushes (10,J,Q,K,A of a suit).",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.prob.count.equiprobable_model.count_probability_ratio",
+            "skill.comb.combinations.unordered_selection.recognize_unordered_selection",
+            "sets.finite.count_complement"
+          ],
+          "answer": "$\\frac{4[\\binom{13}5-1]}{\\binom{52}5}$",
+          "solution": "Choose the suit, choose five of its thirteen cards, and remove the single royal flush per suit.",
+          "solution_origin": "verified",
+          "solution_ref": "S ch.1 ex.32, PDF p.8; HS exercise 2, PDF p.3–4 (part a)"
+        },
+        {
+          "part_id": "b",
+          "statement": "Exactly two pairs and one card of a third rank.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.prob.count.equiprobable_model.count_probability_ratio",
+            "skill.comb.combinations.unordered_selection.model_composition_constraints",
+            "skill.comb.rules.product_rule.multiply_stage_counts"
+          ],
+          "answer": "$\\frac{\\binom{13}2\\binom42^2\\cdot44}{\\binom{52}5}$",
+          "solution": "Choose the two distinct pair ranks, select two suits for each rank, and choose one of the 44 cards of the eleven remaining ranks.",
+          "solution_origin": "verified",
+          "solution_ref": "S ch.1 ex.32, PDF p.8; HS exercise 2, PDF p.3–4 (part b)"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex33",
+      "number": "33",
+      "difficulty": 2,
+      "statement": "A uniformly random 13-card hand comes from a standard 52-card deck. Find the probability of having at least three cards in every suit.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.comb.combinations.unordered_selection.model_composition_constraints",
+        "skill.comb.rules.sum_rule.sum_disjoint_case_counts"
+      ],
+      "source_ref": "P §1.9 ex.33; p.36",
+      "topics": [
+        "topic.prob.count",
+        "topic.comb.combinations",
+        "topic.comb.rules"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "$\\frac{4\\binom{13}4\\binom{13}3^3}{\\binom{52}{13}}$",
+      "solution": "The four suit counts sum to 13 and each is at least 3. Thus exactly one suit has 4 cards and each other suit has 3.",
+      "solution_origin": "generated"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex34",
+      "number": "34",
+      "difficulty": 2,
+      "statement": "Thirty dice are thrown. In the standard model of independent fair six-sided dice, find the probability that every face 1–6 appears exactly five times.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.comb.permutations.multiset_permutations.compute"
+      ],
+      "source_ref": "P §1.9 ex.34; p.36",
+      "topics": [
+        "topic.prob.count",
+        "topic.comb.permutations"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "issue": "Usual uniform/independent/random-order model is made explicit where the printed wording is implicit; see statement.",
+      "answer": "$\\frac{30!}{(5!)^6 6^{30}}$",
+      "solution": "The ordered outcome vectors are equally likely; their desired multiplicity pattern has six groups of five identical entries.",
+      "solution_origin": "generated"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex35",
+      "number": "35",
+      "difficulty": 3,
+      "statement": "Shuffle a standard deck uniformly, then reveal cards until the first ace.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.space.experiment_model.probability_preserving_symmetry",
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.comb.permutations.factorial_permutations.model_relative_order",
+        "skill.comb.rules.product_rule.multiply_stage_counts"
+      ],
+      "source_ref": "P §1.9 ex.35; p.36",
+      "topics": [
+        "topic.prob.space",
+        "topic.prob.count",
+        "topic.comb.permutations",
+        "topic.comb.rules"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Find the chance that no king, queen or jack occurs before that ace.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.prob.space.experiment_model.probability_preserving_symmetry",
+            "skill.prob.count.equiprobable_model.count_probability_ratio",
+            "skill.comb.permutations.factorial_permutations.model_relative_order"
+          ],
+          "answer": "$\\frac14$",
+          "solution": "Delete all cards other than A,K,Q,J. Their relative order is uniform, and the first of these sixteen cards must be one of the four aces.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "b",
+          "statement": "Find the chance that exactly one king, one queen and one jack occur, in any order, before the first ace.",
+          "difficulty": 3,
+          "skill_ids": [
+            "skill.prob.space.experiment_model.probability_preserving_symmetry",
+            "skill.prob.count.equiprobable_model.count_probability_ratio",
+            "skill.comb.permutations.factorial_permutations.model_relative_order",
+            "skill.comb.rules.product_rule.multiply_stage_counts"
+          ],
+          "answer": "$\\frac{3!\\,4^4}{16\\cdot15\\cdot14\\cdot13}=\\frac{16}{455}$",
+          "solution": "In the uniform relative order of the sixteen relevant cards, the first three must be K,Q,J in some order, and the fourth must be an ace. Choose the rank order in 3! ways and one of four cards for each of the four positions.",
+          "solution_origin": "generated"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex36",
+      "number": "36",
+      "difficulty": 2,
+      "statement": "Tyrion, Cersei and ten other distinct people are assigned seats uniformly around a circular table. Find the probability that the named pair are neighbors using two models.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.prob.space.experiment_model.construct_sample_space",
+        "skill.comb.permutations.factorial_permutations.count_full_permutations",
+        "skill.comb.rules.product_rule.multiply_stage_counts",
+        "skill.prob.space.experiment_model.probability_preserving_symmetry"
+      ],
+      "source_ref": "P §1.9 ex.36; p.36",
+      "topics": [
+        "topic.prob.count",
+        "topic.prob.space",
+        "topic.comb.permutations",
+        "topic.comb.rules"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Use the 12! assignments to twelve labeled seats.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.prob.count.equiprobable_model.count_probability_ratio",
+            "skill.prob.space.experiment_model.construct_sample_space",
+            "skill.comb.permutations.factorial_permutations.count_full_permutations",
+            "skill.comb.rules.product_rule.multiply_stage_counts"
+          ],
+          "answer": "$\\frac2{11}$",
+          "solution": "Choose Tyrion’s seat in 12 ways and one of the two neighboring seats for Cersei; arrange the remaining ten people in 10! ways. Divide by 12!.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "b",
+          "statement": "Use a smaller sample space focusing only on the two people.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.prob.space.experiment_model.probability_preserving_symmetry",
+            "skill.prob.count.equiprobable_model.count_probability_ratio",
+            "skill.prob.space.experiment_model.construct_sample_space"
+          ],
+          "answer": "$\\frac2{11}$",
+          "solution": "Conditional on Tyrion’s position, Cersei has eleven equally likely positions, two adjacent.",
+          "solution_origin": "generated"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex37",
+      "number": "37",
+      "difficulty": 3,
+      "statement": "An organization consists of n married couples (2n people). A uniformly random k-person committee is formed. Find the probability it includes exactly j complete couples.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.comb.combinations.unordered_selection.model_composition_constraints",
+        "skill.comb.rules.product_rule.multiply_stage_counts"
+      ],
+      "source_ref": "P §1.9 ex.37; p.36",
+      "topics": [
+        "topic.prob.count",
+        "topic.comb.combinations",
+        "topic.comb.rules"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "$\\frac{\\binom nj\\binom{n-j}{k-2j}2^{k-2j}}{\\binom{2n}k}$ when feasible; zero otherwise.",
+      "solution": "Select j complete couples. The remaining k−2j people must come from distinct other couples, chosen in C(n−j,k−2j) ways; choose one of two spouses for each. Require 0≤j≤n and 0≤k−2j≤n−j.",
+      "solution_origin": "generated"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex38",
+      "number": "38",
+      "difficulty": 2,
+      "statement": "Draw k times with replacement from balls labeled 1,…,n, with each draw uniform. Consider the ordered list of labels.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.comb.combinations.unordered_selection.recognize_unordered_selection",
+        "skill.prob.space.experiment_model.encode_outcomes",
+        "skill.comb.combinations.multiset_selection.encode_decode",
+        "skill.comb.combinations.multiset_selection.nondecreasing"
+      ],
+      "source_ref": "P §1.9 ex.38; p.36",
+      "topics": [
+        "topic.prob.count",
+        "topic.comb.combinations",
+        "topic.prob.space"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "issue": "Usual uniform/independent/random-order model is made explicit where the printed wording is implicit; see statement.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Find the chance the list is strictly increasing.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.prob.count.equiprobable_model.count_probability_ratio",
+            "skill.comb.combinations.unordered_selection.recognize_unordered_selection",
+            "skill.prob.space.experiment_model.encode_outcomes"
+          ],
+          "answer": "$\\frac{\\binom nk}{n^k}\\quad(k\\le n);\\qquad0\\quad(k>n)$",
+          "solution": "Each k-element subset has exactly one increasing ordering.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "b",
+          "statement": "Find the chance the list is nondecreasing.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.prob.count.equiprobable_model.count_probability_ratio",
+            "skill.comb.combinations.multiset_selection.encode_decode",
+            "skill.comb.combinations.multiset_selection.nondecreasing"
+          ],
+          "answer": "$\\frac{\\binom{n+k-1}k}{n^k}$",
+          "solution": "Each multiplicity vector of total k corresponds to exactly one sorted list. Count such vectors by stars and bars.",
+          "solution_origin": "generated"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex39",
+      "number": "39",
+      "difficulty": 2,
+      "statement": "Independently assign each of n labeled balls to one of n labeled boxes uniformly. Find the probability that exactly one box is empty.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.comb.rules.sum_rule.sum_disjoint_case_counts",
+        "skill.comb.rules.product_rule.multiply_stage_counts",
+        "skill.comb.permutations.factorial_permutations.count_full_permutations"
+      ],
+      "source_ref": "P §1.9 ex.39; p.36",
+      "topics": [
+        "topic.prob.count",
+        "topic.comb.rules",
+        "topic.comb.permutations"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "$\\frac{n(n-1)\\binom n2(n-2)!}{n^n}\\quad(n\\ge2);\\qquad0\\quad(n=1)$",
+      "solution": "With one empty box, exactly one other box holds two balls and every other box holds one. Choose the empty and double boxes, choose the two balls in the double box, and bijectively assign the rest.",
+      "solution_origin": "generated"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex40",
+      "number": "40",
+      "difficulty": 3,
+      "statement": "A nonempty word is made from the 26 lowercase letters, with no repeated letter; order matters. Choose uniformly among all such words of lengths 1 to 26. Show that the probability of using every letter is close to 1/e.",
+      "categories": [
+        "math.analysis",
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.comb.permutations.arrangements.count_without_replacement",
+        "skill.comb.rules.sum_rule.sum_disjoint_case_counts",
+        "analysis.taylor_series.approximate_exp_factorial_sum"
+      ],
+      "source_ref": "P §1.9 ex.40; p.36",
+      "topics": [
+        "topic.prob.count",
+        "topic.comb.permutations",
+        "topic.comb.rules",
+        "analysis.topic.expanded_59"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "$\\left(\\sum_{j=0}^{25}\\frac1{j!}\\right)^{-1}\\approx\\frac1e$",
+      "solution": "Words of length k number 26!/(26−k)!. Divide the 26! full-length words by the sum of these counts and reindex. The Taylor series e=Σ_{j≥0}1/j! has a tail after j=25 bounded by (1/26!)/(1−1/27), so the approximation is extremely close. The omitted positive tail of exp(1) is at most (1/26!)/(1−1/27), since successive omitted terms have ratio at most 1/27. The error in the reciprocal is bounded by that tail divided by e times the partial sum, so the approximation is extremely close.",
+      "solution_origin": "verified",
+      "solution_ref": "S ch.1 ex.40, PDF p.8; HS exercise 4, PDF p.4–5"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex41",
+      "number": "41",
+      "difficulty": 3,
+      "statement": "For arbitrary events A,B prove P(A)+P(B)−1 ≤ P(A∩B) ≤ P(A∪B) ≤ P(A)+P(B). For each inequality specify exactly when equality holds. Formula: $P(A)+P(B)-1\\le P(A\\cap B)\\le P(A\\cup B)\\le P(A)+P(B)$.",
+      "categories": [
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.axioms.addition_complement.compute_union_probability",
+        "skill.prob.axioms.thinking.prove_monotonicity",
+        "skill.prob.axioms.addition_complement.check_probability_consistency"
+      ],
+      "source_ref": "P §1.9 ex.41; p.36",
+      "topics": [
+        "topic.prob.axioms"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "The first, second, and third inequalities respectively become equalities if and only if $P(A\\cup B)=1;\\qquad P(A\\triangle B)=0;\\qquad P(A\\cap B)=0$.",
+      "solution": "Finite additivity gives P(A∪B)=P(A)+P(B)−P(A∩B). Its upper bound 1 yields the first inequality and equality criterion. Inclusion A∩B⊆A∪B gives the middle inequality, with difference equal to P(A△B). Nonnegativity of P(A∩B) gives the final inequality and criterion. Null probability does not require the event to be empty.",
+      "solution_origin": "generated"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex42",
+      "number": "42",
+      "difficulty": 2,
+      "statement": "Suppose A⊆B. Using probability axioms directly, prove P(B∖A)=P(B)−P(A).\nFormula: $P(B\\setminus A)=P(B)-P(A)$.",
+      "categories": [
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.axioms.addition_complement.compute_difference_probability",
+        "skill.prob.axioms.probability_frequency.state_probability_axioms"
+      ],
+      "source_ref": "P §1.9 ex.42; p.37",
+      "topics": [
+        "topic.prob.axioms"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "$P(B\\setminus A)=P(B)-P(A)$",
+      "solution": "The events A and B∖A are disjoint and their union is B. Apply finite additivity and rearrange.",
+      "solution_origin": "generated"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex43",
+      "number": "43",
+      "difficulty": 2,
+      "statement": "For arbitrary events A,B, let A△B be the event in exactly one of them. Derive P(A△B)=P(A)+P(B)−2P(A∩B) directly from probability axioms.\nFormula: $P(A\\triangle B)=P(A)+P(B)-2P(A\\cap B)$.",
+      "categories": [
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.axioms.addition_complement.compute_symmetric_difference_probability",
+        "skill.prob.axioms.probability_frequency.state_probability_axioms",
+        "skill.prob.total.partition.construct_event_partition"
+      ],
+      "source_ref": "P §1.9 ex.43; p.37",
+      "topics": [
+        "topic.prob.axioms",
+        "topic.prob.total"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "$P(A\\triangle B)=P(A)+P(B)-2P(A\\cap B)$",
+      "solution": "The events A∖B, B∖A and A∩B are pairwise disjoint. Decomposing A and B gives P(A∖B)=P(A)−P(A∩B) and P(B∖A)=P(B)−P(A∩B). Add the first two disjoint pieces.",
+      "solution_origin": "generated"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex44",
+      "number": "44",
+      "difficulty": 3,
+      "statement": "Given events A₁,…,Aₙ, let B_k denote occurrence of at least k events and C_k occurrence of exactly k events (0≤k≤n). The printed task asks for P(B_k) using P(C_k) and P(C_{k+1}) only.",
+      "categories": [
+        "math.logic",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.total.partition.construct_event_partition",
+        "skill.prob.axioms.probability_frequency.state_probability_axioms",
+        "skill.prob.space.event_operations.translate_event_conditions",
+        "logic.counterexample.construct"
+      ],
+      "source_ref": "P §1.9 ex.44; p.37",
+      "topics": [
+        "topic.prob.total",
+        "topic.prob.axioms",
+        "topic.prob.space",
+        "logic.topic.counterexample"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "issue": "The printed expression cannot be determined from P(C_k) and P(C_{k+1}) in general. Counterexample and corrected recursion supplied; do not present it as a valid identity.",
+      "answer": "Not determined in general by those two probabilities; P(B_k)=Σ_{j=k}^n P(C_j).",
+      "solution": "The C_j are mutually exclusive and B_k is their union for j≥k. For a counterexample take n=3,k=1: a probability space with all events always true has P(C₁)=P(C₂)=0 and P(B₁)=1; a space with all events always false has the same two given probabilities but P(B₁)=0. The correct recursion is P(B_k)=P(C_k)+P(B_{k+1}) with terminal condition P(B_n)=P(C_n). For k=n−1 the two supplied probabilities suffice; for k=0 the answer is always 1; for k=n use P(C_n) (and define C_{n+1}=∅ if needed). No formula using only the two given terms exists for all n,k.",
+      "solution_origin": "generated"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex45",
+      "number": "45",
+      "difficulty": 3,
+      "statement": "Events A and B are independent when P(A∩B)=P(A)P(B).",
+      "categories": [
+        "math.probability",
+        "math.sets"
+      ],
+      "skill_ids": [
+        "skill.prob.space.experiment_model.assign_finite_weights",
+        "skill.prob.space.event_operations.translate_event_conditions",
+        "skill.prob.independence.independence_check.check_product_equality",
+        "sets.identities.diagram",
+        "skill.prob.geometric.uniform_model.choose_geometric_space",
+        "skill.prob.geometric.measure_ratio.compute_geometric_probability",
+        "skill.prob.axioms.addition_complement.compute_union_probability",
+        "skill.prob.axioms.addition_complement.compute_complement_probability"
+      ],
+      "source_ref": "P §1.9 ex.45; p.37",
+      "topics": [
+        "topic.prob.space",
+        "topic.prob.independence",
+        "sets.topic.identities",
+        "topic.prob.geometric",
+        "topic.prob.axioms"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Give a nontrivial independent pair in a finite sample space and depict it in a Pebble World diagram. Neither event is the empty set or the full sample space.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.prob.space.experiment_model.assign_finite_weights",
+            "skill.prob.space.event_operations.translate_event_conditions",
+            "skill.prob.independence.independence_check.check_product_equality",
+            "sets.identities.diagram"
+          ],
+          "answer": "S={HH,HT,TH,TT} with probabilities 1/4; A={HH,HT}, B={HH,TH}.",
+          "solution": "Define a four-element sample space with mass 1/4 at each outcome: [HH HT; TH TT]. Let A be the first row and B the first column. Both have probability 1/2, and their intersection has mass 1/4. This verifies independence from the definition without assuming it in advance.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "b",
+          "statement": "A point is uniform in R={(x,y):0<x<1,0<y<1}. For two rectangles A₁,B₁ of areas strictly between 0 and 1, describe geometrically when membership events A,B are independent, and give both an independent and a dependent example.",
+          "difficulty": 3,
+          "skill_ids": [
+            "skill.prob.geometric.uniform_model.choose_geometric_space",
+            "skill.prob.geometric.measure_ratio.compute_geometric_probability",
+            "skill.prob.independence.independence_check.check_product_equality"
+          ],
+          "answer": "$\\operatorname{area}(A_1\\cap B_1)=\\operatorname{area}(A_1)\\operatorname{area}(B_1)$",
+          "solution": "A vertical half-strip and a horizontal half-strip intersect in a quarter square, so they are independent. Identical half-strips each have area 1/2 and intersection 1/2, not 1/4, so are dependent. In general the overlapping area must equal the product.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "c",
+          "statement": "For independent A,B prove P(A∪B)=P(A)+P(B)−P(A)P(B)=1−P(Aᶜ)P(Bᶜ).\nFor independent A,B prove P(A∪B)=P(A)+P(B)−P(A)P(B)=1−P(Aᶜ)P(Bᶜ). In (a), neither A nor B may be ∅ or S.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.prob.axioms.addition_complement.compute_union_probability",
+            "skill.prob.axioms.addition_complement.compute_complement_probability",
+            "skill.prob.independence.independence_check.check_product_equality"
+          ],
+          "answer": "$P(A\\cup B)=P(A)+P(B)-P(A)P(B)=1-P(A^c)P(B^c)$ Both expressions are equal.",
+          "solution": "Use inclusion-exclusion and substitute P(A∩B)=P(A)P(B). Expand 1−(1−P(A))(1−P(B)).",
+          "solution_origin": "generated"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex46",
+      "number": "46",
+      "difficulty": 3,
+      "statement": "Arby assigns a subjective number q(E) in [0,1] to each event E, and will buy or sell any number of certificates for $1000q(E) each. A certificate pays $1000 if E occurs and otherwise pays nothing. For disjoint A,B assume q(A∪B)≠q(A)+q(B). Give trades guaranteeing Arby a loss, repeatable enough to exhaust finite wealth; event outcomes are known the following day. The printed certificate has no expiry and otherwise no value except as legally required.",
+      "categories": [
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.axioms.probability_frequency.check_axiom_constraints",
+        "skill.prob.total.partition.construct_event_partition",
+        "skill.prob.axioms.probability_frequency.construct_dutch_book"
+      ],
+      "source_ref": "P §1.9 ex.46; p.37",
+      "topics": [
+        "topic.prob.axioms",
+        "topic.prob.total"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "Guaranteed loss of $1000\\,|q(A)+q(B)-q(A\\cup B)|\\ \\text{dollars per portfolio}$.",
+      "solution": "Because A and B are disjoint, an A certificate plus a B certificate has exactly the same terminal payoff as an A∪B certificate. If q(A)+q(B)>q(A∪B), have Arby buy the pair and sell the union certificate; if the inequality is reversed, reverse all trades. Terminal cash flows cancel and the initial net payment is positive from Arby. Repeating the portfolio makes the loss exceed any finite wealth.",
+      "solution_origin": "verified",
+      "solution_ref": "S ch.1 ex.46, PDF p.8–9"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex47",
+      "number": "47",
+      "difficulty": 2,
+      "statement": "Roll a fair six-sided die independently n times. Find the chance that at least one of its six faces never appears.",
+      "categories": [
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.axioms.addition_complement.apply_inclusion_exclusion",
+        "skill.prob.independence.disjointness_independence.identify_independent_repetitions",
+        "skill.prob.independence.independence_check.finite_weighted_product"
+      ],
+      "source_ref": "P §1.9 ex.47; p.38",
+      "topics": [
+        "topic.prob.axioms",
+        "topic.prob.independence"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "issue": "Usual uniform/independent/random-order model is made explicit where the printed wording is implicit; see statement.",
+      "answer": "$\\sum_{j=1}^6(-1)^{j+1}\\binom6j\\left(\\frac{6-j}{6}\\right)^n\\quad(n\\ge1);\\quad1\\quad(n=0)$",
+      "solution": "Let E_i mean face i is missing. For any j specified missing faces, every roll must land among 6−j others, with probability ((6−j)/6)^n. Apply inclusion-exclusion to the union of the six events.",
+      "solution_origin": "generated"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex48",
+      "number": "48",
+      "difficulty": 2,
+      "statement": "Draw a uniform 13-card hand from a standard deck. Find the probability that some suit is entirely absent.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.axioms.addition_complement.apply_inclusion_exclusion",
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.comb.combinations.unordered_selection.recognize_unordered_selection"
+      ],
+      "source_ref": "P §1.9 ex.48; p.38",
+      "topics": [
+        "topic.prob.axioms",
+        "topic.prob.count",
+        "topic.comb.combinations"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "$\\frac{4\\binom{39}{13}-6\\binom{26}{13}+4}{\\binom{52}{13}}$",
+      "solution": "For j particular absent suits, the hand comes from 52−13j cards. Sum intersections with alternating signs; absence of three suits leaves exactly one possible hand and absence of four is impossible.",
+      "solution_origin": "verified",
+      "solution_ref": "S ch.1 ex.48, PDF p.9–10"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex49",
+      "number": "49",
+      "difficulty": 2,
+      "statement": "For seven people, assume independent birthdays with four seasons equally likely. Find the probability that every season appears at least once.",
+      "categories": [
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.axioms.addition_complement.apply_inclusion_exclusion",
+        "skill.prob.axioms.addition_complement.compute_complement_probability",
+        "skill.prob.independence.independence_check.finite_weighted_product"
+      ],
+      "source_ref": "P §1.9 ex.49; p.38",
+      "topics": [
+        "topic.prob.axioms",
+        "topic.prob.independence"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "issue": "Legacy bank referred to Strategic Practice 2; that file is not supplied, so author verification is not claimed here.\nUsual uniform/independent/random-order model is made explicit where the printed wording is implicit; see statement.",
+      "answer": "$1-4(3/4)^7+6(2/4)^7-4(1/4)^7=0.5126953125$",
+      "solution": "Apply inclusion-exclusion to the missing-season events. For j fixed absent seasons each of the seven birthdays has 4−j permissible seasons.",
+      "solution_origin": "generated"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex50",
+      "number": "50",
+      "difficulty": 3,
+      "statement": "Twenty students occupy twenty classroom seats on Monday and Wednesday, independently choosing a uniformly random seating permutation each day. Find the probability no student occupies the same seat on both days.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.axioms.addition_complement.apply_inclusion_exclusion",
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.comb.permutations.factorial_permutations.count_full_permutations",
+        "skill.prob.space.experiment_model.probability_preserving_symmetry"
+      ],
+      "source_ref": "P §1.9 ex.50; p.38",
+      "topics": [
+        "topic.prob.axioms",
+        "topic.prob.count",
+        "topic.comb.permutations",
+        "topic.prob.space"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "issue": "Usual uniform/independent/random-order model is made explicit where the printed wording is implicit; see statement.",
+      "answer": "$\\sum_{j=0}^{20}\\frac{(-1)^j}{j!}$",
+      "solution": "Fix Monday’s arrangement and express Wednesday as a relative permutation. If j specified students keep their seats, (20−j)! of 20! arrangements qualify. Inclusion-exclusion for avoiding all fixed points yields the sum.",
+      "solution_origin": "generated"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex51",
+      "number": "51",
+      "difficulty": 2,
+      "statement": "A password is an ordered eight-character string from 26 lowercase letters, 26 uppercase letters and ten digits. Repetition is allowed.",
+      "categories": [
+        "math.combinatorics"
+      ],
+      "skill_ids": [
+        "skill.comb.permutations.arrangements.count_with_replacement",
+        "sets.finite.count_complement",
+        "skill.comb.inclusion.two_three_sets.compute_union_cardinality"
+      ],
+      "source_ref": "P §1.9 ex.51; p.38",
+      "topics": [
+        "topic.comb.permutations",
+        "topic.comb.inclusion"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Count passwords containing at least one lowercase letter.",
+          "difficulty": 1,
+          "skill_ids": [
+            "skill.comb.permutations.arrangements.count_with_replacement",
+            "sets.finite.count_complement"
+          ],
+          "answer": "$62^8-36^8$",
+          "solution": "Subtract strings using only the other 36 characters.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "b",
+          "statement": "Count passwords containing both a lowercase and an uppercase letter.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.comb.permutations.arrangements.count_with_replacement",
+            "skill.comb.inclusion.two_three_sets.compute_union_cardinality"
+          ],
+          "answer": "$62^8-2\\cdot36^8+10^8$",
+          "solution": "Exclude strings missing either letter type and restore strings missing both (digits only).",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "c",
+          "statement": "Count passwords containing lowercase, uppercase and a digit.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.comb.permutations.arrangements.count_with_replacement",
+            "skill.comb.inclusion.two_three_sets.compute_union_cardinality"
+          ],
+          "answer": "$62^8-2\\cdot36^8-52^8+10^8+2\\cdot26^8$",
+          "solution": "Use inclusion-exclusion over missing character types; the intersections of two missing types leave one type, and missing all types leaves no length-eight strings.",
+          "solution_origin": "generated"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex52",
+      "number": "52",
+      "difficulty": 3,
+      "statement": "A college offers six distinct, nonoverlapping courses on each weekday, thirty total; each course meets only once weekly. Alice selects a uniformly random seven-course subset. Find the chance that every weekday has at least one selected course.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.axioms.addition_complement.apply_inclusion_exclusion",
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.comb.combinations.unordered_selection.model_composition_constraints",
+        "skill.comb.rules.sum_rule.sum_disjoint_case_counts"
+      ],
+      "source_ref": "P §1.9 ex.52; p.38",
+      "topics": [
+        "topic.prob.axioms",
+        "topic.prob.count",
+        "topic.comb.combinations",
+        "topic.comb.rules"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "$\\frac{\\binom52\\binom62^2 6^3+5\\binom63 6^4}{\\binom{30}7}=\\frac{114}{377}$",
+      "solution": "If all days occur, the daily counts must be (2,2,1,1,1) or (3,1,1,1,1), in some order. Counting each profile gives the numerator. Alternatively inclusion-exclusion for empty days gives [C(30,7)−5C(24,7)+10C(18,7)−10C(12,7)]/C(30,7).",
+      "solution_origin": "verified",
+      "solution_ref": "S ch.1 ex.52, PDF p.10"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex53",
+      "number": "53",
+      "difficulty": 2,
+      "statement": "A club contains 10 seniors, 12 juniors and 15 sophomores. Select a uniformly random five-person committee.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.comb.combinations.unordered_selection.model_composition_constraints",
+        "skill.prob.axioms.addition_complement.apply_inclusion_exclusion",
+        "skill.comb.combinations.unordered_selection.recognize_unordered_selection"
+      ],
+      "source_ref": "P §1.9 ex.53; p.38",
+      "topics": [
+        "topic.prob.count",
+        "topic.comb.combinations",
+        "topic.prob.axioms"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Find the probability of exactly three sophomores.",
+          "difficulty": 1,
+          "skill_ids": [
+            "skill.prob.count.equiprobable_model.count_probability_ratio",
+            "skill.comb.combinations.unordered_selection.model_composition_constraints"
+          ],
+          "answer": "$\\frac{\\binom{15}3\\binom{22}2}{\\binom{37}5}$",
+          "solution": "Choose three sophomores and two people from the remaining 22.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "b",
+          "statement": "Find the probability of representation from every class.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.prob.count.equiprobable_model.count_probability_ratio",
+            "skill.prob.axioms.addition_complement.apply_inclusion_exclusion",
+            "skill.comb.combinations.unordered_selection.recognize_unordered_selection"
+          ],
+          "answer": "$\\frac{\\binom{37}5-\\binom{27}5-\\binom{25}5-\\binom{22}5+\\binom{15}5+\\binom{12}5+\\binom{10}5}{\\binom{37}5}$",
+          "solution": "Subtract committees missing a class, then add committees made entirely of one class, which were subtracted twice.",
+          "solution_origin": "generated"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex54",
+      "number": "54",
+      "difficulty": 3,
+      "statement": "Compare the following pairs of quantities using <, = or >. Give a justification. Groups are unordered; for birthdays assume independent uniform days; for tosses assume independent fair tosses.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.comb.combinations.unordered_selection.compute_binomial_coefficient",
+        "skill.comb.combinations.properties.relate_adjacent_coefficients",
+        "skill.comb.partitions.block_partitions.count_fixed_block_sizes",
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.comb.permutations.multiset_permutations.compute",
+        "skill.prob.count.equiprobable_model.reject_unequal_aggregation",
+        "skill.prob.space.event_operations.translate_event_conditions",
+        "skill.prob.independence.independence_check.finite_weighted_product",
+        "skill.prob.space.experiment_model.encode_outcomes"
+      ],
+      "source_ref": "P §1.9 ex.54; p.38",
+      "topics": [
+        "topic.comb.combinations",
+        "topic.comb.partitions",
+        "topic.prob.count",
+        "topic.comb.permutations",
+        "topic.prob.space",
+        "topic.prob.independence"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "issue": "Usual uniform/independent/random-order model is made explicit where the printed wording is implicit; see statement.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Choose five of ten people versus choose six of ten.",
+          "difficulty": 1,
+          "skill_ids": [
+            "skill.comb.combinations.unordered_selection.compute_binomial_coefficient",
+            "skill.comb.combinations.properties.relate_adjacent_coefficients"
+          ],
+          "answer": "$252>210$",
+          "solution": "C(10,5)=252 and C(10,6)=210.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "b",
+          "statement": "Split ten people into two unlabeled teams of five versus a team of six and a team of four.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.comb.partitions.block_partitions.count_fixed_block_sizes",
+            "skill.comb.combinations.unordered_selection.compute_binomial_coefficient"
+          ],
+          "answer": "$126<210$",
+          "solution": "The equal-size split counts each partition twice when selecting the first team, so C(10,5)/2=126. A six-person team uniquely determines the other, giving C(10,6)=210.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "c",
+          "statement": "Three people all born on January 1 versus exactly one born on each of January 1, 2 and 3.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.prob.count.equiprobable_model.count_probability_ratio",
+            "skill.comb.permutations.multiset_permutations.compute",
+            "skill.prob.count.equiprobable_model.reject_unequal_aggregation"
+          ],
+          "answer": "$\\frac1{365^3}<\\frac6{365^3}$",
+          "solution": "The first event specifies one ordered birthday triple; the second has six permutations.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "d",
+          "statement": "Martin wins if HH occurs before TH when a fair coin is repeatedly tossed until either pattern first appears. Compare his winning probability with 1/2.",
+          "difficulty": 3,
+          "skill_ids": [
+            "skill.prob.space.event_operations.translate_event_conditions",
+            "skill.prob.independence.independence_check.finite_weighted_product",
+            "skill.prob.space.experiment_model.encode_outcomes"
+          ],
+          "answer": "$\\frac14<\\frac12$",
+          "solution": "HH wins exactly when the first two tosses are HH. Otherwise a T occurs before any HH. If a later H occurs, the first such H creates TH before HH; if no H occurs, Martin never wins. Thus the winning event is precisely the initial HH, which has probability 1/4. Almost-sure termination is not needed to establish this event equality.",
+          "solution_origin": "generated"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex55",
+      "number": "55",
+      "difficulty": 3,
+      "statement": "In a simplified atmosphere model there are 10^44 molecules, of which 10^22 belong to Caesar’s final breath and are now uniformly mixed. A present breath draws 10^22 molecules independently with replacement. Assume the historical molecules persist. Find the probability of at least one shared molecule and approximate it using e.",
+      "categories": [
+        "math.analysis",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.axioms.addition_complement.compute_complement_probability",
+        "skill.prob.independence.independence_check.finite_weighted_product",
+        "analysis.function_limits.standard_limits"
+      ],
+      "source_ref": "P §1.9 ex.55; p.39",
+      "topics": [
+        "topic.prob.axioms",
+        "topic.prob.independence",
+        "analysis.topic.limit"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "$1-(1-10^{-22})^{10^{22}}\\approx1-e^{-1}\\approx0.63212$",
+      "solution": "A single draw misses the target set with probability 1−10^22/10^44. Raise to the number of draws and take the complement. The limit (1−1/N)^N→e^(−1) explains the approximation for N=10^22.",
+      "solution_origin": "generated"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex56",
+      "number": "56",
+      "difficulty": 2,
+      "statement": "Twelve widgets contain exactly three defects. After they are randomly mixed, an inspector tests them sequentially until all three defects have been identified.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.prob.axioms.addition_complement.compute_complement_probability",
+        "skill.comb.combinations.unordered_selection.recognize_unordered_selection"
+      ],
+      "source_ref": "P §1.9 ex.56; p.39",
+      "topics": [
+        "topic.prob.count",
+        "topic.prob.axioms",
+        "topic.comb.combinations"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "issue": "Usual uniform/independent/random-order model is made explicit where the printed wording is implicit; see statement.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Find the chance that at least nine tests are required.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.prob.count.equiprobable_model.count_probability_ratio",
+            "skill.prob.axioms.addition_complement.compute_complement_probability",
+            "skill.comb.combinations.unordered_selection.recognize_unordered_selection"
+          ],
+          "answer": "$1-\\frac{\\binom83}{\\binom{12}3}=\\frac{41}{55}$",
+          "solution": "At least nine tests means the maximum defective position is at least nine. Its complement places all three defects in the first eight positions.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "b",
+          "statement": "Find the chance that at least ten tests are required.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.prob.count.equiprobable_model.count_probability_ratio",
+            "skill.prob.axioms.addition_complement.compute_complement_probability",
+            "skill.comb.combinations.unordered_selection.recognize_unordered_selection"
+          ],
+          "answer": "$1-\\frac{\\binom93}{\\binom{12}3}=\\frac{34}{55}$",
+          "solution": "Use the same argument with the first nine positions.",
+          "solution_origin": "generated"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex57",
+      "number": "57",
+      "difficulty": 3,
+      "statement": "Distribute fifteen chocolate bars among ten distinct children.",
+      "categories": [
+        "math.combinatorics"
+      ],
+      "skill_ids": [
+        "skill.comb.combinations.multiset_selection.encode_decode",
+        "skill.comb.combinations.multiset_selection.lower_bounds",
+        "skill.comb.permutations.arrangements.count_with_replacement",
+        "skill.comb.inclusion.two_three_sets.compute_union_cardinality"
+      ],
+      "source_ref": "P §1.9 ex.57; p.39",
+      "topics": [
+        "topic.comb.combinations",
+        "topic.comb.permutations",
+        "topic.comb.inclusion"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "The bars are interchangeable; count distributions.",
+          "difficulty": 1,
+          "skill_ids": [
+            "skill.comb.combinations.multiset_selection.encode_decode"
+          ],
+          "answer": "$\\binom{24}9$",
+          "solution": "The ten nonnegative integer counts sum to fifteen. Stars and bars gives C(15+10−1,10−1).",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "b",
+          "statement": "Interchangeable bars, with every child receiving at least one. Hint: First give each child one bar; then distribute the rest.",
+          "difficulty": 2,
+          "skill_ids": [
+            "skill.comb.combinations.multiset_selection.encode_decode",
+            "skill.comb.combinations.multiset_selection.lower_bounds"
+          ],
+          "answer": "$\\binom{14}9$",
+          "solution": "Give each child one; distribute the remaining five without restriction.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "c",
+          "statement": "All fifteen bars are distinguishable; count distributions.",
+          "difficulty": 1,
+          "skill_ids": [
+            "skill.comb.permutations.arrangements.count_with_replacement"
+          ],
+          "answer": "$10^{15}$",
+          "solution": "Each labeled bar has ten recipient choices.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "d",
+          "statement": "Distinguishable bars and every child receives at least one. Hint: The method in (b) is not valid for distinct bars; use inclusion–exclusion.",
+          "difficulty": 3,
+          "skill_ids": [
+            "skill.comb.permutations.arrangements.count_with_replacement",
+            "skill.comb.inclusion.two_three_sets.compute_union_cardinality"
+          ],
+          "answer": "$\\sum_{j=0}^{10}(-1)^j\\binom{10}j(10-j)^{15}$",
+          "solution": "Count assignments from bars to children. Exclude missing recipients by inclusion-exclusion over the ten children; intersections of j missing recipients permit (10−j)^15 assignments.",
+          "solution_origin": "generated"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex58",
+      "number": "58",
+      "difficulty": 3,
+      "statement": "From n≥2 distinct values a₁,…,aₙ, form a bootstrap sample by n independent uniform draws with replacement.",
+      "categories": [
+        "math.combinatorics",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.comb.permutations.arrangements.count_with_replacement",
+        "skill.comb.combinations.multiset_selection.encode_decode",
+        "skill.prob.count.equiprobable_model.reject_unequal_aggregation",
+        "skill.comb.permutations.multiset_permutations.compute",
+        "skill.prob.count.combinatorial_probability.extremize_multiset_probability"
+      ],
+      "source_ref": "P §1.9 ex.58; p.39",
+      "topics": [
+        "topic.comb.permutations",
+        "topic.comb.combinations",
+        "topic.prob.count"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Count possible ordered samples.",
+          "difficulty": 1,
+          "skill_ids": [
+            "skill.comb.permutations.arrangements.count_with_replacement"
+          ],
+          "answer": "$n^n$",
+          "solution": "Each of the n positions has n choices.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "b",
+          "statement": "Count samples when only the multiplicities matter.",
+          "difficulty": 1,
+          "skill_ids": [
+            "skill.comb.combinations.multiset_selection.encode_decode"
+          ],
+          "answer": "$\\binom{2n-1}n$",
+          "solution": "Count nonnegative n-component vectors summing to n.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "c",
+          "statement": "Show that unordered samples are not equally likely. Exhibit a most likely sample b₁ and a least likely sample b₂, with probabilities p₁,p₂; find p₁/p₂ and the ratio of total probability mass of all samples with these respective probabilities.",
+          "difficulty": 3,
+          "skill_ids": [
+            "skill.prob.count.equiprobable_model.reject_unequal_aggregation",
+            "skill.comb.permutations.multiset_permutations.compute",
+            "skill.prob.count.combinatorial_probability.extremize_multiset_probability"
+          ],
+          "dependencies": [
+            "b"
+          ],
+          "answer": "b₁ uses every value once; b₂ uses one value n times. p₁/p₂=n!; total mass ratio=n!/n=(n−1)!.",
+          "solution": "For multiplicities m_i the probability is n!/[n^n∏m_i!]. The product of factorials is minimized at 1, possible only when each m_i=1, and maximized at n! when all draws are one value (any split into positive groups gives a strict multinomial factor >1). There is one maximizing multiset and n minimizing multisets. Thus their individual probabilities are n!/n^n and 1/n^n, and their total masses are n!/n^n and n/n^n.",
+          "solution_origin": "generated"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex59",
+      "number": "59",
+      "difficulty": 3,
+      "statement": "One hundred airline passengers board in order, each with a distinct assigned seat. Passenger 1 chooses any seat uniformly. Each later passenger uses their assigned seat if free, otherwise chooses uniformly among the available seats. Find the probability the last passenger gets their assigned seat.\nHint: Number seats by passenger order. Which two seats can remain vacant for the last passenger, and with what probabilities?",
+      "categories": [
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.space.experiment_model.probability_preserving_symmetry",
+        "skill.prob.space.experiment_model.encode_outcomes"
+      ],
+      "source_ref": "P §1.9 ex.59; p.40",
+      "topics": [
+        "topic.prob.space"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "answer": "1/2.",
+      "solution": "Label seats by passenger number. After passenger 99 boards, no seat 2 through 99 can be empty, since its owner would have occupied it if free. The only possible remaining seats are 1 and 100. Until passenger 100 boards, the random rules are invariant under swapping these two seat labels, so each remains with equal probability.",
+      "solution_origin": "verified",
+      "solution_ref": "S ch.1 ex.59, PDF p.11"
+    },
+    {
+      "exercise_id": "blitzstein.ch01.ex60",
+      "number": "60",
+      "difficulty": 3,
+      "statement": "For independent birthdays on 365 days (no February 29), let p=(p₁,…,p₃₆₅) be a probability vector. For x₁,…,xₙ define e_k(x)=Σ_{1≤j₁<…<j_k≤n}x_{j₁}…x_{j_k}; e₀=1 and e_k=0 for k>n. Let k≥2 people be sampled.",
+      "categories": [
+        "math.algebra",
+        "math.logic",
+        "math.probability"
+      ],
+      "skill_ids": [
+        "skill.prob.independence.independence_check.finite_weighted_product",
+        "algebra.polynomial.decompose_elementary_symmetric",
+        "skill.prob.axioms.addition_complement.compute_complement_probability",
+        "algebra.inequalities.apply_am_gm_smoothing",
+        "logic.counterexample.construct"
+      ],
+      "source_ref": "P §1.9 ex.60; p.40",
+      "topics": [
+        "topic.prob.independence",
+        "algebra.topic.polynomials",
+        "topic.prob.axioms",
+        "algebra.topic.inequalities",
+        "logic.topic.counterexample"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "issue": "Strict decrease for every p≠r is false. Non-strict inequality, strictness condition, counterexample, and uniqueness range are provided.\nUsual uniform/independent/random-order model is made explicit where the printed wording is implicit; see statement.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Express the chance of at least one birthday collision in terms of p and e_k.",
+          "difficulty": 3,
+          "skill_ids": [
+            "skill.prob.independence.independence_check.finite_weighted_product",
+            "algebra.polynomial.decompose_elementary_symmetric",
+            "skill.prob.axioms.addition_complement.compute_complement_probability"
+          ],
+          "answer": "$1-k!e_k(p)$",
+          "solution": "For no collision, select k distinct days. Their k! permutations each have probability equal to the product of those daily probabilities. Sum and take the complement.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "b",
+          "statement": "Give intuition for why equal probabilities minimize collisions, including extreme examples.",
+          "difficulty": 2,
+          "skill_ids": [
+            "algebra.polynomial.decompose_elementary_symmetric",
+            "skill.prob.independence.independence_check.finite_weighted_product"
+          ],
+          "answer": "Uniform p minimizes the collision probability.",
+          "solution": "Concentrating birthdays on a single day ensures collision for k≥2. For two people the collision probability is Σp_i², smallest at equal weights. Spreading mass reduces repeated choices; the argument in (c) makes the general statement precise.",
+          "solution_origin": "generated"
+        },
+        {
+          "part_id": "c",
+          "statement": "Replace p₁,p₂ by their mean, producing r. Verify e_k(x)=x₁x₂e_{k−2}(x₃,…,xₙ)+(x₁+x₂)e_{k−1}(x₃,…,xₙ)+e_k(x₃,…,xₙ). Use AM–GM to prove the collision probability cannot increase; the printed text also claims strict decrease when p≠r. Deduce the minimizing distribution. State the condition for strictness and deduce the minimizing distribution; the original strictness assertion is to be tested, not assumed. Required identity: $e_k(x)=x_1x_2e_{k-2}(x_3,\\ldots,x_n)+(x_1+x_2)e_{k-1}(x_3,\\ldots,x_n)+e_k(x_3,\\ldots,x_n)$.\nReplace p₁,p₂ by their mean, producing r. Verify e_k(x)=x₁x₂e_{k−2}(x₃,…,xₙ)+(x₁+x₂)e_{k−1}(x₃,…,xₙ)+e_k(x₃,…,xₙ). Use AM–GM to prove the collision probability cannot increase; the printed text also claims strict decrease when p≠r. Deduce the minimizing distribution. The AM–GM inequality is (x+y)/2≥√(xy) for x,y≥0. Here p and r designate the respective birthday distributions. Notation: $e_k(x_1,\\ldots,x_n)=\\sum_{1\\le j_1<\\cdots<j_k\\le n}x_{j_1}\\cdots x_{j_k}$.",
+          "difficulty": 3,
+          "skill_ids": [
+            "algebra.polynomial.decompose_elementary_symmetric",
+            "algebra.inequalities.apply_am_gm_smoothing",
+            "logic.counterexample.construct"
+          ],
+          "dependencies": [
+            "a"
+          ],
+          "answer": "P_match(p)−P_match(r)=k!·(p₁−p₂)²/4·e_{k−2}(p₃,…,p₃₆₅)≥0. Strictness additionally requires e_{k−2}>0. Uniform is a minimizer; unique for 2≤k≤365. For k>365 every p gives probability 1. The exact difference is $\\frac{k!(p_1-p_2)^2}{4}e_{k-2}(p_3,\\ldots,p_{365})$.",
+          "solution": "Partition k-subsets according to whether they contain both, exactly one, or neither of indices 1 and 2. This gives the stated decomposition, with e_j=0 for j<0 or j larger than the number of variables. Averaging holds the sum fixed and increases the product by (p₁−p₂)²/4, so the exact difference in collision probabilities is k!·(p₁−p₂)² e_{k−2}(p₃,…,p₃₆₅)/4. Strictness additionally requires e_{k−2}>0; for k=3 and p=(1,0,…,0), both vectors have support smaller than three and both collision probabilities are 1. To obtain a global minimum without compactness, let u=1/365. If a nonuniform vector has entries a>u>b, transfer δ=min(a−u,u−b)>0 from a to b. Their sum stays fixed, and their product increases by δ(a−b−δ)>0, since δ≤(a−b)/2. The same decomposition proves e_k cannot decrease; at least one entry becomes u, and already equal entries are untouched. After finitely many transfers the vector is uniform. If k≤365 and the original support has fewer than k positive entries, it has e_k=0, whereas uniform gives e_k>0. Otherwise, the first transfer removes at most two of at least k positive entries, so e_{k−2} of the remaining entries is positive and the improvement is strict. Hence the uniform vector is unique for 2≤k≤365. For k>365 every vector has collision probability 1.",
+          "solution_origin": "generated"
+        }
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.ch01.sec18.factorial_overflow",
+      "number": "factorial_overflow",
+      "difficulty": 1,
+      "statement": "In R, determine the largest nonnegative integer n for which factorial(n) returns a finite numerical value rather than Inf.",
+      "categories": [
+        "cs.programming"
+      ],
+      "skill_ids": [
+        "skill.cs.programming.r.handle_factorial_overflow"
+      ],
+      "source_ref": "P §1.8 R, Factorials and binomial coefficients, standalone factorial overflow question; p.28",
+      "topics": [
+        "cs.programming.topic.r"
+      ],
+      "disciplines": [
+        "computer_science"
+      ],
+      "issue": "Numerical result assumes R uses binary64 double; command supplied for reproduction, not claimed executed in R.",
+      "answer": "Under standard IEEE-754 binary64 double arithmetic: n=170.",
+      "solution": "The largest finite double is about 1.7976931348623157×10^308. Since 170!≈7.257415615308×10^306 and 171!≈1.241018070218×10^309, and factorials are increasing for n≥1, the boundary is 170. Reproducible R check:\n`max((0:200)[is.finite(factorial(0:200))])`\nUse lfactorial for larger n when a log-value suffices.",
+      "solution_origin": "generated"
+    },
+    {
+      "exercise_id": "blitzstein.stat110.2011.sp01.ex06",
+      "number": "6",
+      "difficulty": 1,
+      "statement": "For positive integer n, give a story proof of \\(\\frac{(2n)!}{2^n n!}=(2n-1)(2n-3)\\cdots3\\cdot1\\).",
+      "categories": [
+        "math.combinatorics"
+      ],
+      "skill_ids": [
+        "skill.comb.proofs.double_counting.model",
+        "skill.comb.partitions.block_partitions.count_fixed_block_sizes",
+        "skill.comb.rules.uniform_multiplicity.divide_by_multiplicity"
+      ],
+      "source_ref": "H Story Proofs ex.6; p.2",
+      "topics": [
+        "topic.comb.proofs",
+        "topic.comb.partitions",
+        "topic.comb.rules"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "issue": "The task is explicitly assigned in the 2011 practice sheet; its identity is a fully worked textbook example (1.5.4), not a 61st textbook exercise.",
+      "answer": "Both sides count unordered partitions of 2n labeled objects into n pairs.",
+      "solution": "Count unordered pairings of 2n labeled people. Arrange all in a line then pair adjacent positions: each pairing has 2 choices of orientation within each pair and n! orders of pairs, giving (2n)!/(2^n n!). Alternatively, pair the lowest-numbered remaining person with any of 2n−1 others, then the lowest remaining with any of 2n−3 others, until the last pair is forced. These steps uniquely construct the same pairings.",
+      "solution_origin": "verified",
+      "solution_ref": "HS exercise 6, p.3; P §1.5, Example 1.5.4, p.20"
+    }
+  ]
+}
