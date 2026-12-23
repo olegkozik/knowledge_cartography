@@ -9,8 +9,8 @@
   "language": "en",
   "map_commit": "019c310651db9d646abf3f6e991c7c5fb36bfa5b",
   "previous_index_ref": "https://github.com/olegkozik/knowledge_cartography/blob/019c310651db9d646abf3f6e991c7c5fb36bfa5b/library/hammack/chapter_06/chapter_index.json",
-  "sources": [
-    {
+  "sources": {
+    "hammack": {
       "source_id": "hammack",
       "title": "Book of Proof",
       "author": "Richard Hammack",
@@ -36,7 +36,7 @@
       "license": "CC BY-NC-ND 4.0",
       "language": "en"
     }
-  ],
+  },
   "personal_extensions": {},
   "index_profile": "method-links-v1",
   "skills": [

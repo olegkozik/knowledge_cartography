@@ -9074,8 +9074,8 @@
   ],
   "map_commit": "019c310651db9d646abf3f6e991c7c5fb36bfa5b",
   "previous_index_ref": "https://github.com/olegkozik/knowledge_cartography/blob/019c310651db9d646abf3f6e991c7c5fb36bfa5b/library/hammack/chapter_02/chapter_index.json",
-  "sources": [
-    {
+  "sources": {
+    "book": {
       "source_id": "book",
       "title": "Book of Proof",
       "author": "Richard Hammack",
@@ -9099,19 +9099,19 @@
         315
       ]
     },
-    {
+    "kc": {
       "source_id": "kc",
       "title": "Knowledge Cartography",
       "url": "https://olegkozik.github.io/knowledge_cartography/",
       "commit": "019c310651db9d646abf3f6e991c7c5fb36bfa5b",
       "path": "data/skill-map-v2.json"
     },
-    {
+    "prior": {
       "source_id": "prior",
       "title": "Previous published chapter index",
       "url": "https://github.com/olegkozik/knowledge_cartography/blob/019c310651db9d646abf3f6e991c7c5fb36bfa5b/library/hammack/chapter_02/chapter_index.json"
     }
-  ],
+  },
   "personal_extensions": {
     "topics": [],
     "skill_ids": []

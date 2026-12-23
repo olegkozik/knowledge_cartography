@@ -48,7 +48,7 @@
       ]
     }
   },
-  "personal_extensions": [],
+  "personal_extensions": {},
   "skills": [
     {
       "id": "skill.comb.permutations.arrangements.distinguish_ordered_outcomes",

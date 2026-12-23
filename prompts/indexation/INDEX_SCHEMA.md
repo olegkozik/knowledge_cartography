@@ -29,13 +29,121 @@
 **Вход:** все результаты этапов 1–6, ведомость, ограничения, очередь ревью и предыдущий индекс при наличии.
 **Результат:** рабочий `chapter_index.json` для итоговой проверки.
 
-Сохраняй имена, типы и дополнительные поля предыдущего индекса. Расширение обозначь `index_profile: "method-links-v1"`. Совместимость с конкретным загрузчиком проверь отдельно.
+Целевой контракт — формат, который читает Learning System (`read_chapter_index`; проверка описана в `VALIDATION_PROTOCOL.md`). Корневые `sources` и `personal_extensions` — **всегда JSON-объекты, а не массивы**. Сохраняй имена, дополнительные поля и ID предыдущего индекса; если тип корневого поля расходится с шаблоном ниже, приоритет у шаблона. Расширение обозначь `index_profile: "method-links-v1"`.
 
-- Корень — `schema_version: 1`, `source_id`, `title`, `author`, `edition`, `chapter` (положительное целое), `chapter_title`, `language`, `map_commit`, `sources`, `personal_extensions`, `skills`, `exercises`, `index_profile`, `coverage`, `limitations`, `review_queue`.
+**Корневой контракт:**
+
+- `schema_version` — целое `1`.
+- `source_id` — строка, совпадает с именем папки `library/<source_id>/`.
+- `chapter` — положительное целое, совпадает с номером `chapter_NN` в пути (минимум две цифры: `chapter_01`, ..., `chapter_10`).
+- `title`, `author`, `edition`, `chapter_title`, `language` — непустые строки.
+- `map_commit` — SHA снимка карты, по которому выполнялось сопоставление.
+- `sources` — **объект** (словарь), ключи — короткие имена источников, значения — объекты с библиографическими данными (`title`, `author`, `edition`, `file`/`url`, страницы/роль при необходимости; внутри значения допустимо продублировать `source_id`). Массив запрещён.
+- `personal_extensions` — **объект**, а не массив. Допустимо `{}` или, например, `{"topics": [], "skill_ids": []}`; `skill_ids` — массив строк, ссылающихся на `skills`.
+- `skills` — массив объектов навыков (см. `MAP_PROTOCOL.md`); `id`, `title`, `criterion` непустые, `id` уникальны.
+- `exercises` — массив задач (см. ниже); `exercise_id` непустые и уникальные в файле и между индексами.
+- `index_profile` — `"method-links-v1"`.
+- `coverage`, `limitations`, `review_queue` — по правилам ниже.
+
+Минимальный шаблон (значения иллюстративные, содержимое бери из материалов):
+
+```json
+{
+  "schema_version": 1,
+  "source_id": "hammack",
+  "title": "Book of Proof",
+  "author": "Richard Hammack",
+  "edition": "3.4 (Third Edition)",
+  "chapter": 1,
+  "chapter_title": "Sets",
+  "language": "en",
+  "map_commit": "<40-символьный SHA снимка карты>",
+  "sources": {
+    "hammack": {
+      "source_id": "hammack",
+      "title": "Book of Proof",
+      "author": "Richard Hammack",
+      "edition": "3.4 (Third Edition)",
+      "file": "<файл главы>"
+    },
+    "kc": {
+      "source_id": "kc",
+      "title": "Knowledge Cartography",
+      "url": "https://olegkozik.github.io/knowledge_cartography/",
+      "role": ["skill_map"]
+    }
+  },
+  "personal_extensions": {
+    "topics": [],
+    "skill_ids": []
+  },
+  "skills": [
+    {
+      "id": "sets.notation.equality",
+      "title": "Сравнивать описания множеств",
+      "criterion": "Установить равенство или различие по составу элементов.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.notation",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": ["taught"],
+      "source_refs": ["hammack: §1.1, с. 3"]
+    }
+  ],
+  "exercises": [
+    {
+      "exercise_id": "hammack:1:01",
+      "section": "1",
+      "number": "1",
+      "printed_page": 7,
+      "pdf_page": 19,
+      "source_ref": "hammack: §1.1, с. 7, №1",
+      "disciplines": ["mathematics"],
+      "categories": ["math.sets"],
+      "topics": ["sets.topic.notation"],
+      "statement": "...",
+      "answer": "...",
+      "answer_ref": null,
+      "solution": "...",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "...",
+      "parts": [],
+      "skill_ids": ["sets.notation.equality"],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "...",
+          "solution": "...",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": ["sets.notation.equality"],
+          "checks": ["..."]
+        }
+      ]
+    }
+  ],
+  "index_profile": "method-links-v1",
+  "coverage": {
+    "status": "partial",
+    "blocks": [],
+    "checks_done": [],
+    "checks_unavailable": []
+  },
+  "limitations": [],
+  "review_queue": []
+}
+```
+
 - `coverage` — `status` (complete или partial), `blocks`, `checks_done`, `checks_unavailable`, границы теории и упражнений. Полнота охвата и достоверность решений проверяются отдельно. Без сверенной ведомости не ставь complete.
 - `review_queue[]` — `ref` (ID либо локатор), `reason`, `candidate_ids` (при наличии), `severity`: `block_issue` (не выдавать ученику до решения ревью), `needs_caveat` (выдавать только с оговоркой, которую сформулируй в `reason`) или `editorial` (заметка не влияет на выдачу). Для совместимости сохрани `blocking`: `true` только при `block_issue`. Включи только конкретные вопросы для второго прохода. `limitations` — массив строк с локаторами. Не создавай поле `issue` для обычных замечаний. Существующее сохрани.
-- Задача — `exercise_id`, `section`, `number` (строка), `printed_page`, `pdf_page`, `source_ref`, `disciplines`, `categories`, `topics`, `statement`, `difficulty`, `difficulty_basis`, `skill_ids` и поля решения из раздела «Запись метода в solutions[]» этого модуля. Сохраняй `section_title` при наличии.
-- Для составной задачи добавь `parts[]`. Пункт содержит `part_id`, `statement`, `difficulty`, `difficulty_basis`, `dependencies` (ID предыдущих пунктов), `skill_ids` и поля решения. Не дублируй ответы пунктов у родителя. Для простых задач без пунктов сохраняй форму предыдущего банка. При новом банке используй `parts: []`.
+- Задача — `exercise_id`, `section`, `number` (строка), `printed_page`, `pdf_page`, `source_ref`, `disciplines`, `categories`, `topics`, `statement`, `answer`, `answer_ref`, `solution`, `solution_ref`, `solution_origin`, `solution_status`, `solutions[]`, `difficulty`, `difficulty_basis`, `skill_ids`, `parts`. Сохраняй `section_title` при наличии. Поля `statement`, `answer`, `solution` присутствуют всегда (значение может быть `null` по правилам ниже).
+- Для составной задачи `parts[]`. Пункт содержит `part_id`, `statement`, `answer`, `answer_ref`, `solution`, `solution_ref`, `solution_origin`, `solution_status`, `solutions[]`, `difficulty`, `difficulty_basis`, `dependencies` (ID предыдущих пунктов), `skill_ids`. `part_id` уникальны внутри задачи; сложность пункта не выше сложности задачи. Не дублируй ответы пунктов у родителя. Для простых задач без пунктов сохраняй форму предыдущего банка. При новом банке используй `parts: []`.
+- `solution` задачи без частей и каждой части — непустая строка, если решение известно. Пустой `solution` при известном ответе допустим только по правилу «известен только ответ» ниже; такая задача импортируется, но Learning System не допустит её к выдаче. Поле `issue` без согласованного дефекта не добавляй: оно также исключает задачу из выдачи.
 - Неизвестные страницы и ссылки — null. Недоступные данные — null с причиной. Нет упражнений — `exercises: []` с указанием проверенных границ. Нет заданий в доступной части и недоступна остальная глава — только partial.
 
 Сохраняй правила языка из `EXERCISE_PROTOCOL.md`. Для `skills[]` применяй правила `MAP_PROTOCOL.md`, включая поля совпавших записей, кандидатов, роли и локаторы.

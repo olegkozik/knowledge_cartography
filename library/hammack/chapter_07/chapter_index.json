@@ -8,8 +8,8 @@
   "chapter_title": "Proving Non-Conditional Statements",
   "language": "en",
   "map_commit": "019c310651db9d646abf3f6e991c7c5fb36bfa5b",
-  "sources": [
-    {
+  "sources": {
+    "hammack": {
       "source_id": "hammack",
       "title": "Book of Proof",
       "author": "Richard Hammack",
@@ -34,7 +34,7 @@
         339
       ]
     },
-    {
+    "kc": {
       "source_id": "kc",
       "title": "Knowledge Cartography",
       "url": "https://olegkozik.github.io/knowledge_cartography/",
@@ -42,8 +42,8 @@
       "commit": "019c310651db9d646abf3f6e991c7c5fb36bfa5b",
       "path": "data/skill-map-v2.json"
     }
-  ],
-  "personal_extensions": [],
+  },
+  "personal_extensions": {},
   "skills": [
     {
       "id": "logic.direct_proof.biconditional",
