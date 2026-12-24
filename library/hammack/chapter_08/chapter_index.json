@@ -1,0 +1,3572 @@
+{
+  "schema_version": 1,
+  "source_id": "hammack",
+  "title": "Book of Proof",
+  "author": "Richard Hammack",
+  "edition": "Third Edition, 3.4 (2018)",
+  "chapter": 8,
+  "chapter_title": "Proofs Involving Sets",
+  "language": "en",
+  "map_commit": "bc4a9dcd5a652fd2ed3a933d54c4c0fd5cbc95f0",
+  "sources": {
+    "hammack": {
+      "source_id": "hammack",
+      "title": "Book of Proof",
+      "author": "Richard Hammack",
+      "edition": "Third Edition, 3.4 (2018)",
+      "file": "Хаммак EN.pdf",
+      "pdf_pages": 380,
+      "printed_to_pdf_offset": 12,
+      "chapter_printed_pages": [
+        157,
+        171
+      ],
+      "chapter_pdf_pages": [
+        169,
+        183
+      ],
+      "solutions_printed_pages": [
+        328,
+        331
+      ],
+      "solutions_pdf_pages": [
+        340,
+        343
+      ],
+      "license": "CC BY-NC-ND 4.0"
+    },
+    "kc": {
+      "source_id": "kc",
+      "title": "Knowledge Cartography",
+      "url": "https://olegkozik.github.io/knowledge_cartography/",
+      "repository": "https://github.com/olegkozik/knowledge_cartography",
+      "commit": "bc4a9dcd5a652fd2ed3a933d54c4c0fd5cbc95f0",
+      "path": "data/skill-map-v2.json",
+      "role": [
+        "skill_map"
+      ]
+    }
+  },
+  "personal_extensions": {
+    "topics": [],
+    "skill_ids": []
+  },
+  "skills": [
+    {
+      "id": "sets.inclusion.membership",
+      "title": "Проверять принадлежность",
+      "criterion": "Установить x∈A или x∉A по записи либо условию, в том числе при вложенных множествах.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.inclusion",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.1:p157–159"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_08:parameter_witness",
+      "title": "Доказывать принадлежность параметрически заданному множеству",
+      "criterion": "Для множества {f(t):t∈D} предъявить допустимый параметр t с f(t)=x либо вывести ограничения из существования такого t; проверить все ограничения.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "taught",
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.1:p157–159",
+        "hammack:ch08:§8.4:p167–170",
+        "hammack:ch08:ex:1:p171:pdf183",
+        "hammack:ch08:ex:2:p171:pdf183",
+        "hammack:ch08:ex:5:p171:pdf183",
+        "hammack:ch08:ex:19:p171:pdf183",
+        "hammack:ch08:ex:20:p171:pdf183",
+        "hammack:ch08:ex:23:p171:pdf183",
+        "hammack:ch08:ex:26:p171:pdf183",
+        "hammack:ch08:ex:27:p171:pdf183",
+        "hammack:ch08:ex:28:p171:pdf183"
+      ]
+    },
+    {
+      "id": "sets.notation.set_builder",
+      "title": "Записывать множество через условие",
+      "criterion": "Записать множество в форме {x∈U:P(x)} с корректной областью, переменной и условием.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.notation",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.1:p157–159"
+      ]
+    },
+    {
+      "id": "sets.notation.predicate",
+      "title": "Формулировать характеристическое условие",
+      "criterion": "Сформулировать предикат, истинный для всех и только элементов заданного множества.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.notation",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.1:p157–159"
+      ]
+    },
+    {
+      "id": "sets.powerset.membership",
+      "title": "Проверять принадлежность булеану",
+      "criterion": "Установить X∈P(A) посредством проверки X⊆A.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.powerset",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.1:p157–159",
+        "hammack:ch08:§8.2:p160–162"
+      ]
+    },
+    {
+      "id": "sets.finite.count",
+      "title": "Подсчитывать различные элементы",
+      "criterion": "Вычислить мощность конечного множества, включая вложенные элементы, без повторов.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.finite",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.1:p157–159"
+      ]
+    },
+    {
+      "id": "sets.cartesian.tuples",
+      "title": "Интерпретировать упорядоченные пары и кортежи",
+      "criterion": "Различать порядок, компоненты, вложенные пары и равенство кортежей.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.cartesian",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.1:p157–159",
+        "hammack:ch08:§8.3:p162–165",
+        "hammack:ch08:ex:23:p171:pdf183"
+      ]
+    },
+    {
+      "id": "arithmetic.modular.euclidean_algorithm_integer_problems",
+      "title": "Решать задачи на делимость целых выражений",
+      "criterion": "Обосновать требуемую делимость целочисленного выражения посредством разложения, остатков или свойств делимости; проверить применимость метода.",
+      "discipline_id": "mathematics",
+      "category_id": "math.arithmetic",
+      "topic_id": "arithmetic.topic.modular",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.1:p157–159",
+        "hammack:ch08:§8.2:p160–162",
+        "hammack:ch08:§8.3:p162–165",
+        "hammack:ch08:ex:1:p171:pdf183",
+        "hammack:ch08:ex:2:p171:pdf183",
+        "hammack:ch08:ex:27:p171:pdf183",
+        "hammack:ch08:ex:28:p171:pdf183"
+      ]
+    },
+    {
+      "id": "logic.statements.substitute",
+      "title": "Проверять предикат при подстановке",
+      "criterion": "Подставить допустимые значения переменных и установить истинность полученного высказывания.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.statements",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.1:p157–159"
+      ]
+    },
+    {
+      "id": "sets.inclusion.subset",
+      "title": "Проверять включение",
+      "criterion": "Установить A⊆B по принадлежности всех элементов A множеству B.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.inclusion",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.2:p159–162",
+        "hammack:ch08:ex:1:p171:pdf183",
+        "hammack:ch08:ex:3:p171:pdf183",
+        "hammack:ch08:ex:4:p171:pdf183",
+        "hammack:ch08:ex:6:p171:pdf183",
+        "hammack:ch08:ex:7:p171:pdf183",
+        "hammack:ch08:ex:19:p171:pdf183",
+        "hammack:ch08:ex:21:p171:pdf183",
+        "hammack:ch08:ex:22:p171:pdf183",
+        "hammack:ch08:ex:25:p171:pdf183",
+        "hammack:ch08:ex:29:p171:pdf183",
+        "hammack:ch08:ex:31:p171:pdf183",
+        "hammack:ch08:§8.2:mental:1:p161:pdf173",
+        "hammack:ch08:§8.2:mental:2:p161:pdf173",
+        "hammack:ch08:§8.2:mental:3:p161:pdf173",
+        "hammack:ch08:§8.2:mental:4:p161:pdf173"
+      ]
+    },
+    {
+      "id": "logic.direct_proof.construct",
+      "title": "Строить прямое доказательство",
+      "criterion": "Вывести требуемое заключение из предпосылок последовательностью обоснованных шагов без предположения самого заключения.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.direct_proof",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.2:p159–162"
+      ]
+    },
+    {
+      "id": "logic.contrapositive_proof.construct",
+      "title": "Доказывать контрапозицией",
+      "criterion": "Вывести отрицание исходного условия из отрицания следствия с соблюдением исходной области.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.contrapositive_proof",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.2:p159–162",
+        "hammack:ch08:ex:6:p171:pdf183",
+        "hammack:ch08:ex:21:p171:pdf183",
+        "hammack:ch08:ex:29:p171:pdf183"
+      ]
+    },
+    {
+      "id": "logic.contradiction.assume",
+      "title": "Формулировать предположение от противного",
+      "criterion": "Отрицать доказываемое утверждение, сохраняя заданные предпосылки и область.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.contradiction",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.2:p159–162"
+      ]
+    },
+    {
+      "id": "logic.contradiction.derive",
+      "title": "Получать противоречие",
+      "criterion": "Вывести несовместимые утверждения или противоречие известному факту из предположения от противного.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.contradiction",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.2:p159–162",
+        "hammack:ch08:ex:10:p171:pdf183"
+      ]
+    },
+    {
+      "id": "logic.contradiction.conclude",
+      "title": "Завершать доказательство от противного",
+      "criterion": "Объяснить, почему полученное противоречие исключает предположение и устанавливает требуемое утверждение.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.contradiction",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.2:p159–162"
+      ]
+    },
+    {
+      "id": "sets.operations.membership_logic",
+      "title": "Переводить операции в логические условия",
+      "criterion": "Перевести выражение принадлежности через ∧, ∨ и ¬ в обе стороны.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.operations",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.2:p160–162",
+        "hammack:ch08:§8.3:p162–165",
+        "hammack:ch08:ex:1:p171:pdf183",
+        "hammack:ch08:ex:2:p171:pdf183",
+        "hammack:ch08:ex:4:p171:pdf183",
+        "hammack:ch08:ex:5:p171:pdf183",
+        "hammack:ch08:ex:6:p171:pdf183",
+        "hammack:ch08:ex:8:p171:pdf183",
+        "hammack:ch08:ex:9:p171:pdf183",
+        "hammack:ch08:ex:10:p171:pdf183",
+        "hammack:ch08:ex:11:p171:pdf183",
+        "hammack:ch08:ex:12:p171:pdf183",
+        "hammack:ch08:ex:13:p171:pdf183",
+        "hammack:ch08:ex:14:p171:pdf183",
+        "hammack:ch08:ex:15:p171:pdf183",
+        "hammack:ch08:ex:16:p171:pdf183",
+        "hammack:ch08:ex:17:p171:pdf183",
+        "hammack:ch08:ex:18:p171:pdf183",
+        "hammack:ch08:ex:21:p171:pdf183",
+        "hammack:ch08:ex:22:p171:pdf183",
+        "hammack:ch08:ex:25:p171:pdf183",
+        "hammack:ch08:ex:30:p171:pdf183",
+        "hammack:ch08:§8.2:mental:1:p161:pdf173",
+        "hammack:ch08:§8.2:mental:2:p161:pdf173",
+        "hammack:ch08:§8.2:mental:4:p161:pdf173"
+      ]
+    },
+    {
+      "id": "arithmetic.divisibility.parity_rules",
+      "title": "Применять свойства чётности целых чисел",
+      "criterion": "Определять чётность суммы, разности, произведения и степени с положительным целым показателем по чётности исходных целых чисел; обосновывать результат через представления 2k и 2k+1 (k целое), ранее доказанные правила или остатки по модулю 2.",
+      "discipline_id": "mathematics",
+      "category_id": "math.arithmetic",
+      "topic_id": "arithmetic.topic.divisibility",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.2:p160–162",
+        "hammack:ch08:§8.4:p167–170",
+        "hammack:ch08:ex:2:p171:pdf183"
+      ]
+    },
+    {
+      "id": "logic.cases.prove",
+      "title": "Доказывать по случаям",
+      "criterion": "Получить требуемое заключение в каждом допустимом случае и сделать общий вывод.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.cases",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.2:p160–162",
+        "hammack:ch08:ex:8:p171:pdf183",
+        "hammack:ch08:ex:9:p171:pdf183",
+        "hammack:ch08:ex:14:p171:pdf183",
+        "hammack:ch08:ex:16:p171:pdf183",
+        "hammack:ch08:ex:25:p171:pdf183",
+        "hammack:ch08:ex:31:p171:pdf183",
+        "hammack:ch08:§8.4:last-digit:p170:pdf182"
+      ]
+    },
+    {
+      "id": "logic.direct_proof.definitions",
+      "title": "Применять определения в доказательстве",
+      "criterion": "Раскрыть нужные определения для получения допустимых предпосылок или установления цели.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.direct_proof",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.2:p160–162"
+      ]
+    },
+    {
+      "id": "sets.inclusion.double_inclusion",
+      "title": "Доказывать равенство двойным включением",
+      "criterion": "Самостоятельно обосновать оба направления включения.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.inclusion",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.3:p162–165",
+        "hammack:ch08:§8.4:p165–170",
+        "hammack:ch08:ex:2:p171:pdf183",
+        "hammack:ch08:ex:8:p171:pdf183",
+        "hammack:ch08:ex:9:p171:pdf183",
+        "hammack:ch08:ex:10:p171:pdf183",
+        "hammack:ch08:ex:11:p171:pdf183",
+        "hammack:ch08:ex:14:p171:pdf183",
+        "hammack:ch08:ex:16:p171:pdf183",
+        "hammack:ch08:ex:17:p171:pdf183",
+        "hammack:ch08:ex:18:p171:pdf183",
+        "hammack:ch08:ex:20:p171:pdf183",
+        "hammack:ch08:ex:22:p171:pdf183",
+        "hammack:ch08:ex:23:p171:pdf183",
+        "hammack:ch08:ex:24:p171:pdf183",
+        "hammack:ch08:ex:26:p171:pdf183",
+        "hammack:ch08:ex:27:p171:pdf183",
+        "hammack:ch08:ex:28:p171:pdf183",
+        "hammack:ch08:ex:30:p171:pdf183"
+      ]
+    },
+    {
+      "id": "sets.identities.prove",
+      "title": "Доказывать тождества множеств",
+      "criterion": "Для произвольного элемента установить эквивалентность условий принадлежности или двойное включение.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.identities",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.3:p162–165",
+        "hammack:ch08:ex:8:p171:pdf183",
+        "hammack:ch08:ex:9:p171:pdf183",
+        "hammack:ch08:ex:10:p171:pdf183",
+        "hammack:ch08:ex:11:p171:pdf183",
+        "hammack:ch08:ex:12:p171:pdf183",
+        "hammack:ch08:ex:13:p171:pdf183",
+        "hammack:ch08:ex:14:p171:pdf183",
+        "hammack:ch08:ex:15:p171:pdf183",
+        "hammack:ch08:ex:16:p171:pdf183",
+        "hammack:ch08:ex:17:p171:pdf183",
+        "hammack:ch08:ex:18:p171:pdf183",
+        "hammack:ch08:ex:22:p171:pdf183",
+        "hammack:ch08:ex:23:p171:pdf183",
+        "hammack:ch08:ex:24:p171:pdf183"
+      ]
+    },
+    {
+      "id": "logic.equivalence.rewrite",
+      "title": "Преобразовывать формулы законами логики",
+      "criterion": "Выполнить цепочку равносильных преобразований, обосновывая применённые законы, включая де Моргана и устранение импликации.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.equivalence",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.3:p162–165",
+        "hammack:ch08:ex:8:p171:pdf183",
+        "hammack:ch08:ex:9:p171:pdf183",
+        "hammack:ch08:ex:10:p171:pdf183",
+        "hammack:ch08:ex:11:p171:pdf183",
+        "hammack:ch08:ex:12:p171:pdf183",
+        "hammack:ch08:ex:13:p171:pdf183",
+        "hammack:ch08:ex:14:p171:pdf183",
+        "hammack:ch08:ex:15:p171:pdf183",
+        "hammack:ch08:ex:16:p171:pdf183",
+        "hammack:ch08:ex:17:p171:pdf183",
+        "hammack:ch08:ex:18:p171:pdf183"
+      ]
+    },
+    {
+      "id": "sets.identities.rewrite",
+      "title": "Преобразовывать выражения законами множеств",
+      "criterion": "Получить эквивалентное выражение, обосновав применяемые законы, включая де Моргана.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.identities",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.3:p162–165",
+        "hammack:ch08:ex:12:p171:pdf183",
+        "hammack:ch08:ex:13:p171:pdf183",
+        "hammack:ch08:ex:15:p171:pdf183"
+      ]
+    },
+    {
+      "id": "sets.cartesian.construct",
+      "title": "Строить декартово произведение",
+      "criterion": "Получить все и только кортежи, компоненты которых принадлежат соответствующим множителям.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.cartesian",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.3:p162–165",
+        "hammack:ch08:ex:7:p171:pdf183",
+        "hammack:ch08:ex:16:p171:pdf183",
+        "hammack:ch08:ex:17:p171:pdf183",
+        "hammack:ch08:ex:18:p171:pdf183",
+        "hammack:ch08:ex:25:p171:pdf183",
+        "hammack:ch08:ex:29:p171:pdf183",
+        "hammack:ch08:ex:30:p171:pdf183",
+        "hammack:ch08:ex:31:p171:pdf183"
+      ]
+    },
+    {
+      "id": "arithmetic.divisibility.prime_factorization",
+      "title": "Разлагать числа на простые множители, различать простые и составные",
+      "criterion": "Разлагать числа на простые множители, различать простые и составные.",
+      "discipline_id": "mathematics",
+      "category_id": "math.arithmetic",
+      "topic_id": "arithmetic.topic.divisibility",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.3:p162–165",
+        "hammack:ch08:§8.4:p167–170",
+        "hammack:ch08:§8.4:last-digit:p170:pdf182"
+      ]
+    },
+    {
+      "id": "logic.existence.witness",
+      "title": "Доказывать существование конструктивно",
+      "criterion": "Предъявить допустимый объект и проверить все требуемые свойства.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.existence",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.3:p162–165",
+        "hammack:ch08:ex:5:p171:pdf183",
+        "hammack:ch08:ex:28:p171:pdf183",
+        "hammack:ch08:ex:29:p171:pdf183",
+        "hammack:ch08:ex:31:p171:pdf183"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_08:perfect_numbers",
+      "title": "Проверять совершенность натурального числа",
+      "criterion": "Перечислить все положительные делители или обосновать их структуру и показать, что сумма собственных делителей равна числу (или сумма всех делителей равна удвоенному числу).",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.4:p165–170"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_08:even_perfect_classification",
+      "title": "Доказывать классификацию чётных совершенных чисел",
+      "criterion": "Показать включение чисел 2^(n−1)(2^n−1) при простом 2^n−1 в чётные совершенные, а для произвольного чётного совершенного числа выделить степень двойки и вывести форму и простоту нечётного множителя.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.4:p165–170",
+        "hammack:ch08:§8.4:last-digit:p170:pdf182"
+      ]
+    },
+    {
+      "id": "algebra.geom_progression.finite_sum",
+      "title": "Вычислять конечную сумму геометрической прогрессии",
+      "criterion": "Применять формулу суммы с учетом q=1.",
+      "discipline_id": "mathematics",
+      "category_id": "math.algebra",
+      "topic_id": "algebra.topic.geom_progression",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "hammack:ch08:§8.4:p167–170"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_08:divisibility_witness_zero",
+      "title": "Применять определение делимости с целочисленным свидетелем, включая ноль",
+      "criterion": "Из a|b извлечь целое c с b=ac и построить целый свидетель требуемой делимости без деления на a; отдельно корректно учитывать a=0, когда это допустимо определением.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:ex:3:p171:pdf183",
+        "hammack:ch08:ex:4:p171:pdf183"
+      ]
+    },
+    {
+      "id": "sets.inclusion.proper",
+      "title": "Проверять строгое включение",
+      "criterion": "Установить A⊂B: включение и неравенство множеств.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.inclusion",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:ex:19:p171:pdf183"
+      ]
+    },
+    {
+      "id": "arithmetic.powers.power_power",
+      "title": "Преобразовывать степень степени и степень произведения",
+      "criterion": "Применять умножение показателей и распределение целой степени по произведению или частному с учётом области допустимости.",
+      "discipline_id": "mathematics",
+      "category_id": "math.arithmetic",
+      "topic_id": "arithmetic.topic.powers",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:ex:19:p171:pdf183"
+      ]
+    },
+    {
+      "id": "sets.inclusion.counterexample",
+      "title": "Опровергать включение контрпримером",
+      "criterion": "Предъявить элемент A, не принадлежащий B, и объяснить, почему A⊆B неверно.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.inclusion",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:ex:19:p171:pdf183",
+        "hammack:ch08:ex:21:p171:pdf183",
+        "hammack:ch08:ex:29:p171:pdf183"
+      ]
+    },
+    {
+      "id": "arithmetic.powers.rational_exponents",
+      "title": "Преобразовывать рациональные степени и корни",
+      "criterion": "Для положительного a и рационального m/n (n>0) применить a^(m/n)=(ⁿ√a)^m, учитывая отрицательный показатель; для a=0 разрешать только положительный показатель. Для отрицательных оснований явно оговорить используемое вещественное соглашение (несократимая дробь с нечётным знаменателем), не переносить свойства произвольно.",
+      "discipline_id": "mathematics",
+      "category_id": "math.arithmetic",
+      "topic_id": "arithmetic.topic.powers",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:ex:20:p171:pdf183"
+      ]
+    },
+    {
+      "id": "logic.direct_proof.biconditional",
+      "title": "Доказывать равносильность утверждений",
+      "criterion": "Обосновать оба направления импликации либо замкнутую цепочку импликаций для нескольких утверждений.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.direct_proof",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:ex:21:p171:pdf183",
+        "hammack:ch08:ex:22:p171:pdf183",
+        "hammack:ch08:ex:29:p171:pdf183"
+      ]
+    },
+    {
+      "id": "sets.notation.empty",
+      "title": "Распознавать пустое множество",
+      "criterion": "Установить отсутствие элементов; отличить ∅ от {∅}.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.notation",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:ex:21:p171:pdf183",
+        "hammack:ch08:ex:22:p171:pdf183"
+      ]
+    },
+    {
+      "id": "sets.families.intersection",
+      "title": "Вычислять пересечение семейства",
+      "criterion": "Найти элементы, принадлежащие каждому члену семейства; для пустого семейства явно оговорить универсум.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.families",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:ex:23:p171:pdf183",
+        "hammack:ch08:ex:24:p171:pdf183"
+      ]
+    },
+    {
+      "id": "sets.families.quantifiers",
+      "title": "Выражать принадлежность через кванторы",
+      "criterion": "Записать эквивалентные условия принадлежности объединению и пересечению через ∃ и ∀.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.families",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:ex:23:p171:pdf183",
+        "hammack:ch08:ex:24:p171:pdf183"
+      ]
+    },
+    {
+      "id": "arithmetic.intervals.notation",
+      "title": "Переводить неравенства в интервальную запись, учитывать включенность границ",
+      "criterion": "Переводить неравенства в интервальную запись, учитывать включенность границ.",
+      "discipline_id": "mathematics",
+      "category_id": "math.arithmetic",
+      "topic_id": "arithmetic.topic.intervals",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:ex:24:p171:pdf183"
+      ]
+    },
+    {
+      "id": "arithmetic.modular.residue_arithmetic",
+      "title": "Вычислять остатки сумм, произведений и степеней",
+      "criterion": "Вычислять остатки сумм, произведений и степеней.",
+      "discipline_id": "mathematics",
+      "category_id": "math.arithmetic",
+      "topic_id": "arithmetic.topic.modular",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack:ch08:ex:28:p171:pdf183",
+        "hammack:ch08:§8.4:last-digit:p170:pdf182"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "exercise_id": "hammack:ch08:ex:01",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "1",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:1:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "sets.topic.inclusion",
+        "sets.topic.operations",
+        "arithmetic.topic.modular"
+      ],
+      "statement": "Prove that {12n : n ∈ Z} ⊆ {2n : n ∈ Z} ∩ {3n : n ∈ Z}.",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": "hammack:solutions:ch08:ex:1:p328",
+      "solution": "Let a ∈ {12n : n ∈ Z}. Then a=12n for some n∈Z. Since a=2(6n) and a=3(4n), a belongs to both sets of multiples. Hence it belongs to their intersection, proving the inclusion.",
+      "solution_ref": "hammack:solutions:ch08:ex:1:p328",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Прямое включение через кратность",
+          "solution": "Let a ∈ {12n : n ∈ Z}. Then a=12n for some n∈Z. Since a=2(6n) and a=3(4n), a belongs to both sets of multiples. Hence it belongs to their intersection, proving the inclusion.",
+          "origin": "adapted",
+          "source_ref": "hammack:solutions:ch08:ex:1:p328",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "sets.inclusion.subset",
+            "candidate:hammack:chapter_08:parameter_witness",
+            "sets.operations.membership_logic",
+            "arithmetic.modular.euclidean_algorithm_integer_problems"
+          ],
+          "checks": [
+            "Математические переходы и итог сопоставлены с авторским доказательством; изложение нормализовано."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямая опора на §8.2, пример 8.5; достаточно двух очевидных целых множителей.",
+      "skill_ids": [
+        "sets.inclusion.subset",
+        "candidate:hammack:chapter_08:parameter_witness",
+        "sets.operations.membership_logic",
+        "arithmetic.modular.euclidean_algorithm_integer_problems"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:02",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "2",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:2:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "sets.topic.inclusion",
+        "sets.topic.operations",
+        "arithmetic.topic.divisibility",
+        "arithmetic.topic.modular"
+      ],
+      "statement": "Prove that {6n : n ∈ Z} = {2n : n ∈ Z} ∩ {3n : n ∈ Z}.",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": null,
+      "solution": "Any multiple 6k is both 2(3k) and 3(2k). Conversely let a=2r=3s for integers r,s. Since 3s is even and 3 is odd, s is even: s=2t. Hence a=6t. Both inclusions hold.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Двойное включение и чётность",
+          "solution": "Any multiple 6k is both 2(3k) and 3(2k). Conversely let a=2r=3s for integers r,s. Since 3s is even and 3 is odd, s is even: s=2t. Hence a=6t. Both inclusions hold.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.double_inclusion",
+            "candidate:hammack:chapter_08:parameter_witness",
+            "sets.operations.membership_logic",
+            "arithmetic.divisibility.parity_rules",
+            "arithmetic.modular.euclidean_algorithm_integer_problems"
+          ],
+          "checks": [
+            "Проверены оба направления, включая отрицательные и нулевые кратные."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Двойное включение через целочисленную комбинацию",
+          "solution": "The forward inclusion follows from 6k=2(3k)=3(2k). Conversely, a=2r=3s implies a=3a−2a=6r−6s=6(r−s), an integer multiple of 6. This proves equality.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.double_inclusion",
+            "candidate:hammack:chapter_08:parameter_witness",
+            "arithmetic.modular.euclidean_algorithm_integer_problems"
+          ],
+          "checks": [
+            "Проверено тождество 3a−2a=a и целочисленность r−s."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Как в примере 8.10, но нужно получить кратность произведению из двух кратностей, а не только разложить число.",
+      "skill_ids": [
+        "sets.inclusion.double_inclusion",
+        "candidate:hammack:chapter_08:parameter_witness",
+        "sets.operations.membership_logic",
+        "arithmetic.divisibility.parity_rules",
+        "arithmetic.modular.euclidean_algorithm_integer_problems"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:03",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "3",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:3:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.inclusion"
+      ],
+      "statement": "If k ∈ Z, then {n ∈ Z : n | k} ⊆ {n ∈ Z : n | k²}.",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": "hammack:solutions:ch08:ex:3:p328",
+      "solution": "Fix k∈Z. If a∈{n∈Z:n|k}, then k=ac for an integer c. Squaring gives k²=a²c²=a(ac²). Since ac² is an integer, a|k², proving inclusion.",
+      "solution_ref": "hammack:solutions:ch08:ex:3:p328",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Прямое включение по определению делимости",
+          "solution": "Fix k∈Z. If a∈{n∈Z:n|k}, then k=ac for an integer c. Squaring gives k²=a²c²=a(ac²). Since ac² is an integer, a|k², proving inclusion.",
+          "origin": "adapted",
+          "source_ref": "hammack:solutions:ch08:ex:3:p328",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "sets.inclusion.subset",
+            "candidate:hammack:chapter_08:divisibility_witness_zero"
+          ],
+          "checks": [
+            "Сверено с автором; формула работает и при a=0, k=0 по определению 4.4."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямое раскрытие делимости §8.2 и извлечение множителя; новый приём не нужен.",
+      "skill_ids": [
+        "sets.inclusion.subset",
+        "candidate:hammack:chapter_08:divisibility_witness_zero"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:04",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "4",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:4:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.inclusion",
+        "sets.topic.operations"
+      ],
+      "statement": "If m, n ∈ Z, then {x ∈ Z : mn | x} ⊆ {x ∈ Z : m | x} ∩ {x ∈ Z : n | x}.",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": null,
+      "solution": "Let x∈Z with mn|x. Then x=mnk for some k∈Z. As x=m(nk)=n(mk), both m|x and n|x. Thus x lies in the stated intersection.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Два свидетеля делимости",
+          "solution": "Let x∈Z with mn|x. Then x=mnk for some k∈Z. As x=m(nk)=n(mk), both m|x and n|x. Thus x lies in the stated intersection.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.subset",
+            "sets.operations.membership_logic",
+            "candidate:hammack:chapter_08:divisibility_witness_zero"
+          ],
+          "checks": [
+            "Целочисленность mk,nk проверена; нулевые m и n не требуют деления."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Достаточно разложить свидетель mn|x на два целых множителя; аналог примера 8.5.",
+      "skill_ids": [
+        "sets.inclusion.subset",
+        "sets.operations.membership_logic",
+        "candidate:hammack:chapter_08:divisibility_witness_zero"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:05",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "5",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:5:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.sets"
+      ],
+      "topics": [
+        "logic.topic.existence",
+        "sets.topic.operations"
+      ],
+      "statement": "If p and q are positive integers, then {pn : n ∈ N} ∩ {qn : n ∈ N} ≠ ∅.",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The intersection contains pq.",
+      "answer_ref": "hammack:solutions:ch08:ex:5:p328",
+      "solution": "Since p,q are positive integers, q and p are in N. The element pq=p·q=q·p belongs to both sets, so their intersection is nonempty.",
+      "solution_ref": "hammack:solutions:ch08:ex:5:p328",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Предъявление общего элемента",
+          "solution": "Since p,q are positive integers, q and p are in N. The element pq=p·q=q·p belongs to both sets, so their intersection is nonempty.",
+          "origin": "adapted",
+          "source_ref": "hammack:solutions:ch08:ex:5:p328",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.existence.witness",
+            "candidate:hammack:chapter_08:parameter_witness",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Сверено с авторским выбором pq; сохранено более точное условие задачи о положительных p,q."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Конструктивное предъявление общего кратного: положительность p и q сразу даёт допустимые параметры.",
+      "skill_ids": [
+        "logic.existence.witness",
+        "candidate:hammack:chapter_08:parameter_witness",
+        "sets.operations.membership_logic"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:06",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "6",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:6:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets",
+        "math.logic"
+      ],
+      "topics": [
+        "sets.topic.inclusion",
+        "sets.topic.operations",
+        "logic.topic.contrapositive_proof"
+      ],
+      "statement": "Suppose A, B and C are sets. Prove that if A ⊆ B, then A − C ⊆ B − C.",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": null,
+      "solution": "Assume A⊆B and x∈A−C. Then x∈A and x∉C. As A⊆B, x∈B, hence x∈B−C. Therefore A−C⊆B−C.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Прямое включение",
+          "solution": "Assume A⊆B and x∈A−C. Then x∈A and x∉C. As A⊆B, x∈B, hence x∈B−C. Therefore A−C⊆B−C.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.subset",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Проверено, что непринадлежность C сохраняется."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Контрапозиция включения",
+          "solution": "Assume A⊆B and x∉B−C. Then x∉B or x∈C. In the first case x∉A by A⊆B; in the second x∈C. Either way x∉A−C. Thus A−C⊆B−C.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.subset",
+            "logic.contrapositive_proof.construct",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Проверены оба исчерпывающих случая отрицания разности."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Раскрытие разности и перенос принадлежности по включению; только определения §8.2.",
+      "skill_ids": [
+        "sets.inclusion.subset",
+        "sets.operations.membership_logic",
+        "logic.contrapositive_proof.construct"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:07",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "7",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:7:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.inclusion",
+        "sets.topic.cartesian"
+      ],
+      "statement": "Suppose A, B and C are sets. If B ⊆ C, then A × B ⊆ A × C.",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": "hammack:solutions:ch08:ex:7:p328",
+      "solution": "Assume B⊆C. Take (a,b)∈A×B. Then a∈A and b∈B, whence b∈C. Thus (a,b)∈A×C and A×B⊆A×C.",
+      "solution_ref": "hammack:solutions:ch08:ex:7:p328",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Прямое включение декартовых произведений",
+          "solution": "Assume B⊆C. Take (a,b)∈A×B. Then a∈A and b∈B, whence b∈C. Thus (a,b)∈A×C and A×B⊆A×C.",
+          "origin": "adapted",
+          "source_ref": "hammack:solutions:ch08:ex:7:p328",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "sets.inclusion.subset",
+            "sets.cartesian.construct"
+          ],
+          "checks": [
+            "Математические переходы и итог сопоставлены с авторским доказательством; изложение нормализовано."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Распаковать пару и применить B⊆C; непосредственное применение §8.2.",
+      "skill_ids": [
+        "sets.inclusion.subset",
+        "sets.cartesian.construct"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:08",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "8",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:8:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets",
+        "math.logic"
+      ],
+      "topics": [
+        "sets.topic.identities",
+        "sets.topic.operations",
+        "logic.topic.equivalence",
+        "sets.topic.inclusion",
+        "logic.topic.cases"
+      ],
+      "statement": "If A, B and C are sets, then A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C).",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": null,
+      "solution": "Let x be arbitrary. Write P for x∈A, Q for x∈B and R for x∈C (when C is present). By the definitions of the set operations, x∈A ∪ (B ∩ C) iff P ∨ (Q ∧ R) iff (P ∨ Q) ∧ (P ∨ R) (distributivity) iff x∈(A ∪ B) ∩ (A ∪ C). Thus the two membership conditions agree for every x, proving equality.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Равносильность предикатов принадлежности",
+          "solution": "Let x be arbitrary. Write P for x∈A, Q for x∈B and R for x∈C (when C is present). By the definitions of the set operations, x∈A ∪ (B ∩ C) iff P ∨ (Q ∧ R) iff (P ∨ Q) ∧ (P ∨ R) (distributivity) iff x∈(A ∪ B) ∩ (A ∪ C). Thus the two membership conditions agree for every x, proving equality.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.identities.prove",
+            "sets.operations.membership_logic",
+            "logic.equivalence.rewrite"
+          ],
+          "checks": [
+            "Сверены раскрытие операций, логический закон и обратная импликация."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Двойное включение по случаям",
+          "solution": "If x∈A∪(B∩C), then x∈A or x lies in both B and C; in either case x lies in A∪B and A∪C. Conversely, if x is in both unions, either x∈A, or x∉A and therefore x belongs to both B and C. Thus x∈A∪(B∩C).",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.double_inclusion",
+            "logic.cases.prove",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Проверены оба включения и исчерпывающий разбор x∈A или x∉A."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Нужно применить дистрибутивность логических связок или выбрать разбор случаев, а не одно раскрытие определения.",
+      "skill_ids": [
+        "sets.identities.prove",
+        "sets.operations.membership_logic",
+        "logic.equivalence.rewrite",
+        "sets.inclusion.double_inclusion",
+        "logic.cases.prove"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:09",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "9",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:9:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets",
+        "math.logic"
+      ],
+      "topics": [
+        "sets.topic.identities",
+        "logic.topic.equivalence",
+        "sets.topic.operations",
+        "sets.topic.inclusion",
+        "logic.topic.cases"
+      ],
+      "statement": "If A, B and C are sets, then A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C).",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": "hammack:solutions:ch08:ex:9:p328",
+      "solution": "Let x be arbitrary. Write P for x∈A, Q for x∈B and R for x∈C (when C is present). By the definitions of the set operations, x∈A ∩ (B ∪ C) iff P ∧ (Q ∨ R) iff (P ∧ Q) ∨ (P ∧ R) (distributivity) iff x∈(A ∩ B) ∪ (A ∩ C). Thus the two membership conditions agree for every x, proving equality.",
+      "solution_ref": "hammack:solutions:ch08:ex:9:p328",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Равносильность предикатов принадлежности",
+          "solution": "Let x be arbitrary. Write P for x∈A, Q for x∈B and R for x∈C (when C is present). By the definitions of the set operations, x∈A ∩ (B ∪ C) iff P ∧ (Q ∨ R) iff (P ∧ Q) ∨ (P ∧ R) (distributivity) iff x∈(A ∩ B) ∪ (A ∩ C). Thus the two membership conditions agree for every x, proving equality.",
+          "origin": "adapted",
+          "source_ref": "hammack:solutions:ch08:ex:9:p328",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "sets.identities.prove",
+            "logic.equivalence.rewrite",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Математические переходы и итог сопоставлены с авторским доказательством; изложение нормализовано."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Два включения по случаям",
+          "solution": "If x∈A∩(B∪C), then x∈A and x belongs to B or C. If x∈B it belongs to A∩B, and if x∈C it belongs to A∩C. Conversely if x belongs to either A∩B or A∩C, then x∈A and x belongs to B∪C. Both inclusions hold.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.double_inclusion",
+            "logic.cases.prove",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Проверены случаи B либо C и обратный вывод."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Требуется распределить конъюнкцию по дизъюнкции либо доказать два включения.",
+      "skill_ids": [
+        "sets.identities.prove",
+        "logic.equivalence.rewrite",
+        "sets.operations.membership_logic",
+        "sets.inclusion.double_inclusion",
+        "logic.cases.prove"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:10",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "10",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:10:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets",
+        "math.logic"
+      ],
+      "topics": [
+        "sets.topic.identities",
+        "sets.topic.operations",
+        "logic.topic.equivalence",
+        "sets.topic.inclusion",
+        "logic.topic.contradiction"
+      ],
+      "statement": "If A and B are sets in a universal set U, then overline(A ∩ B) = overline(A) ∪ overline(B).",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": null,
+      "solution": "Both sides are subsets of U. For x∈U, x∈overline(A∩B) iff ¬(x∈A ∧ x∈B) iff x∉A ∨ x∉B iff x∈overline(A)∪overline(B). Thus the sets are equal.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Де Морган для предикатов",
+          "solution": "Both sides are subsets of U. For x∈U, x∈overline(A∩B) iff ¬(x∈A ∧ x∈B) iff x∉A ∨ x∉B iff x∈overline(A)∪overline(B). Thus the sets are equal.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.identities.prove",
+            "sets.operations.membership_logic",
+            "logic.equivalence.rewrite"
+          ],
+          "checks": [
+            "Учтён общий универсум и обе стороны эквивалентности."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Два включения от противного",
+          "solution": "Take x in the complement of A∩B. If x belonged to neither complement, it would be in both A and B, a contradiction. So it belongs to their union. Conversely, if x belongs to either complement, then x∈U but is missing from A or B, so it is outside A∩B and in its complement.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.double_inclusion",
+            "sets.operations.membership_logic",
+            "logic.contradiction.derive"
+          ],
+          "checks": [
+            "Проверено, что каждый рассматриваемый x принадлежит U."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение закона де Моргана к условию принадлежности с фиксированным U.",
+      "skill_ids": [
+        "sets.identities.prove",
+        "sets.operations.membership_logic",
+        "logic.equivalence.rewrite",
+        "sets.inclusion.double_inclusion",
+        "logic.contradiction.derive"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:11",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "11",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:11:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets",
+        "math.logic"
+      ],
+      "topics": [
+        "sets.topic.identities",
+        "logic.topic.equivalence",
+        "sets.topic.operations",
+        "sets.topic.inclusion"
+      ],
+      "statement": "If A and B are sets in a universal set U, then overline(A ∪ B) = overline(A) ∩ overline(B).",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": "hammack:solutions:ch08:ex:11:p329",
+      "solution": "overline(A∪B) = {x∈U : ¬(x∈A ∨ x∈B)} = {x∈U : x∉A ∧ x∉B} = {x∈U : x∉A} ∩ {x∈U : x∉B} = overline(A)∩overline(B).",
+      "solution_ref": "hammack:solutions:ch08:ex:11:p329",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Цепочка равенств через де Моргана",
+          "solution": "overline(A∪B) = {x∈U : ¬(x∈A ∨ x∈B)} = {x∈U : x∉A ∧ x∉B} = {x∈U : x∉A} ∩ {x∈U : x∉B} = overline(A)∩overline(B).",
+          "origin": "adapted",
+          "source_ref": "hammack:solutions:ch08:ex:11:p329",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "sets.identities.prove",
+            "logic.equivalence.rewrite",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Математические переходы и итог сопоставлены с авторским доказательством; изложение нормализовано."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Двойное включение",
+          "solution": "If x∈overline(A∪B), then x∈U and x belongs to neither A nor B, so it belongs to both complements. Conversely any element of both complements is in U and outside both A and B, hence outside A∪B. This proves equality.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.double_inclusion",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Проверены направления и принадлежность U."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Зеркальная форма де Моргана, непосредственный переход от отрицания дизъюнкции к конъюнкции.",
+      "skill_ids": [
+        "sets.identities.prove",
+        "logic.equivalence.rewrite",
+        "sets.operations.membership_logic",
+        "sets.inclusion.double_inclusion"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:12",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "12",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:12:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets",
+        "math.logic"
+      ],
+      "topics": [
+        "sets.topic.identities",
+        "sets.topic.operations",
+        "logic.topic.equivalence"
+      ],
+      "statement": "If A, B and C are sets, then A − (B ∩ C) = (A − B) ∪ (A − C).",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": null,
+      "solution": "Let x be arbitrary. Write P for x∈A, Q for x∈B and R for x∈C (when C is present). By the definitions of the set operations, x∈A − (B∩C) iff P ∧ ¬(Q∧R) iff P∧(¬Q∨¬R) iff (P∧¬Q)∨(P∧¬R) iff x∈(A−B)∪(A−C). Thus the two membership conditions agree for every x, proving equality.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Равносильность предикатов принадлежности",
+          "solution": "Let x be arbitrary. Write P for x∈A, Q for x∈B and R for x∈C (when C is present). By the definitions of the set operations, x∈A − (B∩C) iff P ∧ ¬(Q∧R) iff P∧(¬Q∨¬R) iff (P∧¬Q)∨(P∧¬R) iff x∈(A−B)∪(A−C). Thus the two membership conditions agree for every x, proving equality.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.identities.prove",
+            "sets.operations.membership_logic",
+            "logic.equivalence.rewrite"
+          ],
+          "checks": [
+            "Сверены раскрытие операций, логический закон и обратная импликация."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Переход к дополнениям",
+          "solution": "Choose U=A∪B∪C and take complements there. A−(B∩C)=A∩overline(B∩C)=A∩(overline(B)∪overline(C))=(A∩overline(B))∪(A∩overline(C))=(A−B)∪(A−C), by De Morgan and distributivity.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.identities.rewrite",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Проверено, что универсум содержит A,B,C; использованы установленные законы 9 и 10."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Нужно раскрыть разность как отрицание, применить де Моргана и дистрибутивность.",
+      "skill_ids": [
+        "sets.identities.prove",
+        "sets.operations.membership_logic",
+        "logic.equivalence.rewrite",
+        "sets.identities.rewrite"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:13",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "13",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:13:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets",
+        "math.logic"
+      ],
+      "topics": [
+        "sets.topic.identities",
+        "sets.topic.operations",
+        "logic.topic.equivalence"
+      ],
+      "statement": "If A, B and C are sets, then A − (B ∪ C) = (A − B) ∩ (A − C).",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": "hammack:solutions:ch08:ex:13:p329",
+      "solution": "Let x be arbitrary. Write P for x∈A, Q for x∈B and R for x∈C (when C is present). By the definitions of the set operations, x∈A − (B∪C) iff P∧¬(Q∨R) iff P∧¬Q∧¬R iff (P∧¬Q)∧(P∧¬R) iff x∈(A−B)∩(A−C). Thus the two membership conditions agree for every x, proving equality.",
+      "solution_ref": "hammack:solutions:ch08:ex:13:p329",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Равносильность предикатов принадлежности",
+          "solution": "Let x be arbitrary. Write P for x∈A, Q for x∈B and R for x∈C (when C is present). By the definitions of the set operations, x∈A − (B∪C) iff P∧¬(Q∨R) iff P∧¬Q∧¬R iff (P∧¬Q)∧(P∧¬R) iff x∈(A−B)∩(A−C). Thus the two membership conditions agree for every x, proving equality.",
+          "origin": "adapted",
+          "source_ref": "hammack:solutions:ch08:ex:13:p329",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "sets.identities.prove",
+            "sets.operations.membership_logic",
+            "logic.equivalence.rewrite"
+          ],
+          "checks": [
+            "Математические переходы и итог сопоставлены с авторским доказательством; изложение нормализовано."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Алгебра множеств",
+          "solution": "In U=A∪B∪C, A−(B∪C)=A∩overline(B∪C)=A∩overline(B)∩overline(C)=(A∩overline(B))∩(A∩overline(C))=(A−B)∩(A−C). We used De Morgan, associativity and idempotence.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.identities.rewrite",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Проверены универсум и применение идемпотентности A∩A=A."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Аналогично №12, но требуется перегруппировать две конъюнкции с повторным условием x∈A.",
+      "skill_ids": [
+        "sets.identities.prove",
+        "sets.operations.membership_logic",
+        "logic.equivalence.rewrite",
+        "sets.identities.rewrite"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:14",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "14",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:14:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets",
+        "math.logic"
+      ],
+      "topics": [
+        "sets.topic.identities",
+        "sets.topic.operations",
+        "logic.topic.equivalence",
+        "sets.topic.inclusion",
+        "logic.topic.cases"
+      ],
+      "statement": "If A, B and C are sets, then (A ∪ B) − C = (A − C) ∪ (B − C).",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": null,
+      "solution": "Let x be arbitrary. Write P for x∈A, Q for x∈B and R for x∈C (when C is present). By the definitions of the set operations, x∈(A∪B)−C iff (P∨Q)∧¬R iff (P∧¬R)∨(Q∧¬R) iff x∈(A−C)∪(B−C). Thus the two membership conditions agree for every x, proving equality.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Равносильность предикатов принадлежности",
+          "solution": "Let x be arbitrary. Write P for x∈A, Q for x∈B and R for x∈C (when C is present). By the definitions of the set operations, x∈(A∪B)−C iff (P∨Q)∧¬R iff (P∧¬R)∨(Q∧¬R) iff x∈(A−C)∪(B−C). Thus the two membership conditions agree for every x, proving equality.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.identities.prove",
+            "sets.operations.membership_logic",
+            "logic.equivalence.rewrite"
+          ],
+          "checks": [
+            "Сверены раскрытие операций, логический закон и обратная импликация."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Два включения по случаям",
+          "solution": "If x∈(A∪B)−C, then x∉C and x∈A or x∈B; the two cases give x∈A−C or x∈B−C. Conversely if x is in either difference, it lies outside C and in A∪B, so it belongs to the left side.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.double_inclusion",
+            "logic.cases.prove",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Проверены обе ветви объединения и обратное включение."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Требуется распределить ограничение x∉C на обе ветви объединения.",
+      "skill_ids": [
+        "sets.identities.prove",
+        "sets.operations.membership_logic",
+        "logic.equivalence.rewrite",
+        "sets.inclusion.double_inclusion",
+        "logic.cases.prove"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:15",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "15",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:15:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets",
+        "math.logic"
+      ],
+      "topics": [
+        "sets.topic.identities",
+        "sets.topic.operations",
+        "logic.topic.equivalence"
+      ],
+      "statement": "If A, B and C are sets, then (A ∩ B) − C = (A − C) ∩ (B − C).",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": "hammack:solutions:ch08:ex:15:p329",
+      "solution": "Let x be arbitrary. Write P for x∈A, Q for x∈B and R for x∈C (when C is present). By the definitions of the set operations, x∈(A∩B)−C iff P∧Q∧¬R iff (P∧¬R)∧(Q∧¬R) (associativity, commutativity and idempotence) iff x∈(A−C)∩(B−C). Thus the two membership conditions agree for every x, proving equality.",
+      "solution_ref": "hammack:solutions:ch08:ex:15:p329",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Равносильность предикатов принадлежности",
+          "solution": "Let x be arbitrary. Write P for x∈A, Q for x∈B and R for x∈C (when C is present). By the definitions of the set operations, x∈(A∩B)−C iff P∧Q∧¬R iff (P∧¬R)∧(Q∧¬R) (associativity, commutativity and idempotence) iff x∈(A−C)∩(B−C). Thus the two membership conditions agree for every x, proving equality.",
+          "origin": "adapted",
+          "source_ref": "hammack:solutions:ch08:ex:15:p329",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "sets.identities.prove",
+            "sets.operations.membership_logic",
+            "logic.equivalence.rewrite"
+          ],
+          "checks": [
+            "Математические переходы и итог сопоставлены с авторским доказательством; изложение нормализовано."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Алгебра множеств",
+          "solution": "With U=A∪B∪C, (A∩B)−C=A∩B∩overline(C)=(A∩overline(C))∩(B∩overline(C))=(A−C)∩(B−C), by associativity, commutativity and idempotence.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.identities.rewrite",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Сверена допустимость дополнения и повторения множителя."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Требуется только перегруппировка конъюнкций и повторение условия x∉C.",
+      "skill_ids": [
+        "sets.identities.prove",
+        "sets.operations.membership_logic",
+        "logic.equivalence.rewrite",
+        "sets.identities.rewrite"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:16",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "16",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:16:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets",
+        "math.logic"
+      ],
+      "topics": [
+        "sets.topic.inclusion",
+        "sets.topic.cartesian",
+        "sets.topic.operations",
+        "logic.topic.cases",
+        "sets.topic.identities",
+        "logic.topic.equivalence"
+      ],
+      "statement": "If A, B and C are sets, then A × (B ∪ C) = (A × B) ∪ (A × C).",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": null,
+      "solution": "If (a,b)∈A×(B∪C), then a∈A and b∈B or b∈C. Thus (a,b) belongs to A×B or A×C. Conversely if (a,b) belongs to either A×B or A×C, then a∈A and b∈B∪C, so (a,b)∈A×(B∪C).",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Два включения по случаям",
+          "solution": "If (a,b)∈A×(B∪C), then a∈A and b∈B or b∈C. Thus (a,b) belongs to A×B or A×C. Conversely if (a,b) belongs to either A×B or A×C, then a∈A and b∈B∪C, so (a,b)∈A×(B∪C).",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.double_inclusion",
+            "sets.cartesian.construct",
+            "sets.operations.membership_logic",
+            "logic.cases.prove"
+          ],
+          "checks": [
+            "Проверены координаты и обе стороны включения."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Логическая дистрибутивность",
+          "solution": "Both sets consist of ordered pairs. For any pair (a,b), membership on the left is equivalent to a∈A ∧ (b∈B ∨ b∈C), which by distributivity is equivalent to (a∈A ∧ b∈B) ∨ (a∈A ∧ b∈C), exactly membership on the right. Thus the sets are equal.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.identities.prove",
+            "sets.cartesian.construct",
+            "logic.equivalence.rewrite",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Проверено совпадение формул принадлежности для любой пары."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Перенос дистрибутивности на упорядоченные пары, с явной проверкой членства каждой координаты.",
+      "skill_ids": [
+        "sets.inclusion.double_inclusion",
+        "sets.cartesian.construct",
+        "sets.operations.membership_logic",
+        "logic.cases.prove",
+        "sets.identities.prove",
+        "logic.equivalence.rewrite"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:17",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "17",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:17:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets",
+        "math.logic"
+      ],
+      "topics": [
+        "sets.topic.inclusion",
+        "sets.topic.cartesian",
+        "sets.topic.operations",
+        "sets.topic.identities",
+        "logic.topic.equivalence"
+      ],
+      "statement": "If A, B and C are sets, then A × (B ∩ C) = (A × B) ∩ (A × C).",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": "hammack:solutions:ch08:ex:17:p329; Example 8.12, pp. 163–164",
+      "solution": "Take (a,b)∈A×(B∩C). Then a∈A and b∈B∩C, hence b∈B and b∈C. Therefore (a,b) belongs to A×B and A×C. Conversely take (a,b)∈(A×B)∩(A×C). Then a∈A, b∈B and b∈C, so b∈B∩C and (a,b)∈A×(B∩C). The two inclusions prove equality.",
+      "solution_ref": "hammack:solutions:ch08:ex:17:p329; Example 8.12, pp. 163–164",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Двойное включение декартовых произведений",
+          "solution": "Take (a,b)∈A×(B∩C). Then a∈A and b∈B∩C, hence b∈B and b∈C. Therefore (a,b) belongs to A×B and A×C. Conversely take (a,b)∈(A×B)∩(A×C). Then a∈A, b∈B and b∈C, so b∈B∩C and (a,b)∈A×(B∩C). The two inclusions prove equality.",
+          "origin": "adapted",
+          "source_ref": "hammack:solutions:ch08:ex:17:p329; Example 8.12, pp. 163–164",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "sets.inclusion.double_inclusion",
+            "sets.cartesian.construct",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Авторский ключ отсылает к примеру 8.12; сверены обе половины доказательства."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Цепочка равносильных условий",
+          "solution": "For any pair (x,y), membership in A×(B∩C) is equivalent to x∈A ∧ y∈B ∧ y∈C. By idempotence and regrouping, this is equivalent to (x∈A ∧ y∈B) ∧ (x∈A ∧ y∈C), precisely membership in (A×B)∩(A×C). Both sets contain only pairs, hence are equal.",
+          "origin": "adapted",
+          "source_ref": "hammack:ch08:§8.3:example8.13:p164",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "sets.identities.prove",
+            "sets.cartesian.construct",
+            "logic.equivalence.rewrite",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Сверена альтернативная цепочка с примером 8.13, включая идемпотентность."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Метод уже непосредственно разобран в примерах 8.12 и 8.13; повторное применение без новой идеи.",
+      "skill_ids": [
+        "sets.inclusion.double_inclusion",
+        "sets.cartesian.construct",
+        "sets.operations.membership_logic",
+        "sets.identities.prove",
+        "logic.equivalence.rewrite"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:18",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "18",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:18:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets",
+        "math.logic"
+      ],
+      "topics": [
+        "sets.topic.inclusion",
+        "sets.topic.operations",
+        "sets.topic.cartesian",
+        "sets.topic.identities",
+        "logic.topic.equivalence"
+      ],
+      "statement": "If A, B and C are sets, then A × (B − C) = (A × B) − (A × C).",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": null,
+      "solution": "If (a,b)∈A×(B−C), then a∈A, b∈B and b∉C, hence (a,b)∈A×B but (a,b)∉A×C. Conversely if (a,b)∈(A×B)−(A×C), then a∈A and b∈B. Since (a,b)∉A×C yet a∈A, we must have b∉C. Thus (a,b)∈A×(B−C).",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Двойное включение",
+          "solution": "If (a,b)∈A×(B−C), then a∈A, b∈B and b∉C, hence (a,b)∈A×B but (a,b)∉A×C. Conversely if (a,b)∈(A×B)−(A×C), then a∈A and b∈B. Since (a,b)∉A×C yet a∈A, we must have b∉C. Thus (a,b)∈A×(B−C).",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.double_inclusion",
+            "sets.operations.membership_logic",
+            "sets.cartesian.construct"
+          ],
+          "checks": [
+            "Во втором направлении явно использовано a∈A для вывода b∉C."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Равносильность предикатов",
+          "solution": "Write P=(a∈A), Q=(b∈B), R=(b∈C). For every pair, membership in A×(B−C) is P∧Q∧¬R. Membership in (A×B)−(A×C) is P∧Q∧¬(P∧R), equivalent by De Morgan to P∧Q∧(¬P∨¬R), which reduces to P∧Q∧¬R. Hence equality.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.identities.prove",
+            "sets.cartesian.construct",
+            "logic.equivalence.rewrite",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Проверено сокращение P∧¬P и тот факт, что обе стороны содержат только пары."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Нужно учесть, что отрицание принадлежности произведению при уже известном a∈A эквивалентно b∉C.",
+      "skill_ids": [
+        "sets.inclusion.double_inclusion",
+        "sets.operations.membership_logic",
+        "sets.cartesian.construct",
+        "sets.identities.prove",
+        "logic.equivalence.rewrite"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:19",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "19",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:19:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "sets.topic.inclusion",
+        "arithmetic.topic.powers"
+      ],
+      "statement": "Prove that {9^n : n ∈ Z} ⊆ {3^n : n ∈ Z}, but {9^n : n ∈ Z} ≠ {3^n : n ∈ Z}.",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The inclusion is proper; 3 is an element of the larger set only.",
+      "answer_ref": "hammack:solutions:ch08:ex:19:p330",
+      "solution": "If a=9^n with n∈Z, then a=(3²)^n=3^(2n), and 2n∈Z, proving inclusion. But 3=3¹ is in the second set and is not in the first: 3^(2n)=3 would imply 2n=1 by the strict monotonicity of 3^t, impossible for an integer n. Thus the sets are unequal.",
+      "solution_ref": "hammack:solutions:ch08:ex:19:p330",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Строгое включение через показатели",
+          "solution": "If a=9^n with n∈Z, then a=(3²)^n=3^(2n), and 2n∈Z, proving inclusion. But 3=3¹ is in the second set and is not in the first: 3^(2n)=3 would imply 2n=1 by the strict monotonicity of 3^t, impossible for an integer n. Thus the sets are unequal.",
+          "origin": "adapted",
+          "source_ref": "hammack:solutions:ch08:ex:19:p330",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "sets.inclusion.proper",
+            "sets.inclusion.subset",
+            "candidate:hammack:chapter_08:parameter_witness",
+            "arithmetic.powers.power_power",
+            "sets.inclusion.counterexample"
+          ],
+          "checks": [
+            "Сверено с автором; добавлено обоснование невозможности 2n=1."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Включение получается заменой показателя, но для строгого включения нужен элемент, недостижимый при целочисленном показателе.",
+      "skill_ids": [
+        "sets.inclusion.proper",
+        "sets.inclusion.subset",
+        "candidate:hammack:chapter_08:parameter_witness",
+        "arithmetic.powers.power_power",
+        "sets.inclusion.counterexample"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:20",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "20",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:20:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "sets.topic.inclusion",
+        "arithmetic.topic.powers"
+      ],
+      "statement": "Prove that {9^n : n ∈ Q} = {3^n : n ∈ Q}.",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": null,
+      "solution": "For n∈Q, 9^n=(3²)^n=3^(2n) with 2n∈Q. Conversely for r∈Q, 3^r=9^(r/2), and r/2∈Q. Hence each set is contained in the other, so they are equal.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Двойное включение заменой параметра",
+          "solution": "For n∈Q, 9^n=(3²)^n=3^(2n) with 2n∈Q. Conversely for r∈Q, 3^r=9^(r/2), and r/2∈Q. Hence each set is contained in the other, so they are equal.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.double_inclusion",
+            "candidate:hammack:chapter_08:parameter_witness",
+            "arithmetic.powers.rational_exponents"
+          ],
+          "checks": [
+            "Проверены обе замены и положительность оснований для рациональных степеней."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Как в №19, но рациональные числа замкнуты относительно умножения и деления на 2, что сразу даёт оба свидетеля.",
+      "skill_ids": [
+        "sets.inclusion.double_inclusion",
+        "candidate:hammack:chapter_08:parameter_witness",
+        "arithmetic.powers.rational_exponents"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:21",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "21",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:21:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.sets"
+      ],
+      "topics": [
+        "logic.topic.direct_proof",
+        "logic.topic.contrapositive_proof",
+        "sets.topic.inclusion",
+        "sets.topic.notation",
+        "sets.topic.operations"
+      ],
+      "statement": "Suppose A and B are sets. Prove A ⊆ B if and only if A − B = ∅.",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": "hammack:solutions:ch08:ex:21:p330",
+      "solution": "If A−B≠∅, choose a∈A−B. Then a∈A and a∉B, so A⊈B. By contraposition A⊆B implies A−B=∅. Conversely if A⊈B, some a∈A is not in B, so a∈A−B and A−B≠∅. By contraposition A−B=∅ implies A⊆B.",
+      "solution_ref": "hammack:solutions:ch08:ex:21:p330",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Две контрапозиции",
+          "solution": "If A−B≠∅, choose a∈A−B. Then a∈A and a∉B, so A⊈B. By contraposition A⊆B implies A−B=∅. Conversely if A⊈B, some a∈A is not in B, so a∈A−B and A−B≠∅. By contraposition A−B=∅ implies A⊆B.",
+          "origin": "adapted",
+          "source_ref": "hammack:solutions:ch08:ex:21:p330",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.direct_proof.biconditional",
+            "logic.contrapositive_proof.construct",
+            "sets.inclusion.counterexample",
+            "sets.notation.empty",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Математические переходы и итог сопоставлены с авторским доказательством; изложение нормализовано."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Прямые доказательства направлений",
+          "solution": "Assume A⊆B. Every member of A lies in B, so there is no element of A outside B; A−B=∅. Conversely assume A−B=∅. For arbitrary a∈A, a cannot belong to A−B; since a∈A it follows that a∈B. Hence A⊆B.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.direct_proof.biconditional",
+            "sets.inclusion.subset",
+            "sets.notation.empty",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Проверены произвольность a и ситуация A=∅."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Два направления равносильности; удобно связать отрицание включения с существованием элемента разности.",
+      "skill_ids": [
+        "logic.direct_proof.biconditional",
+        "logic.contrapositive_proof.construct",
+        "sets.inclusion.counterexample",
+        "sets.notation.empty",
+        "sets.operations.membership_logic",
+        "sets.inclusion.subset"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:22",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "22",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:22:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.sets"
+      ],
+      "topics": [
+        "logic.topic.direct_proof",
+        "sets.topic.inclusion",
+        "sets.topic.operations",
+        "sets.topic.notation",
+        "sets.topic.identities"
+      ],
+      "statement": "Let A and B be sets. Prove that A ⊆ B if and only if A ∩ B = A.",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": null,
+      "solution": "If A⊆B then any x∈A lies in both A and B, so A⊆A∩B; the reverse inclusion holds by definition. Thus A∩B=A. Conversely if A∩B=A, any x∈A lies in A∩B and hence in B. Therefore A⊆B.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Два направления и двойное включение",
+          "solution": "If A⊆B then any x∈A lies in both A and B, so A⊆A∩B; the reverse inclusion holds by definition. Thus A∩B=A. Conversely if A∩B=A, any x∈A lies in A∩B and hence in B. Therefore A⊆B.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.direct_proof.biconditional",
+            "sets.inclusion.double_inclusion",
+            "sets.inclusion.subset",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Проверены оба направления и оба включения первого направления."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Через пустую разность",
+          "solution": "For any A,B, A is the disjoint union of A∩B and A−B. Indeed each element of A is in exactly one of these sets depending on whether it is in B. Thus A∩B=A iff A−B=∅. By Exercise 21 this is equivalent to A⊆B.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.direct_proof.biconditional",
+            "sets.operations.membership_logic",
+            "sets.notation.empty",
+            "sets.identities.prove"
+          ],
+          "checks": [
+            "Проверено разбиение и использование результата №21."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Два направления; в прямом направлении требуется установить равенство через включения.",
+      "skill_ids": [
+        "logic.direct_proof.biconditional",
+        "sets.inclusion.double_inclusion",
+        "sets.inclusion.subset",
+        "sets.operations.membership_logic",
+        "sets.notation.empty",
+        "sets.identities.prove"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:23",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "23",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:23:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.inclusion",
+        "sets.topic.families",
+        "sets.topic.cartesian",
+        "sets.topic.identities"
+      ],
+      "statement": "For each a ∈ R, let A_a = {(x, a(x² − 1)) ∈ R² : x ∈ R}. Prove that ⋂_{a∈R} A_a = {(−1, 0), (1, 0)}.",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": "hammack:solutions:ch08:ex:23:p330",
+      "solution": "For every real a, (−1,0) and (1,0) belong to A_a because a((±1)²−1)=0. Thus both pairs belong to the intersection. Conversely let (c,d) belong to every A_a. In particular membership in A_0 gives d=0 and membership in A_1 gives d=c²−1. Hence c=±1 and (c,d) is one of the two stated pairs. Both inclusions establish the equality.",
+      "solution_ref": "hammack:solutions:ch08:ex:23:p330",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Двойное включение с параметрами 0 и 1",
+          "solution": "For every real a, (−1,0) and (1,0) belong to A_a because a((±1)²−1)=0. Thus both pairs belong to the intersection. Conversely let (c,d) belong to every A_a. In particular membership in A_0 gives d=0 and membership in A_1 gives d=c²−1. Hence c=±1 and (c,d) is one of the two stated pairs. Both inclusions establish the equality.",
+          "origin": "adapted",
+          "source_ref": "hammack:solutions:ch08:ex:23:p330",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "sets.inclusion.double_inclusion",
+            "sets.families.intersection",
+            "sets.families.quantifiers",
+            "candidate:hammack:chapter_08:parameter_witness",
+            "sets.cartesian.tuples"
+          ],
+          "checks": [
+            "Математические переходы и итог сопоставлены с авторским доказательством; изложение нормализовано."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Вычитание равенств для двух параметров",
+          "solution": "A pair (c,d) is in the intersection iff c,d∈R and d=a(c²−1) for every a∈R. Take a=1 and a=2 and subtract the equations: c²−1=0. Thus c=±1 and d=0. Conversely these pairs satisfy d=a(c²−1) for every a. This proves equality.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.identities.prove",
+            "sets.families.quantifiers",
+            "candidate:hammack:chapter_08:parameter_witness",
+            "sets.cartesian.tuples"
+          ],
+          "checks": [
+            "Проверено универсальное условие в обе стороны; вычитание устраняет d."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 3,
+      "difficulty_basis": "Нужно самостоятельно выбрать два специальных параметра из бесконечного семейства и доказать, что их общие точки подходят для всех параметров.",
+      "skill_ids": [
+        "sets.inclusion.double_inclusion",
+        "sets.families.intersection",
+        "sets.families.quantifiers",
+        "candidate:hammack:chapter_08:parameter_witness",
+        "sets.cartesian.tuples",
+        "sets.identities.prove"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:24",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "24",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:24:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "sets.topic.inclusion",
+        "sets.topic.families",
+        "arithmetic.topic.intervals",
+        "sets.topic.identities"
+      ],
+      "statement": "Prove that ⋂_{x∈R} [3 − x², 5 + x²] = [3, 5].",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": null,
+      "solution": "For every real x, x²≥0, so 3−x²≤3≤5≤5+x². Hence [3,5] is contained in every interval [3−x²,5+x²], and hence in their intersection. Conversely the intersection is contained in the interval at x=0, which is exactly [3,5]. The sets are equal.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Минимальный член семейства",
+          "solution": "For every real x, x²≥0, so 3−x²≤3≤5≤5+x². Hence [3,5] is contained in every interval [3−x²,5+x²], and hence in their intersection. Conversely the intersection is contained in the interval at x=0, which is exactly [3,5]. The sets are equal.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.double_inclusion",
+            "sets.families.intersection",
+            "sets.families.quantifiers",
+            "arithmetic.intervals.notation"
+          ],
+          "checks": [
+            "Проверены обе границы и наличие x=0 в индексном множестве."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Универсальные неравенства",
+          "solution": "For a real t, membership in the intersection means 3−x²≤t≤5+x² for all x∈R. Taking x=0 yields 3≤t≤5. Conversely if 3≤t≤5, then x²≥0 gives both inequalities for every x. Hence the membership condition is exactly t∈[3,5].",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.identities.prove",
+            "arithmetic.intervals.notation",
+            "sets.families.quantifiers"
+          ],
+          "checks": [
+            "Проверено универсальное условие и обратное направление."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Требуется заметить, что интервал при x=0 минимален и входит в каждый другой; это перенос идеи выбора параметра.",
+      "skill_ids": [
+        "sets.inclusion.double_inclusion",
+        "sets.families.intersection",
+        "sets.families.quantifiers",
+        "arithmetic.intervals.notation",
+        "sets.identities.prove"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:25",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "25",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:25:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets",
+        "math.logic"
+      ],
+      "topics": [
+        "sets.topic.inclusion",
+        "sets.topic.cartesian",
+        "logic.topic.cases",
+        "sets.topic.operations"
+      ],
+      "statement": "Suppose A, B, C and D are sets. Prove that (A × B) ∪ (C × D) ⊆ (A ∪ C) × (B ∪ D).",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": "hammack:solutions:ch08:ex:25:p330–331",
+      "solution": "Take (a,b)∈(A×B)∪(C×D). If (a,b)∈A×B, then a∈A⊆A∪C and b∈B⊆B∪D. If (a,b)∈C×D, then a∈C⊆A∪C and b∈D⊆B∪D. Both cases give (a,b)∈(A∪C)×(B∪D). Thus the inclusion holds.",
+      "solution_ref": "hammack:solutions:ch08:ex:25:p330–331",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Прямое включение по случаям",
+          "solution": "Take (a,b)∈(A×B)∪(C×D). If (a,b)∈A×B, then a∈A⊆A∪C and b∈B⊆B∪D. If (a,b)∈C×D, then a∈C⊆A∪C and b∈D⊆B∪D. Both cases give (a,b)∈(A∪C)×(B∪D). Thus the inclusion holds.",
+          "origin": "adapted",
+          "source_ref": "hammack:solutions:ch08:ex:25:p330–331",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "sets.inclusion.subset",
+            "sets.cartesian.construct",
+            "logic.cases.prove",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Математические переходы и итог сопоставлены с авторским доказательством; изложение нормализовано."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Монотонность произведения и объединения",
+          "solution": "Because A⊆A∪C and B⊆B∪D, every pair in A×B lies in (A∪C)×(B∪D). Likewise C⊆A∪C and D⊆B∪D imply C×D lies in that same product. The union of two subsets of a set is a subset of that set, proving the result.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.subset",
+            "sets.cartesian.construct",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Оба включения произведений следуют покоординатно, объединение сохраняет включение."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Нужно разобрать две возможности принадлежности объединению и перенести обе координаты в новые множества.",
+      "skill_ids": [
+        "sets.inclusion.subset",
+        "sets.cartesian.construct",
+        "logic.cases.prove",
+        "sets.operations.membership_logic"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:26",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "26",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:26:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.inclusion"
+      ],
+      "statement": "Prove that {4k + 5 : k ∈ Z} = {4k + 1 : k ∈ Z}.",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": null,
+      "solution": "For k∈Z, 4k+5=4(k+1)+1, and k+1∈Z. Conversely, for j∈Z, 4j+1=4(j−1)+5, and j−1∈Z. Thus both sets are subsets of each other and are equal.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Двойное включение сдвигом параметра",
+          "solution": "For k∈Z, 4k+5=4(k+1)+1, and k+1∈Z. Conversely, for j∈Z, 4j+1=4(j−1)+5, and j−1∈Z. Thus both sets are subsets of each other and are equal.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.double_inclusion",
+            "candidate:hammack:chapter_08:parameter_witness"
+          ],
+          "checks": [
+            "Проверены две замены параметра и целочисленность."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Сдвиг целого параметра на 1 в обоих направлениях; стандартный свидетель §8.1.",
+      "skill_ids": [
+        "sets.inclusion.double_inclusion",
+        "candidate:hammack:chapter_08:parameter_witness"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:27",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "27",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:27:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "sets.topic.inclusion",
+        "arithmetic.topic.modular"
+      ],
+      "statement": "Prove that {12a + 4b : a, b ∈ Z} = {4c : c ∈ Z}.",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": "hammack:solutions:ch08:ex:27:p331",
+      "solution": "Let x=12a+4b for a,b∈Z. Then x=4(3a+b), so x is a multiple of 4. Conversely if x=4c with c∈Z, then x=12c+4(−2c), with integer coefficients. Hence both inclusions hold.",
+      "solution_ref": "hammack:solutions:ch08:ex:27:p331",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Двойное включение через факторизацию",
+          "solution": "Let x=12a+4b for a,b∈Z. Then x=4(3a+b), so x is a multiple of 4. Conversely if x=4c with c∈Z, then x=12c+4(−2c), with integer coefficients. Hence both inclusions hold.",
+          "origin": "adapted",
+          "source_ref": "hammack:solutions:ch08:ex:27:p331",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "sets.inclusion.double_inclusion",
+            "candidate:hammack:chapter_08:parameter_witness",
+            "arithmetic.modular.euclidean_algorithm_integer_problems"
+          ],
+          "checks": [
+            "Математические переходы и итог сопоставлены с авторским доказательством; изложение нормализовано."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Обратный свидетель с нулевым коэффициентом",
+          "solution": "Each 12a+4b is 4(3a+b), an integer multiple of 4. Every 4c equals 12·0+4c, so it belongs to the first set by choosing a=0, b=c. Thus equality holds.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.double_inclusion",
+            "candidate:hammack:chapter_08:parameter_witness",
+            "arithmetic.modular.euclidean_algorithm_integer_problems"
+          ],
+          "checks": [
+            "Проверены оба направления и допустимость a=0."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Вынести 4 и предъявить простой обратный свидетель; оба шага основаны на известных определениях.",
+      "skill_ids": [
+        "sets.inclusion.double_inclusion",
+        "candidate:hammack:chapter_08:parameter_witness",
+        "arithmetic.modular.euclidean_algorithm_integer_problems"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:28",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "28",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:28:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets",
+        "math.logic",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "sets.topic.inclusion",
+        "logic.topic.existence",
+        "arithmetic.topic.modular"
+      ],
+      "statement": "Prove that {12a + 25b : a, b ∈ Z} = Z.",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": null,
+      "solution": "Every 12a+25b is an integer. Conversely take any n∈Z. Since 25−2·12=1, n=12(−2n)+25n. Both coefficients are integers. Thus every integer belongs to the first set and equality follows.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Целочисленная комбинация единицы",
+          "solution": "Every 12a+25b is an integer. Conversely take any n∈Z. Since 25−2·12=1, n=12(−2n)+25n. Both coefficients are integers. Thus every integer belongs to the first set and equality follows.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.double_inclusion",
+            "candidate:hammack:chapter_08:parameter_witness",
+            "logic.existence.witness",
+            "arithmetic.modular.euclidean_algorithm_integer_problems"
+          ],
+          "checks": [
+            "Проверено тождество и обе области включения."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Остатки с выбором параметра",
+          "solution": "Every element of the left set is an integer. For arbitrary n∈Z, choose an integer b congruent to n modulo 12 (for instance the remainder of n upon division by 12). Since 25≡1 (mod 12), n−25b is divisible by 12. Set a=(n−25b)/12∈Z. Then n=12a+25b, proving the reverse inclusion.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.double_inclusion",
+            "candidate:hammack:chapter_08:parameter_witness",
+            "arithmetic.modular.residue_arithmetic",
+            "arithmetic.modular.euclidean_algorithm_integer_problems"
+          ],
+          "checks": [
+            "Проверены модуль 12, целочисленность a и обратное включение."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Ключ — заметить 25−2·12=1; известный приём целочисленной комбинации нужно адаптировать к произвольному n.",
+      "skill_ids": [
+        "sets.inclusion.double_inclusion",
+        "candidate:hammack:chapter_08:parameter_witness",
+        "logic.existence.witness",
+        "arithmetic.modular.euclidean_algorithm_integer_problems",
+        "arithmetic.modular.residue_arithmetic"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:29",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "29",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:29:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.sets"
+      ],
+      "topics": [
+        "logic.topic.direct_proof",
+        "logic.topic.contrapositive_proof",
+        "sets.topic.inclusion",
+        "sets.topic.cartesian",
+        "logic.topic.existence"
+      ],
+      "statement": "Suppose A ≠ ∅. Prove that A × B ⊆ A × C if and only if B ⊆ C.",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": "hammack:solutions:ch08:ex:29:p331",
+      "solution": "Suppose B⊈C. Then there is a b∈B with b∉C. As A≠∅, choose a∈A. Then (a,b)∈A×B but (a,b)∉A×C, so A×B⊈A×C. This proves the first implication by contraposition. Conversely if B⊆C and (a,b)∈A×B, then a∈A and b∈B⊆C, so (a,b)∈A×C. Thus A×B⊆A×C iff B⊆C.",
+      "solution_ref": "hammack:solutions:ch08:ex:29:p331",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Контрапозиция и прямое включение",
+          "solution": "Suppose B⊈C. Then there is a b∈B with b∉C. As A≠∅, choose a∈A. Then (a,b)∈A×B but (a,b)∉A×C, so A×B⊈A×C. This proves the first implication by contraposition. Conversely if B⊆C and (a,b)∈A×B, then a∈A and b∈B⊆C, so (a,b)∈A×C. Thus A×B⊆A×C iff B⊆C.",
+          "origin": "adapted",
+          "source_ref": "hammack:solutions:ch08:ex:29:p331",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.direct_proof.biconditional",
+            "logic.contrapositive_proof.construct",
+            "sets.inclusion.counterexample",
+            "sets.cartesian.construct",
+            "sets.inclusion.subset"
+          ],
+          "checks": [
+            "Математические переходы и итог сопоставлены с авторским доказательством; изложение нормализовано."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Два прямых направления",
+          "solution": "Suppose A×B⊆A×C, and choose a∈A using nonemptiness. For every b∈B, (a,b)∈A×B⊆A×C, so b∈C. Hence B⊆C. Conversely if B⊆C, every (a,b)∈A×B satisfies a∈A and b∈C, yielding A×B⊆A×C.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.direct_proof.biconditional",
+            "sets.inclusion.subset",
+            "sets.cartesian.construct",
+            "logic.existence.witness"
+          ],
+          "checks": [
+            "Проверена непустота A только в необходимом направлении и произвольность b."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Для обратного направления надо выбрать элемент непустого A; одно покоординатное раскрытие недостаточно.",
+      "skill_ids": [
+        "logic.direct_proof.biconditional",
+        "logic.contrapositive_proof.construct",
+        "sets.inclusion.counterexample",
+        "sets.cartesian.construct",
+        "sets.inclusion.subset",
+        "logic.existence.witness"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:30",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "30",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:30:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.inclusion",
+        "sets.topic.cartesian",
+        "sets.topic.operations"
+      ],
+      "statement": "Prove that (Z × N) ∩ (N × Z) = N × N.",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": null,
+      "solution": "If (a,b)∈(Z×N)∩(N×Z), then a∈Z and b∈N, while a∈N and b∈Z. In particular a,b∈N, so (a,b)∈N×N. Conversely, since N⊆Z, any pair in N×N lies in both Z×N and N×Z. Thus equality holds.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Двойное включение",
+          "solution": "If (a,b)∈(Z×N)∩(N×Z), then a∈Z and b∈N, while a∈N and b∈Z. In particular a,b∈N, so (a,b)∈N×N. Conversely, since N⊆Z, any pair in N×N lies in both Z×N and N×Z. Thus equality holds.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.double_inclusion",
+            "sets.cartesian.construct",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Проверены принадлежности обеих координат и N⊆Z."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямое раскрытие принадлежности двум декартовым произведениям, с N⊆Z.",
+      "skill_ids": [
+        "sets.inclusion.double_inclusion",
+        "sets.cartesian.construct",
+        "sets.operations.membership_logic"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:ex:31",
+      "section": "8",
+      "section_title": "Exercises for Chapter 8",
+      "number": "31",
+      "printed_page": 171,
+      "pdf_page": 183,
+      "source_ref": "hammack:ch08:ex:31:p171:pdf183",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets",
+        "math.logic"
+      ],
+      "topics": [
+        "sets.topic.inclusion",
+        "sets.topic.cartesian",
+        "logic.topic.existence",
+        "logic.topic.cases"
+      ],
+      "statement": "Suppose B ≠ ∅ and A × B ⊆ B × C. Prove that A ⊆ C.",
+      "common_instruction": "Use the methods introduced in this chapter to prove the following statements.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": "hammack:solutions:ch08:ex:31:p331",
+      "solution": "Let x∈A. Pick b∈B, which is possible because B≠∅. Then (x,b)∈A×B⊆B×C, so x∈B. Now (x,x)∈A×B⊆B×C, and its second coordinate gives x∈C. Therefore A⊆C.",
+      "solution_ref": "hammack:solutions:ch08:ex:31:p331",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Двукратное применение включения произведений",
+          "solution": "Let x∈A. Pick b∈B, which is possible because B≠∅. Then (x,b)∈A×B⊆B×C, so x∈B. Now (x,x)∈A×B⊆B×C, and its second coordinate gives x∈C. Therefore A⊆C.",
+          "origin": "adapted",
+          "source_ref": "hammack:solutions:ch08:ex:31:p331",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "sets.inclusion.subset",
+            "sets.cartesian.construct",
+            "logic.existence.witness"
+          ],
+          "checks": [
+            "Математические переходы и итог сопоставлены с авторским доказательством; изложение нормализовано."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Разделение на два включения",
+          "solution": "First show A⊆B: fix b∈B; for any a∈A, (a,b)∈B×C, so a∈B. If A=∅, the desired inclusion is immediate. Otherwise choose a₀∈A. For any b∈B, (a₀,b)∈B×C, so b∈C. Thus B⊆C and by transitivity A⊆C.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.subset",
+            "sets.cartesian.construct",
+            "logic.cases.prove",
+            "logic.existence.witness"
+          ],
+          "checks": [
+            "Отдельно проверена ситуация A=∅ и наличие a₀ в непустом случае."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Использовать непустоту B для первого переноса x∈B, затем повторно применить включение произведений к (x,x).",
+      "skill_ids": [
+        "sets.inclusion.subset",
+        "sets.cartesian.construct",
+        "logic.existence.witness",
+        "logic.cases.prove"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:mental:01",
+      "section": "8.2",
+      "section_title": "How to Prove A ⊆ B",
+      "number": "mental:01",
+      "printed_page": 161,
+      "pdf_page": 173,
+      "source_ref": "hammack:ch08:§8.2:mental:1:p161:pdf173",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.inclusion",
+        "sets.topic.operations"
+      ],
+      "statement": "A ⊆ A ∪ B",
+      "common_instruction": "Still, you should do some quick mental proofs to convince yourself that the above statements are true.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": null,
+      "solution": "If x∈A, then x∈A or x∈B, so x∈A∪B. Hence A⊆A∪B.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Прямое включение",
+          "solution": "If x∈A, then x∈A or x∈B, so x∈A∪B. Hence A⊆A∪B.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.subset",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Проверена произвольность элемента и переход по определению."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Мысленное доказательство непосредственно по определению включения и соответствующей операции.",
+      "skill_ids": [
+        "sets.inclusion.subset",
+        "sets.operations.membership_logic"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:mental:02",
+      "section": "8.2",
+      "section_title": "How to Prove A ⊆ B",
+      "number": "mental:02",
+      "printed_page": 161,
+      "pdf_page": 173,
+      "source_ref": "hammack:ch08:§8.2:mental:2:p161:pdf173",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.inclusion",
+        "sets.topic.operations"
+      ],
+      "statement": "A − B ⊆ A",
+      "common_instruction": "Still, you should do some quick mental proofs to convince yourself that the above statements are true.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": null,
+      "solution": "If x∈A−B, then x∈A and x∉B, so x∈A. Therefore A−B⊆A.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Прямое включение",
+          "solution": "If x∈A−B, then x∈A and x∉B, so x∈A. Therefore A−B⊆A.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.subset",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Проверена произвольность элемента и переход по определению."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Мысленное доказательство непосредственно по определению включения и соответствующей операции.",
+      "skill_ids": [
+        "sets.inclusion.subset",
+        "sets.operations.membership_logic"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:mental:03",
+      "section": "8.2",
+      "section_title": "How to Prove A ⊆ B",
+      "number": "mental:03",
+      "printed_page": 161,
+      "pdf_page": 173,
+      "source_ref": "hammack:ch08:§8.2:mental:3:p161:pdf173",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.inclusion"
+      ],
+      "statement": "((A ⊆ B) ∧ (B ⊆ C)) ⇒ (A ⊆ C)",
+      "common_instruction": "Still, you should do some quick mental proofs to convince yourself that the above statements are true.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": null,
+      "solution": "Assume A⊆B and B⊆C. Take x∈A; then x∈B and consequently x∈C. Thus A⊆C.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Прямое включение",
+          "solution": "Assume A⊆B and B⊆C. Take x∈A; then x∈B and consequently x∈C. Thus A⊆C.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.subset"
+          ],
+          "checks": [
+            "Проверена произвольность элемента и переход по определению."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Мысленное доказательство непосредственно по определению включения и соответствующей операции.",
+      "skill_ids": [
+        "sets.inclusion.subset"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:mental:04",
+      "section": "8.2",
+      "section_title": "How to Prove A ⊆ B",
+      "number": "mental:04",
+      "printed_page": 161,
+      "pdf_page": 173,
+      "source_ref": "hammack:ch08:§8.2:mental:4:p161:pdf173",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.inclusion",
+        "sets.topic.operations"
+      ],
+      "statement": "(X ⊆ A) ⇒ (X ⊆ A ∪ B)",
+      "common_instruction": "Still, you should do some quick mental proofs to convince yourself that the above statements are true.",
+      "answer": "The statement holds; see proof.",
+      "answer_ref": null,
+      "solution": "Assume X⊆A. For x∈X, x∈A, hence x∈A∪B. Thus X⊆A∪B.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Прямое включение",
+          "solution": "Assume X⊆A. For x∈X, x∈A, hence x∈A∪B. Thus X⊆A∪B.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.subset",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Проверена произвольность элемента и переход по определению."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Мысленное доказательство непосредственно по определению включения и соответствующей операции.",
+      "skill_ids": [
+        "sets.inclusion.subset",
+        "sets.operations.membership_logic"
+      ],
+      "parts": []
+    },
+    {
+      "exercise_id": "hammack:ch08:last-digit",
+      "section": "8.4",
+      "section_title": "Examples: Perfect Numbers",
+      "number": "last-digit",
+      "printed_page": 170,
+      "pdf_page": 182,
+      "source_ref": "hammack:ch08:§8.4:last-digit:p170:pdf182",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.arithmetic",
+        "math.logic"
+      ],
+      "topics": [
+        "arithmetic.topic.modular",
+        "arithmetic.topic.divisibility",
+        "logic.topic.cases"
+      ],
+      "statement": "It is known that the last digit of every even perfect number is either a 6 or an 8. Perhaps this is something you’d enjoy proving.",
+      "common_instruction": null,
+      "answer": "The last digit is 6 or 8.",
+      "answer_ref": null,
+      "solution": "Let p be even and perfect. By Theorem 8.2, p=2^(n−1)(2^n−1), with 2^n−1 prime. Necessarily n≥2. If n=2, p=6. If n>2 is even, write n=2k with k≥2; then 2^n−1=(2^k−1)(2^k+1), a nontrivial factorization, impossible. Hence n is odd. Powers of 2 modulo 10 cycle 2,4,8,6 from exponent 1 onward. If n≡1 (mod 4), then n≥5, 2^(n−1)≡6 and 2^n−1≡1 (mod 10), giving p≡6. If n≡3 (mod 4), then 2^(n−1)≡4 and 2^n−1≡7, giving p≡28≡8 (mod 10). These exhaust the cases.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Теорема Евклида–Эйлера и остатки",
+          "solution": "Let p be even and perfect. By Theorem 8.2, p=2^(n−1)(2^n−1), with 2^n−1 prime. Necessarily n≥2. If n=2, p=6. If n>2 is even, write n=2k with k≥2; then 2^n−1=(2^k−1)(2^k+1), a nontrivial factorization, impossible. Hence n is odd. Powers of 2 modulo 10 cycle 2,4,8,6 from exponent 1 onward. If n≡1 (mod 4), then n≥5, 2^(n−1)≡6 and 2^n−1≡1 (mod 10), giving p≡6. If n≡3 (mod 4), then 2^(n−1)≡4 and 2^n−1≡7, giving p≡28≡8 (mod 10). These exhaust the cases.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_08:even_perfect_classification",
+            "arithmetic.modular.residue_arithmetic",
+            "arithmetic.divisibility.prime_factorization",
+            "logic.cases.prove"
+          ],
+          "checks": [
+            "Проверены n=2, исключение чётного n>2, обе нечётные конгруэнции и цикл остатков."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 3,
+      "difficulty_basis": "Нужно самостоятельно соединить теорему 8.2, простоту числа Мерсенна и период степеней двойки по модулю 10.",
+      "skill_ids": [
+        "candidate:hammack:chapter_08:even_perfect_classification",
+        "arithmetic.modular.residue_arithmetic",
+        "arithmetic.divisibility.prime_factorization",
+        "logic.cases.prove"
+      ],
+      "parts": []
+    }
+  ],
+  "index_profile": "method-links-v1",
+  "theory": [
+    {
+      "section": "8.1",
+      "title": "How to Prove a ∈ A",
+      "printed_pages": [
+        157,
+        159
+      ],
+      "pdf_pages": [
+        169,
+        171
+      ],
+      "summary": "Set-builder notation; membership as verification of the domain and defining predicate; parameter witness for sets given as values of expressions. Examples 8.1–8.4.",
+      "skill_ids": [
+        "sets.inclusion.membership",
+        "candidate:hammack:chapter_08:parameter_witness",
+        "sets.notation.set_builder",
+        "sets.notation.predicate",
+        "sets.powerset.membership",
+        "sets.finite.count",
+        "sets.cartesian.tuples",
+        "arithmetic.modular.euclidean_algorithm_integer_problems",
+        "logic.statements.substitute"
+      ]
+    },
+    {
+      "section": "8.2",
+      "title": "How to Prove A ⊆ B",
+      "printed_pages": [
+        159,
+        162
+      ],
+      "pdf_pages": [
+        171,
+        174
+      ],
+      "summary": "Direct approach, contraposition or contradiction; definitions and basic inclusions; arithmetic, congruence and power-set examples 8.5–8.9.",
+      "skill_ids": [
+        "sets.powerset.membership",
+        "arithmetic.modular.euclidean_algorithm_integer_problems",
+        "sets.inclusion.subset",
+        "logic.direct_proof.construct",
+        "logic.contrapositive_proof.construct",
+        "logic.contradiction.assume",
+        "logic.contradiction.derive",
+        "logic.contradiction.conclude",
+        "sets.operations.membership_logic",
+        "arithmetic.divisibility.parity_rules",
+        "logic.cases.prove",
+        "logic.direct_proof.definitions"
+      ]
+    },
+    {
+      "section": "8.3",
+      "title": "How to Prove A = B",
+      "printed_pages": [
+        162,
+        165
+      ],
+      "pdf_pages": [
+        174,
+        177
+      ],
+      "summary": "Double inclusion and a chain of equalities via logically equivalent predicates. Examples 8.10–8.13; De Morgan and distributive laws.",
+      "skill_ids": [
+        "sets.cartesian.tuples",
+        "arithmetic.modular.euclidean_algorithm_integer_problems",
+        "sets.operations.membership_logic",
+        "sets.inclusion.double_inclusion",
+        "sets.identities.prove",
+        "logic.equivalence.rewrite",
+        "sets.identities.rewrite",
+        "sets.cartesian.construct",
+        "arithmetic.divisibility.prime_factorization",
+        "logic.existence.witness"
+      ]
+    },
+    {
+      "section": "8.4",
+      "title": "Examples: Perfect Numbers",
+      "printed_pages": [
+        165,
+        170
+      ],
+      "pdf_pages": [
+        177,
+        182
+      ],
+      "summary": "Definition 8.1; sums of positive divisors, finite geometric sum (8.1); Theorems 8.1–8.2, classification of even perfect numbers via Mersenne primes. The text distinguishes inclusion from equality and notes unsolved questions.",
+      "skill_ids": [
+        "candidate:hammack:chapter_08:parameter_witness",
+        "arithmetic.divisibility.parity_rules",
+        "logic.cases.prove",
+        "sets.inclusion.double_inclusion",
+        "arithmetic.divisibility.prime_factorization",
+        "candidate:hammack:chapter_08:perfect_numbers",
+        "candidate:hammack:chapter_08:even_perfect_classification",
+        "algebra.geom_progression.finite_sum"
+      ]
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "theory_printed_pages": [
+      157,
+      170
+    ],
+    "theory_pdf_pages": [
+      169,
+      182
+    ],
+    "blocks": [
+      {
+        "source": "hammack",
+        "section": "8",
+        "title": "Exercises for Chapter 8",
+        "printed_pages": [
+          171,
+          171
+        ],
+        "pdf_pages": [
+          183,
+          183
+        ],
+        "expected_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26",
+          "27",
+          "28",
+          "29",
+          "30",
+          "31"
+        ],
+        "included_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26",
+          "27",
+          "28",
+          "29",
+          "30",
+          "31"
+        ],
+        "part_ids": [],
+        "excluded": [],
+        "unavailable": [],
+        "author_solved_numbers": [
+          "1",
+          "3",
+          "5",
+          "7",
+          "9",
+          "11",
+          "13",
+          "15",
+          "17",
+          "19",
+          "21",
+          "23",
+          "25",
+          "27",
+          "29",
+          "31"
+        ]
+      },
+      {
+        "source": "hammack",
+        "section": "8.2",
+        "title": "Quick mental proofs",
+        "printed_pages": [
+          161,
+          161
+        ],
+        "pdf_pages": [
+          173,
+          173
+        ],
+        "expected_numbers": [
+          "mental:01",
+          "mental:02",
+          "mental:03",
+          "mental:04"
+        ],
+        "included_numbers": [
+          "mental:01",
+          "mental:02",
+          "mental:03",
+          "mental:04"
+        ],
+        "excluded": [
+          {
+            "ref": "p161, A∩B⊆A",
+            "reason": "Доказательство уже целиком приведено."
+          }
+        ],
+        "unavailable": []
+      },
+      {
+        "source": "hammack",
+        "section": "8.4",
+        "title": "Optional last-digit proof",
+        "printed_pages": [
+          170,
+          170
+        ],
+        "pdf_pages": [
+          182,
+          182
+        ],
+        "expected_numbers": [
+          "last-digit"
+        ],
+        "included_numbers": [
+          "last-digit"
+        ],
+        "excluded": [],
+        "unavailable": []
+      },
+      {
+        "source": "hammack",
+        "section": "8.1–8.4",
+        "printed_pages": [
+          157,
+          170
+        ],
+        "pdf_pages": [
+          169,
+          182
+        ],
+        "excluded": [
+          {
+            "ref": "Примеры 8.1–8.13, теоремы 8.1–8.2",
+            "reason": "Разобраны в тексте; включены в навыки и теорию, не дублируются как самостоятельные задачи (№17 явно задан в конце главы)."
+          },
+          {
+            "ref": "p159, example 8.4; p161, A⊆A∩B; p166, 8128",
+            "reason": "Иллюстративные локальные проверки в разобранных примерах: подтверждение отдельных значений или уже указанного свойства; не самостоятельные оформленные упражнения."
+          }
+        ],
+        "unavailable": []
+      }
+    ],
+    "checks_done": [
+      "Сверены оглавление, весь текст главы (печатные с. 157–171 / PDF с. 169–183), ключ (с. 328–331 / PDF с. 340–343) и независимая ведомость: 31 номер, 0 явных пунктов, 5 дополнительных непронумерованных доказательств.",
+      "Условия №1–31 визуально сверены с отрисованной PDF-страницей 183: знаки дополнения, степень 9^n и 3^n, индексы пересечения.",
+      "Сверены математические переходы 16 авторских основных методов и альтернативы №17 с ключом и примерами; собственные методы проверены по указанным в checks основаниям.",
+      "Структурная проверка контракта INDEX_SCHEMA.md: корневые типы, путь и идентификаторы, ссылки методов, целочисленная сложность, основные методы, отсутствие зависимостей между пунктами (пунктов нет), подтверждённая иерархия карты; все проверки пройдены.",
+      "Проверены совпадения ID, названий, критериев и иерархии по data/skill-map-v2.json на map_commit; проверено отсутствие совпадающих ID задач с опубликованными индексами Хаммака глав 1–7.",
+      "KC tools/check_book.py успешно выполнен на отдельной обратимой проекции sources: объект → массив (36 задач, 0 пунктов, review=[]); настоящий chapter_index.json сохраняет sources объектом."
+    ],
+    "checks_unavailable": [
+      "Фактический запуск lessons/kc_bank_discovery.py::read_chapter_index: код Learning System не предоставлен в доступном проекте, в репозитории KC отсутствует.",
+      "Сохранение идентификаторов ранее созданного индекса главы 8: прежний файл не входит в текущие источники и не опубликован на зафиксированном снимке KC.",
+      "python tools/validate_index_report.py запущен из корня KC; не завершился успешно из-за ошибки существующего реестра: ValueError: unknown referenced exercise bank."
+    ]
+  },
+  "limitations": [
+    "Предыдущий индекс главы 8 упоминался в истории проекта, но его фактическое содержимое не предоставлено в текущих источниках и в закреплённом снимке KC отсутствует. ID новых записей следуют фактическому формату главы 7; сохранность ID предыдущей версии главы 8 не проверена.",
+    "Указанный в условии №5 домен — положительные целые p,q; авторский ключ (с. 328) говорит просто integers. Выбор pq корректен при исходном условии, которое сохранено; при произвольных отрицательных p,q авторский аргумент непригоден.",
+    "В №3–4 учитывается определение 4.4 (с. 116) без запрета нулевого делителя: a|b iff ∃c∈Z: b=ac. Критерий arithmetic.divisibility.divisibility_remainder ограничен ненулевым делителем; оформлен кандидат, не подменяющий этот критерий.",
+    "Авторские методы представлены полными нормализованными адаптациями, а не дословным текстом ключа; нечётные задачи сверены по с. 328–331. У чётных и дополнительных задач авторского ключа в приложенном издании нет.",
+    "В условиях overline(...) обозначает черту дополнения, ^ — показатель степени, ⋂_{...} — индексированное пересечение. Нормализация математической типографики сверена с изображением с. 171.",
+    "Непроверенные постоянные ID не назначались: четыре семантических пробела оставлены кандидатами. Личный справочник не предоставлен.",
+    "Полнота содержания не равна фактической проверке импорта в Learning System: валидатор загрузчика отсутствует; выполнена структурная проверка контракта. Полный валидатор отчётов KC остановился на неизвестном банке реестра. check_book.py прошёл только на временной проекции, не заменяющей индекс."
+  ],
+  "review_queue": [
+    {
+      "ref": "candidate:hammack:chapter_08:parameter_witness",
+      "reason": "В зафиксированной карте не найден критерий, полностью покрывающий данное действие; проверить необходимость отдельной записи или уточнения существующей.",
+      "candidate_ids": [],
+      "severity": "editorial",
+      "blocking": false
+    },
+    {
+      "ref": "candidate:hammack:chapter_08:perfect_numbers",
+      "reason": "В зафиксированной карте не найден критерий, полностью покрывающий данное действие; проверить необходимость отдельной записи или уточнения существующей.",
+      "candidate_ids": [],
+      "severity": "editorial",
+      "blocking": false
+    },
+    {
+      "ref": "candidate:hammack:chapter_08:even_perfect_classification",
+      "reason": "В зафиксированной карте не найден критерий, полностью покрывающий данное действие; проверить необходимость отдельной записи или уточнения существующей.",
+      "candidate_ids": [],
+      "severity": "editorial",
+      "blocking": false
+    },
+    {
+      "ref": "candidate:hammack:chapter_08:divisibility_witness_zero",
+      "reason": "В зафиксированной карте не найден критерий, полностью покрывающий данное действие; проверить необходимость отдельной записи или уточнения существующей.",
+      "candidate_ids": [],
+      "severity": "editorial",
+      "blocking": false
+    }
+  ]
+}
