@@ -1,0 +1,3530 @@
+{
+  "schema_version": 1,
+  "source_id": "hammack",
+  "title": "Book of Proof",
+  "author": "Richard Hammack",
+  "edition": "3.4 (Third Edition)",
+  "chapter": 14,
+  "chapter_title": "Cardinality of Sets",
+  "language": "en",
+  "map_commit": "a6a8ee6a205d9f71598617bd0b7ff1bf47ea6710",
+  "sources": {
+    "hammack": {
+      "source_id": "hammack",
+      "title": "Book of Proof",
+      "author": "Richard Hammack",
+      "edition": "3.4 (Third Edition), 2018",
+      "file": "Хаммак EN.pdf",
+      "role": [
+        "textbook",
+        "author_solutions"
+      ],
+      "chapter_printed_pages": [
+        269,
+        290
+      ],
+      "chapter_pdf_pages": [
+        281,
+        302
+      ],
+      "solutions_printed_pages": [
+        361,
+        364
+      ],
+      "solutions_pdf_pages": [
+        373,
+        376
+      ]
+    },
+    "kc": {
+      "source_id": "kc",
+      "title": "Knowledge Cartography",
+      "url": "https://olegkozik.github.io/knowledge_cartography/",
+      "map_file": "data/skill-map-v2.json",
+      "role": [
+        "skill_map"
+      ]
+    }
+  },
+  "personal_extensions": {},
+  "skills": [
+    {
+      "id": "sets.infinite.inclusion_cardinality",
+      "title": "Различать строгое включение и сравнение мощностей бесконечных множеств",
+      "criterion": "Не выводить строгое неравенство мощностей из строгого включения бесконечных множеств; обосновать равномощность биекцией либо сравнение мощностей подходящими отображениями.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.infinite",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §14.1 pp.269–274; §14.3 pp.280–283",
+        "hammack: §14.1, p.274, ex.1",
+        "hammack: §14.1, p.274, ex.2",
+        "hammack: §14.1, p.274, ex.3",
+        "hammack: §14.1, p.274, ex.4",
+        "hammack: §14.1, p.274, ex.5",
+        "hammack: §14.1, p.274, ex.6",
+        "hammack: §14.1, p.274, ex.7",
+        "hammack: §14.1, p.274, ex.8",
+        "hammack: §14.1, p.274, ex.9",
+        "hammack: §14.1, p.274, ex.10",
+        "hammack: §14.1, p.274, ex.11",
+        "hammack: §14.1, p.274, ex.12",
+        "hammack: §14.2, p.280, ex.6",
+        "hammack: §14.3, p.283, ex.3",
+        "hammack: §14.4, p.290, ex.1",
+        "hammack: §14.4, p.290, ex.2",
+        "hammack: §14.4, p.290, ex.3",
+        "hammack: §14.4, p.290, ex.4",
+        "hammack: §14.4, p.290, ex.5",
+        "hammack: §14.4, p.290, ex.7"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_14:bijection",
+      "title": "Строить и проверять биекцию между множествами",
+      "criterion": "Задать отображение с указанными областями и обосновать инъективность и сюръективность.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §14.1 pp.269–274",
+        "hammack: §14.1, p.274, ex.1",
+        "hammack: §14.1, p.274, ex.2",
+        "hammack: §14.1, p.274, ex.3",
+        "hammack: §14.1, p.274, ex.4",
+        "hammack: §14.1, p.274, ex.5",
+        "hammack: §14.1, p.274, ex.6",
+        "hammack: §14.1, p.274, ex.7",
+        "hammack: §14.1, p.274, ex.8",
+        "hammack: §14.1, p.274, ex.9",
+        "hammack: §14.1, p.274, ex.10",
+        "hammack: §14.1, p.274, ex.11",
+        "hammack: §14.1, p.274, ex.12",
+        "hammack: §14.1, p.274, ex.13",
+        "hammack: §14.1, p.274, ex.14",
+        "hammack: §14.1, p.274, ex.15",
+        "hammack: §14.1, p.274, ex.16",
+        "hammack: §14.2, p.280, ex.2",
+        "hammack: §14.2, p.280, ex.3",
+        "hammack: §14.2, p.280, ex.10",
+        "hammack: §14.2, p.280, ex.13",
+        "hammack: §14.2, p.280, ex.14",
+        "hammack: §14.2, p.280, ex.15",
+        "hammack: §14.3, p.283, ex.5",
+        "hammack: §14.4, p.290, ex.2",
+        "hammack: §14.4, p.290, ex.3",
+        "hammack: §14.4, p.290, ex.4",
+        "hammack: §14.4, p.290, ex.6",
+        "hammack: §14.3, p.283, ex.1"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_14:countability",
+      "title": "Определять счётность множества",
+      "criterion": "Обосновать конечность, биекцию с ℕ или невозможность такой биекции; различить счётное и счётно бесконечное.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §14.2 pp.275–276",
+        "hammack: §14.2, p.280, ex.1",
+        "hammack: §14.2, p.280, ex.2",
+        "hammack: §14.2, p.280, ex.3",
+        "hammack: §14.2, p.280, ex.4",
+        "hammack: §14.2, p.280, ex.5",
+        "hammack: §14.2, p.280, ex.6",
+        "hammack: §14.2, p.280, ex.7",
+        "hammack: §14.2, p.280, ex.8",
+        "hammack: §14.2, p.280, ex.9",
+        "hammack: §14.2, p.280, ex.10",
+        "hammack: §14.2, p.280, ex.11",
+        "hammack: §14.2, p.280, ex.12",
+        "hammack: §14.2, p.280, ex.13",
+        "hammack: §14.2, p.280, ex.14",
+        "hammack: §14.2, p.280, ex.15",
+        "hammack: §14.3, p.283, ex.1",
+        "hammack: §14.3, p.283, ex.2",
+        "hammack: §14.3, p.283, ex.4",
+        "hammack: §14.3, p.283, ex.5",
+        "hammack: §14.3, p.283, ex.6",
+        "hammack: §14.3, p.283, ex.7",
+        "hammack: §14.3, p.283, ex.8"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_14:enumeration",
+      "title": "Строить бесконечное перечисление без повторов",
+      "criterion": "Установить, что каждый элемент появится ровно один раз на конечном номере.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §14.2 pp.276–278",
+        "hammack: §14.2, p.280, ex.1",
+        "hammack: §14.2, p.280, ex.5",
+        "hammack: §14.2, p.280, ex.9",
+        "hammack: §14.2, p.280, ex.13",
+        "hammack: §14.3, p.283, ex.1"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_14:diagonal",
+      "title": "Применять диагональный аргумент",
+      "criterion": "Для произвольного предполагаемого перечисления построить допустимый объект, отличный от каждого элемента в соответствующей позиции.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §14.1 pp.271–272",
+        "hammack: §14.3, p.283, ex.8"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_14:countable_product",
+      "title": "Доказывать счётность конечного произведения",
+      "criterion": "Применить теорему о произведении счётно бесконечных множеств или построить перечисление кортежей.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §14.2 pp.278–279",
+        "hammack: §14.2, p.280, ex.2",
+        "hammack: §14.2, p.280, ex.7",
+        "hammack: §14.2, p.280, ex.8",
+        "hammack: §14.4, p.290, ex.6"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_14:countable_union",
+      "title": "Обосновывать счётность объединения",
+      "criterion": "Показать счётность объединения счётных множеств посредством перечисления с исключением повторов или теоремы.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §14.2 pp.279–280",
+        "hammack: §14.2, p.280, ex.4",
+        "hammack: §14.3, p.283, ex.7"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_14:subsets_countability",
+      "title": "Сравнивать счётность множества и подмножеств",
+      "criterion": "Вывести счётность бесконечного подмножества счётного множества или несчётность надмножества несчётного.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §14.3 pp.282–283",
+        "hammack: §14.2, p.280, ex.2",
+        "hammack: §14.3, p.283, ex.2",
+        "hammack: §14.3, p.283, ex.4",
+        "hammack: §14.3, p.283, ex.5",
+        "hammack: §14.3, p.283, ex.6",
+        "hammack: §14.3, p.283, ex.8",
+        "hammack: §14.3, p.283, ex.1"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_14:cantor",
+      "title": "Доказывать строгое увеличение мощности булеана",
+      "criterion": "Построить инъекцию в булеан и для произвольного отображения предъявить отсутствующее диагональное подмножество.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §14.3 pp.281–282",
+        "hammack: §14.3, p.283, ex.3",
+        "hammack: §14.3, p.283, ex.8",
+        "hammack: §14.4, p.290, ex.4"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_14:cbs",
+      "title": "Применять теорему Кантора–Бернштейна–Шрёдера",
+      "criterion": "Построить и проверить две противоположные инъекции и заключить о существовании биекции.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §14.4 pp.284–288",
+        "hammack: §14.4, p.290, ex.1",
+        "hammack: §14.4, p.290, ex.2",
+        "hammack: §14.4, p.290, ex.5",
+        "hammack: §14.4, p.290, ex.7"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_14:cbs_proof",
+      "title": "Доказывать теорему Кантора–Бернштейна–Шрёдера",
+      "criterion": "Выделить объединение итераций образа дополнения, построить кусочную биекцию и доказать её свойства.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "hammack: §14.4 pp.284–288"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_14:continuum_encoding",
+      "title": "Кодировать вещественные числа и подмножества ℕ",
+      "criterion": "Использовать однозначные цифровые записи, раскодировать или проверить инъекции, исключая неоднозначность представлений.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §14.4 p.288",
+        "hammack: §14.2, p.280, ex.13",
+        "hammack: §14.4, p.290, ex.2",
+        "hammack: §14.4, p.290, ex.3"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_14:continuum_hypothesis",
+      "title": "Формулировать континуум-гипотезу",
+      "criterion": "Сформулировать отсутствие промежуточной мощности между ℵ₀ и |ℝ| и указать относительную независимость от стандартной аксиоматики.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "hammack: §14.4 pp.289–290"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_14:induced_powerset",
+      "title": "Переносить биекцию на булеаны",
+      "criterion": "Построить отображение прямого образа подмножеств и обратное отображение через исходную биекцию.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §14.1 ex.13 p.274",
+        "hammack: §14.1, p.274, ex.13",
+        "hammack: §14.4, p.290, ex.6"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_14:partition",
+      "title": "Разбивать бесконечное множество на счётно бесконечные классы",
+      "criterion": "Задать семейство непустых классов, доказать попарную непересекаемость, покрытие и счётную бесконечность каждого класса.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §14.2 ex.11–12 p.280",
+        "hammack: §14.2, p.280, ex.11",
+        "hammack: §14.2, p.280, ex.12"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_14:finite_maps",
+      "title": "Связывать инъективность и сюръективность между конечными равномощными множествами",
+      "criterion": "Доказать совпадение свойств для конечных равномощных множеств и построить контрпример для бесконечных.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §14.3 ex.9–10 p.283",
+        "hammack: §14.3, p.283, ex.9",
+        "hammack: §14.3, p.283, ex.10"
+      ]
+    },
+    {
+      "id": "sets.inclusion.subset",
+      "title": "Проверять включение",
+      "criterion": "Установить A⊆B по принадлежности всех элементов A множеству B.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.inclusion",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §14.3 pp.282–283",
+        "hammack: §14.3, p.283, ex.2",
+        "hammack: §14.3, p.283, ex.4",
+        "hammack: §14.3, p.283, ex.5",
+        "hammack: §14.4, p.290, ex.1",
+        "hammack: §14.4, p.290, ex.5"
+      ]
+    },
+    {
+      "id": "logic.counterexample.construct",
+      "title": "Опровергать всеобщность контрпримером",
+      "criterion": "Предъявить объект из заданной области, удовлетворяющий предпосылкам и нарушающий заключение.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.counterexample",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §14.3 ex.3,6,9,10 p.283",
+        "hammack: §14.3, p.283, ex.3",
+        "hammack: §14.3, p.283, ex.6",
+        "hammack: §14.3, p.283, ex.9",
+        "hammack: §14.3, p.283, ex.10"
+      ]
+    },
+    {
+      "id": "logic.contradiction.derive",
+      "title": "Получать противоречие",
+      "criterion": "Вывести несовместимые утверждения или противоречие известному факту из предположения от противного.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.contradiction",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §14.1 pp.271–272; §14.3 pp.281–283",
+        "hammack: §14.2, p.280, ex.4",
+        "hammack: §14.2, p.280, ex.6",
+        "hammack: §14.3, p.283, ex.1",
+        "hammack: §14.3, p.283, ex.7",
+        "hammack: §14.3, p.283, ex.8"
+      ]
+    },
+    {
+      "id": "logic.existence.witness",
+      "title": "Доказывать существование конструктивно",
+      "criterion": "Предъявить допустимый объект и проверить все требуемые свойства.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.existence",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §14.1 pp.269–274",
+        "hammack: §14.2, p.280, ex.5"
+      ]
+    },
+    {
+      "id": "logic.existence.nonconstructive",
+      "title": "Доказывать существование неконструктивно",
+      "criterion": "Обосновать существование без предъявления конкретного объекта, явно указав аргумент, гарантирующий существование.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.existence",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §14.4 pp.286–288",
+        "hammack: §14.4, p.290, ex.7",
+        "hammack: §14.3, p.283, ex.1"
+      ]
+    },
+    {
+      "id": "arithmetic.divisibility.prime_factorization",
+      "title": "Разлагать числа на простые множители, различать простые и составные",
+      "criterion": "Разлагать числа на простые множители, различать простые и составные.",
+      "discipline_id": "mathematics",
+      "category_id": "math.arithmetic",
+      "topic_id": "arithmetic.topic.divisibility",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §14.2 ex.13,15 p.280",
+        "hammack: §14.2, p.280, ex.12",
+        "hammack: §14.2, p.280, ex.13",
+        "hammack: §14.2, p.280, ex.15"
+      ]
+    },
+    {
+      "id": "sets.cartesian.tuples",
+      "title": "Интерпретировать упорядоченные пары и кортежи",
+      "criterion": "Различать порядок, компоненты, вложенные пары и равенство кортежей.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.cartesian",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §14.2 pp.278–279",
+        "hammack: §14.1, p.274, ex.14",
+        "hammack: §14.2, p.280, ex.3",
+        "hammack: §14.2, p.280, ex.14"
+      ]
+    },
+    {
+      "id": "sets.powerset.membership",
+      "title": "Проверять принадлежность булеану",
+      "criterion": "Установить X∈P(A) посредством проверки X⊆A.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.powerset",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §14.3 pp.281–282",
+        "hammack: §14.1, p.274, ex.13",
+        "hammack: §14.4, p.290, ex.3"
+      ]
+    },
+    {
+      "id": "analysis.functions.piecewise_definition",
+      "title": "Строить кусочную функцию",
+      "criterion": "Согласовать формулы и границы частей",
+      "discipline_id": "mathematics",
+      "category_id": "math.analysis",
+      "topic_id": "analysis.topic.functions",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §14.1 ex.11,12,15 p.274",
+        "hammack: §14.1, p.274, ex.10",
+        "hammack: §14.1, p.274, ex.11",
+        "hammack: §14.1, p.274, ex.12",
+        "hammack: §14.1, p.274, ex.15"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_14:equivalence_of_cardinality",
+      "title": "Доказывать, что равномощность — отношение эквивалентности",
+      "criterion": "Обосновать рефлексивность тождественным отображением, симметричность обратной биекцией и транзитивность композицией биекций.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "hammack: §14.1 pp.273–274"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_14:characteristic_functions",
+      "title": "Устанавливать биекцию между булеаном и множеством индикаторных функций",
+      "criterion": "Построить характеристическую функцию подмножества и обратное отображение через прообраз единицы; проверить взаимную обратность.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §14.4, p.290, ex.3",
+        "hammack: §14.4, p.290, ex.4"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "14.1",
+      "number": "1",
+      "statement": "Show that the two given sets have equal cardinality by describing a bijection from one to the other. Describe your bijection with a formula (not as a table). ℝ and (0, ∞)",
+      "printed_page": 274,
+      "pdf_page": 286,
+      "exercise_id": "hammack:ch14:sec1:ex:01",
+      "section_title": "Sets with Equal Cardinalities",
+      "source_ref": "hammack: §14.1, p.274, ex.1",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "f(x)=e^x",
+      "answer_ref": "hammack: Solutions §14.1, ex.1, p.361",
+      "solution": "The exponential is strictly increasing on ℝ and takes precisely the positive values, with inverse ln(y). Hence f is a bijection.",
+      "solution_ref": "hammack: Solutions §14.1, ex.1, p.361",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямо применяется известная формула биекции; достаточно проверить оба свойства.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection",
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Явная биекция",
+          "solution": "The exponential is strictly increasing on ℝ and takes precisely the positive values, with inverse ln(y). Hence f is a bijection.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions §14.1, ex.1, p.361",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "sets.infinite.inclusion_cardinality"
+          ],
+          "checks": [
+            "Сопоставлены метод и результат с решением или подсказкой автора; изложение дополнено собственными проверками."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.1",
+      "number": "2",
+      "statement": "Show that the two given sets have equal cardinality by describing a bijection from one to the other. Describe your bijection with a formula (not as a table). ℝ and (√2, ∞)",
+      "printed_page": 274,
+      "pdf_page": 286,
+      "exercise_id": "hammack:ch14:sec1:ex:02",
+      "section_title": "Sets with Equal Cardinalities",
+      "source_ref": "hammack: §14.1, p.274, ex.2",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "f(x)=√2+e^x",
+      "answer_ref": null,
+      "solution": "For x∈ℝ, f(x)>√2. Given y>√2, the unique preimage is ln(y−√2); hence the map is bijective.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямо применяется известная формула биекции; достаточно проверить оба свойства.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection",
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Явная биекция",
+          "solution": "For x∈ℝ, f(x)>√2. Given y>√2, the unique preimage is ln(y−√2); hence the map is bijective.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "sets.infinite.inclusion_cardinality"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.1",
+      "number": "3",
+      "statement": "Show that the two given sets have equal cardinality by describing a bijection from one to the other. Describe your bijection with a formula (not as a table). ℝ and (0, 1)",
+      "printed_page": 274,
+      "pdf_page": 286,
+      "exercise_id": "hammack:ch14:sec1:ex:03",
+      "section_title": "Sets with Equal Cardinalities",
+      "source_ref": "hammack: §14.1, p.274, ex.3",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "f(x)=arccot(x)/π",
+      "answer_ref": "hammack: Solutions §14.1, ex.3, p.361",
+      "solution": "Use arccot with range (0,π). It is strictly decreasing and onto that interval, so dividing by π is a bijection onto (0,1).",
+      "solution_ref": "hammack: Solutions §14.1, ex.3, p.361",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямо применяется известная формула биекции; достаточно проверить оба свойства.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection",
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Явная биекция",
+          "solution": "Use arccot with range (0,π). It is strictly decreasing and onto that interval, so dividing by π is a bijection onto (0,1).",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions §14.1, ex.3, p.361",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "sets.infinite.inclusion_cardinality"
+          ],
+          "checks": [
+            "Сопоставлены метод и результат с решением или подсказкой автора; изложение дополнено собственными проверками."
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Композиция двух биекций",
+          "solution": "The exponential maps ℝ bijectively to (0,∞); t↦t/(1+t) maps that interval bijectively to (0,1), with inverse y/(1−y). Compose.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "sets.infinite.inclusion_cardinality"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.1",
+      "number": "4",
+      "statement": "Show that the two given sets have equal cardinality by describing a bijection from one to the other. Describe your bijection with a formula (not as a table). The set of even integers and the set of odd integers",
+      "printed_page": 274,
+      "pdf_page": 286,
+      "exercise_id": "hammack:ch14:sec1:ex:04",
+      "section_title": "Sets with Equal Cardinalities",
+      "source_ref": "hammack: §14.1, p.274, ex.4",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "f(x)=x+1",
+      "answer_ref": null,
+      "solution": "Every even integer maps to an odd integer. Subtracting 1 maps each odd integer back to a unique even integer.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямо применяется известная формула биекции; достаточно проверить оба свойства.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection",
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Явная биекция",
+          "solution": "Every even integer maps to an odd integer. Subtracting 1 maps each odd integer back to a unique even integer.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "sets.infinite.inclusion_cardinality"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.1",
+      "number": "5",
+      "statement": "Show that the two given sets have equal cardinality by describing a bijection from one to the other. Describe your bijection with a formula (not as a table). A = {3k : k ∈ ℤ} and B = {7k : k ∈ ℤ}",
+      "printed_page": 274,
+      "pdf_page": 286,
+      "exercise_id": "hammack:ch14:sec1:ex:05",
+      "section_title": "Sets with Equal Cardinalities",
+      "source_ref": "hammack: §14.1, p.274, ex.5",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "f(x)=7x/3",
+      "answer_ref": "hammack: Solutions §14.1, ex.5, p.361",
+      "solution": "If x=3k then f(x)=7k. Conversely 7k has the unique preimage 3k. Thus f is a bijection.",
+      "solution_ref": "hammack: Solutions §14.1, ex.5, p.361",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямо применяется известная формула биекции; достаточно проверить оба свойства.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection",
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Явная биекция",
+          "solution": "If x=3k then f(x)=7k. Conversely 7k has the unique preimage 3k. Thus f is a bijection.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions §14.1, ex.5, p.361",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "sets.infinite.inclusion_cardinality"
+          ],
+          "checks": [
+            "Сопоставлены метод и результат с решением или подсказкой автора; изложение дополнено собственными проверками."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.1",
+      "number": "6",
+      "statement": "Show that the two given sets have equal cardinality by describing a bijection from one to the other. Describe your bijection with a formula (not as a table). ℕ and S = {√2/n : n ∈ ℕ}",
+      "printed_page": 274,
+      "pdf_page": 286,
+      "exercise_id": "hammack:ch14:sec1:ex:06",
+      "section_title": "Sets with Equal Cardinalities",
+      "source_ref": "hammack: §14.1, p.274, ex.6",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "f(n)=√2/n",
+      "answer_ref": null,
+      "solution": "All elements of S have this form by definition; equality of two values implies equality of their positive denominators.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямо применяется известная формула биекции; достаточно проверить оба свойства.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection",
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Явная биекция",
+          "solution": "All elements of S have this form by definition; equality of two values implies equality of their positive denominators.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "sets.infinite.inclusion_cardinality"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.1",
+      "number": "7",
+      "statement": "Show that the two given sets have equal cardinality by describing a bijection from one to the other. Describe your bijection with a formula (not as a table). ℤ and S = {…, 1/8, 1/4, 1/2, 1, 2, 4, 8, 16, …}",
+      "printed_page": 274,
+      "pdf_page": 286,
+      "exercise_id": "hammack:ch14:sec1:ex:07",
+      "section_title": "Sets with Equal Cardinalities",
+      "source_ref": "hammack: §14.1, p.274, ex.7",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "f(n)=2^n",
+      "answer_ref": "hammack: Solutions §14.1, ex.7, p.361",
+      "solution": "The exponential is strictly increasing, and every element of S is an integer power of 2. Thus f is injective and onto.",
+      "solution_ref": "hammack: Solutions §14.1, ex.7, p.361",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямо применяется известная формула биекции; достаточно проверить оба свойства.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection",
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Явная биекция",
+          "solution": "The exponential is strictly increasing, and every element of S is an integer power of 2. Thus f is injective and onto.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions §14.1, ex.7, p.361",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "sets.infinite.inclusion_cardinality"
+          ],
+          "checks": [
+            "Сопоставлены метод и результат с решением или подсказкой автора; изложение дополнено собственными проверками."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.1",
+      "number": "8",
+      "statement": "Show that the two given sets have equal cardinality by describing a bijection from one to the other. Describe your bijection with a formula (not as a table). ℤ and S = {x ∈ ℝ : sin x = 1}",
+      "printed_page": 274,
+      "pdf_page": 286,
+      "exercise_id": "hammack:ch14:sec1:ex:08",
+      "section_title": "Sets with Equal Cardinalities",
+      "source_ref": "hammack: §14.1, p.274, ex.8",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "f(n)=π/2+2πn",
+      "answer_ref": null,
+      "solution": "The solutions of sin x=1 are exactly π/2+2πn for n∈ℤ, and distinct n give different values.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямо применяется известная формула биекции; достаточно проверить оба свойства.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection",
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Явная биекция",
+          "solution": "The solutions of sin x=1 are exactly π/2+2πn for n∈ℤ, and distinct n give different values.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "sets.infinite.inclusion_cardinality"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.1",
+      "number": "9",
+      "statement": "Show that the two given sets have equal cardinality by describing a bijection from one to the other. Describe your bijection with a formula (not as a table). {0, 1} × ℕ and ℕ",
+      "printed_page": 274,
+      "pdf_page": 286,
+      "exercise_id": "hammack:ch14:sec1:ex:09",
+      "section_title": "Sets with Equal Cardinalities",
+      "source_ref": "hammack: §14.1, p.274, ex.9",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "f(a,n)=2n−a",
+      "answer_ref": "hammack: Solutions §14.1, ex.9, p.361",
+      "solution": "The value is positive. Parity determines a uniquely and then n=(f+a)/2. Each positive integer is either 2n or 2n−1 for a unique positive n. Thus f is bijective.",
+      "solution_ref": "hammack: Solutions §14.1, ex.9, p.361",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямо применяется известная формула биекции; достаточно проверить оба свойства.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection",
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Явная биекция",
+          "solution": "The value is positive. Parity determines a uniquely and then n=(f+a)/2. Each positive integer is either 2n or 2n−1 for a unique positive n. Thus f is bijective.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions §14.1, ex.9, p.361",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "sets.infinite.inclusion_cardinality"
+          ],
+          "checks": [
+            "Сопоставлены метод и результат с решением или подсказкой автора; изложение дополнено собственными проверками."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.1",
+      "number": "10",
+      "statement": "Show that the two given sets have equal cardinality by describing a bijection from one to the other. Describe your bijection with a formula (not as a table). {0, 1} × ℕ and ℤ",
+      "printed_page": 274,
+      "pdf_page": 286,
+      "exercise_id": "hammack:ch14:sec1:ex:10",
+      "section_title": "Sets with Equal Cardinalities",
+      "source_ref": "hammack: §14.1, p.274, ex.10",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "f(a,n)=(−1)^a n−(1−a)",
+      "answer_ref": null,
+      "solution": "For a=0, f=n−1 ranges once over nonnegative integers; for a=1, f=−n ranges once over negative integers. These disjoint ranges cover ℤ.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно согласовать два непересекающихся диапазона, а не только подставить формулу.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection",
+        "sets.infinite.inclusion_cardinality",
+        "analysis.functions.piecewise_definition"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Явная биекция",
+          "solution": "For a=0, f=n−1 ranges once over nonnegative integers; for a=1, f=−n ranges once over negative integers. These disjoint ranges cover ℤ.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "sets.infinite.inclusion_cardinality",
+            "analysis.functions.piecewise_definition"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.1",
+      "number": "11",
+      "statement": "Show that the two given sets have equal cardinality by describing a bijection from one to the other. Describe your bijection with a formula (not as a table). [0, 1] and (0, 1)",
+      "printed_page": 274,
+      "pdf_page": 286,
+      "exercise_id": "hammack:ch14:sec1:ex:11",
+      "section_title": "Sets with Equal Cardinalities",
+      "source_ref": "hammack: §14.1, p.274, ex.11",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "h=g∘f, with f and g as below",
+      "answer_ref": "hammack: Solutions §14.1, ex.11, p.361–362",
+      "solution": "Let f:[0,1]→[0,1) send 1/n to 1/(n+1) for n≥1 and fix all other points. Let g:[0,1)→(0,1) send 1−1/n to 1−1/(n+1) for n≥1 and fix other points. Each shifts a sequence once onto that sequence with its first point removed and fixes its complement, hence is bijective. Their composition has the required domain and range.",
+      "solution_ref": "hammack: Solutions §14.1, ex.11, p.361–362",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 3,
+      "difficulty_basis": "Требуется придумать сдвиг бесконечных последовательностей, удаляющий концы без потери точек.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection",
+        "sets.infinite.inclusion_cardinality",
+        "analysis.functions.piecewise_definition"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Два сдвига последовательностей",
+          "solution": "Let f:[0,1]→[0,1) send 1/n to 1/(n+1) for n≥1 and fix all other points. Let g:[0,1)→(0,1) send 1−1/n to 1−1/(n+1) for n≥1 and fix other points. Each shifts a sequence once onto that sequence with its first point removed and fixes its complement, hence is bijective. Their composition has the required domain and range.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions §14.1, ex.11, p.361–362",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "sets.infinite.inclusion_cardinality",
+            "analysis.functions.piecewise_definition"
+          ],
+          "checks": [
+            "Сопоставлены метод и результат с решением или подсказкой автора; изложение дополнено собственными проверками."
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Один сдвиг",
+          "solution": "On the set {0,1}∪{1/n:n≥2}, h is a bijection onto {1/n:n≥2}; it fixes the complement in [0,1]. These disjoint ranges cover (0,1).",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "sets.infinite.inclusion_cardinality",
+            "analysis.functions.piecewise_definition"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.1",
+      "number": "12",
+      "statement": "Show that the two given sets have equal cardinality by describing a bijection from one to the other. Describe your bijection with a formula (not as a table). ℕ and ℤ (Suggestion: use Exercise 18 of Section 12.2.)",
+      "printed_page": 274,
+      "pdf_page": 286,
+      "exercise_id": "hammack:ch14:sec1:ex:12",
+      "section_title": "Sets with Equal Cardinalities",
+      "source_ref": "hammack: §14.1, p.274, ex.12",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "f(n)=((−1)^n(2n−1)+1)/4",
+      "answer_ref": null,
+      "solution": "If n=2k, f(n)=k for k≥1; if n=2k+1, f(n)=−k for k≥0. Each integer occurs exactly once.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Подсказка отсылает к формуле из §12.2; остаётся проверка чётности.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection",
+        "sets.infinite.inclusion_cardinality",
+        "analysis.functions.piecewise_definition"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Явная биекция",
+          "solution": "If n=2k, f(n)=k for k≥1; if n=2k+1, f(n)=−k for k≥0. Each integer occurs exactly once.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "sets.infinite.inclusion_cardinality",
+            "analysis.functions.piecewise_definition"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.1",
+      "number": "13",
+      "statement": "Show that the two given sets have equal cardinality by describing a bijection from one to the other. Describe your bijection with a formula (not as a table). 𝒫(ℕ) and 𝒫(ℤ) (Suggestion: use Exercise 12, above.)",
+      "printed_page": 274,
+      "pdf_page": 286,
+      "exercise_id": "hammack:ch14:sec1:ex:13",
+      "section_title": "Sets with Equal Cardinalities",
+      "source_ref": "hammack: §14.1, p.274, ex.13",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "Φ(X)={f(x):x∈X}, where f:ℕ→ℤ is the bijection in Exercise 12",
+      "answer_ref": "hammack: Solutions §14.1, ex.13, p.362",
+      "solution": "For Y⊆ℤ set Ψ(Y)={f⁻¹(y):y∈Y}. These maps are well-defined and Ψ(Φ(X))=X, Φ(Ψ(Y))=Y by bijectivity of f. Thus Φ is a bijection.",
+      "solution_ref": "hammack: Solutions §14.1, ex.13, p.362",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно перенести отображение с элементов на подмножества и проверить обратное.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection",
+        "candidate:hammack:chapter_14:induced_powerset",
+        "sets.powerset.membership"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Перенос биекции на булеаны",
+          "solution": "For Y⊆ℤ set Ψ(Y)={f⁻¹(y):y∈Y}. These maps are well-defined and Ψ(Φ(X))=X, Φ(Ψ(Y))=Y by bijectivity of f. Thus Φ is a bijection.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions §14.1, ex.13, p.362",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "candidate:hammack:chapter_14:induced_powerset",
+            "sets.powerset.membership"
+          ],
+          "checks": [
+            "Сопоставлены метод и результат с решением или подсказкой автора; изложение дополнено собственными проверками."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.1",
+      "number": "14",
+      "statement": "Show that the two given sets have equal cardinality by describing a bijection from one to the other. Describe your bijection with a formula (not as a table). ℕ × ℕ and {(n, m) ∈ ℕ × ℕ : n ≤ m}",
+      "printed_page": 274,
+      "pdf_page": 286,
+      "exercise_id": "hammack:ch14:sec1:ex:14",
+      "section_title": "Sets with Equal Cardinalities",
+      "source_ref": "hammack: §14.1, p.274, ex.14",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "f(n,m)=(n,n+m−1)",
+      "answer_ref": null,
+      "solution": "The second coordinate is at least the first; for (a,b) with a≤b the unique preimage is (a,b−a+1)∈ℕ².",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно придумать параметризацию треугольной области.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection",
+        "sets.cartesian.tuples"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Явная биекция",
+          "solution": "The second coordinate is at least the first; for (a,b) with a≤b the unique preimage is (a,b−a+1)∈ℕ².",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "sets.cartesian.tuples"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.1",
+      "number": "15",
+      "statement": "Answer the following questions concerning bijections from this section. Find a formula for the bijection f in Example 14.2 (page 270).",
+      "printed_page": 274,
+      "pdf_page": 286,
+      "exercise_id": "hammack:ch14:sec1:ex:15",
+      "section_title": "Sets with Equal Cardinalities",
+      "source_ref": "hammack: §14.1, p.274, ex.15",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "f(n)=((−1)^n(2n−1)+1)/4",
+      "answer_ref": "hammack: Solutions §14.1, ex.15, p.362",
+      "solution": "For n even, f(2k)=k; for n odd, f(2k+1)=−k (k≥0). This gives precisely 0,1,−1,2,−2,… in the table.",
+      "solution_ref": "hammack: Solutions §14.1, ex.15, p.362",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Из чередующегося ряда требуется вывести формулу или использовать подсказку.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection",
+        "analysis.functions.piecewise_definition"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Явная биекция",
+          "solution": "For n even, f(2k)=k; for n odd, f(2k+1)=−k (k≥0). This gives precisely 0,1,−1,2,−2,… in the table.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions §14.1, ex.15, p.362",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "analysis.functions.piecewise_definition"
+          ],
+          "checks": [
+            "Сопоставлены метод и результат с решением или подсказкой автора; изложение дополнено собственными проверками."
+          ]
+        }
+      ],
+      "source_context": {
+        "ref": "hammack: Example 14.2, p.270 (PDF 282)",
+        "description": "Table: n = 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,…; f(n) = 0,1,−1,2,−2,3,−3,4,−4,5,−5,6,−6,7,−7,…"
+      }
+    },
+    {
+      "section": "14.1",
+      "number": "16",
+      "statement": "Answer the following questions concerning bijections from this section. Verify that the function f in Example 14.3 (page 273) is a bijection.",
+      "printed_page": 274,
+      "pdf_page": 286,
+      "exercise_id": "hammack:ch14:sec1:ex:16",
+      "section_title": "Sets with Equal Cardinalities",
+      "source_ref": "hammack: §14.1, p.274, ex.16",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "f(x)=x/(x+1) is bijective",
+      "answer_ref": null,
+      "solution": "For x>0, 0<f(x)<1. For 0<y<1 the equation y=x/(x+1) has the unique solution x=y/(1−y)>0. Hence each y has exactly one preimage.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямо применяется известная формула биекции; достаточно проверить оба свойства.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Явная биекция",
+          "solution": "For x>0, 0<f(x)<1. For 0<y<1 the equation y=x/(x+1) has the unique solution x=y/(1−y)>0. Hence each y has exactly one preimage.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ],
+      "source_context": {
+        "ref": "hammack: Example 14.3, p.273 (PDF 285)",
+        "description": "f:(0,∞)→(0,1), f(x)=x/(x+1)."
+      }
+    },
+    {
+      "section": "14.2",
+      "number": "1",
+      "statement": "Prove that the set A = {ln(n) : n ∈ ℕ} ⊆ ℝ is countably infinite.",
+      "printed_page": 280,
+      "pdf_page": 292,
+      "exercise_id": "hammack:ch14:sec2:ex:01",
+      "section_title": "Countable and Uncountable Sets",
+      "source_ref": "hammack: §14.2, p.280, ex.1",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "Countably infinite",
+      "answer_ref": "hammack: Solutions §14.2, ex.1, p.362",
+      "solution": "The list ln(1), ln(2), … contains every element of A exactly once, since ln is strictly increasing. Apply Theorem 14.3.",
+      "solution_ref": "hammack: Solutions §14.2, ex.1, p.362",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение определения или теоремы главы.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:countability",
+        "candidate:hammack:chapter_14:enumeration"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Применение критерия счётности",
+          "solution": "The list ln(1), ln(2), … contains every element of A exactly once, since ln is strictly increasing. Apply Theorem 14.3.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions §14.2, ex.1, p.362",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:countability",
+            "candidate:hammack:chapter_14:enumeration"
+          ],
+          "checks": [
+            "Сопоставлены метод и результат с решением или подсказкой автора; изложение дополнено собственными проверками."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.2",
+      "number": "2",
+      "statement": "Prove that the set A = {(m, n) ∈ ℕ × ℕ : m ≤ n} is countably infinite.",
+      "printed_page": 280,
+      "pdf_page": 292,
+      "exercise_id": "hammack:ch14:sec2:ex:02",
+      "section_title": "Countable and Uncountable Sets",
+      "source_ref": "hammack: §14.2, p.280, ex.2",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "Countably infinite",
+      "answer_ref": null,
+      "solution": "The map (m,n)↦(m,m+n−1) is a bijection ℕ²→A, with inverse (a,b)↦(a,b−a+1). Theorem 14.5 gives |ℕ²|=ℵ₀.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно построить биекцию с известным счётным произведением.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection",
+        "candidate:hammack:chapter_14:countability",
+        "candidate:hammack:chapter_14:countable_product",
+        "candidate:hammack:chapter_14:subsets_countability"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Применение критерия счётности",
+          "solution": "The map (m,n)↦(m,m+n−1) is a bijection ℕ²→A, with inverse (a,b)↦(a,b−a+1). Theorem 14.5 gives |ℕ²|=ℵ₀.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "candidate:hammack:chapter_14:countability",
+            "candidate:hammack:chapter_14:countable_product"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Бесконечное подмножество (материал §14.3)",
+          "solution": "A⊆ℕ² is infinite because it contains all (1,n). Theorem 14.5 and Theorem 14.8 imply A is countably infinite.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:countability",
+            "candidate:hammack:chapter_14:countable_product",
+            "candidate:hammack:chapter_14:subsets_countability"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.2",
+      "number": "3",
+      "statement": "Prove that the set A = {(5n, −3n) : n ∈ ℤ} is countably infinite.",
+      "printed_page": 280,
+      "pdf_page": 292,
+      "exercise_id": "hammack:ch14:sec2:ex:03",
+      "section_title": "Countable and Uncountable Sets",
+      "source_ref": "hammack: §14.2, p.280, ex.3",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "Countably infinite",
+      "answer_ref": "hammack: Solutions §14.2, ex.3, p.362",
+      "solution": "The map n↦(5n,−3n) from ℤ onto A is injective because equality of first coordinates implies n=m. Thus |A|=|ℤ|=ℵ₀.",
+      "solution_ref": "hammack: Solutions §14.2, ex.3, p.362",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение определения или теоремы главы.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection",
+        "candidate:hammack:chapter_14:countability",
+        "sets.cartesian.tuples"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Применение критерия счётности",
+          "solution": "The map n↦(5n,−3n) from ℤ onto A is injective because equality of first coordinates implies n=m. Thus |A|=|ℤ|=ℵ₀.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions §14.2, ex.3, p.362",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "candidate:hammack:chapter_14:countability",
+            "sets.cartesian.tuples"
+          ],
+          "checks": [
+            "Сопоставлены метод и результат с решением или подсказкой автора; изложение дополнено собственными проверками."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.2",
+      "number": "4",
+      "statement": "Prove that the set of all irrational numbers is uncountable. (Suggestion: Consider proof by contradiction using Theorems 14.4 and 14.6.)",
+      "printed_page": 280,
+      "pdf_page": 292,
+      "exercise_id": "hammack:ch14:sec2:ex:04",
+      "section_title": "Countable and Uncountable Sets",
+      "source_ref": "hammack: §14.2, p.280, ex.4",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "Uncountable",
+      "answer_ref": null,
+      "solution": "Let I=ℝ∖ℚ. If I is finite then adjoining it to the countably infinite ℚ gives a countable union (insert finitely many elements into a list). If I is countably infinite then Theorem 14.6 gives ℚ∪I countably infinite. Both contradict uncountability of ℝ. Thus I is uncountable.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно рассмотреть оба варианта счётности и получить противоречие.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:countability",
+        "candidate:hammack:chapter_14:countable_union",
+        "logic.contradiction.derive"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "От противного через объединение",
+          "solution": "Let I=ℝ∖ℚ. If I is finite then adjoining it to the countably infinite ℚ gives a countable union (insert finitely many elements into a list). If I is countably infinite then Theorem 14.6 gives ℚ∪I countably infinite. Both contradict uncountability of ℝ. Thus I is uncountable.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:countability",
+            "candidate:hammack:chapter_14:countable_union",
+            "logic.contradiction.derive"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.2",
+      "number": "5",
+      "statement": "Prove or disprove: There exists a countably infinite subset of the set of irrational numbers.",
+      "printed_page": 280,
+      "pdf_page": 292,
+      "exercise_id": "hammack:ch14:sec2:ex:05",
+      "section_title": "Countable and Uncountable Sets",
+      "source_ref": "hammack: §14.2, p.280, ex.5",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "True",
+      "answer_ref": "hammack: Solutions §14.2, ex.5, p.362",
+      "solution": "Take {π/n:n∈ℕ}. Each element is irrational since π is irrational; the distinct terms form an infinite list.",
+      "solution_ref": "hammack: Solutions §14.2, ex.5, p.362",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение определения или теоремы главы.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:countability",
+        "candidate:hammack:chapter_14:enumeration",
+        "logic.existence.witness"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Применение критерия счётности",
+          "solution": "Take {π/n:n∈ℕ}. Each element is irrational since π is irrational; the distinct terms form an infinite list.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions §14.2, ex.5, p.362",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:countability",
+            "candidate:hammack:chapter_14:enumeration",
+            "logic.existence.witness"
+          ],
+          "checks": [
+            "Сопоставлены метод и результат с решением или подсказкой автора; изложение дополнено собственными проверками."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.2",
+      "number": "6",
+      "statement": "Prove or disprove: There exists a bijective function f : ℚ → ℝ.",
+      "printed_page": 280,
+      "pdf_page": 292,
+      "exercise_id": "hammack:ch14:sec2:ex:06",
+      "section_title": "Countable and Uncountable Sets",
+      "source_ref": "hammack: §14.2, p.280, ex.6",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "False",
+      "answer_ref": null,
+      "solution": "ℚ is countably infinite by Theorem 14.4 but ℝ is uncountable by Theorem 14.2; a bijection would imply equal cardinalities.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение определения или теоремы главы.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:countability",
+        "sets.infinite.inclusion_cardinality",
+        "logic.contradiction.derive"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Применение критерия счётности",
+          "solution": "ℚ is countably infinite by Theorem 14.4 but ℝ is uncountable by Theorem 14.2; a bijection would imply equal cardinalities.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:countability",
+            "sets.infinite.inclusion_cardinality",
+            "logic.contradiction.derive"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.2",
+      "number": "7",
+      "statement": "Prove or disprove: The set ℚ¹⁰⁰ is countably infinite.",
+      "printed_page": 280,
+      "pdf_page": 292,
+      "exercise_id": "hammack:ch14:sec2:ex:07",
+      "section_title": "Countable and Uncountable Sets",
+      "source_ref": "hammack: §14.2, p.280, ex.7",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "True",
+      "answer_ref": "hammack: Solutions §14.2, ex.7, p.362",
+      "solution": "ℚ is countably infinite, and ℚ¹⁰⁰ is a finite product of 100 copies of ℚ. Corollary 14.1 applies.",
+      "solution_ref": "hammack: Solutions §14.2, ex.7, p.362",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение определения или теоремы главы.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:countability",
+        "candidate:hammack:chapter_14:countable_product"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Применение критерия счётности",
+          "solution": "ℚ is countably infinite, and ℚ¹⁰⁰ is a finite product of 100 copies of ℚ. Corollary 14.1 applies.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions §14.2, ex.7, p.362",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:countability",
+            "candidate:hammack:chapter_14:countable_product"
+          ],
+          "checks": [
+            "Сопоставлены метод и результат с решением или подсказкой автора; изложение дополнено собственными проверками."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.2",
+      "number": "8",
+      "statement": "Prove or disprove: The set ℤ × ℚ is countably infinite.",
+      "printed_page": 280,
+      "pdf_page": 292,
+      "exercise_id": "hammack:ch14:sec2:ex:08",
+      "section_title": "Countable and Uncountable Sets",
+      "source_ref": "hammack: §14.2, p.280, ex.8",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "True",
+      "answer_ref": null,
+      "solution": "Both ℤ and ℚ are countably infinite; their Cartesian product is countably infinite by Theorem 14.5.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение определения или теоремы главы.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:countability",
+        "candidate:hammack:chapter_14:countable_product"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Применение критерия счётности",
+          "solution": "Both ℤ and ℚ are countably infinite; their Cartesian product is countably infinite by Theorem 14.5.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:countability",
+            "candidate:hammack:chapter_14:countable_product"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.2",
+      "number": "9",
+      "statement": "Prove or disprove: The set {0, 1} × ℕ is countably infinite.",
+      "printed_page": 280,
+      "pdf_page": 292,
+      "exercise_id": "hammack:ch14:sec2:ex:09",
+      "section_title": "Countable and Uncountable Sets",
+      "source_ref": "hammack: §14.2, p.280, ex.9",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "True",
+      "answer_ref": "hammack: Solutions §14.2, ex.9, p.362",
+      "solution": "The list (0,1),(1,1),(0,2),(1,2),… contains every element exactly once, so Theorem 14.3 applies.",
+      "solution_ref": "hammack: Solutions §14.2, ex.9, p.362",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение определения или теоремы главы.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:countability",
+        "candidate:hammack:chapter_14:enumeration"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Применение критерия счётности",
+          "solution": "The list (0,1),(1,1),(0,2),(1,2),… contains every element exactly once, so Theorem 14.3 applies.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions §14.2, ex.9, p.362",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:countability",
+            "candidate:hammack:chapter_14:enumeration"
+          ],
+          "checks": [
+            "Сопоставлены метод и результат с решением или подсказкой автора; изложение дополнено собственными проверками."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.2",
+      "number": "10",
+      "statement": "Prove or disprove: The set A = {√2/n : n ∈ ℕ} countably infinite.",
+      "printed_page": 280,
+      "pdf_page": 292,
+      "exercise_id": "hammack:ch14:sec2:ex:10",
+      "section_title": "Countable and Uncountable Sets",
+      "source_ref": "hammack: §14.2, p.280, ex.10",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "True",
+      "answer_ref": null,
+      "solution": "The map n↦√2/n is onto A by definition and injective since equal values imply equal n.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение определения или теоремы главы.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection",
+        "candidate:hammack:chapter_14:countability"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Применение критерия счётности",
+          "solution": "The map n↦√2/n is onto A by definition and injective since equal values imply equal n.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "candidate:hammack:chapter_14:countability"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.2",
+      "number": "11",
+      "statement": "Describe a partition of ℕ that divides ℕ into eight countably infinite subsets.",
+      "printed_page": 280,
+      "pdf_page": 292,
+      "exercise_id": "hammack:ch14:sec2:ex:11",
+      "section_title": "Countable and Uncountable Sets",
+      "source_ref": "hammack: §14.2, p.280, ex.11",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "Xᵢ={8k+i:k≥0}, i=1,…,8",
+      "answer_ref": "hammack: Solutions §14.2, ex.11, p.362–363",
+      "solution": "Division with remainder gives each positive integer a unique representative i∈{1,…,8} modulo 8, including i=8 for remainder 0. Each class is countably infinite by k↦8(k−1)+i from ℕ.",
+      "solution_ref": "hammack: Solutions §14.2, ex.11, p.362–363",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно построить классы и доказать полноту и непересечение.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:countability",
+        "candidate:hammack:chapter_14:partition"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Классы вычетов",
+          "solution": "Division with remainder gives each positive integer a unique representative i∈{1,…,8} modulo 8, including i=8 for remainder 0. Each class is countably infinite by k↦8(k−1)+i from ℕ.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions §14.2, ex.11, p.362–363",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:countability",
+            "candidate:hammack:chapter_14:partition"
+          ],
+          "checks": [
+            "Сопоставлены метод и результат с решением или подсказкой автора; изложение дополнено собственными проверками."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.2",
+      "number": "12",
+      "statement": "Describe a partition of ℕ that divides ℕ into ℵ₀ countably infinite subsets.",
+      "printed_page": 280,
+      "pdf_page": 292,
+      "exercise_id": "hammack:ch14:sec2:ex:12",
+      "section_title": "Countable and Uncountable Sets",
+      "source_ref": "hammack: §14.2, p.280, ex.12",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "Xᵢ={2^(i−1)(2k−1):k∈ℕ}, i∈ℕ",
+      "answer_ref": null,
+      "solution": "Every positive integer has a unique factorization as a power of 2 times a positive odd integer. Thus it lies in exactly one Xᵢ, and each Xᵢ is bijective with ℕ by the displayed formula.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 3,
+      "difficulty_basis": "Нужно найти счётное семейство бесконечных непересекающихся классов.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:countability",
+        "candidate:hammack:chapter_14:partition",
+        "arithmetic.divisibility.prime_factorization"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Двоичная валюация",
+          "solution": "Every positive integer has a unique factorization as a power of 2 times a positive odd integer. Thus it lies in exactly one Xᵢ, and each Xᵢ is bijective with ℕ by the displayed formula.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:countability",
+            "candidate:hammack:chapter_14:partition",
+            "arithmetic.divisibility.prime_factorization"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.2",
+      "number": "13",
+      "statement": "Prove or disprove: If A = {X ⊆ ℕ : X is finite}, then |A| = ℵ₀.",
+      "printed_page": 280,
+      "pdf_page": 292,
+      "exercise_id": "hammack:ch14:sec2:ex:13",
+      "section_title": "Countable and Uncountable Sets",
+      "source_ref": "hammack: §14.2, p.280, ex.13",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "True",
+      "answer_ref": "hammack: Solutions §14.2, ex.13, p.363",
+      "solution": "Send nonempty finite X to the product of pₙ over n∈X, where pₙ is the nth prime; send ∅ to 1. Unique prime factorization makes the map injective. Its image is infinite because the singleton sets have distinct images. Enumerate the image in increasing order and pull back to A. Thus |A|=ℵ₀.",
+      "solution_ref": "hammack: Solutions §14.2, ex.13, p.363",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно заметить однозначное двоичное кодирование.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:countability",
+        "candidate:hammack:chapter_14:enumeration",
+        "arithmetic.divisibility.prime_factorization",
+        "candidate:hammack:chapter_14:bijection",
+        "candidate:hammack:chapter_14:continuum_encoding"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Кодирование простыми числами",
+          "solution": "Send nonempty finite X to the product of pₙ over n∈X, where pₙ is the nth prime; send ∅ to 1. Unique prime factorization makes the map injective. Its image is infinite because the singleton sets have distinct images. Enumerate the image in increasing order and pull back to A. Thus |A|=ℵ₀.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions §14.2, ex.13, p.363",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:countability",
+            "candidate:hammack:chapter_14:enumeration",
+            "arithmetic.divisibility.prime_factorization"
+          ],
+          "checks": [
+            "Сопоставлены метод и результат с решением или подсказкой автора; изложение дополнено собственными проверками."
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Конечная двоичная запись",
+          "solution": "For X finite set f(X)=1+Σ_{n∈X}2^(n−1). Every nonnegative integer has a unique finite binary expansion, so f is bijective from A onto ℕ.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "candidate:hammack:chapter_14:countability",
+            "candidate:hammack:chapter_14:continuum_encoding"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.2",
+      "number": "14",
+      "statement": "Suppose A = {(m, n) ∈ ℕ × ℝ : n = πm}. Is it true that |ℕ| = |A|?",
+      "printed_page": 280,
+      "pdf_page": 292,
+      "exercise_id": "hammack:ch14:sec2:ex:14",
+      "section_title": "Countable and Uncountable Sets",
+      "source_ref": "hammack: §14.2, p.280, ex.14",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "Yes",
+      "answer_ref": null,
+      "solution": "The function m↦(m,πm) is onto by definition of A and injective by comparison of first coordinates.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение определения или теоремы главы.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection",
+        "candidate:hammack:chapter_14:countability",
+        "sets.cartesian.tuples"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Применение критерия счётности",
+          "solution": "The function m↦(m,πm) is onto by definition of A and injective by comparison of first coordinates.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "candidate:hammack:chapter_14:countability",
+            "sets.cartesian.tuples"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.2",
+      "number": "15",
+      "statement": "Theorem 14.5 implies that ℕ × ℕ is countably infinite. Construct an alternate proof of this fact by showing that the function φ : ℕ × ℕ → ℕ defined as φ(m, n) = 2^(n−1)(2m − 1) is bijective.",
+      "printed_page": 280,
+      "pdf_page": 292,
+      "exercise_id": "hammack:ch14:sec2:ex:15",
+      "section_title": "Countable and Uncountable Sets",
+      "source_ref": "hammack: §14.2, p.280, ex.15",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "φ is bijective",
+      "answer_ref": "hammack: Solutions §14.2, ex.15, p.363",
+      "solution": "For any k∈ℕ there is a unique decomposition k=2^r u, r≥0 and u positive odd, by prime factorization. Set n=r+1 and m=(u+1)/2. These are positive integers and φ(m,n)=k. Uniqueness gives injectivity.",
+      "solution_ref": "hammack: Solutions §14.2, ex.15, p.363",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно связать формулу с единственностью выделения степени двойки.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection",
+        "candidate:hammack:chapter_14:countability",
+        "arithmetic.divisibility.prime_factorization"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Единственное разложение",
+          "solution": "For any k∈ℕ there is a unique decomposition k=2^r u, r≥0 and u positive odd, by prime factorization. Set n=r+1 and m=(u+1)/2. These are positive integers and φ(m,n)=k. Uniqueness gives injectivity.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions §14.2, ex.15, p.363",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "candidate:hammack:chapter_14:countability",
+            "arithmetic.divisibility.prime_factorization"
+          ],
+          "checks": [
+            "Сопоставлены метод и результат с решением или подсказкой автора; изложение дополнено собственными проверками."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.3",
+      "number": "1",
+      "statement": "Suppose B is an uncountable set and A is a set. Given that there is a surjective function f : A → B, what can be said about the cardinality of A?",
+      "printed_page": 283,
+      "pdf_page": 295,
+      "exercise_id": "hammack:ch14:sec3:ex:01",
+      "section_title": "Comparing Cardinalities",
+      "source_ref": "hammack: §14.3, p.283, ex.1",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "A is uncountable",
+      "answer_ref": "hammack: Solutions §14.3, ex.1, p.363",
+      "solution": "For each b∈B choose a_b∈A with f(a_b)=b (using choice). Set U={a_b:b∈B}. The restriction f|U:U→B is surjective by construction and injective because there is exactly one chosen representative for each b. Thus U is uncountable, and U⊆A implies A is uncountable by Theorem 14.9.",
+      "solution_ref": "hammack: Solutions §14.3, ex.1, p.363",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно перенести перечисление через сюръекцию, учитывая повторы.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection",
+        "candidate:hammack:chapter_14:countability",
+        "candidate:hammack:chapter_14:subsets_countability",
+        "logic.existence.nonconstructive",
+        "candidate:hammack:chapter_14:enumeration",
+        "logic.contradiction.derive"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Выбор представителей прообразов",
+          "solution": "For each b∈B choose a_b∈A with f(a_b)=b (using choice). Set U={a_b:b∈B}. The restriction f|U:U→B is surjective by construction and injective because there is exactly one chosen representative for each b. Thus U is uncountable, and U⊆A implies A is uncountable by Theorem 14.9.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions §14.3, ex.1, p.363",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "candidate:hammack:chapter_14:countability",
+            "candidate:hammack:chapter_14:subsets_countability",
+            "logic.existence.nonconstructive"
+          ],
+          "checks": [
+            "Сопоставлено с авторским доказательством через выбор прообразов; явно отмечена аксиома выбора."
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Перечисление образа",
+          "solution": "If A were finite then its image would be finite. If A were countably infinite, enumerate A and list its images under f, skipping repetitions. Surjectivity ensures every element of B appears, so B is countable. Both alternatives contradict the hypothesis.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:countability",
+            "candidate:hammack:chapter_14:enumeration",
+            "logic.contradiction.derive"
+          ],
+          "checks": [
+            "Проверены конечный и счётно бесконечный случаи и полнота перечисления образа."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.3",
+      "number": "2",
+      "statement": "Prove that the set ℂ of complex numbers is uncountable.",
+      "printed_page": 283,
+      "pdf_page": 295,
+      "exercise_id": "hammack:ch14:sec3:ex:02",
+      "section_title": "Comparing Cardinalities",
+      "source_ref": "hammack: §14.3, p.283, ex.2",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "Uncountable",
+      "answer_ref": null,
+      "solution": "The complex numbers contain {x+0i:x∈ℝ}, in bijection with ℝ. By Theorem 14.9, ℂ is uncountable.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямо применяется известная теорема главы.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:countability",
+        "candidate:hammack:chapter_14:subsets_countability",
+        "sets.inclusion.subset"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Сравнение мощностей",
+          "solution": "The complex numbers contain {x+0i:x∈ℝ}, in bijection with ℝ. By Theorem 14.9, ℂ is uncountable.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:countability",
+            "candidate:hammack:chapter_14:subsets_countability",
+            "sets.inclusion.subset"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.3",
+      "number": "3",
+      "statement": "Prove or disprove: If A is uncountable, then |A| = |ℝ|.",
+      "printed_page": 283,
+      "pdf_page": 295,
+      "exercise_id": "hammack:ch14:sec3:ex:03",
+      "section_title": "Comparing Cardinalities",
+      "source_ref": "hammack: §14.3, p.283, ex.3",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "False",
+      "answer_ref": "hammack: Solutions §14.3, ex.3, p.363",
+      "solution": "Take A=𝒫(ℝ). Cantor’s theorem gives |ℝ|<|A|; in particular A is uncountable and its cardinality differs from |ℝ|.",
+      "solution_ref": "hammack: Solutions §14.3, ex.3, p.363",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямо применяется известная теорема главы.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:cantor",
+        "sets.infinite.inclusion_cardinality",
+        "logic.counterexample.construct"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Сравнение мощностей",
+          "solution": "Take A=𝒫(ℝ). Cantor’s theorem gives |ℝ|<|A|; in particular A is uncountable and its cardinality differs from |ℝ|.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions §14.3, ex.3, p.363",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:cantor",
+            "sets.infinite.inclusion_cardinality",
+            "logic.counterexample.construct"
+          ],
+          "checks": [
+            "Сопоставлены метод и результат с решением или подсказкой автора; изложение дополнено собственными проверками."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.3",
+      "number": "4",
+      "statement": "Prove or disprove: If A ⊆ B ⊆ C and A and C are countably infinite, then B is countably infinite.",
+      "printed_page": 283,
+      "pdf_page": 295,
+      "exercise_id": "hammack:ch14:sec3:ex:04",
+      "section_title": "Comparing Cardinalities",
+      "source_ref": "hammack: §14.3, p.283, ex.4",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "True",
+      "answer_ref": null,
+      "solution": "B is infinite since it contains the infinite set A. As B⊆C and C is countably infinite, Theorem 14.8 implies B is countably infinite.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямо применяется известная теорема главы.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:countability",
+        "candidate:hammack:chapter_14:subsets_countability",
+        "sets.inclusion.subset"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Сравнение мощностей",
+          "solution": "B is infinite since it contains the infinite set A. As B⊆C and C is countably infinite, Theorem 14.8 implies B is countably infinite.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:countability",
+            "candidate:hammack:chapter_14:subsets_countability",
+            "sets.inclusion.subset"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.3",
+      "number": "5",
+      "statement": "Prove or disprove: The set {0, 1} × ℝ is uncountable.",
+      "printed_page": 283,
+      "pdf_page": 295,
+      "exercise_id": "hammack:ch14:sec3:ex:05",
+      "section_title": "Comparing Cardinalities",
+      "source_ref": "hammack: §14.3, p.283, ex.5",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "True",
+      "answer_ref": "hammack: Solutions §14.3, ex.5, p.363–364",
+      "solution": "The set {0}×ℝ is bijective with ℝ via x↦(0,x), hence is uncountable. It is a subset of {0,1}×ℝ, so the latter is uncountable by Theorem 14.9.",
+      "solution_ref": "hammack: Solutions §14.3, ex.5, p.363–364",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямо применяется известная теорема главы.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection",
+        "candidate:hammack:chapter_14:countability",
+        "candidate:hammack:chapter_14:subsets_countability",
+        "sets.inclusion.subset"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Сравнение мощностей",
+          "solution": "The set {0}×ℝ is bijective with ℝ via x↦(0,x), hence is uncountable. It is a subset of {0,1}×ℝ, so the latter is uncountable by Theorem 14.9.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions §14.3, ex.5, p.363–364",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "candidate:hammack:chapter_14:countability",
+            "candidate:hammack:chapter_14:subsets_countability",
+            "sets.inclusion.subset"
+          ],
+          "checks": [
+            "Сопоставлены метод и результат с решением или подсказкой автора; изложение дополнено собственными проверками."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.3",
+      "number": "6",
+      "statement": "Prove or disprove: Every infinite set is a subset of a countably infinite set.",
+      "printed_page": 283,
+      "pdf_page": 295,
+      "exercise_id": "hammack:ch14:sec3:ex:06",
+      "section_title": "Comparing Cardinalities",
+      "source_ref": "hammack: §14.3, p.283, ex.6",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "False",
+      "answer_ref": null,
+      "solution": "Take ℝ. If it were a subset of a countably infinite set, Theorem 14.8 would make ℝ countably infinite, contrary to Theorem 14.2.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Прямо применяется известная теорема главы.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:countability",
+        "candidate:hammack:chapter_14:subsets_countability",
+        "logic.counterexample.construct"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Сравнение мощностей",
+          "solution": "Take ℝ. If it were a subset of a countably infinite set, Theorem 14.8 would make ℝ countably infinite, contrary to Theorem 14.2.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:countability",
+            "candidate:hammack:chapter_14:subsets_countability",
+            "logic.counterexample.construct"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.3",
+      "number": "7",
+      "statement": "Prove or disprove: If A ⊆ B and A is countably infinite and B is uncountable, then B − A is uncountable.",
+      "printed_page": 283,
+      "pdf_page": 295,
+      "exercise_id": "hammack:ch14:sec3:ex:07",
+      "section_title": "Comparing Cardinalities",
+      "source_ref": "hammack: §14.3, p.283, ex.7",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "True",
+      "answer_ref": "hammack: Solutions §14.3, ex.7, p.364",
+      "solution": "If B∖A were finite or countably infinite, then B=A∪(B∖A) would be countably infinite (insert finitely many elements or use Theorem 14.6). This contradicts B being uncountable.",
+      "solution_ref": "hammack: Solutions §14.3, ex.7, p.364",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно представить B объединением и учесть конечный случай.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:countability",
+        "candidate:hammack:chapter_14:countable_union",
+        "logic.contradiction.derive"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "От противного",
+          "solution": "If B∖A were finite or countably infinite, then B=A∪(B∖A) would be countably infinite (insert finitely many elements or use Theorem 14.6). This contradicts B being uncountable.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions §14.3, ex.7, p.364",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:countability",
+            "candidate:hammack:chapter_14:countable_union",
+            "logic.contradiction.derive"
+          ],
+          "checks": [
+            "Сопоставлены метод и результат с решением или подсказкой автора; изложение дополнено собственными проверками."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.3",
+      "number": "8",
+      "statement": "Prove or disprove: The set {(a₁, a₂, a₃, …) : aᵢ ∈ ℤ} of infinite sequences of integers is countably infinite.",
+      "printed_page": 283,
+      "pdf_page": 295,
+      "exercise_id": "hammack:ch14:sec3:ex:08",
+      "section_title": "Comparing Cardinalities",
+      "source_ref": "hammack: §14.3, p.283, ex.8",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "False; uncountable",
+      "answer_ref": null,
+      "solution": "Suppose all integer sequences could be listed s₁,s₂,…, where sᵢ=(aᵢ₁,aᵢ₂,…). The integer sequence b with bᵢ=aᵢᵢ+1 differs from sᵢ in coordinate i for every i, contradicting completeness of the list. The set is infinite since it contains all constant integer sequences, hence uncountable.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно перенести диагональную конструкцию с десятичных цифр на целые последовательности.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:diagonal",
+        "candidate:hammack:chapter_14:countability",
+        "logic.contradiction.derive",
+        "candidate:hammack:chapter_14:cantor",
+        "candidate:hammack:chapter_14:subsets_countability"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Сравнение мощностей",
+          "solution": "Suppose all integer sequences could be listed s₁,s₂,…, where sᵢ=(aᵢ₁,aᵢ₂,…). The integer sequence b with bᵢ=aᵢᵢ+1 differs from sᵢ in coordinate i for every i, contradicting completeness of the list. The set is infinite since it contains all constant integer sequences, hence uncountable.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:diagonal",
+            "candidate:hammack:chapter_14:countability",
+            "logic.contradiction.derive"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Вложение булеана",
+          "solution": "Each subset X⊆ℕ yields a distinct binary sequence (χ_X(n))_{n≥1}, which is an integer sequence. Cantor’s theorem gives 𝒫(ℕ) uncountable; Theorem 14.9 gives the same for the full sequence set.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:cantor",
+            "candidate:hammack:chapter_14:countability",
+            "candidate:hammack:chapter_14:subsets_countability"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.3",
+      "number": "9",
+      "statement": "Prove that if A and B are finite sets with |A| = |B|, then any injection f : A → B is also a surjection. Show this is not necessarily true if A and B are not finite.",
+      "printed_page": 283,
+      "pdf_page": 295,
+      "exercise_id": "hammack:ch14:sec3:ex:09",
+      "section_title": "Comparing Cardinalities",
+      "source_ref": "hammack: §14.3, p.283, ex.9",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "True for finite sets; false in general",
+      "answer_ref": null,
+      "solution": "Let |A|=|B|=n<∞. An injection has image containing n distinct elements of B, and hence equals B. For infinite sets take A=B=ℕ and f(n)=n+1; this is injective but misses 1.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно применить конечный подсчёт и найти контрпример при бесконечности.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:finite_maps",
+        "logic.counterexample.construct"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Подсчёт образа и контрпример",
+          "solution": "Let |A|=|B|=n<∞. An injection has image containing n distinct elements of B, and hence equals B. For infinite sets take A=B=ℕ and f(n)=n+1; this is injective but misses 1.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:finite_maps",
+            "logic.counterexample.construct"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.3",
+      "number": "10",
+      "statement": "Prove that if A and B are finite sets with |A| = |B|, then any surjection f : A → B is also an injection. Show this is not necessarily true if A and B are not finite.",
+      "printed_page": 283,
+      "pdf_page": 295,
+      "exercise_id": "hammack:ch14:sec3:ex:10",
+      "section_title": "Comparing Cardinalities",
+      "source_ref": "hammack: §14.3, p.283, ex.10",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "True for finite sets; false in general",
+      "answer_ref": null,
+      "solution": "Let |A|=|B|=n<∞. If a surjection mapped two distinct elements to the same value, its image would have at most n−1 elements, contradicting surjectivity (the case n=0 is vacuous). For A=B=ℕ, let f(n)=⌈n/2⌉; every k has preimages 2k−1 and 2k, so f is onto but not injective.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно использовать конечность образа и построить сюръекцию с повтором.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:finite_maps",
+        "logic.counterexample.construct"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Подсчёт образа и контрпример",
+          "solution": "Let |A|=|B|=n<∞. If a surjection mapped two distinct elements to the same value, its image would have at most n−1 elements, contradicting surjectivity (the case n=0 is vacuous). For A=B=ℕ, let f(n)=⌈n/2⌉; every k has preimages 2k−1 and 2k, so f is onto but not injective.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:finite_maps",
+            "logic.counterexample.construct"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.4",
+      "number": "1",
+      "statement": "Show that if A ⊆ B and there is an injection g : B → A, then |A| = |B|.",
+      "printed_page": 290,
+      "pdf_page": 302,
+      "exercise_id": "hammack:ch14:sec4:ex:01",
+      "section_title": "The Cantor-Bernstein-Schröder Theorem",
+      "source_ref": "hammack: §14.4, p.290, ex.1",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "|A|=|B|",
+      "answer_ref": "hammack: Solutions §14.4, ex.1, p.364",
+      "solution": "The inclusion x↦x is an injection A→B, and g is an injection B→A. Apply Theorem 14.10.",
+      "solution_ref": "hammack: Solutions §14.4, ex.1, p.364",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямое применение теоремы главы.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:cbs",
+        "sets.inclusion.subset",
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Теорема Кантора–Бернштейна–Шрёдера",
+          "solution": "The inclusion x↦x is an injection A→B, and g is an injection B→A. Apply Theorem 14.10.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions §14.4, ex.1, p.364",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:cbs",
+            "sets.inclusion.subset",
+            "sets.infinite.inclusion_cardinality"
+          ],
+          "checks": [
+            "Сопоставлены метод и результат с решением или подсказкой автора; изложение дополнено собственными проверками."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.4",
+      "number": "2",
+      "statement": "Show that |ℝ²| = |ℝ|. Suggestion: Begin by showing |(0, 1) × (0, 1)| = |(0, 1)|.",
+      "printed_page": 290,
+      "pdf_page": 302,
+      "exercise_id": "hammack:ch14:sec4:ex:02",
+      "section_title": "The Cantor-Bernstein-Schröder Theorem",
+      "source_ref": "hammack: §14.4, p.290, ex.2",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "|ℝ²|=|ℝ|",
+      "answer_ref": null,
+      "solution": "Use canonical decimal expansions of x,y∈(0,1), choosing representations not eventually 9. Interleave their digits to define f(x,y)∈(0,1). The resulting expansion is not eventually 9 and is not identically zero; deinterleaving uniquely recovers x and y. Hence f is injective. The map t↦(t,1/2) is an injection in the reverse direction, so CBS gives equal cardinality. A coordinatewise bijection ℝ→(0,1) from Example 14.4 transports the result to ℝ² and ℝ.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно применить разбиение ℕ по чётности к двум подмножествам.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:cbs",
+        "candidate:hammack:chapter_14:continuum_encoding",
+        "sets.infinite.inclusion_cardinality",
+        "candidate:hammack:chapter_14:bijection"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Теорема Кантора–Бернштейна–Шрёдера",
+          "solution": "Use canonical decimal expansions of x,y∈(0,1), choosing representations not eventually 9. Interleave their digits to define f(x,y)∈(0,1). The resulting expansion is not eventually 9 and is not identically zero; deinterleaving uniquely recovers x and y. Hence f is injective. The map t↦(t,1/2) is an injection in the reverse direction, so CBS gives equal cardinality. A coordinatewise bijection ℝ→(0,1) from Example 14.4 transports the result to ℝ² and ℝ.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:cbs",
+            "candidate:hammack:chapter_14:continuum_encoding",
+            "sets.infinite.inclusion_cardinality"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Кодирование двумя подмножествами",
+          "solution": "By Theorem 14.11 choose a bijection b:ℝ→𝒫(ℕ). Send (x,y) to {2n:n∈b(x)}∪{2n−1:n∈b(y)}. This is a bijection onto 𝒫(ℕ), because even and odd elements separately recover the two subsets. Compose with b⁻¹.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "candidate:hammack:chapter_14:continuum_encoding",
+            "sets.infinite.inclusion_cardinality"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.4",
+      "number": "3",
+      "statement": "Let F be the set of all functions ℕ → {0, 1}. Show that |ℝ| = |F|.",
+      "printed_page": 290,
+      "pdf_page": 302,
+      "exercise_id": "hammack:ch14:sec4:ex:03",
+      "section_title": "The Cantor-Bernstein-Schröder Theorem",
+      "source_ref": "hammack: §14.4, p.290, ex.3",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "|ℝ|=|F|",
+      "answer_ref": "hammack: Solutions §14.4, ex.3, p.364",
+      "solution": "Map φ∈F to {n∈ℕ:φ(n)=1}. The inverse sends X⊆ℕ to its indicator χ_X, equal to 1 on X and 0 outside. Hence F and 𝒫(ℕ) are equinumerous, and Theorem 14.11 gives the result.",
+      "solution_ref": "hammack: Solutions §14.4, ex.3, p.364",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно установить взаимно однозначное соответствие функций и подмножеств.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection",
+        "sets.powerset.membership",
+        "candidate:hammack:chapter_14:continuum_encoding",
+        "sets.infinite.inclusion_cardinality",
+        "candidate:hammack:chapter_14:characteristic_functions"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Характеристические функции",
+          "solution": "Map φ∈F to {n∈ℕ:φ(n)=1}. The inverse sends X⊆ℕ to its indicator χ_X, equal to 1 on X and 0 outside. Hence F and 𝒫(ℕ) are equinumerous, and Theorem 14.11 gives the result.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions §14.4, ex.3, p.364",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "sets.powerset.membership",
+            "candidate:hammack:chapter_14:continuum_encoding",
+            "sets.infinite.inclusion_cardinality",
+            "candidate:hammack:chapter_14:characteristic_functions"
+          ],
+          "checks": [
+            "Сопоставлены метод и результат с решением или подсказкой автора; изложение дополнено собственными проверками."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.4",
+      "number": "4",
+      "statement": "Let F be the set of all functions ℝ → {0, 1}. Show that |ℝ| < |F|.",
+      "printed_page": 290,
+      "pdf_page": 302,
+      "exercise_id": "hammack:ch14:sec4:ex:04",
+      "section_title": "The Cantor-Bernstein-Schröder Theorem",
+      "source_ref": "hammack: §14.4, p.290, ex.4",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "|ℝ|<|F|",
+      "answer_ref": null,
+      "solution": "The map φ↦{x∈ℝ:φ(x)=1} is a bijection F→𝒫(ℝ), with inverse X↦χ_X. Cantor’s theorem now yields |ℝ|<|𝒫(ℝ)|=|F|.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно свести множество функций к булеану, затем сравнить мощности.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:bijection",
+        "candidate:hammack:chapter_14:cantor",
+        "sets.infinite.inclusion_cardinality",
+        "candidate:hammack:chapter_14:characteristic_functions"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Характеристические функции и теорема Кантора",
+          "solution": "The map φ↦{x∈ℝ:φ(x)=1} is a bijection F→𝒫(ℝ), with inverse X↦χ_X. Cantor’s theorem now yields |ℝ|<|𝒫(ℝ)|=|F|.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:bijection",
+            "candidate:hammack:chapter_14:cantor",
+            "sets.infinite.inclusion_cardinality",
+            "candidate:hammack:chapter_14:characteristic_functions"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.4",
+      "number": "5",
+      "statement": "Consider the subset B = {(x, y) : x² + y² ≤ 1} ⊆ ℝ². Show that |B| = |ℝ²|.",
+      "printed_page": 290,
+      "pdf_page": 302,
+      "exercise_id": "hammack:ch14:sec4:ex:05",
+      "section_title": "The Cantor-Bernstein-Schröder Theorem",
+      "source_ref": "hammack: §14.4, p.290, ex.5",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "|B|=|ℝ²|",
+      "answer_ref": "hammack: Solutions §14.4, ex.5, p.364",
+      "solution": "Inclusion B→ℝ² is injective. Define g(v)=v/√(1+‖v‖²); its squared norm is ‖v‖²/(1+‖v‖²)<1. For w=g(v) the formula v=w/√(1−‖w‖²) recovers v uniquely, so g is injective. Theorem 14.10 applies.",
+      "solution_ref": "hammack: Solutions §14.4, ex.5, p.364",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно построить инъекцию всей плоскости в диск и проверить её.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:cbs",
+        "sets.inclusion.subset",
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Теорема Кантора–Бернштейна–Шрёдера",
+          "solution": "Inclusion B→ℝ² is injective. Define g(v)=v/√(1+‖v‖²); its squared norm is ‖v‖²/(1+‖v‖²)<1. For w=g(v) the formula v=w/√(1−‖w‖²) recovers v uniquely, so g is injective. Theorem 14.10 applies.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions §14.4, ex.5, p.364",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:cbs",
+            "sets.inclusion.subset",
+            "sets.infinite.inclusion_cardinality"
+          ],
+          "checks": [
+            "Сопоставлены метод и результат с решением или подсказкой автора; изложение дополнено собственными проверками."
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Теорема Кантора–Бернштейна–Шрёдера",
+          "solution": "Let t:ℝ→(−1/2,1/2) be t(x)=arctan(x)/π. Then (x,y)↦(t(x),t(y)) is an injection into the square (−1/2,1/2)²⊆B, since the squared norm is <1/2. Inclusion is an injection B→ℝ²; apply CBS.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:cbs",
+            "sets.inclusion.subset",
+            "sets.infinite.inclusion_cardinality"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.4",
+      "number": "6",
+      "statement": "Show that |𝒫(ℕ × ℕ)| = |𝒫(ℕ)|.",
+      "printed_page": 290,
+      "pdf_page": 302,
+      "exercise_id": "hammack:ch14:sec4:ex:06",
+      "section_title": "The Cantor-Bernstein-Schröder Theorem",
+      "source_ref": "hammack: §14.4, p.290, ex.6",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "|𝒫(ℕ×ℕ)|=|𝒫(ℕ)|",
+      "answer_ref": null,
+      "solution": "Theorem 14.5 gives a bijection b:ℕ×ℕ→ℕ. Map X⊆ℕ×ℕ to b[X]; the inverse sends Y⊆ℕ to b⁻¹[Y]. Hence this is a bijection of the power sets.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Требуется перенести биекцию произведения на булеаны.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:induced_powerset",
+        "candidate:hammack:chapter_14:bijection",
+        "candidate:hammack:chapter_14:countable_product"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Индуцированная биекция булеанов",
+          "solution": "Theorem 14.5 gives a bijection b:ℕ×ℕ→ℕ. Map X⊆ℕ×ℕ to b[X]; the inverse sends Y⊆ℕ to b⁻¹[Y]. Hence this is a bijection of the power sets.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:induced_powerset",
+            "candidate:hammack:chapter_14:bijection",
+            "candidate:hammack:chapter_14:countable_product"
+          ],
+          "checks": [
+            "Проверены определение, область и заявленный вывод в приведённом доказательстве."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "14.4",
+      "number": "7",
+      "statement": "Prove or disprove: If there is an injection f : A → B and a surjection g : A → B, then there is a bijection h : A → B.",
+      "printed_page": 290,
+      "pdf_page": 302,
+      "exercise_id": "hammack:ch14:sec4:ex:07",
+      "section_title": "The Cantor-Bernstein-Schröder Theorem",
+      "source_ref": "hammack: §14.4, p.290, ex.7",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.infinite"
+      ],
+      "answer": "True (in standard set theory with choice)",
+      "answer_ref": "hammack: Solutions §14.4, ex.7, p.364",
+      "solution": "For each b∈B choose x_b∈A with g(x_b)=b, using choice for the family of nonempty fibres. Define k:B→A by k(b)=x_b. If k(b)=k(c), applying g gives b=c. Thus k is injective, as is f in the other direction. CBS yields a bijection A→B.",
+      "solution_ref": "hammack: Solutions §14.4, ex.7, p.364",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно превратить сюръекцию в обратную инъекцию посредством выбора представителей.",
+      "parts": [],
+      "skill_ids": [
+        "candidate:hammack:chapter_14:cbs",
+        "logic.existence.nonconstructive",
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Выбор представителей и CBS",
+          "solution": "For each b∈B choose x_b∈A with g(x_b)=b, using choice for the family of nonempty fibres. Define k:B→A by k(b)=x_b. If k(b)=k(c), applying g gives b=c. Thus k is injective, as is f in the other direction. CBS yields a bijection A→B.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions §14.4, ex.7, p.364",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "candidate:hammack:chapter_14:cbs",
+            "logic.existence.nonconstructive",
+            "sets.infinite.inclusion_cardinality"
+          ],
+          "checks": [
+            "Сопоставлены метод и результат с решением или подсказкой автора; изложение дополнено собственными проверками."
+          ]
+        }
+      ]
+    }
+  ],
+  "index_profile": "method-links-v1",
+  "coverage": {
+    "status": "complete",
+    "theory_printed_pages": [
+      269,
+      290
+    ],
+    "theory_pdf_pages": [
+      281,
+      302
+    ],
+    "blocks": [
+      {
+        "source": "hammack",
+        "section": "14.1",
+        "theory_printed_pages": [
+          269,
+          274
+        ],
+        "printed_pages": [
+          274
+        ],
+        "pdf_pages": [
+          286
+        ],
+        "expected_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16"
+        ],
+        "included_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16"
+        ],
+        "excluded": [],
+        "unavailable": []
+      },
+      {
+        "source": "hammack",
+        "section": "14.2",
+        "theory_printed_pages": [
+          275,
+          280
+        ],
+        "printed_pages": [
+          280
+        ],
+        "pdf_pages": [
+          292
+        ],
+        "expected_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15"
+        ],
+        "included_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15"
+        ],
+        "excluded": [],
+        "unavailable": []
+      },
+      {
+        "source": "hammack",
+        "section": "14.3",
+        "theory_printed_pages": [
+          280,
+          283
+        ],
+        "printed_pages": [
+          283
+        ],
+        "pdf_pages": [
+          295
+        ],
+        "expected_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "included_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "excluded": [],
+        "unavailable": []
+      },
+      {
+        "source": "hammack",
+        "section": "14.4",
+        "theory_printed_pages": [
+          284,
+          290
+        ],
+        "printed_pages": [
+          290
+        ],
+        "pdf_pages": [
+          302
+        ],
+        "expected_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "included_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "excluded": [],
+        "unavailable": []
+      }
+    ],
+    "checks_done": [
+      "Сверены 48 заданий с независимой ведомостью: 16+15+10+7; без пропусков и дублей.",
+      "Проверены структура корня, ID, ссылки методов, объединения навыков, уровни сложности, соответствие первого метода полям совместимости; явных нумерованных пунктов нет.",
+      "Сверены точные поля совпавших навыков с data/skill-map-v2.json на SHA a6a8ee6a205d9f71598617bd0b7ff1bf47ea6710; остальные оформлены кандидатами.",
+      "Сопоставлены доступные авторские ответы и подсказки на печатных с.361–364; локаторы сохранены.",
+      "Проверена пагинация PDF: печатная страница +12.",
+      "KC tools/check_book.py на временной проекции sources объект→массив и списке категорий того же снимка: {\"exercises\": 48, \"parts\": 0, \"review\": []}; целевой файл не изменён под старый контракт.",
+      "Визуально проверены наборы формул в упражнениях §14.1 и §14.2 (PDF 286, 292), включая √2/n, πm и 2^(n−1)(2m−1)."
+    ],
+    "checks_unavailable": [
+      "Фактический запуск lessons/kc_bank_discovery.py::read_chapter_index — исходный код отсутствует.",
+      "Сверка с предыдущей версией главы 14 — отсутствует в дереве KC и вложениях.",
+      "Полный tools/validate_index_report.py не запущен: требуется полный рабочий репозиторий и реестры отчётов; старый плоский валидатор выполнен отдельно."
+    ]
+  },
+  "limitations": [
+    "Предыдущий chapter_14/chapter_index.json не найден в предоставленных материалах и дереве KC на зафиксированном SHA; ID созданы впервые по схеме hammack:ch14:secN:ex:NN.",
+    "Код Learning System (lessons/kc_bank_discovery.py) не предоставлен; выполнена только структурная проверка контракта, не фактический импорт.",
+    "Кандидаты обозначают пробелы сопоставления: сверена карта data/skill-map-v2.json, постоянные ID для этих действий не присвоены. Категория и тема задач указаны по подтверждённой области math.sets / sets.topic.infinite.",
+    "Условия перенесены с нормализацией математических символов и переносов; общие инструкции A/B §14.1 включены в каждую задачу.",
+    "Авторские решения в конце учебника доступны для нечётных номеров (за исключением отдельных подсказок и неполных доказательств); решения изложены своими словами, дополняя пропущенные проверки. Авторские ссылки на подсказки не означают авторство полного доказательства.",
+    "§14.3 №9–10 содержат два последовательных требования без буквенной нумерации; оставлены цельными задачами, оба требования решены.",
+    "§14.4 №7: получение обратной инъекции из произвольной сюръекции использует выбор представителей; решение дано в обычной аксиоматике ZFC.",
+    "§14.2 №4, §14.3 №7: в дополненных доказательствах явно рассмотрена возможность конечного множества, а не только счётно бесконечного.",
+    "§14.2 №2: дополнительный метод использует теорему 14.8 из следующего раздела, не учитывался при назначении сложности.",
+    "§14.4 №2: дополнительный метод использует теорему 14.11 и потому допустим после завершения теории главы.",
+    "§14.2 №10: в оригинале пропущено слово is; оно не добавлено в условие. §14.4 №7: авторская подсказка содержит обозначение g⁻¹({x}) вместо g⁻¹({b}); в дополненном решении явно указан корректный прообраз.",
+    "KC check_book.py требует sources массивом, поэтому проверена лишь временная обратимая проекция; целевой sources остаётся словарём."
+  ],
+  "review_queue": [
+    {
+      "ref": "candidate:hammack:chapter_14:bijection",
+      "reason": "В зафиксированной карте не найден отдельный точный критерий; проверить возможность согласования с существующим общим навыком сравнения мощностей или дополнения карты.",
+      "candidate_ids": [
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "severity": "editorial",
+      "blocking": false
+    },
+    {
+      "ref": "candidate:hammack:chapter_14:countability",
+      "reason": "В зафиксированной карте не найден отдельный точный критерий; проверить возможность согласования с существующим общим навыком сравнения мощностей или дополнения карты.",
+      "candidate_ids": [
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "severity": "editorial",
+      "blocking": false
+    },
+    {
+      "ref": "candidate:hammack:chapter_14:enumeration",
+      "reason": "В зафиксированной карте не найден отдельный точный критерий; проверить возможность согласования с существующим общим навыком сравнения мощностей или дополнения карты.",
+      "candidate_ids": [
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "severity": "editorial",
+      "blocking": false
+    },
+    {
+      "ref": "candidate:hammack:chapter_14:diagonal",
+      "reason": "В зафиксированной карте не найден отдельный точный критерий; проверить возможность согласования с существующим общим навыком сравнения мощностей или дополнения карты.",
+      "candidate_ids": [
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "severity": "editorial",
+      "blocking": false
+    },
+    {
+      "ref": "candidate:hammack:chapter_14:countable_product",
+      "reason": "В зафиксированной карте не найден отдельный точный критерий; проверить возможность согласования с существующим общим навыком сравнения мощностей или дополнения карты.",
+      "candidate_ids": [
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "severity": "editorial",
+      "blocking": false
+    },
+    {
+      "ref": "candidate:hammack:chapter_14:countable_union",
+      "reason": "В зафиксированной карте не найден отдельный точный критерий; проверить возможность согласования с существующим общим навыком сравнения мощностей или дополнения карты.",
+      "candidate_ids": [
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "severity": "editorial",
+      "blocking": false
+    },
+    {
+      "ref": "candidate:hammack:chapter_14:subsets_countability",
+      "reason": "В зафиксированной карте не найден отдельный точный критерий; проверить возможность согласования с существующим общим навыком сравнения мощностей или дополнения карты.",
+      "candidate_ids": [
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "severity": "editorial",
+      "blocking": false
+    },
+    {
+      "ref": "candidate:hammack:chapter_14:cantor",
+      "reason": "В зафиксированной карте не найден отдельный точный критерий; проверить возможность согласования с существующим общим навыком сравнения мощностей или дополнения карты.",
+      "candidate_ids": [
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "severity": "editorial",
+      "blocking": false
+    },
+    {
+      "ref": "candidate:hammack:chapter_14:cbs",
+      "reason": "В зафиксированной карте не найден отдельный точный критерий; проверить возможность согласования с существующим общим навыком сравнения мощностей или дополнения карты.",
+      "candidate_ids": [
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "severity": "editorial",
+      "blocking": false
+    },
+    {
+      "ref": "candidate:hammack:chapter_14:cbs_proof",
+      "reason": "В зафиксированной карте не найден отдельный точный критерий; проверить возможность согласования с существующим общим навыком сравнения мощностей или дополнения карты.",
+      "candidate_ids": [
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "severity": "editorial",
+      "blocking": false
+    },
+    {
+      "ref": "candidate:hammack:chapter_14:continuum_encoding",
+      "reason": "В зафиксированной карте не найден отдельный точный критерий; проверить возможность согласования с существующим общим навыком сравнения мощностей или дополнения карты.",
+      "candidate_ids": [
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "severity": "editorial",
+      "blocking": false
+    },
+    {
+      "ref": "candidate:hammack:chapter_14:continuum_hypothesis",
+      "reason": "В зафиксированной карте не найден отдельный точный критерий; проверить возможность согласования с существующим общим навыком сравнения мощностей или дополнения карты.",
+      "candidate_ids": [
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "severity": "editorial",
+      "blocking": false
+    },
+    {
+      "ref": "candidate:hammack:chapter_14:induced_powerset",
+      "reason": "В зафиксированной карте не найден отдельный точный критерий; проверить возможность согласования с существующим общим навыком сравнения мощностей или дополнения карты.",
+      "candidate_ids": [
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "severity": "editorial",
+      "blocking": false
+    },
+    {
+      "ref": "candidate:hammack:chapter_14:partition",
+      "reason": "В зафиксированной карте не найден отдельный точный критерий; проверить возможность согласования с существующим общим навыком сравнения мощностей или дополнения карты.",
+      "candidate_ids": [
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "severity": "editorial",
+      "blocking": false
+    },
+    {
+      "ref": "candidate:hammack:chapter_14:finite_maps",
+      "reason": "В зафиксированной карте не найден отдельный точный критерий; проверить возможность согласования с существующим общим навыком сравнения мощностей или дополнения карты.",
+      "candidate_ids": [
+        "sets.infinite.inclusion_cardinality"
+      ],
+      "severity": "editorial",
+      "blocking": false
+    },
+    {
+      "ref": "hammack:ch14:sec4:ex:07",
+      "reason": "При использовании задачи вне стандартной ZFC оговорить выбор представителей из произвольного семейства непустых прообразов.",
+      "severity": "needs_caveat",
+      "blocking": false
+    },
+    {
+      "ref": "candidate:hammack:chapter_14:equivalence_of_cardinality",
+      "reason": "Точного отдельного критерия в карте не найдено; проверить соответствие при следующем ревью.",
+      "candidate_ids": [],
+      "severity": "editorial",
+      "blocking": false
+    },
+    {
+      "ref": "candidate:hammack:chapter_14:characteristic_functions",
+      "reason": "Точного отдельного критерия в карте не найдено; проверить соответствие при следующем ревью.",
+      "candidate_ids": [],
+      "severity": "editorial",
+      "blocking": false
+    },
+    {
+      "ref": "hammack:ch14:sec3:ex:01",
+      "reason": "Основной авторский метод использует выбор представителей; второй метод через перечисление образа не требует аксиомы выбора.",
+      "severity": "needs_caveat",
+      "blocking": false
+    }
+  ]
+}

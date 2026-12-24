@@ -1,0 +1,4218 @@
+{
+  "schema_version": 1,
+  "source_id": "hammack",
+  "chapter": 10,
+  "title": "Book of Proof",
+  "author": "Richard Hammack",
+  "edition": "3.4 (Third Edition, 2018)",
+  "chapter_title": "Mathematical Induction",
+  "language": "en",
+  "map_commit": "a6a8ee6a205d9f71598617bd0b7ff1bf47ea6710",
+  "sources": {
+    "hammack": {
+      "source_id": "hammack",
+      "title": "Book of Proof",
+      "author": "Richard Hammack",
+      "edition": "3.4 (Third Edition, 2018)",
+      "file": "Хаммак EN.pdf",
+      "role": [
+        "textbook",
+        "exercise_bank",
+        "author_solutions"
+      ],
+      "printed_pages": "180–197; solutions 334–344",
+      "pdf_pages": "192–209; solutions 346–356"
+    },
+    "kc": {
+      "source_id": "kc",
+      "title": "Knowledge Cartography",
+      "url": "https://olegkozik.github.io/knowledge_cartography/",
+      "map_url": "https://github.com/olegkozik/knowledge_cartography/blob/a6a8ee6a205d9f71598617bd0b7ff1bf47ea6710/data/skill-map-v2.json",
+      "role": [
+        "skill_map"
+      ]
+    }
+  },
+  "personal_extensions": {},
+  "skills": [
+    {
+      "id": "logic.induction.statement",
+      "title": "Формулировать индукционное утверждение",
+      "criterion": "Выбрать утверждение P(n), область индексов и корректный начальный индекс.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.induction",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §10.1, pp. 182–186",
+        "hammack: §10.2, pp. 187–190",
+        "hammack: Chapter 10, p. 195, #1",
+        "hammack: Chapter 10, p. 195, #2",
+        "hammack: Chapter 10, p. 195, #3",
+        "hammack: Chapter 10, p. 195, #4",
+        "hammack: Chapter 10, p. 195, #5",
+        "hammack: Chapter 10, p. 195, #6",
+        "hammack: Chapter 10, p. 195, #7",
+        "hammack: Chapter 10, p. 195, #8",
+        "hammack: Chapter 10, p. 195, #9",
+        "hammack: Chapter 10, p. 195, #10",
+        "hammack: Chapter 10, p. 195, #11",
+        "hammack: Chapter 10, p. 195, #12",
+        "hammack: Chapter 10, p. 195, #13",
+        "hammack: Chapter 10, p. 196, #14",
+        "hammack: Chapter 10, p. 196, #15",
+        "hammack: Chapter 10, p. 196, #16",
+        "hammack: Chapter 10, p. 196, #17",
+        "hammack: Chapter 10, p. 196, #18",
+        "hammack: Chapter 10, p. 196, #19",
+        "hammack: Chapter 10, p. 196, #20",
+        "hammack: Chapter 10, p. 196, #21",
+        "hammack: Chapter 10, p. 196, #22",
+        "hammack: Chapter 10, p. 196, #23",
+        "hammack: Chapter 10, p. 196, #24",
+        "hammack: Chapter 10, p. 196, #25",
+        "hammack: Chapter 10, p. 196, #26",
+        "hammack: Chapter 10, p. 196, #27",
+        "hammack: Chapter 10, p. 196, #28",
+        "hammack: Chapter 10, p. 196, #29",
+        "hammack: Chapter 10, p. 197, #30",
+        "hammack: Chapter 10, p. 197, #31",
+        "hammack: Chapter 10, p. 197, #32",
+        "hammack: Chapter 10, p. 197, #33",
+        "hammack: Chapter 10, p. 197, #34",
+        "hammack: Chapter 10, p. 197, #35",
+        "hammack: Chapter 10, p. 197, #36",
+        "hammack: Chapter 10, p. 197, #37",
+        "hammack: Chapter 10, p. 197, #38",
+        "hammack: Chapter 10, p. 197, #39",
+        "hammack: Chapter 10, p. 197, #41",
+        "hammack: Chapter 10, p. 197, #42",
+        "hammack: Chapter 10, p. 197, #43"
+      ]
+    },
+    {
+      "id": "logic.induction.base",
+      "title": "Доказывать базу индукции",
+      "criterion": "Проверить необходимые начальные случаи для выбранной схемы индукции.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.induction",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §10.1, pp. 182–186",
+        "hammack: §10.2, pp. 187–190",
+        "hammack: Chapter 10, p. 195, #1",
+        "hammack: Chapter 10, p. 195, #2",
+        "hammack: Chapter 10, p. 195, #3",
+        "hammack: Chapter 10, p. 195, #4",
+        "hammack: Chapter 10, p. 195, #5",
+        "hammack: Chapter 10, p. 195, #6",
+        "hammack: Chapter 10, p. 195, #7",
+        "hammack: Chapter 10, p. 195, #8",
+        "hammack: Chapter 10, p. 195, #9",
+        "hammack: Chapter 10, p. 195, #10",
+        "hammack: Chapter 10, p. 195, #11",
+        "hammack: Chapter 10, p. 195, #12",
+        "hammack: Chapter 10, p. 195, #13",
+        "hammack: Chapter 10, p. 196, #14",
+        "hammack: Chapter 10, p. 196, #15",
+        "hammack: Chapter 10, p. 196, #16",
+        "hammack: Chapter 10, p. 196, #17",
+        "hammack: Chapter 10, p. 196, #18",
+        "hammack: Chapter 10, p. 196, #19",
+        "hammack: Chapter 10, p. 196, #20",
+        "hammack: Chapter 10, p. 196, #21",
+        "hammack: Chapter 10, p. 196, #22",
+        "hammack: Chapter 10, p. 196, #23",
+        "hammack: Chapter 10, p. 196, #24",
+        "hammack: Chapter 10, p. 196, #25",
+        "hammack: Chapter 10, p. 196, #26",
+        "hammack: Chapter 10, p. 196, #27",
+        "hammack: Chapter 10, p. 196, #28",
+        "hammack: Chapter 10, p. 196, #29",
+        "hammack: Chapter 10, p. 197, #30",
+        "hammack: Chapter 10, p. 197, #31",
+        "hammack: Chapter 10, p. 197, #32",
+        "hammack: Chapter 10, p. 197, #33",
+        "hammack: Chapter 10, p. 197, #34",
+        "hammack: Chapter 10, p. 197, #35",
+        "hammack: Chapter 10, p. 197, #36",
+        "hammack: Chapter 10, p. 197, #37",
+        "hammack: Chapter 10, p. 197, #38",
+        "hammack: Chapter 10, p. 197, #39",
+        "hammack: Chapter 10, p. 197, #41",
+        "hammack: Chapter 10, p. 197, #42",
+        "hammack: Chapter 10, p. 197, #43"
+      ]
+    },
+    {
+      "id": "logic.induction.step",
+      "title": "Доказывать индукционный переход",
+      "criterion": "Для произвольного допустимого n вывести P(n+1) из P(n), не предполагая требуемое заключение.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.induction",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §10.1, pp. 182–186",
+        "hammack: Chapter 10, p. 195, #1",
+        "hammack: Chapter 10, p. 195, #2",
+        "hammack: Chapter 10, p. 195, #3",
+        "hammack: Chapter 10, p. 195, #4",
+        "hammack: Chapter 10, p. 195, #5",
+        "hammack: Chapter 10, p. 195, #6",
+        "hammack: Chapter 10, p. 195, #7",
+        "hammack: Chapter 10, p. 195, #8",
+        "hammack: Chapter 10, p. 195, #9",
+        "hammack: Chapter 10, p. 195, #10",
+        "hammack: Chapter 10, p. 195, #11",
+        "hammack: Chapter 10, p. 195, #12",
+        "hammack: Chapter 10, p. 195, #13",
+        "hammack: Chapter 10, p. 196, #14",
+        "hammack: Chapter 10, p. 196, #15",
+        "hammack: Chapter 10, p. 196, #16",
+        "hammack: Chapter 10, p. 196, #18",
+        "hammack: Chapter 10, p. 196, #19",
+        "hammack: Chapter 10, p. 196, #20",
+        "hammack: Chapter 10, p. 196, #21",
+        "hammack: Chapter 10, p. 196, #22",
+        "hammack: Chapter 10, p. 196, #23",
+        "hammack: Chapter 10, p. 196, #24",
+        "hammack: Chapter 10, p. 196, #25",
+        "hammack: Chapter 10, p. 196, #26",
+        "hammack: Chapter 10, p. 196, #27",
+        "hammack: Chapter 10, p. 196, #28",
+        "hammack: Chapter 10, p. 197, #31",
+        "hammack: Chapter 10, p. 197, #33",
+        "hammack: Chapter 10, p. 197, #34",
+        "hammack: Chapter 10, p. 197, #36",
+        "hammack: Chapter 10, p. 197, #37",
+        "hammack: Chapter 10, p. 197, #38",
+        "hammack: Chapter 10, p. 197, #39",
+        "hammack: Chapter 10, p. 197, #41",
+        "hammack: Chapter 10, p. 197, #43"
+      ]
+    },
+    {
+      "id": "algebra.sigma.sum_transformations",
+      "title": "Преобразовывать конечные суммы",
+      "criterion": "Менять индекс, выносить константы, разбивать конечные суммы.",
+      "discipline_id": "mathematics",
+      "category_id": "math.algebra",
+      "topic_id": "algebra.topic.sigma",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §10.1, pp. 182–186",
+        "hammack: Chapter 10, p. 195, #1",
+        "hammack: Chapter 10, p. 195, #2",
+        "hammack: Chapter 10, p. 195, #3",
+        "hammack: Chapter 10, p. 195, #4",
+        "hammack: Chapter 10, p. 195, #5",
+        "hammack: Chapter 10, p. 195, #6",
+        "hammack: Chapter 10, p. 195, #7",
+        "hammack: Chapter 10, p. 195, #8",
+        "hammack: Chapter 10, p. 196, #15",
+        "hammack: Chapter 10, p. 196, #19",
+        "hammack: Chapter 10, p. 196, #20",
+        "hammack: Chapter 10, p. 196, #21",
+        "hammack: Chapter 10, p. 196, #23",
+        "hammack: Chapter 10, p. 196, #24",
+        "hammack: Chapter 10, p. 196, #25",
+        "hammack: Chapter 10, p. 196, #29",
+        "hammack: Chapter 10, p. 197, #31",
+        "hammack: Chapter 10, p. 197, #34",
+        "hammack: Chapter 10, p. 197, #37",
+        "hammack: Chapter 10, p. 197, #38",
+        "hammack: Chapter 10, p. 197, #39",
+        "hammack: Chapter 10, p. 197, #41"
+      ]
+    },
+    {
+      "id": "arithmetic.modular.euclidean_algorithm_integer_problems",
+      "title": "Решать задачи на делимость целых выражений",
+      "criterion": "Обосновать требуемую делимость целочисленного выражения посредством разложения, остатков или свойств делимости; проверить применимость метода.",
+      "discipline_id": "mathematics",
+      "category_id": "math.arithmetic",
+      "topic_id": "arithmetic.topic.modular",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §10.1, pp. 182–186",
+        "hammack: Chapter 10, p. 195, #9",
+        "hammack: Chapter 10, p. 195, #10",
+        "hammack: Chapter 10, p. 195, #11",
+        "hammack: Chapter 10, p. 195, #12",
+        "hammack: Chapter 10, p. 195, #13",
+        "hammack: Chapter 10, p. 196, #14",
+        "hammack: Chapter 10, p. 197, #43"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_10:bound_sum_product",
+      "title": "Оценивать конечные суммы и произведения",
+      "criterion": "Выбрать почленную или блочную оценку с обоснованными знаками и получить требуемую границу.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §10.1, pp. 182–186",
+        "hammack: Chapter 10, p. 196, #16",
+        "hammack: Chapter 10, p. 196, #19",
+        "hammack: Chapter 10, p. 196, #21",
+        "hammack: Chapter 10, p. 196, #22"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_10:prime_product_divisor",
+      "title": "Применять лемму Евклида к произведению",
+      "criterion": "Обосновать, что простое p, делящее произведение конечного числа целых множителей, делит один из них.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Proposition 10.1, p. 186",
+        "hammack: Chapter 10, p. 196, #14"
+      ]
+    },
+    {
+      "id": "logic.induction.strong",
+      "title": "Применять сильную индукцию",
+      "criterion": "Вывести следующий случай из совокупности допустимых предыдущих случаев, обеспечив достаточную базу.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.induction",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §10.2, pp. 187–190",
+        "hammack: Chapter 10, p. 196, #17",
+        "hammack: Chapter 10, p. 196, #29",
+        "hammack: Chapter 10, p. 197, #30",
+        "hammack: Chapter 10, p. 197, #32",
+        "hammack: Chapter 10, p. 197, #35",
+        "hammack: Chapter 10, p. 197, #42"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_10:tree_edge_decomposition",
+      "title": "Разбивать дерево удалением ребра",
+      "criterion": "Обосновать, что удаление ребра связного ациклического графа даёт два меньших дерева, связать числа вершин и рёбер.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "hammack: §10.2, pp. 189–190"
+      ]
+    },
+    {
+      "id": "logic.well_ordering.counterexample",
+      "title": "Доказывать методом наименьшего контрпримера",
+      "criterion": "Предположить существование контрпримера, выбрать наименьший и показать невозможность его минимальности или существования.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.well_ordering",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "hammack: §10.3, p. 191"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_10:prime_factorization_theorem",
+      "title": "Доказывать основную теорему арифметики",
+      "criterion": "Доказать существование разложения на простые множители и его единственность с точностью до перестановки.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "hammack: §10.4, p. 192"
+      ]
+    },
+    {
+      "id": "logic.existence.uniqueness",
+      "title": "Доказывать единственность",
+      "criterion": "Показать, что любые два допустимых объекта с требуемыми свойствами совпадают, либо исключить все альтернативы.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.existence",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "hammack: §10.4, p. 192"
+      ]
+    },
+    {
+      "id": "logic.cases.partition",
+      "title": "Выделять случаи доказательства",
+      "criterion": "Построить исчерпывающий набор случаев и обосновать полноту разбиения области.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.cases",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "hammack: §10.4, p. 192"
+      ]
+    },
+    {
+      "id": "logic.cases.prove",
+      "title": "Доказывать по случаям",
+      "criterion": "Получить требуемое заключение в каждом допустимом случае и сделать общий вывод.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.cases",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "hammack: §10.4, p. 192"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_10:fibonacci_recurrence",
+      "title": "Применять рекурсию Фибоначчи",
+      "criterion": "Использовать F₁=F₂=1 и Fₙ₊₂=Fₙ₊₁+Fₙ для вывода тождеств, учитывая индексы.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §10.5, pp. 193–195",
+        "hammack: Chapter 10, p. 196, #25",
+        "hammack: Chapter 10, p. 196, #26",
+        "hammack: Chapter 10, p. 196, #27",
+        "hammack: Chapter 10, p. 196, #28",
+        "hammack: Chapter 10, p. 196, #29",
+        "hammack: Chapter 10, p. 197, #30",
+        "hammack: Chapter 10, p. 197, #32",
+        "hammack: Chapter 10, p. 197, #42"
+      ]
+    },
+    {
+      "id": "analysis.sequences.evaluate_terms",
+      "title": "Вычислять члены последовательности",
+      "criterion": "Получить заданные члены из правила и начальных данных",
+      "discipline_id": "mathematics",
+      "category_id": "math.analysis",
+      "topic_id": "analysis.topic.sequences",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "hammack: §10.5, pp. 193–195"
+      ]
+    },
+    {
+      "id": "analysis.sequences.representation",
+      "title": "Различать явное и рекуррентное задание последовательности",
+      "criterion": "Отличить формулу через индекс от правила через предыдущие члены; указать необходимые начальные данные и объяснить способ получения члена по каждому виду задания.",
+      "discipline_id": "mathematics",
+      "category_id": "math.analysis",
+      "topic_id": "analysis.topic.sequences",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "hammack: §10.5, pp. 193–195"
+      ]
+    },
+    {
+      "id": "analysis.sequences.geometric_progression",
+      "title": "Исследовать геометрическую прогрессию",
+      "criterion": "Вывести формулу члена из постоянного множителя",
+      "discipline_id": "mathematics",
+      "category_id": "math.analysis",
+      "topic_id": "analysis.topic.sequences",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "hammack: §10.5, p. 195"
+      ]
+    },
+    {
+      "id": "algebra.arith_progression.finite_sum",
+      "title": "Вычислять сумму арифметической прогрессии",
+      "criterion": "Выводить или применять формулу суммы, моделировать линейный рост.",
+      "discipline_id": "mathematics",
+      "category_id": "math.algebra",
+      "topic_id": "algebra.topic.arith_progression",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 10, p. 195, #1",
+        "hammack: Chapter 10, p. 195, #6",
+        "hammack: Chapter 10, p. 196, #20"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_10:telescoping",
+      "title": "Телескопировать конечную сумму",
+      "criterion": "Представить слагаемое как разность соседних выражений, сократить внутренние члены и получить границы.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 10, p. 195, #2",
+        "hammack: Chapter 10, p. 195, #4",
+        "hammack: Chapter 10, p. 195, #8",
+        "hammack: Chapter 10, p. 196, #15",
+        "hammack: Chapter 10, p. 196, #19",
+        "hammack: Chapter 10, p. 196, #25",
+        "hammack: Chapter 10, p. 197, #41"
+      ]
+    },
+    {
+      "id": "algebra.geom_progression.finite_sum",
+      "title": "Вычислять конечную сумму геометрической прогрессии",
+      "criterion": "Применять формулу суммы с учетом q=1.",
+      "discipline_id": "mathematics",
+      "category_id": "math.algebra",
+      "topic_id": "algebra.topic.geom_progression",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 10, p. 195, #5",
+        "hammack: Chapter 10, p. 195, #9",
+        "hammack: Chapter 10, p. 197, #34"
+      ]
+    },
+    {
+      "id": "arithmetic.modular.residue_arithmetic",
+      "title": "Вычислять остатки сумм, произведений и степеней",
+      "criterion": "Вычислять остатки сумм, произведений и степеней.",
+      "discipline_id": "mathematics",
+      "category_id": "math.arithmetic",
+      "topic_id": "arithmetic.topic.modular",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 10, p. 195, #10",
+        "hammack: Chapter 10, p. 195, #12",
+        "hammack: Chapter 10, p. 197, #36",
+        "hammack: Chapter 10, p. 197, #43"
+      ]
+    },
+    {
+      "id": "arithmetic.divisibility.parity_rules",
+      "title": "Применять свойства чётности целых чисел",
+      "criterion": "Определять чётность суммы, разности, произведения и степени с положительным целым показателем по чётности исходных целых чисел; обосновывать результат через представления 2k и 2k+1 (k целое), ранее доказанные правила или остатки по модулю 2.",
+      "discipline_id": "mathematics",
+      "category_id": "math.arithmetic",
+      "topic_id": "arithmetic.topic.divisibility",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 10, p. 195, #13",
+        "hammack: Chapter 10, p. 197, #35",
+        "hammack: Chapter 10, p. 197, #36",
+        "hammack: Chapter 10, p. 197, #42",
+        "hammack: Chapter 10, p. 197, #43"
+      ]
+    },
+    {
+      "id": "sets.identities.prove",
+      "title": "Доказывать тождества множеств",
+      "criterion": "Для произвольного элемента установить эквивалентность условий принадлежности или двойное включение.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.identities",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 10, p. 196, #17",
+        "hammack: Chapter 10, p. 196, #18"
+      ]
+    },
+    {
+      "id": "skill.comb.binomial.expansion.expand_binomial",
+      "title": "Строить биномиальное разложение и проверять крайние члены и знаки",
+      "criterion": "Строить биномиальное разложение и проверять крайние члены и знаки.",
+      "discipline_id": "mathematics",
+      "category_id": "math.combinatorics",
+      "topic_id": "topic.comb.binomial",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 10, p. 196, #23",
+        "hammack: Chapter 10, p. 197, #36"
+      ]
+    },
+    {
+      "id": "skill.comb.combinations.properties.apply_pascal_identity",
+      "title": "Преобразовывать или вычислять коэффициенты посредством тождества Паскаля с корректными индексами",
+      "criterion": "Преобразовывать или вычислять коэффициенты посредством тождества Паскаля с корректными индексами.",
+      "discipline_id": "mathematics",
+      "category_id": "math.combinatorics",
+      "topic_id": "topic.comb.combinations",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 10, p. 196, #23",
+        "hammack: Chapter 10, p. 196, #24",
+        "hammack: Chapter 10, p. 196, #29",
+        "hammack: Chapter 10, p. 197, #31",
+        "hammack: Chapter 10, p. 197, #35",
+        "hammack: Chapter 10, p. 197, #37",
+        "hammack: Chapter 10, p. 197, #38",
+        "hammack: Chapter 10, p. 197, #39",
+        "hammack: Chapter 10, p. 197, #41"
+      ]
+    },
+    {
+      "id": "skill.comb.binomial.binomial_sums.recognize_binomial_sum",
+      "title": "Распознавать сумму коэффициентов как значение биномиального разложения",
+      "criterion": "Распознавать сумму коэффициентов как значение биномиального разложения.",
+      "discipline_id": "mathematics",
+      "category_id": "math.combinatorics",
+      "topic_id": "topic.comb.binomial",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 10, p. 196, #24"
+      ]
+    },
+    {
+      "id": "skill.comb.combinations.properties.apply_marked_element_identity",
+      "title": "Применять kC(n,k)=nC(n−1,k−1) и согласованные варианты при подсчёте с выделенным элементом",
+      "criterion": "Применять kC(n,k)=nC(n−1,k−1) и согласованные варианты при подсчёте с выделенным элементом.",
+      "discipline_id": "mathematics",
+      "category_id": "math.combinatorics",
+      "topic_id": "topic.comb.combinations",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 10, p. 196, #24",
+        "hammack: Chapter 10, p. 197, #35"
+      ]
+    },
+    {
+      "id": "skill.comb.binomial.binomial_sums.compute_weighted_sum",
+      "title": "Преобразовывать взвешенную сумму коэффициентов с помощью подходящего тождества или производной полинома",
+      "criterion": "Преобразовывать взвешенную сумму коэффициентов с помощью подходящего тождества или производной полинома.",
+      "discipline_id": "mathematics",
+      "category_id": "math.combinatorics",
+      "topic_id": "topic.comb.binomial",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 10, p. 196, #24"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_10:pascal_diagonal",
+      "title": "Связывать диагонали треугольника Паскаля с рекурсией",
+      "criterion": "Записать суммы диагоналей с корректными индексами и вывести рекурсию Фибоначчи по формуле Паскаля.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 10, p. 196, #29"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_10:count_recurrence",
+      "title": "Строить рекурсию подсчёта",
+      "criterion": "Разбить объекты на непересекающиеся классы, установить начальные значения и рекуррентное соотношение.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 10, p. 196, #29",
+        "hammack: Chapter 10, p. 197, #32"
+      ]
+    },
+    {
+      "id": "skill.comb.rules.sum_rule.identify_disjoint_cases",
+      "title": "Выделять исчерпывающие непересекающиеся альтернативы по условию и объяснять отсутствие пересечений",
+      "criterion": "Выделять исчерпывающие непересекающиеся альтернативы по условию и объяснять отсутствие пересечений.",
+      "discipline_id": "mathematics",
+      "category_id": "math.combinatorics",
+      "topic_id": "topic.comb.rules",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 10, p. 196, #29"
+      ]
+    },
+    {
+      "id": "analysis.sequences.explicit_formula",
+      "title": "Получать и проверять явную формулу последовательности",
+      "criterion": "По заданному правилу и начальным данным вывести выражение для n-го элемента и обосновать его соответствие правилу; при конечном префиксе явно оговорить предполагаемое продолжение.",
+      "discipline_id": "mathematics",
+      "category_id": "math.analysis",
+      "topic_id": "analysis.topic.sequences",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 10, p. 197, #30"
+      ]
+    },
+    {
+      "id": "skill.comb.rules.sum_rule.sum_disjoint_case_counts",
+      "title": "Разбивать множество допустимых результатов на исчерпывающие непересекающиеся случаи, подсчитывать число результатов каждого случая и складывать их количества",
+      "criterion": "Разбивать множество допустимых результатов на исчерпывающие непересекающиеся случаи, подсчитывать число результатов каждого случая и складывать их количества.",
+      "discipline_id": "mathematics",
+      "category_id": "math.combinatorics",
+      "topic_id": "topic.comb.rules",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 10, p. 197, #31",
+        "hammack: Chapter 10, p. 197, #32"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_10:line_arrangement_regions",
+      "title": "Подсчитывать области разбиения плоскости прямыми",
+      "criterion": "Установить число новых областей при добавлении прямой в общем положении и вывести рекурсию.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 10, p. 197, #33"
+      ]
+    },
+    {
+      "id": "skill.comb.combinations.properties.relate_adjacent_coefficients",
+      "title": "Связывать соседние коэффициенты при фиксированном n посредством отношения (n−k)/(k+1)",
+      "criterion": "Связывать соседние коэффициенты при фиксированном n посредством отношения (n−k)/(k+1).",
+      "discipline_id": "mathematics",
+      "category_id": "math.combinatorics",
+      "topic_id": "topic.comb.combinations",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 10, p. 197, #36"
+      ]
+    },
+    {
+      "id": "skill.comb.binomial.binomial_sums.apply_vandermonde",
+      "title": "Применять свёртку Вандермонда, согласуя пределы суммирования и невозможные выборы",
+      "criterion": "Применять свёртку Вандермонда, согласуя пределы суммирования и невозможные выборы.",
+      "discipline_id": "mathematics",
+      "category_id": "math.combinatorics",
+      "topic_id": "topic.comb.binomial",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 10, p. 197, #38",
+        "hammack: Chapter 10, p. 197, #39",
+        "hammack: Chapter 10, p. 197, #40"
+      ]
+    },
+    {
+      "id": "skill.comb.combinations.properties.apply_binomial_symmetry",
+      "title": "Применять равенство C(n,k)=C(n,n−k) при подсчёте или сравнении биномиальных коэффициентов без повторного вычисления",
+      "criterion": "Применять равенство C(n,k)=C(n,n−k) при подсчёте или сравнении биномиальных коэффициентов без повторного вычисления.",
+      "discipline_id": "mathematics",
+      "category_id": "math.combinatorics",
+      "topic_id": "topic.comb.combinations",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 10, p. 197, #39",
+        "hammack: Chapter 10, p. 197, #40"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "exercise_id": "hammack:10:01",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "1",
+      "printed_page": 195,
+      "pdf_page": 207,
+      "source_ref": "hammack: Chapter 10, p. 195, #1",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "algebra.topic.sigma",
+        "algebra.topic.arith_progression"
+      ],
+      "statement": "Prove that 1 + 2 + 3 + 4 + ··· + n = (n²+n)/2 for every positive integer n.",
+      "answer": "1 + 2 + 3 + 4 + ··· + n = (n²+n)/2 for every positive integer n",
+      "answer_ref": "hammack: Solutions, Chapter 10, pp. 334–335, #1",
+      "solution": "For n=1 both sides are 1. Assume the equality for n=k≥1. Adding the next term gives k(k+1)/2+(k+1)=(k+1)(k+2)/2. This equals the claimed right-hand side at n=k+1. Therefore the equality holds by induction.",
+      "solution_ref": "hammack: Solutions, Chapter 10, pp. 334–335, #1",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "For n=1 both sides are 1. Assume the equality for n=k≥1. Adding the next term gives k(k+1)/2+(k+1)=(k+1)(k+2)/2. This equals the claimed right-hand side at n=k+1. Therefore the equality holds by induction.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions, Chapter 10, pp. 334–335, #1",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Сверены идея, база, переход и заключение с авторским решением; запись изложена в нормализованной нотации."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Попарное сложение",
+          "solution": "Write S=1+2+···+n and reverse the order. Adding the two equal sums term by term gives 2S=n(n+1), hence S=n(n+1)/2.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "algebra.arith_progression.finite_sum",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямой переход: отделить следующий член или подставить гипотезу; отдельной идеи не требуется (уровень 1, не 2).",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "algebra.sigma.sum_transformations",
+        "algebra.arith_progression.finite_sum"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:02",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "2",
+      "printed_page": 195,
+      "pdf_page": 207,
+      "source_ref": "hammack: Chapter 10, p. 195, #2",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "algebra.topic.sigma"
+      ],
+      "statement": "Prove that 1² + 2² + 3² + 4² + ··· + n² = n(n+1)(2n+1)/6 for every positive integer n.",
+      "answer": "1² + 2² + 3² + 4² + ··· + n² = n(n+1)(2n+1)/6 for every positive integer n",
+      "answer_ref": null,
+      "solution": "For n=1 both sides are 1. Assume the equality for n=k≥1. Adding the next term gives k(k+1)(2k+1)/6+(k+1)²=(k+1)(k+2)(2k+3)/6. This equals the claimed right-hand side at n=k+1. Therefore the equality holds by induction.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "For n=1 both sides are 1. Assume the equality for n=k≥1. Adding the next term gives k(k+1)(2k+1)/6+(k+1)²=(k+1)(k+2)(2k+3)/6. This equals the claimed right-hand side at n=k+1. Therefore the equality holds by induction.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Телескопическая сумма",
+          "solution": "Let f(n)=n(n+1)(2n+1)/6. Direct subtraction gives f(i)−f(i−1)=i² for i≥1, and f(0)=0. Summing these differences gives Σ(i=1..n) (i²)=f(n), as required.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_10:telescoping",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямой переход: отделить следующий член или подставить гипотезу; отдельной идеи не требуется (уровень 1, не 2).",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "algebra.sigma.sum_transformations",
+        "candidate:hammack:chapter_10:telescoping"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:03",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "3",
+      "printed_page": 195,
+      "pdf_page": 207,
+      "source_ref": "hammack: Chapter 10, p. 195, #3",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "algebra.topic.sigma"
+      ],
+      "statement": "Prove that 1³ + 2³ + 3³ + 4³ + ··· + n³ = n²(n+1)²/4 for every positive integer n.",
+      "answer": "1³ + 2³ + 3³ + 4³ + ··· + n³ = n²(n+1)²/4 for every positive integer n",
+      "answer_ref": "hammack: Solutions, Chapter 10, pp. 335, #3",
+      "solution": "For n=1 both sides are 1. Assume the equality for n=k≥1. Adding the next term gives k²(k+1)²/4+(k+1)³=(k+1)²[k²+4(k+1)]/4=(k+1)²(k+2)²/4. This equals the claimed right-hand side at n=k+1. Therefore the equality holds by induction.",
+      "solution_ref": "hammack: Solutions, Chapter 10, pp. 335, #3",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "For n=1 both sides are 1. Assume the equality for n=k≥1. Adding the next term gives k²(k+1)²/4+(k+1)³=(k+1)²[k²+4(k+1)]/4=(k+1)²(k+2)²/4. This equals the claimed right-hand side at n=k+1. Therefore the equality holds by induction.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions, Chapter 10, pp. 335, #3",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Сверены идея, база, переход и заключение с авторским решением; запись изложена в нормализованной нотации."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямой переход: отделить следующий член или подставить гипотезу; отдельной идеи не требуется (уровень 1, не 2).",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "algebra.sigma.sum_transformations"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:04",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "4",
+      "printed_page": 195,
+      "pdf_page": 207,
+      "source_ref": "hammack: Chapter 10, p. 195, #4",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "algebra.topic.sigma"
+      ],
+      "statement": "If n ∈ ℕ, then 1·2 + 2·3 + 3·4 + 4·5 + ··· + n(n+1) = n(n+1)(n+2)/3.",
+      "answer": "If n ∈ ℕ, then 1·2 + 2·3 + 3·4 + 4·5 + ··· + n(n+1) = n(n+1)(n+2)/3",
+      "answer_ref": null,
+      "solution": "For n=1 both sides are 2. Assume the equality for n=k≥1. Adding the next term gives k(k+1)(k+2)/3+(k+1)(k+2)=(k+1)(k+2)(k+3)/3. This equals the claimed right-hand side at n=k+1. Therefore the equality holds by induction.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "For n=1 both sides are 2. Assume the equality for n=k≥1. Adding the next term gives k(k+1)(k+2)/3+(k+1)(k+2)=(k+1)(k+2)(k+3)/3. This equals the claimed right-hand side at n=k+1. Therefore the equality holds by induction.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Телескопическая сумма",
+          "solution": "Let f(n)=n(n+1)(n+2)/3. Direct subtraction gives f(i)−f(i−1)=i(i+1) for i≥1, and f(0)=0. Summing these differences gives Σ(i=1..n) (i(i+1))=f(n), as required.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_10:telescoping",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямой переход: отделить следующий член или подставить гипотезу; отдельной идеи не требуется (уровень 1, не 2).",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "algebra.sigma.sum_transformations",
+        "candidate:hammack:chapter_10:telescoping"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:05",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "5",
+      "printed_page": 195,
+      "pdf_page": 207,
+      "source_ref": "hammack: Chapter 10, p. 195, #5",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "algebra.topic.sigma",
+        "algebra.topic.geom_progression"
+      ],
+      "statement": "If n ∈ ℕ, then 2¹ + 2² + 2³ + ··· + 2ⁿ = 2ⁿ⁺¹ − 2.",
+      "answer": "If n ∈ ℕ, then 2¹ + 2² + 2³ + ··· + 2ⁿ = 2ⁿ⁺¹ − 2",
+      "answer_ref": "hammack: Solutions, Chapter 10, pp. 336, #5",
+      "solution": "For n=1 both sides are 2. Assume the equality for n=k≥1. Adding the next term gives 2^(k+1)−2+2^(k+1)=2^(k+2)−2. This equals the claimed right-hand side at n=k+1. Therefore the equality holds by induction.",
+      "solution_ref": "hammack: Solutions, Chapter 10, pp. 336, #5",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "For n=1 both sides are 2. Assume the equality for n=k≥1. Adding the next term gives 2^(k+1)−2+2^(k+1)=2^(k+2)−2. This equals the claimed right-hand side at n=k+1. Therefore the equality holds by induction.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions, Chapter 10, pp. 336, #5",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Сверены идея, база, переход и заключение с авторским решением; запись изложена в нормализованной нотации."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Геометрическая прогрессия",
+          "solution": "Let S=2+2²+···+2ⁿ. Then 2S−S=2ⁿ⁺¹−2, by cancellation of the interior powers.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "algebra.geom_progression.finite_sum",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямой переход: отделить следующий член или подставить гипотезу; отдельной идеи не требуется (уровень 1, не 2).",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "algebra.sigma.sum_transformations",
+        "algebra.geom_progression.finite_sum"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:06",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "6",
+      "printed_page": 195,
+      "pdf_page": 207,
+      "source_ref": "hammack: Chapter 10, p. 195, #6",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "algebra.topic.sigma",
+        "algebra.topic.arith_progression"
+      ],
+      "statement": "Prove that Σ(i=1..n)(8i−5) = 4n²−n for every positive integer n.",
+      "answer": "Σ(i=1..n)(8i−5) = 4n²−n for every positive integer n",
+      "answer_ref": null,
+      "solution": "For n=1 both sides are 3. Assume the equality for n=k≥1. Adding the next term gives 4k²−k+8(k+1)−5=4k²+7k+3=4(k+1)²−(k+1). This equals the claimed right-hand side at n=k+1. Therefore the equality holds by induction.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "For n=1 both sides are 3. Assume the equality for n=k≥1. Adding the next term gives 4k²−k+8(k+1)−5=4k²+7k+3=4(k+1)²−(k+1). This equals the claimed right-hand side at n=k+1. Therefore the equality holds by induction.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Линейность суммы",
+          "solution": "Σ(8i−5)=8Σi−5n=8n(n+1)/2−5n=4n²−n.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "algebra.sigma.sum_transformations",
+            "algebra.arith_progression.finite_sum"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямой переход: отделить следующий член или подставить гипотезу; отдельной идеи не требуется (уровень 1, не 2).",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "algebra.sigma.sum_transformations",
+        "algebra.arith_progression.finite_sum"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:07",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "7",
+      "printed_page": 195,
+      "pdf_page": 207,
+      "source_ref": "hammack: Chapter 10, p. 195, #7",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "algebra.topic.sigma"
+      ],
+      "statement": "If n ∈ ℕ, then 1·3 + 2·4 + 3·5 + 4·6 + ··· + n(n+2) = n(n+1)(2n+7)/6.",
+      "answer": "If n ∈ ℕ, then 1·3 + 2·4 + 3·5 + 4·6 + ··· + n(n+2) = n(n+1)(2n+7)/6",
+      "answer_ref": "hammack: Solutions, Chapter 10, pp. 336, #7",
+      "solution": "For n=1 both sides are 3. Assume the equality for n=k≥1. Adding the next term gives k(k+1)(2k+7)/6+(k+1)(k+3)=(k+1)(2k²+13k+18)/6=(k+1)(k+2)(2k+9)/6. This equals the claimed right-hand side at n=k+1. Therefore the equality holds by induction.",
+      "solution_ref": "hammack: Solutions, Chapter 10, pp. 336, #7",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "For n=1 both sides are 3. Assume the equality for n=k≥1. Adding the next term gives k(k+1)(2k+7)/6+(k+1)(k+3)=(k+1)(2k²+13k+18)/6=(k+1)(k+2)(2k+9)/6. This equals the claimed right-hand side at n=k+1. Therefore the equality holds by induction.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions, Chapter 10, pp. 336, #7",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Сверены идея, база, переход и заключение с авторским решением; запись изложена в нормализованной нотации."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямой переход: отделить следующий член или подставить гипотезу; отдельной идеи не требуется (уровень 1, не 2).",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "algebra.sigma.sum_transformations"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:08",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "8",
+      "printed_page": 195,
+      "pdf_page": 207,
+      "source_ref": "hammack: Chapter 10, p. 195, #8",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "algebra.topic.sigma"
+      ],
+      "statement": "If n ∈ ℕ, then 1/2! + 2/3! + 3/4! + ··· + n/(n+1)! = 1−1/(n+1)!.",
+      "answer": "If n ∈ ℕ, then 1/2! + 2/3! + 3/4! + ··· + n/(n+1)! = 1−1/(n+1)!",
+      "answer_ref": null,
+      "solution": "For n=1 both sides are 1/2. Assume the equality for n=k≥1. Adding the next term gives 1−1/(k+1)!+(k+1)/(k+2)!=1−1/(k+2)!. This equals the claimed right-hand side at n=k+1. Therefore the equality holds by induction.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "For n=1 both sides are 1/2. Assume the equality for n=k≥1. Adding the next term gives 1−1/(k+1)!+(k+1)/(k+2)!=1−1/(k+2)!. This equals the claimed right-hand side at n=k+1. Therefore the equality holds by induction.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Телескопическая сумма",
+          "solution": "Since i/(i+1)!=1/i!−1/(i+1)!, summing from 1 to n cancels all interior terms and leaves 1/1!−1/(n+1)!.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_10:telescoping",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямой переход: отделить следующий член или подставить гипотезу; отдельной идеи не требуется (уровень 1, не 2).",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "algebra.sigma.sum_transformations",
+        "candidate:hammack:chapter_10:telescoping"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:09",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "9",
+      "printed_page": 195,
+      "pdf_page": 207,
+      "source_ref": "hammack: Chapter 10, p. 195, #9",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.arithmetic",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "arithmetic.topic.modular",
+        "algebra.topic.geom_progression"
+      ],
+      "statement": "Prove that 24 | (5^(2n)−1) for every integer n ≥ 0.",
+      "answer": "24 divides 5^(2n)−1 for all integers n≥0.",
+      "answer_ref": "hammack: Solutions, Chapter 10, pp. 337, #9",
+      "solution": "For n=0, 5⁰−1=0. Assume 5^(2k)−1=24a with a an integer. Then 5^(2(k+1))−1=25(24a+1)−1=24(25a+1). The integer factor verifies the inductive step.",
+      "solution_ref": "hammack: Solutions, Chapter 10, pp. 337, #9",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "For n=0, 5⁰−1=0. Assume 5^(2k)−1=24a with a an integer. Then 5^(2(k+1))−1=25(24a+1)−1=24(25a+1). The integer factor verifies the inductive step.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions, Chapter 10, pp. 337, #9",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "arithmetic.modular.euclidean_algorithm_integer_problems"
+          ],
+          "checks": [
+            "Сверены идея, база, переход и заключение с авторским решением; запись изложена в нормализованной нотации."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Разность степеней",
+          "solution": "For n≥1, 25ⁿ−1=(25−1)(1+25+···+25^(n−1)); n=0 gives zero.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "arithmetic.modular.euclidean_algorithm_integer_problems",
+            "algebra.geom_progression.finite_sum"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямой переход: отделить следующий член или подставить гипотезу; отдельной идеи не требуется (уровень 1, не 2).",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "arithmetic.modular.euclidean_algorithm_integer_problems",
+        "algebra.geom_progression.finite_sum"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:10",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "10",
+      "printed_page": 195,
+      "pdf_page": 207,
+      "source_ref": "hammack: Chapter 10, p. 195, #10",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "arithmetic.topic.modular"
+      ],
+      "statement": "Prove that 3 | (5^(2n)−1) for every integer n ≥ 0.",
+      "answer": "3 divides 5^(2n)−1 for all integers n≥0.",
+      "answer_ref": null,
+      "solution": "For n=0 the difference is zero. Assume 5^(2k)−1=3a. Then 5^(2(k+1))−1=25(3a+1)−1=3(25a+8), proving the claim by induction.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "For n=0 the difference is zero. Assume 5^(2k)−1=3a. Then 5^(2(k+1))−1=25(3a+1)−1=3(25a+8), proving the claim by induction.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "arithmetic.modular.euclidean_algorithm_integer_problems"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Остатки",
+          "solution": "25≡1 (mod 3), so 25ⁿ−1≡0 (mod 3), including n=0.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "arithmetic.modular.euclidean_algorithm_integer_problems",
+            "arithmetic.modular.residue_arithmetic"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямой переход: отделить следующий член или подставить гипотезу; отдельной идеи не требуется (уровень 1, не 2).",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "arithmetic.modular.euclidean_algorithm_integer_problems",
+        "arithmetic.modular.residue_arithmetic"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:11",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "11",
+      "printed_page": 195,
+      "pdf_page": 207,
+      "source_ref": "hammack: Chapter 10, p. 195, #11",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "arithmetic.topic.modular"
+      ],
+      "statement": "Prove that 3 | (n³+5n+6) for every integer n ≥ 0.",
+      "answer": "3 divides n³+5n+6 for all integers n≥0.",
+      "answer_ref": "hammack: Solutions, Chapter 10, pp. 337, #11",
+      "solution": "At n=0 the value is 6. If k³+5k+6=3a, then (k+1)³+5(k+1)+6=3a+3k²+3k+6=3(a+k²+k+2). Induction proves the claim.",
+      "solution_ref": "hammack: Solutions, Chapter 10, pp. 337, #11",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "At n=0 the value is 6. If k³+5k+6=3a, then (k+1)³+5(k+1)+6=3a+3k²+3k+6=3(a+k²+k+2). Induction proves the claim.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions, Chapter 10, pp. 337, #11",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "arithmetic.modular.euclidean_algorithm_integer_problems"
+          ],
+          "checks": [
+            "Сверены идея, база, переход и заключение с авторским решением; запись изложена в нормализованной нотации."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Разложение",
+          "solution": "n³+5n+6=(n−1)n(n+1)+6n+6. Among three consecutive integers one is a multiple of 3; every term on the right is divisible by 3.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "arithmetic.modular.euclidean_algorithm_integer_problems"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямой переход: отделить следующий член или подставить гипотезу; отдельной идеи не требуется (уровень 1, не 2).",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "arithmetic.modular.euclidean_algorithm_integer_problems"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:12",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "12",
+      "printed_page": 195,
+      "pdf_page": 207,
+      "source_ref": "hammack: Chapter 10, p. 195, #12",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "arithmetic.topic.modular"
+      ],
+      "statement": "Prove that 9 | (4^(3n)+8) for every integer n ≥ 0.",
+      "answer": "9 divides 4^(3n)+8 for all integers n≥0.",
+      "answer_ref": null,
+      "solution": "For n=0 the expression is 9. If 4^(3k)+8=9a, then 4^(3(k+1))+8=64(9a−8)+8=9(64a−56). Thus induction applies.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "For n=0 the expression is 9. If 4^(3k)+8=9a, then 4^(3(k+1))+8=64(9a−8)+8=9(64a−56). Thus induction applies.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "arithmetic.modular.euclidean_algorithm_integer_problems"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Остатки",
+          "solution": "Since 4³=64≡1 (mod 9), 4^(3n)+8≡1+8≡0 (mod 9).",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "arithmetic.modular.residue_arithmetic",
+            "arithmetic.modular.euclidean_algorithm_integer_problems"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямой переход: отделить следующий член или подставить гипотезу; отдельной идеи не требуется (уровень 1, не 2).",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "arithmetic.modular.euclidean_algorithm_integer_problems",
+        "arithmetic.modular.residue_arithmetic"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:13",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "13",
+      "printed_page": 195,
+      "pdf_page": 207,
+      "source_ref": "hammack: Chapter 10, p. 195, #13",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "arithmetic.topic.modular",
+        "arithmetic.topic.divisibility"
+      ],
+      "statement": "Prove that 6 | (n³−n) for every integer n ≥ 0.",
+      "answer": "6 divides n³−n for all integers n≥0.",
+      "answer_ref": "hammack: Solutions, Chapter 10, pp. 337–338, #13",
+      "solution": "At n=0 the difference is zero. Suppose k³−k=6a. Then (k+1)³−(k+1)=6a+3k(k+1). As consecutive integers have opposite parity, k(k+1)=2b for some integer b. Hence the expression is 6(a+b), completing the induction.",
+      "solution_ref": "hammack: Solutions, Chapter 10, pp. 337–338, #13",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "At n=0 the difference is zero. Suppose k³−k=6a. Then (k+1)³−(k+1)=6a+3k(k+1). As consecutive integers have opposite parity, k(k+1)=2b for some integer b. Hence the expression is 6(a+b), completing the induction.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions, Chapter 10, pp. 337–338, #13",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "arithmetic.modular.euclidean_algorithm_integer_problems",
+            "arithmetic.divisibility.parity_rules"
+          ],
+          "checks": [
+            "Сверены идея, база, переход и заключение с авторским решением; запись изложена в нормализованной нотации."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Три последовательных числа",
+          "solution": "n³−n=(n−1)n(n+1). One of these integers is divisible by 3 and at least one is even. Since 2 and 3 are coprime the product is divisible by 6.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "arithmetic.modular.euclidean_algorithm_integer_problems",
+            "arithmetic.divisibility.parity_rules"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямой переход: отделить следующий член или подставить гипотезу; отдельной идеи не требуется (уровень 1, не 2).",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "arithmetic.modular.euclidean_algorithm_integer_problems",
+        "arithmetic.divisibility.parity_rules"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:14",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "14",
+      "printed_page": 196,
+      "pdf_page": 208,
+      "source_ref": "hammack: Chapter 10, p. 196, #14",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "arithmetic.topic.modular"
+      ],
+      "statement": "Suppose a ∈ ℤ. Prove that 5 | 2ⁿa implies 5 | a for any n ∈ ℕ.",
+      "answer": "For every n≥1, 5|2ⁿa implies 5|a.",
+      "answer_ref": null,
+      "solution": "For n=1, if 5|2a then 5|a since 5 is prime and 5 does not divide 2. Assume for any integer a that 5|2^k a implies 5|a. If 5|2^(k+1)a, apply the base case to 2^k a to obtain 5|2^k a and then the hypothesis to obtain 5|a.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "For n=1, if 5|2a then 5|a since 5 is prime and 5 does not divide 2. Assume for any integer a that 5|2^k a implies 5|a. If 5|2^(k+1)a, apply the base case to 2^k a to obtain 5|2^k a and then the hypothesis to obtain 5|a.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "candidate:hammack:chapter_10:prime_product_divisor"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Лемма Евклида",
+          "solution": "Since 5 is prime and does not divide 2, it divides none of the n factors 2. If it divides their product with a, Proposition 10.1 forces 5|a.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_10:prime_product_divisor",
+            "arithmetic.modular.euclidean_algorithm_integer_problems"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Нужно сформулировать импликацию с произвольным a и сократить множитель 2, а не просто вычислить переход.",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "candidate:hammack:chapter_10:prime_product_divisor",
+        "arithmetic.modular.euclidean_algorithm_integer_problems"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:15",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "15",
+      "printed_page": 196,
+      "pdf_page": 208,
+      "source_ref": "hammack: Chapter 10, p. 196, #15",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "algebra.topic.sigma"
+      ],
+      "statement": "If n ∈ ℕ, then 1/(1·2) + 1/(2·3) + 1/(3·4) + 1/(4·5) + ··· + 1/[n(n+1)] = 1−1/(n+1).",
+      "answer": "If n ∈ ℕ, then 1/(1·2) + 1/(2·3) + 1/(3·4) + 1/(4·5) + ··· + 1/[n(n+1)] = 1−1/(n+1)",
+      "answer_ref": "hammack: Solutions, Chapter 10, pp. 338, #15",
+      "solution": "For n=1 both sides are 1/2. Assume the equality for n=k≥1. Adding the next term gives 1−1/(k+1)+1/[(k+1)(k+2)]=1−1/(k+2). This equals the claimed right-hand side at n=k+1. Therefore the equality holds by induction.",
+      "solution_ref": "hammack: Solutions, Chapter 10, pp. 338, #15",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "For n=1 both sides are 1/2. Assume the equality for n=k≥1. Adding the next term gives 1−1/(k+1)+1/[(k+1)(k+2)]=1−1/(k+2). This equals the claimed right-hand side at n=k+1. Therefore the equality holds by induction.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions, Chapter 10, pp. 338, #15",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Сверены идея, база, переход и заключение с авторским решением; запись изложена в нормализованной нотации."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Телескопическая сумма",
+          "solution": "Use 1/[i(i+1)]=1/i−1/(i+1). Summing from i=1 to n leaves 1−1/(n+1).",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_10:telescoping",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямой переход: отделить следующий член или подставить гипотезу; отдельной идеи не требуется (уровень 1, не 2).",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "algebra.sigma.sum_transformations",
+        "candidate:hammack:chapter_10:telescoping"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:16",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "16",
+      "printed_page": 196,
+      "pdf_page": 208,
+      "source_ref": "hammack: Chapter 10, p. 196, #16",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic"
+      ],
+      "topics": [
+        "logic.topic.induction"
+      ],
+      "statement": "Prove that 2ⁿ+1 ≤ 3ⁿ for every positive integer n.",
+      "answer": "2ⁿ+1≤3ⁿ for n≥1.",
+      "answer_ref": null,
+      "solution": "At n=1 both sides equal 3. Suppose 2^k+1≤3^k. Then 2^(k+1)+1=2·2^k+1≤2(2^k+1)≤2·3^k≤3^(k+1). Induction completes the proof.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "At n=1 both sides equal 3. Suppose 2^k+1≤3^k. Then 2^(k+1)+1=2·2^k+1≤2(2^k+1)≤2·3^k≤3^(k+1). Induction completes the proof.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "candidate:hammack:chapter_10:bound_sum_product"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямой переход: отделить следующий член или подставить гипотезу; отдельной идеи не требуется (уровень 1, не 2).",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "candidate:hammack:chapter_10:bound_sum_product"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:17",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "17",
+      "printed_page": 196,
+      "pdf_page": 208,
+      "source_ref": "hammack: Chapter 10, p. 196, #17",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.sets"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "sets.topic.identities"
+      ],
+      "statement": "Suppose A₁, A₂, …, Aₙ are sets in some universal set U, and n ≥ 2. Prove that overline(A₁∩A₂∩···∩Aₙ) = overline(A₁)∪overline(A₂)∪···∪overline(Aₙ).",
+      "answer": "The complement of the intersection equals the union of the complements.",
+      "answer_ref": "hammack: Solutions, Chapter 10, pp. 339, #17",
+      "solution": "For any x∈U, x∉A∩B iff x∉A or x∉B; thus the two-set identity holds. Assume it for all collections of between two and k sets. Put B=A_k∩A_(k+1), apply the hypothesis to A₁,…,A_(k−1),B, and replace B^c by A_k^c∪A_(k+1)^c using the base case. This gives the identity for k+1 sets.",
+      "solution_ref": "hammack: Solutions, Chapter 10, pp. 339, #17",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Сильная индукция",
+          "solution": "For any x∈U, x∉A∩B iff x∉A or x∉B; thus the two-set identity holds. Assume it for all collections of between two and k sets. Put B=A_k∩A_(k+1), apply the hypothesis to A₁,…,A_(k−1),B, and replace B^c by A_k^c∪A_(k+1)^c using the base case. This gives the identity for k+1 sets.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions, Chapter 10, pp. 339, #17",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.strong",
+            "sets.identities.prove"
+          ],
+          "checks": [
+            "Сверены идея, база, переход и заключение с авторским решением; запись изложена в нормализованной нотации."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Поэлементное доказательство",
+          "solution": "For every x∈U, x is outside the intersection iff at least one A_i fails to contain x, iff x belongs to the union of the complements. Both sides are subsets of U, so they are equal.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.identities.prove"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Нужно доказать базу через принадлежность и сгруппировать множества для перехода.",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.strong",
+        "sets.identities.prove"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:18",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "18",
+      "printed_page": 196,
+      "pdf_page": 208,
+      "source_ref": "hammack: Chapter 10, p. 196, #18",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.sets"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "sets.topic.identities"
+      ],
+      "statement": "Suppose A₁, A₂, …, Aₙ are sets in some universal set U, and n ≥ 2. Prove that overline(A₁∪A₂∪···∪Aₙ) = overline(A₁)∩overline(A₂)∩···∩overline(Aₙ).",
+      "answer": "The complement of the union equals the intersection of the complements.",
+      "answer_ref": null,
+      "solution": "For two sets, x is outside A∪B iff x is outside both A and B. Assume the assertion for k sets. Group A₁,…,A_(k−1), (A_k∪A_(k+1)), apply the hypothesis, then apply the two-set identity to the last group. This proves the assertion for k+1 sets.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "For two sets, x is outside A∪B iff x is outside both A and B. Assume the assertion for k sets. Group A₁,…,A_(k−1), (A_k∪A_(k+1)), apply the hypothesis, then apply the two-set identity to the last group. This proves the assertion for k+1 sets.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "sets.identities.prove"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Поэлементное доказательство",
+          "solution": "For x∈U, x∉⋃A_i iff for every i, x∉A_i, iff x∈⋂A_i^c. Both sides lie in U; hence equality.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.identities.prove"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Нужны поэлементная база и группировка объединений.",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "sets.identities.prove"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:19",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "19",
+      "printed_page": 196,
+      "pdf_page": 208,
+      "source_ref": "hammack: Chapter 10, p. 196, #19",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "algebra.topic.sigma"
+      ],
+      "statement": "Prove that 1/1 + 1/4 + 1/9 + ··· + 1/n² ≤ 2−1/n for every n ∈ ℕ.",
+      "answer": "Σ(i=1..n)1/i²≤2−1/n.",
+      "answer_ref": "hammack: Solutions, Chapter 10, pp. 339, #19",
+      "solution": "At n=1 both sides equal 1. Assume Σ(i=1..k)1/i²≤2−1/k. Because 1/(k+1)²≤1/[k(k+1)], adding the next term gives a sum ≤2−1/k+1/[k(k+1)]=2−1/(k+1). Induction proves the claim.",
+      "solution_ref": "hammack: Solutions, Chapter 10, pp. 339, #19",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "At n=1 both sides equal 1. Assume Σ(i=1..k)1/i²≤2−1/k. Because 1/(k+1)²≤1/[k(k+1)], adding the next term gives a sum ≤2−1/k+1/[k(k+1)]=2−1/(k+1). Induction proves the claim.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions, Chapter 10, pp. 339, #19",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "candidate:hammack:chapter_10:bound_sum_product"
+          ],
+          "checks": [
+            "Сверены идея, база, переход и заключение с авторским решением; запись изложена в нормализованной нотации."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Телескопическая мажоранта",
+          "solution": "For i≥2, 1/i²≤1/[i(i−1)]=1/(i−1)−1/i. Summing and adding the initial 1 yields at most 2−1/n.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_10:bound_sum_product",
+            "candidate:hammack:chapter_10:telescoping",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Для перехода требуется подобрать оценку нового слагаемого.",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "candidate:hammack:chapter_10:bound_sum_product",
+        "candidate:hammack:chapter_10:telescoping",
+        "algebra.sigma.sum_transformations"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:20",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "20",
+      "printed_page": 196,
+      "pdf_page": 208,
+      "source_ref": "hammack: Chapter 10, p. 196, #20",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "algebra.topic.arith_progression",
+        "algebra.topic.sigma"
+      ],
+      "statement": "Prove that (1+2+3+···+n)² = 1³+2³+3³+···+n³ for every n ∈ ℕ.",
+      "answer": "(1+2+3+···+n)² = 1³+2³+3³+···+n³ for every n ∈ ℕ",
+      "answer_ref": null,
+      "solution": "At n=1 both sides are 1. Write S_k=1+···+k=k(k+1)/2 by Exercise 1. Suppose S_k²=Σ(i=1..k)i³. Then S_(k+1)²−S_k²=2(k+1)S_k+(k+1)²=(k+1)²(k+1)=(k+1)³. Hence the asserted identity persists at k+1.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "At n=1 both sides are 1. Write S_k=1+···+k=k(k+1)/2 by Exercise 1. Suppose S_k²=Σ(i=1..k)i³. Then S_(k+1)²−S_k²=2(k+1)S_k+(k+1)²=(k+1)²(k+1)=(k+1)³. Hence the asserted identity persists at k+1.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "algebra.arith_progression.finite_sum"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Сравнение двух формул",
+          "solution": "By Exercises 1 and 3, the squared linear sum and the cubic sum both equal n²(n+1)²/4.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "algebra.arith_progression.finite_sum",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Переход требует раскрыть квадрат и воспользоваться суммой арифметической прогрессии.",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "algebra.arith_progression.finite_sum",
+        "algebra.sigma.sum_transformations"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:21",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "21",
+      "printed_page": 196,
+      "pdf_page": 208,
+      "source_ref": "hammack: Chapter 10, p. 196, #21",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "algebra.topic.sigma"
+      ],
+      "statement": "If n ∈ ℕ, then 1/1 + 1/2 + 1/3 + 1/4 + 1/5 + ··· + 1/(2ⁿ−1) + 1/2ⁿ ≥ 1+n/2. (Note: This problem asserts that the sum of the first 2ⁿ terms of the harmonic series is at least 1+n/2. It thus implies that the harmonic series diverges.)",
+      "answer": "H_(2^n)≥1+n/2; consequently the harmonic series diverges.",
+      "answer_ref": "hammack: Solutions, Chapter 10, pp. 339, #21",
+      "solution": "For n=1 the sum is 3/2. Assume H_(2^k)≥1+k/2. The next block has 2^k terms, all at least 1/2^(k+1), so H_(2^(k+1))≥H_(2^k)+1/2≥1+(k+1)/2. Induction proves the bound.",
+      "solution_ref": "hammack: Solutions, Chapter 10, pp. 339, #21",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "For n=1 the sum is 3/2. Assume H_(2^k)≥1+k/2. The next block has 2^k terms, all at least 1/2^(k+1), so H_(2^(k+1))≥H_(2^k)+1/2≥1+(k+1)/2. Induction proves the bound.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions, Chapter 10, pp. 339, #21",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "candidate:hammack:chapter_10:bound_sum_product",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Сверены идея, база, переход и заключение с авторским решением; запись изложена в нормализованной нотации."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Нужно перейти между степенями двойки и оценить целый блок слагаемых.",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "candidate:hammack:chapter_10:bound_sum_product",
+        "algebra.sigma.sum_transformations"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:22",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "22",
+      "printed_page": 196,
+      "pdf_page": 208,
+      "source_ref": "hammack: Chapter 10, p. 196, #22",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic"
+      ],
+      "topics": [
+        "logic.topic.induction"
+      ],
+      "statement": "If n ∈ ℕ, then (1−1/2)(1−1/4)(1−1/8)(1−1/16)···(1−1/2ⁿ) ≥ 1/4+1/2^(n+1).",
+      "answer": "The product is at least 1/4+2^(−n−1).",
+      "answer_ref": null,
+      "solution": "At n=1 both sides are 1/2. Assume P_k≥1/4+2^(−k−1). Multiply by the positive 1−2^(−k−1). With t=2^(−k−1)≤1/4, the resulting lower bound is (1/4+t)(1−t)=1/4+t/2+t(1/4−t)≥1/4+t/2=1/4+2^(−k−2). This proves the result.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "At n=1 both sides are 1/2. Assume P_k≥1/4+2^(−k−1). Multiply by the positive 1−2^(−k−1). With t=2^(−k−1)≤1/4, the resulting lower bound is (1/4+t)(1−t)=1/4+t/2+t(1/4−t)≥1/4+t/2=1/4+2^(−k−2). This proves the result.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "candidate:hammack:chapter_10:bound_sum_product"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Требуется контролировать знак множителя и остаточный член t(1/4−t).",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "candidate:hammack:chapter_10:bound_sum_product"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:23",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "23",
+      "printed_page": 196,
+      "pdf_page": 208,
+      "source_ref": "hammack: Chapter 10, p. 196, #23",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.combinatorics",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "topic.comb.binomial",
+        "topic.comb.combinations",
+        "algebra.topic.sigma"
+      ],
+      "statement": "Use mathematical induction to prove the binomial theorem (Theorem 3.1 on page 92). You may find that you need Equation (3.3) on page 90.",
+      "answer": "(x+y)^n = Σ(j=0..n) C(n,j)x^(n−j)y^j for every nonnegative integer n.",
+      "answer_ref": null,
+      "solution": "Write C(n,j)=0 for j<0 or j>n. The theorem is (x+y)^n=Σ(j=0..n) C(n,j)x^(n−j)y^j for each nonnegative integer n. At n=0 both sides are 1 (the constant polynomial). Assume the formula for k≥0. Multiplication by x+y and reindexing shows that the coefficient of x^(k+1−j)y^j is C(k,j)+C(k,j−1)=C(k+1,j), including the endpoints. Hence the expansion holds for k+1, completing induction.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "Write C(n,j)=0 for j<0 or j>n. The theorem is (x+y)^n=Σ(j=0..n) C(n,j)x^(n−j)y^j for each nonnegative integer n. At n=0 both sides are 1 (the constant polynomial). Assume the formula for k≥0. Multiplication by x+y and reindexing shows that the coefficient of x^(k+1−j)y^j is C(k,j)+C(k,j−1)=C(k+1,j), including the endpoints. Hence the expansion holds for k+1, completing induction.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "skill.comb.binomial.expansion.expand_binomial",
+            "skill.comb.combinations.properties.apply_pascal_identity",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Нужно согласовать два ряда коэффициентов при умножении, включая крайние члены.",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "skill.comb.binomial.expansion.expand_binomial",
+        "skill.comb.combinations.properties.apply_pascal_identity",
+        "algebra.sigma.sum_transformations"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample.",
+      "related_source_refs": [
+        "hammack: Theorem 3.1, p. 92",
+        "hammack: Equation (3.3), p. 90"
+      ]
+    },
+    {
+      "exercise_id": "hammack:10:24",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "24",
+      "printed_page": 196,
+      "pdf_page": 208,
+      "source_ref": "hammack: Chapter 10, p. 196, #24",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.combinatorics",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "topic.comb.combinations",
+        "algebra.topic.sigma",
+        "topic.comb.binomial"
+      ],
+      "statement": "Prove that Σ(k=1..n) k C(n,k) = n2^(n−1) for each natural number n.",
+      "answer": "Σ(k=1..n)kC(n,k)=n2^(n−1).",
+      "answer_ref": null,
+      "solution": "For n=1 both sides equal 1. Assume S_n=n2^(n−1). By Pascal’s formula S_(n+1)=Σ(k=1..n+1) k[C(n,k)+C(n,k−1)]=S_n+Σ(j=0..n)(j+1)C(n,j)=2S_n+2^n=(n+1)2^n. Here the unweighted sum is 2^n by the binomial theorem. Induction completes the proof.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "For n=1 both sides equal 1. Assume S_n=n2^(n−1). By Pascal’s formula S_(n+1)=Σ(k=1..n+1) k[C(n,k)+C(n,k−1)]=S_n+Σ(j=0..n)(j+1)C(n,j)=2S_n+2^n=(n+1)2^n. Here the unweighted sum is 2^n by the binomial theorem. Induction completes the proof.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "skill.comb.combinations.properties.apply_pascal_identity",
+            "algebra.sigma.sum_transformations",
+            "skill.comb.binomial.binomial_sums.recognize_binomial_sum"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Выделенный элемент",
+          "solution": "For 1≤k≤n, kC(n,k)=nC(n−1,k−1). Hence ΣkC(n,k)=nΣ(j=0..n−1)C(n−1,j)=n2^(n−1).",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "skill.comb.combinations.properties.apply_marked_element_identity",
+            "skill.comb.binomial.binomial_sums.compute_weighted_sum",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Нужно переиндексировать взвешенную сумму и применить сумму коэффициентов.",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "skill.comb.combinations.properties.apply_pascal_identity",
+        "algebra.sigma.sum_transformations",
+        "skill.comb.binomial.binomial_sums.recognize_binomial_sum",
+        "skill.comb.combinations.properties.apply_marked_element_identity",
+        "skill.comb.binomial.binomial_sums.compute_weighted_sum"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:25",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "25",
+      "printed_page": 196,
+      "pdf_page": 208,
+      "source_ref": "hammack: Chapter 10, p. 196, #25",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "algebra.topic.sigma"
+      ],
+      "statement": "Concerning the Fibonacci sequence, prove that F₁+F₂+F₃+F₄+···+Fₙ = Fₙ₊₂−1.",
+      "answer": "Concerning the Fibonacci sequence, prove that F₁+F₂+F₃+F₄+···+Fₙ = Fₙ₊₂−1",
+      "answer_ref": "hammack: Solutions, Chapter 10, pp. 340, #25",
+      "solution": "At n=1, F₁=F₃−1=1. Assume Σ(i=1..k)F_i=F_(k+2)−1. Adding F_(k+1) gives F_(k+2)+F_(k+1)−1=F_(k+3)−1 by the Fibonacci recurrence, proving the next case.",
+      "solution_ref": "hammack: Solutions, Chapter 10, pp. 340, #25",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "At n=1, F₁=F₃−1=1. Assume Σ(i=1..k)F_i=F_(k+2)−1. Adding F_(k+1) gives F_(k+2)+F_(k+1)−1=F_(k+3)−1 by the Fibonacci recurrence, proving the next case.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions, Chapter 10, pp. 340, #25",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "candidate:hammack:chapter_10:fibonacci_recurrence"
+          ],
+          "checks": [
+            "Сверены идея, база, переход и заключение с авторским решением; запись изложена в нормализованной нотации."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Телескопирование рекурсии",
+          "solution": "F_i=F_(i+2)−F_(i+1). Summation gives F_(n+2)−F₂=F_(n+2)−1.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "candidate:hammack:chapter_10:fibonacci_recurrence",
+            "candidate:hammack:chapter_10:telescoping",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямой переход: отделить следующий член или подставить гипотезу; отдельной идеи не требуется (уровень 1, не 2).",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "candidate:hammack:chapter_10:fibonacci_recurrence",
+        "candidate:hammack:chapter_10:telescoping",
+        "algebra.sigma.sum_transformations"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:26",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "26",
+      "printed_page": 196,
+      "pdf_page": 208,
+      "source_ref": "hammack: Chapter 10, p. 196, #26",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic"
+      ],
+      "topics": [
+        "logic.topic.induction"
+      ],
+      "statement": "Concerning the Fibonacci sequence, prove that Σ(k=1..n) Fₖ² = FₙFₙ₊₁.",
+      "answer": "Concerning the Fibonacci sequence, prove that Σ(k=1..n) Fₖ² = FₙFₙ₊₁",
+      "answer_ref": null,
+      "solution": "For n=1, F₁²=F₁F₂=1. Assume the assertion at k. Then Σ(i=1..k+1)F_i²=F_kF_(k+1)+F_(k+1)²=F_(k+1)[F_k+F_(k+1)]=F_(k+1)F_(k+2). Induction proves the identity.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "For n=1, F₁²=F₁F₂=1. Assume the assertion at k. Then Σ(i=1..k+1)F_i²=F_kF_(k+1)+F_(k+1)²=F_(k+1)[F_k+F_(k+1)]=F_(k+1)F_(k+2). Induction proves the identity.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "candidate:hammack:chapter_10:fibonacci_recurrence"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямой переход: отделить следующий член или подставить гипотезу; отдельной идеи не требуется (уровень 1, не 2).",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "candidate:hammack:chapter_10:fibonacci_recurrence"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:27",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "27",
+      "printed_page": 196,
+      "pdf_page": 208,
+      "source_ref": "hammack: Chapter 10, p. 196, #27",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic"
+      ],
+      "topics": [
+        "logic.topic.induction"
+      ],
+      "statement": "Concerning the Fibonacci sequence, prove that F₁+F₃+F₅+F₇+···+F₂ₙ₋₁ = F₂ₙ.",
+      "answer": "Concerning the Fibonacci sequence, prove that F₁+F₃+F₅+F₇+···+F₂ₙ₋₁ = F₂ₙ",
+      "answer_ref": "hammack: Solutions, Chapter 10, pp. 340, #27",
+      "solution": "At n=1 the assertion is F₁=F₂=1. Suppose the sum through F_(2k−1) equals F_(2k). Adding F_(2k+1) gives F_(2k)+F_(2k+1)=F_(2k+2), establishing the next case.",
+      "solution_ref": "hammack: Solutions, Chapter 10, pp. 340, #27",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "At n=1 the assertion is F₁=F₂=1. Suppose the sum through F_(2k−1) equals F_(2k). Adding F_(2k+1) gives F_(2k)+F_(2k+1)=F_(2k+2), establishing the next case.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions, Chapter 10, pp. 340, #27",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "candidate:hammack:chapter_10:fibonacci_recurrence"
+          ],
+          "checks": [
+            "Сверены идея, база, переход и заключение с авторским решением; запись изложена в нормализованной нотации."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямой переход: отделить следующий член или подставить гипотезу; отдельной идеи не требуется (уровень 1, не 2).",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "candidate:hammack:chapter_10:fibonacci_recurrence"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:28",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "28",
+      "printed_page": 196,
+      "pdf_page": 208,
+      "source_ref": "hammack: Chapter 10, p. 196, #28",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic"
+      ],
+      "topics": [
+        "logic.topic.induction"
+      ],
+      "statement": "Concerning the Fibonacci sequence, prove that F₂+F₄+F₆+F₈+···+F₂ₙ = F₂ₙ₊₁−1.",
+      "answer": "Concerning the Fibonacci sequence, prove that F₂+F₄+F₆+F₈+···+F₂ₙ = F₂ₙ₊₁−1",
+      "answer_ref": null,
+      "solution": "At n=1, F₂=F₃−1=1. Assume the equality for k. Adding F_(2k+2) to the sum gives F_(2k+1)−1+F_(2k+2)=F_(2k+3)−1, proving the next case by induction.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "At n=1, F₂=F₃−1=1. Assume the equality for k. Adding F_(2k+2) to the sum gives F_(2k+1)−1+F_(2k+2)=F_(2k+3)−1, proving the next case by induction.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "candidate:hammack:chapter_10:fibonacci_recurrence"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямой переход: отделить следующий член или подставить гипотезу; отдельной идеи не требуется (уровень 1, не 2).",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "candidate:hammack:chapter_10:fibonacci_recurrence"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:29",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "29",
+      "printed_page": 196,
+      "pdf_page": 208,
+      "source_ref": "hammack: Chapter 10, p. 196, #29",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.combinatorics",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "topic.comb.combinations",
+        "algebra.topic.sigma",
+        "topic.comb.rules"
+      ],
+      "statement": "The indicated diagonals of Pascal’s triangle sum to Fibonacci numbers. Prove that this pattern continues forever. [Diagram: see p. 196, PDF p. 208. The triangle has rows 0 through 8, with shallow diagonals directed towards the right; the indicated diagonal sums are 1, 1, 2, 3, 5, 8, 13, 21, 34.]",
+      "answer": "The diagonal with sum D_n=Σ(j=0..floor(n/2))C(n−j,j) has D_n=F_(n+1) for n≥0.",
+      "answer_ref": "hammack: Solutions, Chapter 10, pp. 341, #29",
+      "solution": "Let D_n=Σ(j=0..floor(n/2))C(n−j,j). The diagram shows D_n=F_(n+1). D₀=D₁=1. For n≥2 use Pascal’s identity C(n−j,j)=C(n−j−1,j)+C(n−j−1,j−1). Summing the first terms gives D_(n−1) (an out-of-range final coefficient, if present, is zero); reindexing j−1 in the second gives D_(n−2). Thus D_n=D_(n−1)+D_(n−2)=F_n+F_(n−1)=F_(n+1) by strong induction on n.",
+      "solution_ref": "hammack: Solutions, Chapter 10, pp. 341, #29",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Сильная индукция",
+          "solution": "Let D_n=Σ(j=0..floor(n/2))C(n−j,j). The diagram shows D_n=F_(n+1). D₀=D₁=1. For n≥2 use Pascal’s identity C(n−j,j)=C(n−j−1,j)+C(n−j−1,j−1). Summing the first terms gives D_(n−1) (an out-of-range final coefficient, if present, is zero); reindexing j−1 in the second gives D_(n−2). Thus D_n=D_(n−1)+D_(n−2)=F_n+F_(n−1)=F_(n+1) by strong induction on n.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions, Chapter 10, pp. 341, #29",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.strong",
+            "skill.comb.combinations.properties.apply_pascal_identity",
+            "candidate:hammack:chapter_10:fibonacci_recurrence",
+            "candidate:hammack:chapter_10:pascal_diagonal",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Сверены идея, база, переход и заключение с авторским решением; запись изложена в нормализованной нотации."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Композиции из 1 и 2",
+          "solution": "A sequence of 1s and 2s summing to n with j twos has n−j positions; choose j positions for the twos, giving C(n−j,j). Therefore D_n counts such sequences. Splitting by last term gives D_n=D_(n−1)+D_(n−2), D₀=D₁=1. Strong induction identifies D_n=F_(n+1).",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.strong",
+            "candidate:hammack:chapter_10:fibonacci_recurrence",
+            "candidate:hammack:chapter_10:count_recurrence",
+            "skill.comb.rules.sum_rule.identify_disjoint_cases"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 3,
+      "difficulty_basis": "Нужно самостоятельно формализовать наклонные диагонали и обнаружить рекурсию, а не только применить известный переход.",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.strong",
+        "skill.comb.combinations.properties.apply_pascal_identity",
+        "candidate:hammack:chapter_10:fibonacci_recurrence",
+        "candidate:hammack:chapter_10:pascal_diagonal",
+        "algebra.sigma.sum_transformations",
+        "candidate:hammack:chapter_10:count_recurrence",
+        "skill.comb.rules.sum_rule.identify_disjoint_cases"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample.",
+      "figure_data": {
+        "row_index_origin": 0,
+        "rows": [
+          [
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            3,
+            3,
+            1
+          ],
+          [
+            1,
+            4,
+            6,
+            4,
+            1
+          ],
+          [
+            1,
+            5,
+            10,
+            10,
+            5,
+            1
+          ],
+          [
+            1,
+            6,
+            15,
+            20,
+            15,
+            6,
+            1
+          ],
+          [
+            1,
+            7,
+            21,
+            35,
+            35,
+            21,
+            7,
+            1
+          ],
+          [
+            1,
+            8,
+            28,
+            56,
+            70,
+            56,
+            28,
+            8,
+            1
+          ]
+        ],
+        "indicated_diagonals": [
+          {
+            "entries": [
+              {
+                "row": 0,
+                "column": 0
+              }
+            ],
+            "shown_sum": 1
+          },
+          {
+            "entries": [
+              {
+                "row": 1,
+                "column": 0
+              }
+            ],
+            "shown_sum": 1
+          },
+          {
+            "entries": [
+              {
+                "row": 2,
+                "column": 0
+              },
+              {
+                "row": 1,
+                "column": 1
+              }
+            ],
+            "shown_sum": 2
+          },
+          {
+            "entries": [
+              {
+                "row": 3,
+                "column": 0
+              },
+              {
+                "row": 2,
+                "column": 1
+              }
+            ],
+            "shown_sum": 3
+          },
+          {
+            "entries": [
+              {
+                "row": 4,
+                "column": 0
+              },
+              {
+                "row": 3,
+                "column": 1
+              },
+              {
+                "row": 2,
+                "column": 2
+              }
+            ],
+            "shown_sum": 5
+          },
+          {
+            "entries": [
+              {
+                "row": 5,
+                "column": 0
+              },
+              {
+                "row": 4,
+                "column": 1
+              },
+              {
+                "row": 3,
+                "column": 2
+              }
+            ],
+            "shown_sum": 8
+          },
+          {
+            "entries": [
+              {
+                "row": 6,
+                "column": 0
+              },
+              {
+                "row": 5,
+                "column": 1
+              },
+              {
+                "row": 4,
+                "column": 2
+              },
+              {
+                "row": 3,
+                "column": 3
+              }
+            ],
+            "shown_sum": 13
+          },
+          {
+            "entries": [
+              {
+                "row": 7,
+                "column": 0
+              },
+              {
+                "row": 6,
+                "column": 1
+              },
+              {
+                "row": 5,
+                "column": 2
+              },
+              {
+                "row": 4,
+                "column": 3
+              }
+            ],
+            "shown_sum": 21
+          },
+          {
+            "entries": [
+              {
+                "row": 8,
+                "column": 0
+              },
+              {
+                "row": 7,
+                "column": 1
+              },
+              {
+                "row": 6,
+                "column": 2
+              },
+              {
+                "row": 5,
+                "column": 3
+              },
+              {
+                "row": 4,
+                "column": 4
+              }
+            ],
+            "shown_sum": 34
+          }
+        ],
+        "column_index_origin": 0
+      },
+      "figure_ref": "hammack: p. 196 (PDF p. 208), unnumbered diagram in exercise 29"
+    },
+    {
+      "exercise_id": "hammack:10:30",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "30",
+      "printed_page": 197,
+      "pdf_page": 209,
+      "source_ref": "hammack: Chapter 10, p. 197, #30",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.analysis"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "analysis.topic.sequences"
+      ],
+      "statement": "Here Fₙ is the nth Fibonacci number. Prove that Fₙ = (((1+√5)/2)^n−((1−√5)/2)^n)/√5.",
+      "answer": "F_n=(a^n−b^n)/√5, a=(1+√5)/2 and b=(1−√5)/2.",
+      "answer_ref": null,
+      "solution": "Let a=(1+√5)/2, b=(1−√5)/2. Both satisfy z²=z+1, with a−b=√5 and a+b=1. G_n=(a^n−b^n)/√5 has G₁=1 and G₂=(a−b)(a+b)/√5=1. Since a^(k+2)=a^(k+1)+a^k and likewise for b, G_(k+2)=G_(k+1)+G_k. Strong induction using the same two initial terms and recurrence as F gives G_n=F_n for all n≥1.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Сильная индукция",
+          "solution": "Let a=(1+√5)/2, b=(1−√5)/2. Both satisfy z²=z+1, with a−b=√5 and a+b=1. G_n=(a^n−b^n)/√5 has G₁=1 and G₂=(a−b)(a+b)/√5=1. Since a^(k+2)=a^(k+1)+a^k and likewise for b, G_(k+2)=G_(k+1)+G_k. Strong induction using the same two initial terms and recurrence as F gives G_n=F_n for all n≥1.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.strong",
+            "candidate:hammack:chapter_10:fibonacci_recurrence",
+            "analysis.sequences.explicit_formula"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Нужно распознать характеристическое квадратное равенство и проверить две базы.",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.strong",
+        "candidate:hammack:chapter_10:fibonacci_recurrence",
+        "analysis.sequences.explicit_formula"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:31",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "31",
+      "printed_page": 197,
+      "pdf_page": 209,
+      "source_ref": "hammack: Chapter 10, p. 197, #31",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.combinatorics",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "topic.comb.combinations",
+        "algebra.topic.sigma",
+        "topic.comb.rules"
+      ],
+      "statement": "Prove that Σ(k=0..n) C(k,r) = C(n+1,r+1), where 1 ≤ r ≤ n.",
+      "answer": "Σ(k=0..n)C(k,r)=C(n+1,r+1).",
+      "answer_ref": null,
+      "solution": "Fix r≥1; define C(k,r)=0 if k<r. At n=r the sum is C(r,r)=1=C(r+1,r+1). If the equality holds at n=k≥r, adding C(k+1,r) gives C(k+1,r+1)+C(k+1,r)=C(k+2,r+1) by Pascal’s identity, proving the assertion.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "Fix r≥1; define C(k,r)=0 if k<r. At n=r the sum is C(r,r)=1=C(r+1,r+1). If the equality holds at n=k≥r, adding C(k+1,r) gives C(k+1,r+1)+C(k+1,r)=C(k+2,r+1) by Pascal’s identity, proving the assertion.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "skill.comb.combinations.properties.apply_pascal_identity",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Разбиение по максимуму",
+          "solution": "Choose r+1 elements of {0,…,n}. If their maximum is k, choose the remaining r from the k smaller elements, giving C(k,r) choices. Sum over k=0,…,n to obtain C(n+1,r+1).",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "skill.comb.rules.sum_rule.sum_disjoint_case_counts"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Нужно выбрать базу n=r и фиксировать r; переход использует формулу Паскаля.",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "skill.comb.combinations.properties.apply_pascal_identity",
+        "algebra.sigma.sum_transformations",
+        "skill.comb.rules.sum_rule.sum_disjoint_case_counts"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample.",
+      "hint_ref": "hammack: Solutions, p. 341, #31"
+    },
+    {
+      "exercise_id": "hammack:10:32",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "32",
+      "printed_page": 197,
+      "pdf_page": 209,
+      "source_ref": "hammack: Chapter 10, p. 197, #32",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.combinatorics"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "topic.comb.rules"
+      ],
+      "statement": "Prove that the number of n-digit binary numbers that have no consecutive 1’s is the Fibonacci number Fₙ₊₂. For example, for n=2 there are three such numbers (00, 01, and 10), and 3=F₂₊₂=F₄. Also, for n=3 there are five such numbers (000, 001, 010, 100, 101), and 5=F₃₊₂=F₅.",
+      "answer": "There are F_(n+2) admissible binary strings of length n.",
+      "answer_ref": null,
+      "solution": "Let a_n count admissible strings of length n (leading zeroes allowed). a₀=1 for the empty string and a₁=2. For n≥2 the strings ending in 0 are obtained by appending 0 to any admissible length n−1 string; the strings ending in 1 necessarily end in 01 and arise by appending 01 to an admissible length n−2 string. Thus a_n=a_(n−1)+a_(n−2). As a₀=F₂ and a₁=F₃, strong induction proves a_n=F_(n+2).",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Сильная индукция",
+          "solution": "Let a_n count admissible strings of length n (leading zeroes allowed). a₀=1 for the empty string and a₁=2. For n≥2 the strings ending in 0 are obtained by appending 0 to any admissible length n−1 string; the strings ending in 1 necessarily end in 01 and arise by appending 01 to an admissible length n−2 string. Thus a_n=a_(n−1)+a_(n−2). As a₀=F₂ and a₁=F₃, strong induction proves a_n=F_(n+2).",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.strong",
+            "candidate:hammack:chapter_10:fibonacci_recurrence",
+            "candidate:hammack:chapter_10:count_recurrence",
+            "skill.comb.rules.sum_rule.sum_disjoint_case_counts"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Нужно разбить двоичные строки на классы и вывести двухшаговую рекурсию.",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.strong",
+        "candidate:hammack:chapter_10:fibonacci_recurrence",
+        "candidate:hammack:chapter_10:count_recurrence",
+        "skill.comb.rules.sum_rule.sum_disjoint_case_counts"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:33",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "33",
+      "printed_page": 197,
+      "pdf_page": 209,
+      "source_ref": "hammack: Chapter 10, p. 197, #33",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic"
+      ],
+      "topics": [
+        "logic.topic.induction"
+      ],
+      "statement": "Suppose n (infinitely long) straight lines lie on a plane in such a way that no two of the lines are parallel, and no three of the lines intersect at a single point. Show that this arrangement divides the plane into (n²+n+2)/2 regions.",
+      "answer": "The arrangement has (n²+n+2)/2 regions.",
+      "answer_ref": "hammack: Solutions, Chapter 10, pp. 341–342, #33",
+      "solution": "For one line the plane has 2 regions, agreeing with the formula. Assume k lines in general position make (k²+k+2)/2 regions. Add another line. It meets the k old lines at k distinct points, splitting it into k+1 segments or rays. Each lies in a different old region: old regions are intersections of open half-planes and hence convex. Each such segment splits its region into two, adding one region. Thus the new count is (k²+k+2)/2+k+1=((k+1)²+(k+1)+2)/2. Induction proves the result (zero lines also gives one region).",
+      "solution_ref": "hammack: Solutions, Chapter 10, pp. 341–342, #33",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "For one line the plane has 2 regions, agreeing with the formula. Assume k lines in general position make (k²+k+2)/2 regions. Add another line. It meets the k old lines at k distinct points, splitting it into k+1 segments or rays. Each lies in a different old region: old regions are intersections of open half-planes and hence convex. Each such segment splits its region into two, adding one region. Thus the new count is (k²+k+2)/2+k+1=((k+1)²+(k+1)+2)/2. Induction proves the result (zero lines also gives one region).",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions, Chapter 10, pp. 341–342, #33",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "candidate:hammack:chapter_10:line_arrangement_regions"
+          ],
+          "checks": [
+            "Сверены идея, база, переход и заключение с авторским решением; запись изложена в нормализованной нотации."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Нужно обосновать, почему новая прямая увеличивает число областей ровно на k+1.",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "candidate:hammack:chapter_10:line_arrangement_regions"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:34",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "34",
+      "printed_page": 197,
+      "pdf_page": 209,
+      "source_ref": "hammack: Chapter 10, p. 197, #34",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "algebra.topic.sigma",
+        "algebra.topic.geom_progression"
+      ],
+      "statement": "Prove that 3¹+3²+3³+3⁴+···+3ⁿ = (3^(n+1)−3)/2 for every n ∈ ℕ.",
+      "answer": "3¹+3²+3³+3⁴+···+3ⁿ = (3^(n+1)−3)/2 for every n ∈ ℕ",
+      "answer_ref": null,
+      "solution": "For n=1 both sides are 3. Assume the equality for n=k≥1. Adding the next term gives (3^(k+1)−3)/2+3^(k+1)=(3^(k+2)−3)/2. This equals the claimed right-hand side at n=k+1. Therefore the equality holds by induction.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "For n=1 both sides are 3. Assume the equality for n=k≥1. Adding the next term gives (3^(k+1)−3)/2+3^(k+1)=(3^(k+2)−3)/2. This equals the claimed right-hand side at n=k+1. Therefore the equality holds by induction.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Геометрическая прогрессия",
+          "solution": "Let S=3+3²+···+3ⁿ. Then 3S−S=3^(n+1)−3, hence S=(3^(n+1)−3)/2.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "algebra.geom_progression.finite_sum"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямой переход: отделить следующий член или подставить гипотезу; отдельной идеи не требуется (уровень 1, не 2).",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "algebra.sigma.sum_transformations",
+        "algebra.geom_progression.finite_sum"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:35",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "35",
+      "printed_page": 197,
+      "pdf_page": 209,
+      "source_ref": "hammack: Chapter 10, p. 197, #35",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.combinatorics",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "topic.comb.combinations",
+        "arithmetic.topic.divisibility"
+      ],
+      "statement": "Prove that if n,k ∈ ℕ, and n is even and k is odd, then C(n,k) is even.",
+      "answer": "C(n,k) is even under the given parity conditions.",
+      "answer_ref": "hammack: Solutions, Chapter 10, pp. 342, #35",
+      "solution": "For n=2, C(2,1)=2 and all odd k>2 give zero. Assume that for each smaller positive even top index, coefficients with odd lower index are even. For even n≥4 apply Pascal twice: C(n,k)=C(n−2,k−2)+2C(n−2,k−1)+C(n−2,k). Extend coefficients by zero outside their valid range. Both outer terms are even by hypothesis (or zero), and the middle term is even. The conclusion follows by strong induction on the even top index.",
+      "solution_ref": "hammack: Solutions, Chapter 10, pp. 342, #35",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Сильная индукция",
+          "solution": "For n=2, C(2,1)=2 and all odd k>2 give zero. Assume that for each smaller positive even top index, coefficients with odd lower index are even. For even n≥4 apply Pascal twice: C(n,k)=C(n−2,k−2)+2C(n−2,k−1)+C(n−2,k). Extend coefficients by zero outside their valid range. Both outer terms are even by hypothesis (or zero), and the middle term is even. The conclusion follows by strong induction on the even top index.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions, Chapter 10, pp. 342, #35",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.strong",
+            "skill.comb.combinations.properties.apply_pascal_identity",
+            "arithmetic.divisibility.parity_rules"
+          ],
+          "checks": [
+            "Сверены идея, база, переход и заключение с авторским решением; запись изложена в нормализованной нотации."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Тождество выделенного элемента",
+          "solution": "For 1≤k≤n, kC(n,k)=nC(n−1,k−1). Since n is even the product on the left is even. Since k is odd, C(n,k) must be even. When k>n the coefficient is zero.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "arithmetic.divisibility.parity_rules",
+            "skill.comb.combinations.properties.apply_marked_element_identity"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Требуется дважды применить формулу Паскаля, чтобы вернуться к чётной строке.",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.strong",
+        "skill.comb.combinations.properties.apply_pascal_identity",
+        "arithmetic.divisibility.parity_rules",
+        "skill.comb.combinations.properties.apply_marked_element_identity"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:36",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "36",
+      "printed_page": 197,
+      "pdf_page": 209,
+      "source_ref": "hammack: Chapter 10, p. 197, #36",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.combinatorics",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "topic.comb.binomial",
+        "arithmetic.topic.modular",
+        "arithmetic.topic.divisibility",
+        "topic.comb.combinations"
+      ],
+      "statement": "Prove that if n=2ᵏ−1 for some k ∈ ℕ, then every entry in the nth row of Pascal’s triangle is odd.",
+      "answer": "All entries in row 2^k−1 are odd.",
+      "answer_ref": null,
+      "solution": "Induct on k. For k=1, row 1 is 1,1. Over arithmetic modulo 2, (1+x)²=1+x². If every coefficient of (1+x)^(2^k−1) is odd, then (1+x)^(2^(k+1)−1)=(1+x)[(1+x)^(2^k−1)]²≡(1+x)(1+x²+···+x^(2(2^k−1))) modulo 2. Multiplying gives each exponent from 0 to 2^(k+1)−1 exactly once. By the binomial theorem every coefficient in the new row is odd, completing induction.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "Induct on k. For k=1, row 1 is 1,1. Over arithmetic modulo 2, (1+x)²=1+x². If every coefficient of (1+x)^(2^k−1) is odd, then (1+x)^(2^(k+1)−1)=(1+x)[(1+x)^(2^k−1)]²≡(1+x)(1+x²+···+x^(2(2^k−1))) modulo 2. Multiplying gives each exponent from 0 to 2^(k+1)−1 exactly once. By the binomial theorem every coefficient in the new row is odd, completing induction.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "skill.comb.binomial.expansion.expand_binomial",
+            "arithmetic.modular.residue_arithmetic",
+            "arithmetic.divisibility.parity_rules"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Чётность через соседние коэффициенты",
+          "solution": "Let n=2^k−1. For 1≤j≤n use j C(n,j)=(n−j+1)C(n,j−1)=(2^k−j)C(n,j−1). If j=2^a u with u odd, then a<k and 2^k−j=2^a(2^(k−a)−u), whose remaining factor is odd. Divide by 2^a: both factors multiplying adjacent coefficients are odd. Starting from C(n,0)=1, induction on j proves all coefficients odd.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "arithmetic.divisibility.parity_rules",
+            "skill.comb.combinations.properties.relate_adjacent_coefficients"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 3,
+      "difficulty_basis": "Ключевая идея — возведение полинома в квадрат по модулю 2, а не очевидное изменение одной строки.",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "skill.comb.binomial.expansion.expand_binomial",
+        "arithmetic.modular.residue_arithmetic",
+        "arithmetic.divisibility.parity_rules",
+        "skill.comb.combinations.properties.relate_adjacent_coefficients"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:37",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "37",
+      "printed_page": 197,
+      "pdf_page": 209,
+      "source_ref": "hammack: Chapter 10, p. 197, #37",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.combinatorics",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "topic.comb.combinations",
+        "algebra.topic.sigma"
+      ],
+      "statement": "Prove that if m,n ∈ ℕ, then Σ(k=0..n) k C(m+k,m) = n C(m+n+1,m+1)−C(m+n+1,m+2).",
+      "answer": "Σ(k=0..n)kC(m+k,m)=nC(m+n+1,m+1)−C(m+n+1,m+2).",
+      "answer_ref": "hammack: Solutions, Chapter 10, pp. 342–343, #37",
+      "solution": "Fix m. For n=1 the left side is m+1, the right side is (m+2)−1=m+1. Assume the identity at n. The next sum is nC(m+n+1,m+1)−C(m+n+1,m+2)+(n+1)C(m+n+1,m). Write A=m+n+1. Pascal’s identity rewrites −C(A,m+2)=C(A,m+1)−C(A+1,m+2). Combining gives (n+1)[C(A,m+1)+C(A,m)]−C(A+1,m+2)=(n+1)C(A+1,m+1)−C(A+1,m+2), the required expression.",
+      "solution_ref": "hammack: Solutions, Chapter 10, pp. 342–343, #37",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "Fix m. For n=1 the left side is m+1, the right side is (m+2)−1=m+1. Assume the identity at n. The next sum is nC(m+n+1,m+1)−C(m+n+1,m+2)+(n+1)C(m+n+1,m). Write A=m+n+1. Pascal’s identity rewrites −C(A,m+2)=C(A,m+1)−C(A+1,m+2). Combining gives (n+1)[C(A,m+1)+C(A,m)]−C(A+1,m+2)=(n+1)C(A+1,m+1)−C(A+1,m+2), the required expression.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions, Chapter 10, pp. 342–343, #37",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "skill.comb.combinations.properties.apply_pascal_identity",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Сверены идея, база, переход и заключение с авторским решением; запись изложена в нормализованной нотации."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Требуется выбрать правильное преобразование Паскаля для двух правых коэффициентов.",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "skill.comb.combinations.properties.apply_pascal_identity",
+        "algebra.sigma.sum_transformations"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:38",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "38",
+      "printed_page": 197,
+      "pdf_page": 209,
+      "source_ref": "hammack: Chapter 10, p. 197, #38",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.combinatorics",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "topic.comb.combinations",
+        "algebra.topic.sigma",
+        "topic.comb.binomial"
+      ],
+      "statement": "Prove that Σ(k=0..p) C(m,k) C(n,p−k) = C(m+n,p) for non-negative integers m,n and p. (This equation is from Exercise 7 in Section 3.10. There we were asked to prove it by combinatorial proof. Here we are asked to prove it with induction.)",
+      "answer": "Σ(k=0..p)C(m,k)C(n,p−k)=C(m+n,p).",
+      "answer_ref": null,
+      "solution": "Fix m and induct on n with the assertion for all p≥0. At n=0 the only possibly nonzero term is k=p, yielding C(m,p). Extend binomial coefficients by zero for invalid lower indices. Assuming the formula at n, the sum at n+1 is Σ(k=0..p) C(m,k)[C(n,p−k)+C(n,p−1−k)] = C(m+n,p)+C(m+n,p−1)=C(m+n+1,p); for p=0 the second sum is simply zero. This proves the identity by induction.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "Fix m and induct on n with the assertion for all p≥0. At n=0 the only possibly nonzero term is k=p, yielding C(m,p). Extend binomial coefficients by zero for invalid lower indices. Assuming the formula at n, the sum at n+1 is Σ(k=0..p) C(m,k)[C(n,p−k)+C(n,p−1−k)] = C(m+n,p)+C(m+n,p−1)=C(m+n+1,p); for p=0 the second sum is simply zero. This proves the identity by induction.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "skill.comb.combinations.properties.apply_pascal_identity",
+            "algebra.sigma.sum_transformations",
+            "skill.comb.binomial.binomial_sums.apply_vandermonde"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Нужно обобщить гипотезу на все p и обработать крайний случай p=0.",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "skill.comb.combinations.properties.apply_pascal_identity",
+        "algebra.sigma.sum_transformations",
+        "skill.comb.binomial.binomial_sums.apply_vandermonde"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample.",
+      "related_source_refs": [
+        "hammack: §3.10, Exercise 7"
+      ]
+    },
+    {
+      "exercise_id": "hammack:10:39",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "39",
+      "printed_page": 197,
+      "pdf_page": 209,
+      "source_ref": "hammack: Chapter 10, p. 197, #39",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.combinatorics",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "topic.comb.combinations",
+        "algebra.topic.sigma",
+        "topic.comb.binomial"
+      ],
+      "statement": "Prove that Σ(k=0..m) C(m,k) C(n,p+k) = C(m+n,m+p) for non-negative integers m,n and p. (This equation is from Exercise 8 in Section 3.10. There we were asked to prove it by combinatorial proof. Here we are asked to prove it with induction.)",
+      "answer": "Σ(k=0..m)C(m,k)C(n,p+k)=C(m+n,m+p).",
+      "answer_ref": null,
+      "solution": "Fix n and induct on m, asserting the formula for all p≥0. For m=0 both sides equal C(n,p). The sum at m+1, by Pascal and the zero convention, is Σ(k=0..m) C(m,k)C(n,p+k)+Σ(j=0..m) C(m,j)C(n,p+1+j). The induction hypothesis gives C(m+n,m+p)+C(m+n,m+p+1)=C(m+n+1,m+p+1), which is the claimed result at m+1. Induction establishes the identity.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "Fix n and induct on m, asserting the formula for all p≥0. For m=0 both sides equal C(n,p). The sum at m+1, by Pascal and the zero convention, is Σ(k=0..m) C(m,k)C(n,p+k)+Σ(j=0..m) C(m,j)C(n,p+1+j). The induction hypothesis gives C(m+n,m+p)+C(m+n,m+p+1)=C(m+n+1,m+p+1), which is the claimed result at m+1. Induction establishes the identity.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "skill.comb.combinations.properties.apply_pascal_identity",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Свёртка Вандермонда, следствие индукции из №38",
+          "solution": "Substitute j=m−k. By symmetry C(m,k)=C(m,j), and p+k=m+p−j. Then the left side becomes Σ(j=0..m)C(m,j)C(n,m+p−j), which by Exercise 38 (proved by induction) equals C(m+n,m+p).",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "skill.comb.combinations.properties.apply_binomial_symmetry",
+            "skill.comb.binomial.binomial_sums.apply_vandermonde",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Нужно сдвинуть индекс и сформулировать гипотезу для p и p+1 одновременно.",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "skill.comb.combinations.properties.apply_pascal_identity",
+        "algebra.sigma.sum_transformations",
+        "skill.comb.combinations.properties.apply_binomial_symmetry",
+        "skill.comb.binomial.binomial_sums.apply_vandermonde"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample.",
+      "related_source_refs": [
+        "hammack: §3.10, Exercise 8",
+        "hammack: Chapter 10, #38"
+      ]
+    },
+    {
+      "exercise_id": "hammack:10:40",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "40",
+      "printed_page": 197,
+      "pdf_page": 209,
+      "source_ref": "hammack: Chapter 10, p. 197, #40",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.combinatorics"
+      ],
+      "topics": [
+        "topic.comb.binomial",
+        "topic.comb.combinations"
+      ],
+      "statement": "Use Exercise 38 above to prove that if n ∈ ℕ, then C(n,0)²+C(n,1)²+C(n,2)²+···+C(n,n)²=C(2n,n). (Note that this equality was also proved by combinatorial proof in Section 3.10.)",
+      "answer": "Σ(k=0..n)C(n,k)²=C(2n,n).",
+      "answer_ref": null,
+      "solution": "In Exercise 38 replace m,n,p by n,n,n respectively. Its left side is Σ(k=0..n) C(n,k)C(n,n−k). Symmetry gives C(n,n−k)=C(n,k). The right side is C(2n,n), precisely the desired identity.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Подстановка в тождество Вандермонда",
+          "solution": "In Exercise 38 replace m,n,p by n,n,n respectively. Its left side is Σ(k=0..n) C(n,k)C(n,n−k). Symmetry gives C(n,n−k)=C(n,k). The right side is C(2n,n), precisely the desired identity.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "skill.comb.binomial.binomial_sums.apply_vandermonde",
+            "skill.comb.combinations.properties.apply_binomial_symmetry"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямая подстановка в указанное тождество и использование симметрии; не требуется новая идея.",
+      "skill_ids": [
+        "skill.comb.binomial.binomial_sums.apply_vandermonde",
+        "skill.comb.combinations.properties.apply_binomial_symmetry"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample.",
+      "related_exercise_ids": [
+        "hammack:10:38"
+      ]
+    },
+    {
+      "exercise_id": "hammack:10:41",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "41",
+      "printed_page": 197,
+      "pdf_page": 209,
+      "source_ref": "hammack: Chapter 10, p. 197, #41",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.combinatorics",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "topic.comb.combinations",
+        "algebra.topic.sigma"
+      ],
+      "statement": "If n and k are non-negative integers, then C(n+0,0)+C(n+1,1)+C(n+2,2)+···+C(n+k,k)=C(n+k+1,k).",
+      "answer": "Σ(j=0..k)C(n+j,j)=C(n+k+1,k).",
+      "answer_ref": "hammack: Solutions, Chapter 10, pp. 344, #41",
+      "solution": "Fix n≥0. At k=0 the two sides are 1. Assume that the sum up to k is C(n+k+1,k). Adding C(n+k+1,k+1) yields C(n+k+2,k+1) by Pascal’s formula, the desired value at k+1.",
+      "solution_ref": "hammack: Solutions, Chapter 10, pp. 344, #41",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "Fix n≥0. At k=0 the two sides are 1. Assume that the sum up to k is C(n+k+1,k). Adding C(n+k+1,k+1) yields C(n+k+2,k+1) by Pascal’s formula, the desired value at k+1.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions, Chapter 10, pp. 344, #41",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "skill.comb.combinations.properties.apply_pascal_identity"
+          ],
+          "checks": [
+            "Сверены идея, база, переход и заключение с авторским решением; запись изложена в нормализованной нотации."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Телескопирование формулы Паскаля",
+          "solution": "By Pascal, C(n+j,j)=C(n+j+1,j)−C(n+j,j−1). Sum over j=0,…,k. The second term at each j≥1 cancels the first at j−1; at j=0 the second term is zero. Only C(n+k+1,k) remains.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "skill.comb.combinations.properties.apply_pascal_identity",
+            "candidate:hammack:chapter_10:telescoping",
+            "algebra.sigma.sum_transformations"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямой переход: отделить следующий член или подставить гипотезу; отдельной идеи не требуется (уровень 1, не 2).",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "skill.comb.combinations.properties.apply_pascal_identity",
+        "candidate:hammack:chapter_10:telescoping",
+        "algebra.sigma.sum_transformations"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:42",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "42",
+      "printed_page": 197,
+      "pdf_page": 209,
+      "source_ref": "hammack: Chapter 10, p. 197, #42",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "arithmetic.topic.divisibility"
+      ],
+      "statement": "Prove: The nth Fibonacci number Fₙ is even if and only if 3 | n.",
+      "answer": "F_n is even exactly when 3 divides n.",
+      "answer_ref": null,
+      "solution": "The first three terms are 1,1,2, so the claim holds for n=1,2,3. For each n≥1, F_(n+3)=F_(n+2)+F_(n+1)=F_n+2F_(n+1), hence F_(n+3) and F_n have the same parity. Strong induction (three initial cases and a three-step transition) proves F_n even iff n is a multiple of 3.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Сильная индукция",
+          "solution": "The first three terms are 1,1,2, so the claim holds for n=1,2,3. For each n≥1, F_(n+3)=F_(n+2)+F_(n+1)=F_n+2F_(n+1), hence F_(n+3) and F_n have the same parity. Strong induction (three initial cases and a three-step transition) proves F_n even iff n is a multiple of 3.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.strong",
+            "candidate:hammack:chapter_10:fibonacci_recurrence",
+            "arithmetic.divisibility.parity_rules"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Следует обнаружить период чётности длины 3 и обеспечить три начальных случая.",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.strong",
+        "candidate:hammack:chapter_10:fibonacci_recurrence",
+        "arithmetic.divisibility.parity_rules"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    },
+    {
+      "exercise_id": "hammack:10:43",
+      "section": "10",
+      "section_title": "Exercises for Chapter 10",
+      "number": "43",
+      "printed_page": 197,
+      "pdf_page": 209,
+      "source_ref": "hammack: Chapter 10, p. 197, #43",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "logic.topic.induction",
+        "arithmetic.topic.modular",
+        "arithmetic.topic.divisibility"
+      ],
+      "statement": "Prove that 8 | (3ⁿ−2n²−1) for every integer n ≥ 0.",
+      "answer": "8 divides 3ⁿ−2n²−1 for all integers n≥0.",
+      "answer_ref": null,
+      "solution": "At n=0, 3⁰−0−1=0. Suppose 3^k−2k²−1=8a. Then 3^(k+1)−2(k+1)²−1=3(8a+2k²+1)−2(k²+2k+1)−1=24a+4k(k−1). As k(k−1) is even, this is divisible by 8. Therefore induction proves the result.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "solutions": [
+        {
+          "method": "Математическая индукция",
+          "solution": "At n=0, 3⁰−0−1=0. Suppose 3^k−2k²−1=8a. Then 3^(k+1)−2(k+1)²−1=3(8a+2k²+1)−2(k²+2k+1)−1=24a+4k(k−1). As k(k−1) is even, this is divisible by 8. Therefore induction proves the result.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.induction.statement",
+            "logic.induction.base",
+            "logic.induction.step",
+            "arithmetic.modular.euclidean_algorithm_integer_problems",
+            "arithmetic.divisibility.parity_rules"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S01"
+        },
+        {
+          "method": "Остатки по модулю 8",
+          "solution": "Since 3²≡1 (mod 8), 3ⁿ≡1 for even n and ≡3 for odd n. If n is even then 2n²≡0 (mod 8); if n is odd then n²≡1 (mod 4), so 2n²≡2 (mod 8). In both cases 3ⁿ−2n²−1≡0 (mod 8).",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "arithmetic.modular.euclidean_algorithm_integer_problems",
+            "arithmetic.modular.residue_arithmetic",
+            "arithmetic.divisibility.parity_rules"
+          ],
+          "checks": [
+            "Проверены указанные в решении начальные случаи и логические переходы; проверена область индексов."
+          ],
+          "solution_id": "S02"
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Нужно выделить кратное 8 через чётность произведения двух последовательных чисел.",
+      "skill_ids": [
+        "logic.induction.statement",
+        "logic.induction.base",
+        "logic.induction.step",
+        "arithmetic.modular.euclidean_algorithm_integer_problems",
+        "arithmetic.divisibility.parity_rules",
+        "arithmetic.modular.residue_arithmetic"
+      ],
+      "parts": [],
+      "exercise_instruction": "Prove the following statements with either induction, strong induction or proof by smallest counterexample."
+    }
+  ],
+  "index_profile": "method-links-v1",
+  "coverage": {
+    "status": "complete",
+    "theory": "pp. 180–195, §§10.1–10.5",
+    "exercises": "pp. 195–197, #1–43",
+    "blocks": [
+      {
+        "source": "hammack",
+        "boundary": "Chapter 10, pp. 195–197 (PDF 207–209)",
+        "expected_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26",
+          "27",
+          "28",
+          "29",
+          "30",
+          "31",
+          "32",
+          "33",
+          "34",
+          "35",
+          "36",
+          "37",
+          "38",
+          "39",
+          "40",
+          "41",
+          "42",
+          "43"
+        ],
+        "included_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26",
+          "27",
+          "28",
+          "29",
+          "30",
+          "31",
+          "32",
+          "33",
+          "34",
+          "35",
+          "36",
+          "37",
+          "38",
+          "39",
+          "40",
+          "41",
+          "42",
+          "43"
+        ],
+        "parts": [],
+        "excluded": [],
+        "unavailable": []
+      },
+      {
+        "source": "hammack",
+        "boundary": "Solutions: pp. 334–344",
+        "available_numbers": [
+          "1",
+          "3",
+          "5",
+          "7",
+          "9",
+          "11",
+          "13",
+          "15",
+          "17",
+          "19",
+          "21",
+          "23",
+          "25",
+          "27",
+          "29",
+          "31",
+          "33",
+          "35",
+          "37",
+          "39",
+          "41"
+        ],
+        "included_as_new_exercises": [],
+        "excluded_reason": "Решения и подсказки к уже учтённым задачам; #43 отсутствует в авторском ключе."
+      }
+    ],
+    "checks_done": [
+      "Условия и математические обозначения визуально сверены со всеми тремя страницами PDF (207–209). Ведомость извлечена из трёх страниц PDF до сборки: 43 последовательных номера, без явных подпунктов; сверены ID, страницы и локаторы.",
+      "JSON успешно прочитан оригинальным lessons/kc_bank_discovery.py::read_chapter_index из olegkozik/learning-system main с локальной подстановкой транспорта _read (без изменения функции загрузчика).",
+      "Проверены корневые типы, ID, уровни, ссылки, объединения навыков и равенство основного решения первому методу.",
+      "Совпавшие навыки сверены по ID, точным критериям и иерархии с data/skill-map-v2.json снимка a6a8ee6a205d9f71598617bd0b7ff1bf47ea6710.",
+      "Авторские решения для доступных нечётных номеров сверены по математическому содержанию; пробелы №23, 31, 39 отмечены."
+    ],
+    "checks_unavailable": [
+      "Полный KC tools/check_book.py и validate_index_report.py: нет checkout зависимых модулей и реестров.",
+      "Глобальная уникальность ID между всеми опубликованными индексами: полного дерева библиотечных банков нет."
+    ]
+  },
+  "limitations": [
+    "Предыдущий индекс главы 10 отсутствует по library/hammack/chapter_10/chapter_index.json на зафиксированном коммите KC (GitHub 404); ID новых записей сформированы по источнику и номеру.",
+    "Оригиналы упражнений в текстовой математической нотации, без факсимиле; у №29 сохранён локатор и словесное описание исходной диаграммы.",
+    "Решения с origin=adapted — собственное английское изложение авторских методов, не дословная транскрипция. Для №23, №31 и №39 записаны самостоятельные полные доказательства.",
+    "Авторское решение №23 (p. 340) начинает с n=1, хотя Theorem 3.1 включает n=0; формулировка шага n>1 оставляет пробел. В индексе база n=0 и шаг k≥0.",
+    "Авторский ключ №31 (p. 341) содержит подсказку, не полное решение; №39 (p. 343) применяет индукционную гипотезу при p−1, что требует отдельного обоснования при p=0. Здесь индукция по m с параметрами p≥0.",
+    "В конце раздела 10.5 вывод о пределе отношения Фибоначчи изложен эвристически; не трактуется как самостоятельное строгое доказательство предела.",
+    "Кандидаты не являются опубликованными ID карты; требуется проверка человеком. Дополнительные методы, не использующие индукцию, допустимы только для обсуждения или если ограничение исходного задания снято.",
+    "Старый KC-валидатор check_book.py требует отдельные модули и карту; полноценный checkout недоступен. Контракт Learning System проверен отдельно."
+  ],
+  "review_queue": [
+    {
+      "ref": "candidate:hammack:chapter_10:bound_sum_product",
+      "reason": "Требуется согласование отдельного критерия с текущей картой; временный ID, не опубликованный навык.",
+      "severity": "needs_caveat",
+      "blocking": false,
+      "candidate_ids": [
+        "candidate:hammack:chapter_10:bound_sum_product"
+      ]
+    },
+    {
+      "ref": "candidate:hammack:chapter_10:prime_product_divisor",
+      "reason": "Требуется согласование отдельного критерия с текущей картой; временный ID, не опубликованный навык.",
+      "severity": "needs_caveat",
+      "blocking": false,
+      "candidate_ids": [
+        "candidate:hammack:chapter_10:prime_product_divisor"
+      ]
+    },
+    {
+      "ref": "candidate:hammack:chapter_10:tree_edge_decomposition",
+      "reason": "Требуется согласование отдельного критерия с текущей картой; временный ID, не опубликованный навык.",
+      "severity": "needs_caveat",
+      "blocking": false,
+      "candidate_ids": [
+        "candidate:hammack:chapter_10:tree_edge_decomposition"
+      ]
+    },
+    {
+      "ref": "candidate:hammack:chapter_10:prime_factorization_theorem",
+      "reason": "Требуется согласование отдельного критерия с текущей картой; временный ID, не опубликованный навык.",
+      "severity": "needs_caveat",
+      "blocking": false,
+      "candidate_ids": [
+        "candidate:hammack:chapter_10:prime_factorization_theorem"
+      ]
+    },
+    {
+      "ref": "candidate:hammack:chapter_10:fibonacci_recurrence",
+      "reason": "Требуется согласование отдельного критерия с текущей картой; временный ID, не опубликованный навык.",
+      "severity": "needs_caveat",
+      "blocking": false,
+      "candidate_ids": [
+        "candidate:hammack:chapter_10:fibonacci_recurrence"
+      ]
+    },
+    {
+      "ref": "candidate:hammack:chapter_10:telescoping",
+      "reason": "Требуется согласование отдельного критерия с текущей картой; временный ID, не опубликованный навык.",
+      "severity": "needs_caveat",
+      "blocking": false,
+      "candidate_ids": [
+        "candidate:hammack:chapter_10:telescoping"
+      ]
+    },
+    {
+      "ref": "candidate:hammack:chapter_10:pascal_diagonal",
+      "reason": "Требуется согласование отдельного критерия с текущей картой; временный ID, не опубликованный навык.",
+      "severity": "needs_caveat",
+      "blocking": false,
+      "candidate_ids": [
+        "candidate:hammack:chapter_10:pascal_diagonal"
+      ]
+    },
+    {
+      "ref": "candidate:hammack:chapter_10:count_recurrence",
+      "reason": "Требуется согласование отдельного критерия с текущей картой; временный ID, не опубликованный навык.",
+      "severity": "needs_caveat",
+      "blocking": false,
+      "candidate_ids": [
+        "candidate:hammack:chapter_10:count_recurrence"
+      ]
+    },
+    {
+      "ref": "candidate:hammack:chapter_10:line_arrangement_regions",
+      "reason": "Требуется согласование отдельного критерия с текущей картой; временный ID, не опубликованный навык.",
+      "severity": "needs_caveat",
+      "blocking": false,
+      "candidate_ids": [
+        "candidate:hammack:chapter_10:line_arrangement_regions"
+      ]
+    }
+  ]
+}

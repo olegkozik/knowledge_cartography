@@ -1,0 +1,3734 @@
+{
+  "schema_version": 1,
+  "source_id": "hammack",
+  "title": "Book of Proof",
+  "author": "Richard Hammack",
+  "edition": "3.4 (Third Edition)",
+  "chapter": 9,
+  "chapter_title": "Disproof",
+  "language": "en",
+  "map_commit": "a6a8ee6a205d9f71598617bd0b7ff1bf47ea6710",
+  "sources": {
+    "hammack": {
+      "source_id": "hammack",
+      "title": "Book of Proof",
+      "author": "Richard Hammack",
+      "edition": "3.4 (Third Edition), 2018",
+      "file": "Хаммак EN.pdf",
+      "role": [
+        "theory",
+        "original_exercises",
+        "author_solutions"
+      ],
+      "printed_pages": {
+        "theory": [
+          172,
+          178
+        ],
+        "exercises": [
+          178,
+          179
+        ],
+        "solutions": [
+          332,
+          334
+        ]
+      },
+      "pdf_pages": {
+        "theory": [
+          184,
+          190
+        ],
+        "exercises": [
+          190,
+          191
+        ],
+        "solutions": [
+          344,
+          346
+        ]
+      },
+      "pagination": "PDF page = printed page + 12"
+    },
+    "kc": {
+      "source_id": "kc",
+      "title": "Knowledge Cartography",
+      "url": "https://olegkozik.github.io/knowledge_cartography/",
+      "map_url": "https://github.com/olegkozik/knowledge_cartography/blob/a6a8ee6a205d9f71598617bd0b7ff1bf47ea6710/data/skill-map-v2.json",
+      "role": [
+        "skill_map"
+      ]
+    }
+  },
+  "personal_extensions": {
+    "topics": [],
+    "skill_ids": []
+  },
+  "skills": [
+    {
+      "id": "logic.connectives.negate",
+      "title": "Отрицать высказывания",
+      "criterion": "Сформулировать логическое отрицание, истинное тогда и только тогда, когда исходное высказывание ложно.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.connectives",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "hammack: Introduction: prove the negation, p. 174"
+      ]
+    },
+    {
+      "id": "logic.quantifiers.negate",
+      "title": "Отрицать кванторные утверждения",
+      "criterion": "Построить равносильное отрицание, меняя кванторы, сохраняя области и порядок и корректно отрицая предикат.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.quantifiers",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "hammack: §9.1 universal statements and counterexamples, p. 174–175",
+        "hammack: §9.2 disproof of existence, p. 176–177"
+      ]
+    },
+    {
+      "id": "logic.counterexample.construct",
+      "title": "Опровергать всеобщность контрпримером",
+      "criterion": "Предъявить объект из заданной области, удовлетворяющий предпосылкам и нарушающий заключение.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.counterexample",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §9.1 universal statements and counterexamples, p. 174–175",
+        "hammack: §9.1 conditional statements, p. 175",
+        "hammack: Chapter 9 Exercises, p. 178, no. 1",
+        "hammack: Chapter 9 Exercises, p. 178, no. 2",
+        "hammack: Chapter 9 Exercises, p. 178, no. 3",
+        "hammack: Chapter 9 Exercises, p. 179, no. 4",
+        "hammack: Chapter 9 Exercises, p. 179, no. 5",
+        "hammack: Chapter 9 Exercises, p. 179, no. 7",
+        "hammack: Chapter 9 Exercises, p. 179, no. 8",
+        "hammack: Chapter 9 Exercises, p. 179, no. 11",
+        "hammack: Chapter 9 Exercises, p. 179, no. 12",
+        "hammack: Chapter 9 Exercises, p. 179, no. 16",
+        "hammack: Chapter 9 Exercises, p. 179, no. 17",
+        "hammack: Chapter 9 Exercises, p. 179, no. 24",
+        "hammack: Chapter 9 Exercises, p. 179, no. 25",
+        "hammack: Chapter 9 Exercises, p. 179, no. 26",
+        "hammack: Chapter 9 Exercises, p. 179, no. 28",
+        "hammack: Chapter 9 Exercises, p. 179, no. 29",
+        "hammack: Chapter 9 Exercises, p. 179, no. 31",
+        "hammack: Chapter 9 Exercises, p. 179, no. 34",
+        "hammack: Chapter 9 Exercises, p. 179, no. 35"
+      ]
+    },
+    {
+      "id": "logic.quantifiers.evaluate",
+      "title": "Определять истинность кванторных утверждений",
+      "criterion": "Обосновать истинность или ложность с помощью свидетеля, контрпримера или аргумента о всех допустимых значениях.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.quantifiers",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "hammack: §9.1 universal statements and counterexamples, p. 174–175"
+      ]
+    },
+    {
+      "id": "logic.conditionals.negate",
+      "title": "Отрицать импликацию",
+      "criterion": "Получить условие, при котором импликация ложна, и отличить её отрицание от противоположного утверждения.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.conditionals",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "hammack: §9.1 conditional statements, p. 175"
+      ]
+    },
+    {
+      "id": "arithmetic.divisibility.prime_factorization",
+      "title": "Разлагать числа на простые множители, различать простые и составные",
+      "criterion": "Разлагать числа на простые множители, различать простые и составные.",
+      "discipline_id": "mathematics",
+      "category_id": "math.arithmetic",
+      "topic_id": "arithmetic.topic.divisibility",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §9.1 Example 9.1, p. 175",
+        "hammack: Chapter 9 Exercises, p. 178, no. 2",
+        "hammack: Chapter 9 Exercises, p. 179, no. 4",
+        "hammack: Chapter 9 Exercises, p. 179, no. 20",
+        "hammack: Chapter 9 Exercises, p. 179, no. 21",
+        "hammack: Chapter 9 Exercises, p. 179, no. 22",
+        "hammack: Chapter 9 Exercises, p. 179, no. 32",
+        "hammack: Chapter 9 Exercises, p. 179, no. 33",
+        "hammack: Chapter 9 Exercises, p. 179, no. 35"
+      ]
+    },
+    {
+      "id": "sets.operations.compound",
+      "title": "Вычислять составные выражения",
+      "criterion": "Вычислить выражение из нескольких операций, соблюдая скобки и универсум.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.operations",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §9.1 Example 9.2, p. 176",
+        "hammack: Chapter 9 Exercises, p. 179, no. 8",
+        "hammack: Chapter 9 Exercises, p. 179, no. 26"
+      ]
+    },
+    {
+      "id": "sets.notation.equality",
+      "title": "Сравнивать описания множеств",
+      "criterion": "Установить равенство или различие по составу элементов, независимо от порядка и повторов.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.notation",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §9.1 Example 9.2, p. 176",
+        "hammack: Chapter 9 Exercises, p. 179, no. 5",
+        "hammack: Chapter 9 Exercises, p. 179, no. 7",
+        "hammack: Chapter 9 Exercises, p. 179, no. 8",
+        "hammack: Chapter 9 Exercises, p. 179, no. 26"
+      ]
+    },
+    {
+      "id": "sets.identities.diagram",
+      "title": "Изображать операции диаграммой Венна",
+      "criterion": "Корректно выделить все области, соответствующие выражению.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.identities",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "hammack: §9.1 Example 9.2, p. 176"
+      ]
+    },
+    {
+      "id": "logic.counterexample.disprove_existence",
+      "title": "Опровергать утверждение существования",
+      "criterion": "Обосновать отсутствие любого допустимого свидетеля, а не только неудачу отдельных поисков.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.counterexample",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §9.2 disproof of existence, p. 176–177",
+        "hammack: §9.3 Example 9.5, p. 178",
+        "hammack: Chapter 9 Exercises, p. 179, no. 21",
+        "hammack: Chapter 9 Exercises, p. 179, no. 30"
+      ]
+    },
+    {
+      "id": "logic.direct_proof.construct",
+      "title": "Строить прямое доказательство",
+      "criterion": "Вывести требуемое заключение из предпосылок последовательностью обоснованных шагов без предположения самого заключения.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.direct_proof",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §9.2 Example 9.3 and proof methods, p. 176–177",
+        "hammack: Chapter 9 Exercises, p. 179, no. 10",
+        "hammack: Chapter 9 Exercises, p. 179, no. 18",
+        "hammack: Chapter 9 Exercises, p. 179, no. 22"
+      ]
+    },
+    {
+      "id": "logic.contrapositive_proof.construct",
+      "title": "Доказывать контрапозицией",
+      "criterion": "Вывести отрицание исходного условия из отрицания следствия с соблюдением исходной области.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.contrapositive_proof",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §9.2 Example 9.3 and proof methods, p. 176–177",
+        "hammack: Chapter 9 Exercises, p. 179, no. 23",
+        "hammack: Chapter 9 Exercises, p. 179, no. 32"
+      ]
+    },
+    {
+      "id": "logic.contradiction.assume",
+      "title": "Формулировать предположение от противного",
+      "criterion": "Отрицать доказываемое утверждение, сохраняя заданные предпосылки и область.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.contradiction",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §9.2 Example 9.3 and proof methods, p. 176–177",
+        "hammack: §9.3 Example 9.5, p. 178",
+        "hammack: Chapter 9 Exercises, p. 179, no. 18",
+        "hammack: Chapter 9 Exercises, p. 179, no. 19",
+        "hammack: Chapter 9 Exercises, p. 179, no. 21",
+        "hammack: Chapter 9 Exercises, p. 179, no. 30",
+        "hammack: Chapter 9 Exercises, p. 179, no. 32"
+      ]
+    },
+    {
+      "id": "logic.contradiction.derive",
+      "title": "Получать противоречие",
+      "criterion": "Вывести несовместимые утверждения или противоречие известному факту из предположения от противного.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.contradiction",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §9.2 Example 9.3 and proof methods, p. 176–177",
+        "hammack: §9.3 Example 9.5, p. 178",
+        "hammack: Chapter 9 Exercises, p. 179, no. 18",
+        "hammack: Chapter 9 Exercises, p. 179, no. 19",
+        "hammack: Chapter 9 Exercises, p. 179, no. 21",
+        "hammack: Chapter 9 Exercises, p. 179, no. 30",
+        "hammack: Chapter 9 Exercises, p. 179, no. 32"
+      ]
+    },
+    {
+      "id": "logic.contradiction.conclude",
+      "title": "Завершать доказательство от противного",
+      "criterion": "Объяснить, почему полученное противоречие исключает предположение и устанавливает требуемое утверждение.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.contradiction",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §9.2 Example 9.3 and proof methods, p. 176–177",
+        "hammack: §9.3 Example 9.5, p. 178",
+        "hammack: Chapter 9 Exercises, p. 179, no. 18",
+        "hammack: Chapter 9 Exercises, p. 179, no. 19",
+        "hammack: Chapter 9 Exercises, p. 179, no. 21",
+        "hammack: Chapter 9 Exercises, p. 179, no. 30",
+        "hammack: Chapter 9 Exercises, p. 179, no. 32"
+      ]
+    },
+    {
+      "id": "algebra.ineq.transform",
+      "title": "Равносильно преобразовывать числовые неравенства",
+      "criterion": "При прибавлении одного выражения и умножении или делении на выражение известного ненулевого знака корректно сохранить или изменить направление неравенства.",
+      "discipline_id": "mathematics",
+      "category_id": "math.algebra",
+      "topic_id": "algebra.topic.ineq",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §9.2 Example 9.3 and proof methods, p. 176–177",
+        "hammack: Chapter 9 Exercises, p. 179, no. 19"
+      ]
+    },
+    {
+      "id": "algebra.factor.identities",
+      "title": "Раскладывать многочлены по формулам сокращённого умножения",
+      "criterion": "Распознать разность квадратов, полный квадрат или сумму/разность кубов, применить подходящее тождество и проверить результат.",
+      "discipline_id": "mathematics",
+      "category_id": "math.algebra",
+      "topic_id": "algebra.topic.polynomials",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §9.2 Example 9.3 and proof methods, p. 176–177",
+        "hammack: Chapter 9 Exercises, p. 179, no. 23"
+      ]
+    },
+    {
+      "id": "logic.existence.witness",
+      "title": "Доказывать существование конструктивно",
+      "criterion": "Предъявить допустимый объект и проверить все требуемые свойства.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.existence",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: §9.2 Example 9.4, p. 177",
+        "hammack: Chapter 9 Exercises, p. 179, no. 13",
+        "hammack: Chapter 9 Exercises, p. 179, no. 15",
+        "hammack: Chapter 9 Exercises, p. 179, no. 19",
+        "hammack: Chapter 9 Exercises, p. 179, no. 20",
+        "hammack: Chapter 9 Exercises, p. 179, no. 27",
+        "hammack: Chapter 9 Exercises, p. 179, no. 33"
+      ]
+    },
+    {
+      "id": "arithmetic.powers.power_power",
+      "title": "Преобразовывать степень степени и степень произведения",
+      "criterion": "Применять умножение показателей и распределение целой степени по произведению или частному с учётом области допустимости.",
+      "discipline_id": "mathematics",
+      "category_id": "math.arithmetic",
+      "topic_id": "arithmetic.topic.powers",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "hammack: §9.2 Example 9.4, p. 177"
+      ]
+    },
+    {
+      "id": "algebra.absolute_value.interpret",
+      "title": "Интерпретировать и вычислять абсолютную величину числа",
+      "criterion": "Объяснить |x| как расстояние от x до нуля на числовой прямой и правильно вычислить его для положительных, отрицательных чисел и нуля.",
+      "discipline_id": "mathematics",
+      "category_id": "math.algebra",
+      "topic_id": "algebra.topic.absolute_value",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 178, no. 1",
+        "hammack: Chapter 9 Exercises, p. 179, no. 29"
+      ]
+    },
+    {
+      "id": "arithmetic.divisibility.divisibility_remainder",
+      "title": "Применять признаки делимости",
+      "criterion": "Проверить делимость целого числа на заданное ненулевое целое посредством корректного признака или равенства a=bq с целым q; обосновать вывод.",
+      "discipline_id": "mathematics",
+      "category_id": "math.arithmetic",
+      "topic_id": "arithmetic.topic.divisibility",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 178, no. 2",
+        "hammack: Chapter 9 Exercises, p. 179, no. 4",
+        "hammack: Chapter 9 Exercises, p. 179, no. 20",
+        "hammack: Chapter 9 Exercises, p. 179, no. 25",
+        "hammack: Chapter 9 Exercises, p. 179, no. 28",
+        "hammack: Chapter 9 Exercises, p. 179, no. 30",
+        "hammack: Chapter 9 Exercises, p. 179, no. 32",
+        "hammack: Chapter 9 Exercises, p. 179, no. 33"
+      ]
+    },
+    {
+      "id": "arithmetic.divisibility.parity_rules",
+      "title": "Применять свойства чётности целых чисел",
+      "criterion": "Определять чётность суммы, разности, произведения и степени с положительным целым показателем по чётности исходных целых чисел; обосновывать результат через представления 2k и 2k+1 (k целое), ранее доказанные правила или остатки по модулю 2.",
+      "discipline_id": "mathematics",
+      "category_id": "math.arithmetic",
+      "topic_id": "arithmetic.topic.divisibility",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 178, no. 3",
+        "hammack: Chapter 9 Exercises, p. 179, no. 12",
+        "hammack: Chapter 9 Exercises, p. 179, no. 15",
+        "hammack: Chapter 9 Exercises, p. 179, no. 18",
+        "hammack: Chapter 9 Exercises, p. 179, no. 21",
+        "hammack: Chapter 9 Exercises, p. 179, no. 22"
+      ]
+    },
+    {
+      "id": "sets.cartesian.construct",
+      "title": "Строить декартово произведение",
+      "criterion": "Получить все и только кортежи, компоненты которых принадлежат соответствующим множителям.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.cartesian",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 5",
+        "hammack: Chapter 9 Exercises, p. 179, no. 6",
+        "hammack: Chapter 9 Exercises, p. 179, no. 7"
+      ]
+    },
+    {
+      "id": "sets.operations.union",
+      "title": "Вычислять объединение",
+      "criterion": "Получить все и только элементы хотя бы одного операнда, без повторов.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.operations",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 5",
+        "hammack: Chapter 9 Exercises, p. 179, no. 13",
+        "hammack: Chapter 9 Exercises, p. 179, no. 16",
+        "hammack: Chapter 9 Exercises, p. 179, no. 34"
+      ]
+    },
+    {
+      "id": "sets.operations.membership_logic",
+      "title": "Переводить операции в логические условия",
+      "criterion": "Перевести выражение принадлежности через ∧, ∨ и ¬ в обе стороны.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.operations",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 5",
+        "hammack: Chapter 9 Exercises, p. 179, no. 6",
+        "hammack: Chapter 9 Exercises, p. 179, no. 10",
+        "hammack: Chapter 9 Exercises, p. 179, no. 14"
+      ]
+    },
+    {
+      "id": "sets.identities.prove",
+      "title": "Доказывать тождества множеств",
+      "criterion": "Для произвольного элемента установить эквивалентность условий принадлежности или двойное включение.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.identities",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 6",
+        "hammack: Chapter 9 Exercises, p. 179, no. 14"
+      ]
+    },
+    {
+      "id": "sets.notation.empty",
+      "title": "Распознавать пустое множество",
+      "criterion": "Установить отсутствие элементов; отличить ∅ от {∅}.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.notation",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 7",
+        "hammack: Chapter 9 Exercises, p. 179, no. 17"
+      ]
+    },
+    {
+      "id": "sets.inclusion.counterexample",
+      "title": "Опровергать включение контрпримером",
+      "criterion": "Предъявить элемент A, не принадлежащий B, и объяснить, почему A⊆B неверно.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.inclusion",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 9",
+        "hammack: Chapter 9 Exercises, p. 179, no. 34"
+      ]
+    },
+    {
+      "id": "sets.powerset.construct",
+      "title": "Строить булеан",
+      "criterion": "Перечислить все различные подмножества, включая ∅ и само множество.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.powerset",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 9"
+      ]
+    },
+    {
+      "id": "sets.operations.difference",
+      "title": "Вычислять разность",
+      "criterion": "Получить элементы A вне B, сохраняя порядок операндов A∖B.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.operations",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 9",
+        "hammack: Chapter 9 Exercises, p. 179, no. 10",
+        "hammack: Chapter 9 Exercises, p. 179, no. 17"
+      ]
+    },
+    {
+      "id": "sets.powerset.membership",
+      "title": "Проверять принадлежность булеану",
+      "criterion": "Установить X∈P(A) посредством проверки X⊆A.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.powerset",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 9",
+        "hammack: Chapter 9 Exercises, p. 179, no. 10",
+        "hammack: Chapter 9 Exercises, p. 179, no. 14"
+      ]
+    },
+    {
+      "id": "sets.inclusion.subset",
+      "title": "Проверять включение",
+      "criterion": "Установить A⊆B по принадлежности всех элементов A множеству B.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.inclusion",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 10",
+        "hammack: Chapter 9 Exercises, p. 179, no. 13",
+        "hammack: Chapter 9 Exercises, p. 179, no. 14"
+      ]
+    },
+    {
+      "id": "sets.inclusion.membership",
+      "title": "Проверять принадлежность",
+      "criterion": "Установить x∈A или x∉A по записи либо условию, в том числе при вложенных множествах.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.inclusion",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 13"
+      ]
+    },
+    {
+      "id": "sets.inclusion.distinguish",
+      "title": "Различать принадлежность и включение",
+      "criterion": "Корректно выбрать и интерпретировать ∈ или ⊆.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.inclusion",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 13"
+      ]
+    },
+    {
+      "id": "sets.finite.count",
+      "title": "Подсчитывать различные элементы",
+      "criterion": "Вычислить мощность конечного множества, включая вложенные элементы, без повторов.",
+      "discipline_id": "mathematics",
+      "category_id": "math.sets",
+      "topic_id": "sets.topic.finite",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 16"
+      ]
+    },
+    {
+      "id": "skill.comb.inclusion.two_three_sets.compute_union_cardinality",
+      "title": "Вычислять мощность конечного объединения по известным мощностям пересечений с правильными знаками",
+      "criterion": "Вычислять мощность конечного объединения по известным мощностям пересечений с правильными знаками.",
+      "discipline_id": "mathematics",
+      "category_id": "math.combinatorics",
+      "topic_id": "topic.comb.inclusion",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 16"
+      ]
+    },
+    {
+      "id": "skill.comb.existence.pigeonhole.classify",
+      "title": "Задавать однозначное распределение по классам",
+      "criterion": "Задавать однозначное распределение по классам.",
+      "discipline_id": "mathematics",
+      "category_id": "math.combinatorics",
+      "topic_id": "topic.comb.existence",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 18"
+      ]
+    },
+    {
+      "id": "skill.comb.existence.pigeonhole.interpret",
+      "title": "Переводить вывод о классе в утверждение задачи и проверять ограничения",
+      "criterion": "Переводить вывод о классе в утверждение задачи и проверять ограничения.",
+      "discipline_id": "mathematics",
+      "category_id": "math.combinatorics",
+      "topic_id": "topic.comb.existence",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 18"
+      ]
+    },
+    {
+      "id": "logic.cases.partition",
+      "title": "Выделять случаи доказательства",
+      "criterion": "Построить исчерпывающий набор случаев и обосновать полноту разбиения области.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.cases",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 21",
+        "hammack: Chapter 9 Exercises, p. 179, no. 23"
+      ]
+    },
+    {
+      "id": "logic.cases.prove",
+      "title": "Доказывать по случаям",
+      "criterion": "Получить требуемое заключение в каждом допустимом случае и сделать общий вывод.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.cases",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 21",
+        "hammack: Chapter 9 Exercises, p. 179, no. 23"
+      ]
+    },
+    {
+      "id": "algebra.quadratic.complete_square",
+      "title": "Выделять полный квадрат",
+      "criterion": "При a≠0 представить ax²+bx+c как a(x+b/(2a))²+c−b²/(4a); проверить раскрытием скобок и использовать преобразование для решения или нахождения вершины при необходимости.",
+      "discipline_id": "mathematics",
+      "category_id": "math.algebra",
+      "topic_id": "algebra.topic.quadratic",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 23"
+      ]
+    },
+    {
+      "id": "algebra.ineq.square_comparison",
+      "title": "Сравнивать величины посредством квадратов",
+      "criterion": "При сравнении a² и b² учитывать |a| и |b|; переход между a<b и a²<b² равносилен на неотрицательных аргументах, порядок обращается на неположительных; при разных знаках исследовать модули. Обосновать условия.",
+      "discipline_id": "mathematics",
+      "category_id": "math.algebra",
+      "topic_id": "algebra.topic.ineq",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 24"
+      ]
+    },
+    {
+      "id": "logic.existence.nonconstructive",
+      "title": "Доказывать существование неконструктивно",
+      "criterion": "Обосновать существование без предъявления конкретного объекта, явно указав аргумент, гарантирующий существование.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.existence",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 27"
+      ]
+    },
+    {
+      "id": "logic.existence.uniqueness",
+      "title": "Доказывать единственность",
+      "criterion": "Показать, что любые два допустимых объекта с требуемыми свойствами совпадают, либо исключить все альтернативы.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.existence",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 27"
+      ]
+    },
+    {
+      "id": "analysis.continuous_functions.root_existence",
+      "title": "Применять теорему о корне",
+      "criterion": "Проверить смену знака и непрерывность",
+      "discipline_id": "mathematics",
+      "category_id": "math.analysis",
+      "topic_id": "analysis.topic.continuous_properties",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 27"
+      ]
+    },
+    {
+      "id": "algebra.exp_eq.equations",
+      "title": "Приводить к общему основанию или применять логарифм при необходимости",
+      "criterion": "Приводить к общему основанию или применять логарифм при необходимости.",
+      "discipline_id": "mathematics",
+      "category_id": "math.algebra",
+      "topic_id": "algebra.topic.exp_eq",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 27"
+      ]
+    },
+    {
+      "id": "algebra.identities.square_sum",
+      "title": "Раскрывать квадрат суммы и разности",
+      "criterion": "Применять (a±b)²=a²±2ab+b², учитывая перекрёстное слагаемое и знак.",
+      "discipline_id": "mathematics",
+      "category_id": "math.algebra",
+      "topic_id": "algebra.topic.identities",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 29"
+      ]
+    },
+    {
+      "id": "skill.comb.combinations.unordered_selection.compute_binomial_coefficient",
+      "title": "Вычислять биномиальный коэффициент C(n,k) для целых 0≤k≤n по факториальной формуле или равносильному произведению",
+      "criterion": "Вычислять биномиальный коэффициент C(n,k) для целых 0≤k≤n по факториальной формуле или равносильному произведению.",
+      "discipline_id": "mathematics",
+      "category_id": "math.combinatorics",
+      "topic_id": "topic.comb.combinations",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 31",
+        "hammack: Chapter 9 Exercises, p. 179, no. 32"
+      ]
+    },
+    {
+      "id": "skill.comb.combinations.properties.apply_binomial_symmetry",
+      "title": "Применять равенство C(n,k)=C(n,n−k) при подсчёте или сравнении биномиальных коэффициентов без повторного вычисления",
+      "criterion": "Применять равенство C(n,k)=C(n,n−k) при подсчёте или сравнении биномиальных коэффициентов без повторного вычисления.",
+      "discipline_id": "mathematics",
+      "category_id": "math.combinatorics",
+      "topic_id": "topic.comb.combinations",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 31",
+        "hammack: Chapter 9 Exercises, p. 179, no. 32"
+      ]
+    },
+    {
+      "id": "skill.comb.combinations.properties.relate_adjacent_coefficients",
+      "title": "Связывать соседние коэффициенты при фиксированном n посредством отношения (n−k)/(k+1)",
+      "criterion": "Связывать соседние коэффициенты при фиксированном n посредством отношения (n−k)/(k+1).",
+      "discipline_id": "mathematics",
+      "category_id": "math.combinatorics",
+      "topic_id": "topic.comb.combinations",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 32"
+      ]
+    },
+    {
+      "id": "skill.comb.combinations.properties.analyze_coefficient_sequence",
+      "title": "Определять монотонность, симметрию и положение максимума последовательности коэффициентов при фиксированном n",
+      "criterion": "Определять монотонность, симметрию и положение максимума последовательности коэффициентов при фиксированном n.",
+      "discipline_id": "mathematics",
+      "category_id": "math.combinatorics",
+      "topic_id": "topic.comb.combinations",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 32"
+      ]
+    },
+    {
+      "id": "skill.comb.combinations.properties.evaluate_boundary_cases",
+      "title": "Определять граничные значения C(n,0), C(n,n), C(n,1) и C(n,n−1) и учитывать соглашение о невозможном выборе",
+      "criterion": "Определять граничные значения C(n,0), C(n,n), C(n,1) и C(n,n−1) и учитывать соглашение о невозможном выборе.",
+      "discipline_id": "mathematics",
+      "category_id": "math.combinatorics",
+      "topic_id": "topic.comb.combinations",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 32"
+      ]
+    },
+    {
+      "id": "skill.comb.combinations.properties.apply_marked_element_identity",
+      "title": "Применять kC(n,k)=nC(n−1,k−1) и согласованные варианты при подсчёте с выделенным элементом",
+      "criterion": "Применять kC(n,k)=nC(n−1,k−1) и согласованные варианты при подсчёте с выделенным элементом.",
+      "discipline_id": "mathematics",
+      "category_id": "math.combinatorics",
+      "topic_id": "topic.comb.combinations",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 32"
+      ]
+    },
+    {
+      "id": "arithmetic.divisibility.gcd",
+      "title": "Находить наибольший общий делитель",
+      "criterion": "Вычислить НОД целых чисел посредством разложения или другого корректного метода и обосновать наибольшесть.",
+      "discipline_id": "mathematics",
+      "category_id": "math.arithmetic",
+      "topic_id": "arithmetic.topic.divisibility",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 32"
+      ]
+    },
+    {
+      "id": "algebra.polynomials.common_factor",
+      "title": "Выносить общий множитель за скобки",
+      "criterion": "Выделить общий множитель слагаемых многочлена, записать равносильное произведение и проверить раскрытием скобок.",
+      "discipline_id": "mathematics",
+      "category_id": "math.algebra",
+      "topic_id": "algebra.topic.polynomials",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 33"
+      ]
+    },
+    {
+      "id": "logic.conditionals.converse",
+      "title": "Строить обратное утверждение",
+      "criterion": "Переставить условие и следствие, сохранив их содержание и область.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.conditionals",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 35"
+      ]
+    },
+    {
+      "id": "skill.comb.existence.pigeonhole.bound",
+      "title": "Доказывать существование класса размера не меньше ceil(n/k) или не больше floor(n/k), не смешивать кванторы",
+      "criterion": "Доказывать существование класса размера не меньше ceil(n/k) или не больше floor(n/k), не смешивать кванторы.",
+      "discipline_id": "mathematics",
+      "category_id": "math.combinatorics",
+      "topic_id": "topic.comb.existence",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 18"
+      ]
+    },
+    {
+      "id": "analysis.reals.number_systems",
+      "title": "Различать числовые системы",
+      "criterion": "Классифицировать числа и обосновать включения",
+      "discipline_id": "mathematics",
+      "category_id": "math.analysis",
+      "topic_id": "analysis.topic.reals",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 19"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_09:irrational_between_rationals",
+      "title": "Строить иррациональное число между двумя рациональными",
+      "criterion": "Для произвольных рациональных r<s предъявить число u, доказать r<u<s и иррациональность u.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 19"
+      ]
+    },
+    {
+      "id": "analysis.functions.monotonicity",
+      "title": "Проверять монотонность",
+      "criterion": "Сравнить значения для произвольных упорядоченных аргументов",
+      "discipline_id": "mathematics",
+      "category_id": "math.analysis",
+      "topic_id": "analysis.topic.functions",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 27"
+      ]
+    },
+    {
+      "id": "algebra.logarithm.properties_change",
+      "title": "Применять логарифм произведения, частного и степени с сохранением ограничений",
+      "criterion": "Применять логарифм произведения, частного и степени с сохранением ограничений.",
+      "discipline_id": "mathematics",
+      "category_id": "math.algebra",
+      "topic_id": "algebra.topic.logarithm",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 27"
+      ]
+    },
+    {
+      "id": "analysis.convexity.second_derivative_test",
+      "title": "Проверять выпуклость по второй производной",
+      "criterion": "Выполнить действие «проверять выпуклость по второй производной» на конкретном математическом объекте, указав условия применимости и проверив результат.",
+      "discipline_id": "mathematics",
+      "category_id": "math.analysis",
+      "topic_id": "analysis.topic.expanded_34",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 27"
+      ]
+    },
+    {
+      "id": "analysis.differentiation.higher_derivatives",
+      "title": "Вычислять производные высших порядков",
+      "criterion": "Последовательно дифференцировать на допустимой области",
+      "discipline_id": "mathematics",
+      "category_id": "math.analysis",
+      "topic_id": "analysis.topic.derivative_rules",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 27"
+      ]
+    },
+    {
+      "id": "candidate:hammack:chapter_09:apply_rolle_root_count",
+      "title": "Ограничивать число корней с помощью теоремы Ролля",
+      "criterion": "Проверить условия теоремы Ролля, вывести существование корня производной между каждой парой соседних корней исходной функции и получить ограничение числа корней.",
+      "status": "candidate",
+      "map_source": null,
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 27"
+      ]
+    },
+    {
+      "id": "arithmetic.modular.residue_arithmetic",
+      "title": "Вычислять остатки сумм, произведений и степеней",
+      "criterion": "Вычислять остатки сумм, произведений и степеней.",
+      "discipline_id": "mathematics",
+      "category_id": "math.arithmetic",
+      "topic_id": "arithmetic.topic.modular",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 33"
+      ]
+    },
+    {
+      "id": "arithmetic.modular.euclidean_algorithm_integer_problems",
+      "title": "Решать задачи на делимость целых выражений",
+      "criterion": "Обосновать требуемую делимость целочисленного выражения посредством разложения, остатков или свойств делимости; проверить применимость метода.",
+      "discipline_id": "mathematics",
+      "category_id": "math.arithmetic",
+      "topic_id": "arithmetic.topic.modular",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Exercises, p. 179, no. 33"
+      ]
+    },
+    {
+      "id": "logic.statements.truth",
+      "title": "Определять истинность высказывания",
+      "criterion": "Установить истинность утверждения по заданным фактам или определениям.",
+      "discipline_id": "mathematics",
+      "category_id": "math.logic",
+      "topic_id": "logic.topic.statements",
+      "status": "matched",
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "hammack: Chapter 9 Introduction, pp. 172–174"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "exercise_id": "hammack:ch09:ex:01",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "1",
+      "printed_page": 178,
+      "pdf_page": 190,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 178, no. 1",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.counterexample",
+        "algebra.topic.absolute_value"
+      ],
+      "statement": "If x, y ∈ ℝ, then |x + y| = |x| + |y|.",
+      "answer": "False.",
+      "answer_ref": "hammack: Solutions, Chapter 9, p. 332, no. 1 (PDF 344)",
+      "solution": "Disproof: Here is a counterexample: Let x = 1 and y = −1. Then |x + y| = 0 and |x| + |y| = 2, so it’s not true that |x + y| = |x| + |y|.",
+      "solution_ref": "hammack: Solutions, Chapter 9, p. 332, no. 1 (PDF 344)",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Прямой поиск контрпримера: достаточно взять числа противоположных знаков.",
+      "skill_ids": [
+        "logic.counterexample.construct",
+        "algebra.absolute_value.interpret"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Контрпример",
+          "solution": "Disproof: Here is a counterexample: Let x = 1 and y = −1. Then |x + y| = 0 and |x| + |y| = 2, so it’s not true that |x + y| = |x| + |y|.",
+          "origin": "author",
+          "source_ref": "hammack: Solutions, Chapter 9, p. 332, no. 1 (PDF 344)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.counterexample.construct",
+            "algebra.absolute_value.interpret"
+          ],
+          "checks": [
+            "Сверено с авторским решением в приложенном PDF; математические обозначения нормализованы."
+          ]
+        }
+      ],
+      "statement_original": "If x, y ∈ ℝ, then |x + y| = |x| + |y|.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:02",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "2",
+      "printed_page": 178,
+      "pdf_page": 190,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 178, no. 2",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "logic.topic.counterexample",
+        "arithmetic.topic.divisibility"
+      ],
+      "statement": "For every natural number n, the integer 2n² − 4n + 31 is prime.",
+      "answer": "False; n = 31.",
+      "answer_ref": null,
+      "solution": "Take n = 31. Then 2n² − 4n + 31 = 31(2·31 − 4 + 1) = 31·59 = 1829. Both factors exceed 1, so this value is composite.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "По примеру 9.1 известен поиск составного значения, но нужно подобрать n, обеспечивающее делимость.",
+      "skill_ids": [
+        "logic.counterexample.construct",
+        "arithmetic.divisibility.prime_factorization",
+        "arithmetic.divisibility.divisibility_remainder"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Контрпример по делимости",
+          "solution": "Take n = 31. Then 2n² − 4n + 31 = 31(2·31 − 4 + 1) = 31·59 = 1829. Both factors exceed 1, so this value is composite.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.counterexample.construct",
+            "arithmetic.divisibility.prime_factorization",
+            "arithmetic.divisibility.divisibility_remainder"
+          ],
+          "checks": [
+            "Подстановка 31 и произведение 31·59 проверены."
+          ]
+        }
+      ],
+      "statement_original": "For every natural number n, the integer 2n² − 4n + 31 is prime.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:03",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "3",
+      "printed_page": 178,
+      "pdf_page": 190,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 178, no. 3",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "logic.topic.counterexample",
+        "arithmetic.topic.divisibility"
+      ],
+      "statement": "If n ∈ ℤ and n⁵ − n is even, then n is even.",
+      "answer": "False.",
+      "answer_ref": "hammack: Solutions, Chapter 9, p. 332, no. 3 (PDF 344)",
+      "solution": "Disproof: Here is a counterexample: Let n = 3. Then n⁵ − n = 3⁵ − 3 = 240, but n is not even.",
+      "solution_ref": "hammack: Solutions, Chapter 9, p. 332, no. 3 (PDF 344)",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Достаточно проверить нечётное целое; чётность выражения вычисляется непосредственно.",
+      "skill_ids": [
+        "logic.counterexample.construct",
+        "arithmetic.divisibility.parity_rules"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Контрпример",
+          "solution": "Disproof: Here is a counterexample: Let n = 3. Then n⁵ − n = 3⁵ − 3 = 240, but n is not even.",
+          "origin": "author",
+          "source_ref": "hammack: Solutions, Chapter 9, p. 332, no. 3 (PDF 344)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.counterexample.construct",
+            "arithmetic.divisibility.parity_rules"
+          ],
+          "checks": [
+            "Сверено с авторским решением в приложенном PDF; математические обозначения нормализованы."
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Общее наблюдение о чётности",
+          "solution": "For every odd n, both n⁵ and n are odd, so n⁵ − n is even. For instance n = 1 gives 0, which is even, while 1 is odd. Hence the implication is false.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.counterexample.construct",
+            "arithmetic.divisibility.parity_rules"
+          ],
+          "checks": [
+            "Проверены чётность разности нечётных и n=1."
+          ]
+        }
+      ],
+      "statement_original": "If n ∈ ℤ and n⁵ − n is even, then n is even.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:04",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "4",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 4",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "logic.topic.counterexample",
+        "arithmetic.topic.divisibility"
+      ],
+      "statement": "For every natural number n, the integer n² + 17n + 17 is prime.",
+      "answer": "False; n = 17.",
+      "answer_ref": null,
+      "solution": "Let n = 17. Then n² + 17n + 17 = 17(17+17+1) = 17·35, which is composite.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно перенести идею примера 9.1 на новый многочлен и получить нетривиальное разложение.",
+      "skill_ids": [
+        "logic.counterexample.construct",
+        "arithmetic.divisibility.prime_factorization",
+        "arithmetic.divisibility.divisibility_remainder"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Контрпример по делимости",
+          "solution": "Let n = 17. Then n² + 17n + 17 = 17(17+17+1) = 17·35, which is composite.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.counterexample.construct",
+            "arithmetic.divisibility.prime_factorization",
+            "arithmetic.divisibility.divisibility_remainder"
+          ],
+          "checks": [
+            "Проверены подстановка и множители 17, 35."
+          ]
+        }
+      ],
+      "statement_original": "For every natural number n, the integer n² + 17n + 17 is prime.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:05",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "5",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 5",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.sets"
+      ],
+      "topics": [
+        "logic.topic.counterexample",
+        "sets.topic.cartesian",
+        "sets.topic.operations",
+        "sets.topic.notation"
+      ],
+      "statement": "If A, B, C and D are sets, then (A × B) ∪ (C × D) = (A ∪ C) × (B ∪ D).",
+      "answer": "False.",
+      "answer_ref": "hammack: Solutions, Chapter 9, p. 332, no. 5 (PDF 344)",
+      "solution": "Disproof: Here is a counterexample: Let A = {1, 2}, B = {1, 2}, C = {2, 3} and D = {2, 3}. Then (A × B) ∪ (C × D) = {(1, 1), (1, 2), (2, 1), (2, 2)} ∪ {(2, 2), (2, 3), (3, 2), (3, 3)} = {(1, 1), (1, 2), (2, 1), (2, 2), (2, 3), (3, 2), (3, 3)}. Also (A ∪ C) × (B ∪ D) = {1, 2, 3} × {1, 2, 3} = {(1, 1), (1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2), (3, 3)}, so you can see that (A × B) ∪ (C × D) ≠ (A ∪ C) × (B ∪ D).",
+      "solution_ref": "hammack: Solutions, Chapter 9, p. 332, no. 5 (PDF 344)",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно выявить лишние перекрёстные пары, а не только сравнить одинаковые множители.",
+      "skill_ids": [
+        "logic.counterexample.construct",
+        "sets.cartesian.construct",
+        "sets.operations.union",
+        "sets.notation.equality",
+        "sets.operations.membership_logic"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Перечисление декартовых произведений",
+          "solution": "Disproof: Here is a counterexample: Let A = {1, 2}, B = {1, 2}, C = {2, 3} and D = {2, 3}. Then (A × B) ∪ (C × D) = {(1, 1), (1, 2), (2, 1), (2, 2)} ∪ {(2, 2), (2, 3), (3, 2), (3, 3)} = {(1, 1), (1, 2), (2, 1), (2, 2), (2, 3), (3, 2), (3, 3)}. Also (A ∪ C) × (B ∪ D) = {1, 2, 3} × {1, 2, 3} = {(1, 1), (1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2), (3, 3)}, so you can see that (A × B) ∪ (C × D) ≠ (A ∪ C) × (B ∪ D).",
+          "origin": "author",
+          "source_ref": "hammack: Solutions, Chapter 9, p. 332, no. 5 (PDF 344)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.counterexample.construct",
+            "sets.cartesian.construct",
+            "sets.operations.union",
+            "sets.notation.equality"
+          ],
+          "checks": [
+            "Сверено с авторским решением в приложенном PDF; математические обозначения нормализованы."
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Минимальный контрпример по принадлежности",
+          "solution": "Set A = B = {1} and C = D = {2}. The pair (1,2) belongs to (A ∪ C) × (B ∪ D), but belongs to neither A × B nor C × D. Thus the sets differ.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.counterexample.construct",
+            "sets.cartesian.construct",
+            "sets.operations.membership_logic",
+            "sets.notation.equality"
+          ],
+          "checks": [
+            "Проверена принадлежность пары обеим частям."
+          ]
+        }
+      ],
+      "statement_original": "If A, B, C and D are sets, then (A × B) ∪ (C × D) = (A ∪ C) × (B ∪ D).",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:06",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "6",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 6",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.identities",
+        "sets.topic.operations",
+        "sets.topic.cartesian"
+      ],
+      "statement": "If A, B, C and D are sets, then (A × B) ∩ (C × D) = (A ∩ C) × (B ∩ D).",
+      "answer": "True.",
+      "answer_ref": null,
+      "solution": "For any ordered pair (x,y), (x,y) ∈ (A×B)∩(C×D) iff x∈A, y∈B, x∈C and y∈D iff x∈A∩C and y∈B∩D iff (x,y)∈(A∩C)×(B∩D). Both sets contain only ordered pairs, so they are equal.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Требуется раскрыть принадлежность пары пересечению произведений и перегруппировать четыре условия.",
+      "skill_ids": [
+        "sets.identities.prove",
+        "sets.operations.membership_logic",
+        "sets.cartesian.construct"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Эквивалентность принадлежности",
+          "solution": "For any ordered pair (x,y), (x,y) ∈ (A×B)∩(C×D) iff x∈A, y∈B, x∈C and y∈D iff x∈A∩C and y∈B∩D iff (x,y)∈(A∩C)×(B∩D). Both sets contain only ordered pairs, so they are equal.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.identities.prove",
+            "sets.operations.membership_logic",
+            "sets.cartesian.construct"
+          ],
+          "checks": [
+            "Проверены оба направления цепочки эквивалентностей, включая пустые множества."
+          ]
+        }
+      ],
+      "statement_original": "If A, B, C and D are sets, then (A × B) ∩ (C × D) = (A ∩ C) × (B ∩ D).",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:07",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "7",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 7",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.sets"
+      ],
+      "topics": [
+        "logic.topic.counterexample",
+        "sets.topic.cartesian",
+        "sets.topic.notation"
+      ],
+      "statement": "If A, B and C are sets, and A × C = B × C, then A = B.",
+      "answer": "False.",
+      "answer_ref": "hammack: Solutions, Chapter 9, p. 332, no. 7 (PDF 344)",
+      "solution": "Disproof: Here is a counterexample: Let A = {1}, B = {2} and C = ∅. Then A × C = B × C = ∅, but A ≠ B.",
+      "solution_ref": "hammack: Solutions, Chapter 9, p. 332, no. 7 (PDF 344)",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Требуется заметить вырожденный случай пустого множителя, скрывающий различие A и B.",
+      "skill_ids": [
+        "logic.counterexample.construct",
+        "sets.cartesian.construct",
+        "sets.notation.empty",
+        "sets.notation.equality"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Пустой множитель",
+          "solution": "Disproof: Here is a counterexample: Let A = {1}, B = {2} and C = ∅. Then A × C = B × C = ∅, but A ≠ B.",
+          "origin": "author",
+          "source_ref": "hammack: Solutions, Chapter 9, p. 332, no. 7 (PDF 344)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.counterexample.construct",
+            "sets.cartesian.construct",
+            "sets.notation.empty",
+            "sets.notation.equality"
+          ],
+          "checks": [
+            "Сверено с авторским решением в приложенном PDF; математические обозначения нормализованы."
+          ]
+        }
+      ],
+      "statement_original": "If A, B and C are sets, and A × C = B × C, then A = B.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:08",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "8",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 8",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.sets"
+      ],
+      "topics": [
+        "logic.topic.counterexample",
+        "sets.topic.operations",
+        "sets.topic.notation"
+      ],
+      "statement": "If A, B and C are sets, then A − (B ∪ C) = (A − B) ∪ (A − C).",
+      "answer": "False.",
+      "answer_ref": null,
+      "solution": "Let A = B = {1} and C = ∅. Then A − (B ∪ C) = ∅, while (A − B) ∪ (A − C) = ∅ ∪ {1} = {1}. They are unequal.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно различить объединение и пересечение в законе де Моргана для разности.",
+      "skill_ids": [
+        "logic.counterexample.construct",
+        "sets.operations.compound",
+        "sets.notation.equality"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Контрпример на множествах",
+          "solution": "Let A = B = {1} and C = ∅. Then A − (B ∪ C) = ∅, while (A − B) ∪ (A − C) = ∅ ∪ {1} = {1}. They are unequal.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.counterexample.construct",
+            "sets.operations.compound",
+            "sets.notation.equality"
+          ],
+          "checks": [
+            "Вычислены обе части."
+          ]
+        }
+      ],
+      "statement_original": "If A, B and C are sets, then A − (B ∪ C) = (A − B) ∪ (A − C).",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:09",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "9",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 9",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.inclusion",
+        "sets.topic.powerset",
+        "sets.topic.operations"
+      ],
+      "statement": "If A and B are sets, then 𝒫(A) − 𝒫(B) ⊆ 𝒫(A − B).",
+      "answer": "False.",
+      "answer_ref": "hammack: Solutions, Chapter 9, p. 332, no. 9 (PDF 344)",
+      "solution": "Disproof: Here is a counterexample: Let A = {1, 2} and B = {1}. Then 𝒫(A) − 𝒫(B) = {∅, {1}, {2}, {1, 2}} − {∅, {1}} = {{2}, {1, 2}}. Also 𝒫(A − B) = 𝒫({2}) = {∅, {2}}. In this example we have 𝒫(A) − 𝒫(B) ⊈ 𝒫(A − B).",
+      "solution_ref": "hammack: Solutions, Chapter 9, p. 332, no. 9 (PDF 344)",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно построить подмножество A, не входящее в булеан B, но содержащее элемент B.",
+      "skill_ids": [
+        "sets.inclusion.counterexample",
+        "sets.powerset.construct",
+        "sets.operations.difference",
+        "sets.powerset.membership"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Перечисление булеанов",
+          "solution": "Disproof: Here is a counterexample: Let A = {1, 2} and B = {1}. Then 𝒫(A) − 𝒫(B) = {∅, {1}, {2}, {1, 2}} − {∅, {1}} = {{2}, {1, 2}}. Also 𝒫(A − B) = 𝒫({2}) = {∅, {2}}. In this example we have 𝒫(A) − 𝒫(B) ⊈ 𝒫(A − B).",
+          "origin": "author",
+          "source_ref": "hammack: Solutions, Chapter 9, p. 332, no. 9 (PDF 344)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "sets.inclusion.counterexample",
+            "sets.powerset.construct",
+            "sets.operations.difference"
+          ],
+          "checks": [
+            "Сверено с авторским решением в приложенном PDF; математические обозначения нормализованы."
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Свидетель нарушения включения",
+          "solution": "Let A={1,2}, B={1}, and X={1,2}. X⊆A but X⊈B, so X∈𝒫(A)−𝒫(B). Since 1∉A−B, X⊈A−B, i.e. X∉𝒫(A−B).",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "verified_against_author",
+          "skill_ids": [
+            "sets.inclusion.counterexample",
+            "sets.powerset.membership",
+            "sets.operations.difference"
+          ],
+          "checks": [
+            "Проверены оба условия принадлежности свидетеля."
+          ]
+        }
+      ],
+      "statement_original": "If A and B are sets, then 𝒫(A) − 𝒫(B) ⊆ 𝒫(A − B).",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:10",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "10",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 10",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.sets"
+      ],
+      "topics": [
+        "logic.topic.direct_proof",
+        "sets.topic.inclusion",
+        "sets.topic.operations",
+        "sets.topic.powerset"
+      ],
+      "statement": "If A and B are sets and A ∩ B = ∅, then 𝒫(A) − 𝒫(B) ⊆ 𝒫(A − B).",
+      "answer": "True.",
+      "answer_ref": null,
+      "solution": "Because A∩B=∅, A−B=A. By definition 𝒫(A)−𝒫(B)⊆𝒫(A)=𝒫(A−B). This proves the claimed inclusion.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно использовать новое условие непересечения для упрощения разности и включения булеанов.",
+      "skill_ids": [
+        "logic.direct_proof.construct",
+        "sets.inclusion.subset",
+        "sets.operations.difference",
+        "sets.powerset.membership",
+        "sets.operations.membership_logic"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Упрощение разности",
+          "solution": "Because A∩B=∅, A−B=A. By definition 𝒫(A)−𝒫(B)⊆𝒫(A)=𝒫(A−B). This proves the claimed inclusion.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.direct_proof.construct",
+            "sets.inclusion.subset",
+            "sets.operations.difference",
+            "sets.powerset.membership"
+          ],
+          "checks": [
+            "Проверены равенство A−B=A и включение разности в первый операнд."
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Произвольное подмножество",
+          "solution": "Let X∈𝒫(A)−𝒫(B). Then X⊆A. Any x∈X belongs to A and, by disjointness, not to B, so x∈A−B. Hence X⊆A−B and X∈𝒫(A−B).",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.inclusion.subset",
+            "sets.powerset.membership",
+            "sets.operations.membership_logic"
+          ],
+          "checks": [
+            "Проверено включение произвольного X; случай X=∅ не нарушает вывод."
+          ]
+        }
+      ],
+      "statement_original": "If A and B are sets and A ∩ B = ∅, then 𝒫(A) − 𝒫(B) ⊆ 𝒫(A − B).",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:11",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "11",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 11",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic"
+      ],
+      "topics": [
+        "logic.topic.counterexample"
+      ],
+      "statement": "If a, b ∈ ℕ, then a + b < ab.",
+      "answer": "False.",
+      "answer_ref": "hammack: Solutions, Chapter 9, p. 332, no. 11 (PDF 344)",
+      "solution": "Disproof: Here is a counterexample: Let a = 1 and b = 1. Then a + b = 2 and ab = 1, so it’s not true that a + b < ab.",
+      "solution_ref": "hammack: Solutions, Chapter 9, p. 332, no. 11 (PDF 344)",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Проверка малых натуральных чисел сразу нарушает строгое неравенство.",
+      "skill_ids": [
+        "logic.counterexample.construct"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Контрпример",
+          "solution": "Disproof: Here is a counterexample: Let a = 1 and b = 1. Then a + b = 2 and ab = 1, so it’s not true that a + b < ab.",
+          "origin": "author",
+          "source_ref": "hammack: Solutions, Chapter 9, p. 332, no. 11 (PDF 344)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.counterexample.construct"
+          ],
+          "checks": [
+            "Сверено с авторским решением в приложенном PDF; математические обозначения нормализованы."
+          ]
+        }
+      ],
+      "statement_original": "If a, b ∈ ℕ, then a + b < ab.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:12",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "12",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 12",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "logic.topic.counterexample",
+        "arithmetic.topic.divisibility"
+      ],
+      "statement": "If a, b, c ∈ ℕ and ab, bc and ac all have the same parity, then a, b and c all have the same parity.",
+      "answer": "False.",
+      "answer_ref": null,
+      "solution": "Let a=2, b=2, c=1. The products ab=4, bc=2, ac=2 are all even, but c is odd while a and b are even. The implication is false.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно подобрать несовпадающие чётности, при которых все три произведения чётны.",
+      "skill_ids": [
+        "logic.counterexample.construct",
+        "arithmetic.divisibility.parity_rules"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Контрпример по чётности",
+          "solution": "Let a=2, b=2, c=1. The products ab=4, bc=2, ac=2 are all even, but c is odd while a and b are even. The implication is false.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.counterexample.construct",
+            "arithmetic.divisibility.parity_rules"
+          ],
+          "checks": [
+            "Проверены все три произведения и чётности."
+          ]
+        }
+      ],
+      "statement_original": "If a, b, c ∈ ℕ and ab, bc and ac all have the same parity, then a, b and c all have the same parity.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:13",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "13",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 13",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.sets"
+      ],
+      "topics": [
+        "logic.topic.existence",
+        "sets.topic.operations",
+        "sets.topic.inclusion"
+      ],
+      "statement": "There exists a set X for which ℝ ⊆ X and ∅ ∈ X.",
+      "answer": "True.",
+      "answer_ref": "hammack: Solutions, Chapter 9, p. 332, no. 13 (PDF 344)",
+      "solution": "Proof. Simply let X = ℝ ∪ {∅}. If x ∈ ℝ, then x ∈ ℝ ∪ {∅} = X, so ℝ ⊆ X. Likewise, ∅ ∈ ℝ ∪ {∅} = X because ∅ ∈ {∅}.",
+      "solution_ref": "hammack: Solutions, Chapter 9, p. 332, no. 13 (PDF 344)",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Конструктивное доказательство: объединить множество действительных чисел с одноэлементным множеством.",
+      "skill_ids": [
+        "logic.existence.witness",
+        "sets.operations.union",
+        "sets.inclusion.subset",
+        "sets.inclusion.membership",
+        "sets.inclusion.distinguish"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Явный свидетель",
+          "solution": "Proof. Simply let X = ℝ ∪ {∅}. If x ∈ ℝ, then x ∈ ℝ ∪ {∅} = X, so ℝ ⊆ X. Likewise, ∅ ∈ ℝ ∪ {∅} = X because ∅ ∈ {∅}.",
+          "origin": "author",
+          "source_ref": "hammack: Solutions, Chapter 9, p. 332, no. 13 (PDF 344)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.existence.witness",
+            "sets.operations.union",
+            "sets.inclusion.subset",
+            "sets.inclusion.membership",
+            "sets.inclusion.distinguish"
+          ],
+          "checks": [
+            "Сверено с авторским решением в приложенном PDF; математические обозначения нормализованы."
+          ]
+        }
+      ],
+      "statement_original": "There exists a set X for which ℝ ⊆ X and ∅ ∈ X.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:14",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "14",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 14",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.sets"
+      ],
+      "topics": [
+        "sets.topic.identities",
+        "sets.topic.powerset",
+        "sets.topic.operations",
+        "sets.topic.inclusion"
+      ],
+      "statement": "If A and B are sets, then 𝒫(A) ∩ 𝒫(B) = 𝒫(A ∩ B).",
+      "answer": "True.",
+      "answer_ref": null,
+      "solution": "For any set X, X∈𝒫(A)∩𝒫(B) iff X⊆A and X⊆B iff every element of X belongs to both A and B iff X⊆A∩B iff X∈𝒫(A∩B). Hence the power sets satisfy the identity.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Применить определение булеана дважды и связать включение в пересечение с двумя включениями.",
+      "skill_ids": [
+        "sets.identities.prove",
+        "sets.powerset.membership",
+        "sets.operations.membership_logic",
+        "sets.inclusion.subset"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Эквивалентность принадлежности",
+          "solution": "For any set X, X∈𝒫(A)∩𝒫(B) iff X⊆A and X⊆B iff every element of X belongs to both A and B iff X⊆A∩B iff X∈𝒫(A∩B). Hence the power sets satisfy the identity.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "sets.identities.prove",
+            "sets.powerset.membership",
+            "sets.operations.membership_logic",
+            "sets.inclusion.subset"
+          ],
+          "checks": [
+            "Проверена эквивалентность для произвольного X, включая пустое множество."
+          ]
+        }
+      ],
+      "statement_original": "If A and B are sets, then 𝒫(A) ∩ 𝒫(B) = 𝒫(A ∩ B).",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:15",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "15",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 15",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "logic.topic.existence",
+        "arithmetic.topic.divisibility"
+      ],
+      "statement": "Every odd integer is the sum of three odd integers.",
+      "answer": "True.",
+      "answer_ref": "hammack: Solutions, Chapter 9, p. 332, no. 15 (PDF 344)",
+      "solution": "Proof. If n is odd, then n = n + 1 + (−1). Thus n is the sum of three odd integers.",
+      "solution_ref": "hammack: Solutions, Chapter 9, p. 332, no. 15 (PDF 344)",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Явное представление получается добавлением двух взаимно противоположных нечётных чисел.",
+      "skill_ids": [
+        "logic.existence.witness",
+        "arithmetic.divisibility.parity_rules"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Конструктивное представление",
+          "solution": "Proof. If n is odd, then n = n + 1 + (−1). Thus n is the sum of three odd integers.",
+          "origin": "author",
+          "source_ref": "hammack: Solutions, Chapter 9, p. 332, no. 15 (PDF 344)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.existence.witness",
+            "arithmetic.divisibility.parity_rules"
+          ],
+          "checks": [
+            "Сверено с авторским решением в приложенном PDF; математические обозначения нормализованы."
+          ]
+        }
+      ],
+      "statement_original": "Every odd integer is the sum of three odd integers.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:16",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "16",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 16",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.sets",
+        "math.combinatorics"
+      ],
+      "topics": [
+        "logic.topic.counterexample",
+        "sets.topic.operations",
+        "sets.topic.finite",
+        "topic.comb.inclusion"
+      ],
+      "statement": "If A and B are finite sets, then |A ∪ B| = |A| + |B|.",
+      "answer": "False.",
+      "answer_ref": null,
+      "solution": "Take A=B={1}. Then |A∪B|=1 but |A|+|B|=2.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "Для контрпримера достаточно двух совпадающих непустых множеств.",
+      "skill_ids": [
+        "logic.counterexample.construct",
+        "sets.operations.union",
+        "sets.finite.count",
+        "skill.comb.inclusion.two_three_sets.compute_union_cardinality"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Пересечение и двойной учёт",
+          "solution": "Take A=B={1}. Then |A∪B|=1 but |A|+|B|=2.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.counterexample.construct",
+            "sets.operations.union",
+            "sets.finite.count"
+          ],
+          "checks": [
+            "Проверены мощности."
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Формула включений–исключений",
+          "solution": "For finite sets, |A∪B|=|A|+|B|−|A∩B|. The proposed identity therefore holds only when the intersection is empty. For A=B={1}, the intersection has size 1, disproving the statement.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.counterexample.construct",
+            "skill.comb.inclusion.two_three_sets.compute_union_cardinality"
+          ],
+          "checks": [
+            "Формула применена к конечным множествам, приведён контрпример."
+          ]
+        }
+      ],
+      "statement_original": "If A and B are finite sets, then |A ∪ B| = |A| + |B|.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:17",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "17",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 17",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.sets"
+      ],
+      "topics": [
+        "logic.topic.counterexample",
+        "sets.topic.notation",
+        "sets.topic.operations"
+      ],
+      "statement": "For all sets A and B, if A − B = ∅, then B ≠ ∅.",
+      "answer": "False.",
+      "answer_ref": "hammack: Solutions, Chapter 9, p. 332, no. 17 (PDF 344)",
+      "solution": "Disproof: Here is a counterexample: Just let A = ∅ and B = ∅. Then A − B = ∅, but it’s not true that B ≠ ∅.",
+      "solution_ref": "hammack: Solutions, Chapter 9, p. 332, no. 17 (PDF 344)",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно учесть, что оба множества могут быть пустыми.",
+      "skill_ids": [
+        "logic.counterexample.construct",
+        "sets.notation.empty",
+        "sets.operations.difference"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Пустые множества",
+          "solution": "Disproof: Here is a counterexample: Just let A = ∅ and B = ∅. Then A − B = ∅, but it’s not true that B ≠ ∅.",
+          "origin": "author",
+          "source_ref": "hammack: Solutions, Chapter 9, p. 332, no. 17 (PDF 344)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.counterexample.construct",
+            "sets.notation.empty",
+            "sets.operations.difference"
+          ],
+          "checks": [
+            "Сверено с авторским решением в приложенном PDF; математические обозначения нормализованы."
+          ]
+        }
+      ],
+      "statement_original": "For all sets A and B, if A − B = ∅, then B ≠ ∅.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:18",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "18",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 18",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.arithmetic",
+        "math.combinatorics"
+      ],
+      "topics": [
+        "logic.topic.direct_proof",
+        "arithmetic.topic.divisibility",
+        "topic.comb.existence",
+        "logic.topic.contradiction"
+      ],
+      "statement": "If a, b, c ∈ ℕ, then at least one of a − b, a + c and b − c is even.",
+      "answer": "True.",
+      "answer_ref": null,
+      "solution": "The three integers a,b,c have only two parity classes, so two have the same parity. If a and b do, a−b is even; if a and c do, a+c is even; if b and c do, b−c is even. At least one expression is even.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Выбрать разбиение по чётности либо применить принцип Дирихле к трём числам.",
+      "skill_ids": [
+        "logic.direct_proof.construct",
+        "arithmetic.divisibility.parity_rules",
+        "skill.comb.existence.pigeonhole.classify",
+        "skill.comb.existence.pigeonhole.interpret",
+        "skill.comb.existence.pigeonhole.bound",
+        "logic.contradiction.assume",
+        "logic.contradiction.derive",
+        "logic.contradiction.conclude"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Принцип Дирихле",
+          "solution": "The three integers a,b,c have only two parity classes, so two have the same parity. If a and b do, a−b is even; if a and c do, a+c is even; if b and c do, b−c is even. At least one expression is even.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.direct_proof.construct",
+            "arithmetic.divisibility.parity_rules",
+            "skill.comb.existence.pigeonhole.classify",
+            "skill.comb.existence.pigeonhole.interpret",
+            "skill.comb.existence.pigeonhole.bound"
+          ],
+          "checks": [
+            "Проверены три возможные пары одинаковой чётности."
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Противоречие по сумме",
+          "solution": "Suppose all three expressions are odd. Their sum (a−b)+(a+c)+(b−c)=2a is even, whereas a sum of three odd integers is odd. This contradiction proves the assertion.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.contradiction.assume",
+            "logic.contradiction.derive",
+            "logic.contradiction.conclude",
+            "arithmetic.divisibility.parity_rules"
+          ],
+          "checks": [
+            "Сумма упрощена до 2a; три нечётных дают нечётное."
+          ]
+        }
+      ],
+      "statement_original": "If a, b, c ∈ ℕ, then at least one of a − b, a + c and b − c is even.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:19",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "19",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 19",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.algebra",
+        "math.analysis"
+      ],
+      "topics": [
+        "logic.topic.existence",
+        "logic.topic.contradiction",
+        "algebra.topic.ineq",
+        "analysis.topic.reals"
+      ],
+      "statement": "For every r, s ∈ ℚ with r < s, there is an irrational number u for which r < u < s.",
+      "answer": "True.",
+      "answer_ref": "hammack: Solutions, Chapter 9, p. 333, no. 19 (PDF 345)",
+      "solution": "Proof. (Direct) Suppose r, s ∈ ℚ with r < s. Consider the number u = r + √2 (s − r)/2. In what follows we will show that u is irrational and r < u < s. Certainly since s − r is positive, it follows that r < r + √2 (s − r)/2 = u. Also, since √2 < 2 we have u = r + √2 (s − r)/2 < r + 2(s − r)/2 = s, and therefore u < s. Thus we can conclude r < u < s. Now we just need to show that u is irrational. Suppose for the sake of contradiction that u is rational. Then u = a/b for some integers a and b. Since r and s are rational, we have r = c/d and s = e/f for some c, d, e, f ∈ ℤ. Now we have u = r + √2 (s − r)/2; a/b = c/d + √2(e/f − c/d)/2; (ad − bc)/(bd) = √2(ed − cf)/(2df); (ad − bc)2df/[bd(ed − cf)] = √2. This expresses √2 as a quotient of two integers, so √2 is rational, a contradiction. Thus u is irrational. In summary, we have produced an irrational number u with r < u < s, so the proof is complete.",
+      "solution_ref": "hammack: Solutions, Chapter 9, p. 333, no. 19 (PDF 345)",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Требуется масштабировать известное иррациональное число по рациональному интервалу и доказать обе границы и иррациональность.",
+      "skill_ids": [
+        "logic.existence.witness",
+        "logic.contradiction.assume",
+        "logic.contradiction.derive",
+        "logic.contradiction.conclude",
+        "algebra.ineq.transform",
+        "analysis.reals.number_systems",
+        "candidate:hammack:chapter_09:irrational_between_rationals"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Построение свидетеля через √2",
+          "solution": "Proof. (Direct) Suppose r, s ∈ ℚ with r < s. Consider the number u = r + √2 (s − r)/2. In what follows we will show that u is irrational and r < u < s. Certainly since s − r is positive, it follows that r < r + √2 (s − r)/2 = u. Also, since √2 < 2 we have u = r + √2 (s − r)/2 < r + 2(s − r)/2 = s, and therefore u < s. Thus we can conclude r < u < s. Now we just need to show that u is irrational. Suppose for the sake of contradiction that u is rational. Then u = a/b for some integers a and b. Since r and s are rational, we have r = c/d and s = e/f for some c, d, e, f ∈ ℤ. Now we have u = r + √2 (s − r)/2; a/b = c/d + √2(e/f − c/d)/2; (ad − bc)/(bd) = √2(ed − cf)/(2df); (ad − bc)2df/[bd(ed − cf)] = √2. This expresses √2 as a quotient of two integers, so √2 is rational, a contradiction. Thus u is irrational. In summary, we have produced an irrational number u with r < u < s, so the proof is complete.",
+          "origin": "author",
+          "source_ref": "hammack: Solutions, Chapter 9, p. 333, no. 19 (PDF 345)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.existence.witness",
+            "logic.contradiction.assume",
+            "logic.contradiction.derive",
+            "logic.contradiction.conclude",
+            "algebra.ineq.transform",
+            "analysis.reals.number_systems",
+            "candidate:hammack:chapter_09:irrational_between_rationals"
+          ],
+          "checks": [
+            "Сверено с авторским решением в приложенном PDF; математические обозначения нормализованы."
+          ]
+        }
+      ],
+      "statement_original": "For every r, s ∈ ℚ with r < s, there is an irrational number u for which r < u < s.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:20",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "20",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 20",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "logic.topic.existence",
+        "arithmetic.topic.divisibility"
+      ],
+      "statement": "There exist prime numbers p and q for which p − q = 1000.",
+      "answer": "True; p=1013, q=13.",
+      "answer_ref": null,
+      "solution": "Take q=13 and p=1013. Their difference is 1000. The number 13 is prime. Since √1013<32, to check 1013 it is enough to test 2,3,5,7,11,13,17,19,23,29,31. Their respective remainders are 1,2,3,5,1,12,10,6,1,27,21, all nonzero. Thus 1013 is prime.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно подобрать разность 1000 и проверить простоту обоих чисел.",
+      "skill_ids": [
+        "logic.existence.witness",
+        "arithmetic.divisibility.prime_factorization",
+        "arithmetic.divisibility.divisibility_remainder"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Конструктивный поиск простых",
+          "solution": "Take q=13 and p=1013. Their difference is 1000. The number 13 is prime. Since √1013<32, to check 1013 it is enough to test 2,3,5,7,11,13,17,19,23,29,31. Their respective remainders are 1,2,3,5,1,12,10,6,1,27,21, all nonzero. Thus 1013 is prime.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.existence.witness",
+            "arithmetic.divisibility.prime_factorization",
+            "arithmetic.divisibility.divisibility_remainder"
+          ],
+          "checks": [
+            "Проверены остатки и граница квадратного корня."
+          ]
+        }
+      ],
+      "statement_original": "There exist prime numbers p and q for which p − q = 1000.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:21",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "21",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 21",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "logic.topic.counterexample",
+        "logic.topic.contradiction",
+        "arithmetic.topic.divisibility",
+        "logic.topic.cases"
+      ],
+      "statement": "There exist prime numbers p and q for which p − q = 97.",
+      "answer": "False.",
+      "answer_ref": "hammack: Solutions, Chapter 9, p. 333, no. 21 (PDF 345)",
+      "solution": "Disproof: Suppose for the sake of contradiction that this is true. Let p and q be prime numbers for which p − q = 97. Now, since their difference is odd, p and q must have opposite parity, so one of p and q is even and the other is odd. But there exists only one even prime number (namely 2), so either p = 2 or q = 2. If p = 2, then p − q = 97 implies q = 2 − 97 = −95, which is not prime. On the other hand if q = 2, then p − q = 97 implies p = 99, but that’s not prime either. Thus one of p or q is not prime, a contradiction.",
+      "solution_ref": "hammack: Solutions, Chapter 9, p. 333, no. 21 (PDF 345)",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно соединить нечётность разности с единственностью чётного простого и исключить два случая.",
+      "skill_ids": [
+        "logic.counterexample.disprove_existence",
+        "logic.contradiction.assume",
+        "logic.contradiction.derive",
+        "logic.contradiction.conclude",
+        "arithmetic.divisibility.parity_rules",
+        "arithmetic.divisibility.prime_factorization",
+        "logic.cases.partition",
+        "logic.cases.prove"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Противоречие по чётности простых",
+          "solution": "Disproof: Suppose for the sake of contradiction that this is true. Let p and q be prime numbers for which p − q = 97. Now, since their difference is odd, p and q must have opposite parity, so one of p and q is even and the other is odd. But there exists only one even prime number (namely 2), so either p = 2 or q = 2. If p = 2, then p − q = 97 implies q = 2 − 97 = −95, which is not prime. On the other hand if q = 2, then p − q = 97 implies p = 99, but that’s not prime either. Thus one of p or q is not prime, a contradiction.",
+          "origin": "author",
+          "source_ref": "hammack: Solutions, Chapter 9, p. 333, no. 21 (PDF 345)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.counterexample.disprove_existence",
+            "logic.contradiction.assume",
+            "logic.contradiction.derive",
+            "logic.contradiction.conclude",
+            "arithmetic.divisibility.parity_rules",
+            "arithmetic.divisibility.prime_factorization",
+            "logic.cases.partition",
+            "logic.cases.prove"
+          ],
+          "checks": [
+            "Сверено с авторским решением в приложенном PDF; математические обозначения нормализованы."
+          ]
+        }
+      ],
+      "statement_original": "There exist prime numbers p and q for which p − q = 97.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:22",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "22",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 22",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "logic.topic.direct_proof",
+        "arithmetic.topic.divisibility"
+      ],
+      "statement": "If p and q are prime numbers for which p < q, then 2p + q² is odd.",
+      "answer": "True.",
+      "answer_ref": null,
+      "solution": "Since p≥2 and q>p, q>2. Every prime greater than 2 is odd (otherwise it is divisible by 2). Thus q² is odd and 2p is even. Their sum is odd.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Условие p<q исключает единственное чётное простое из роли q.",
+      "skill_ids": [
+        "logic.direct_proof.construct",
+        "arithmetic.divisibility.parity_rules",
+        "arithmetic.divisibility.prime_factorization"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Прямое доказательство по чётности",
+          "solution": "Since p≥2 and q>p, q>2. Every prime greater than 2 is odd (otherwise it is divisible by 2). Thus q² is odd and 2p is even. Their sum is odd.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.direct_proof.construct",
+            "arithmetic.divisibility.parity_rules",
+            "arithmetic.divisibility.prime_factorization"
+          ],
+          "checks": [
+            "Проверено использование p<q, а также чётность суммы."
+          ]
+        }
+      ],
+      "statement_original": "If p and q are prime numbers for which p < q, then 2p + q² is odd.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:23",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "23",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 23",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.contrapositive_proof",
+        "logic.topic.cases",
+        "algebra.topic.polynomials",
+        "algebra.topic.quadratic"
+      ],
+      "statement": "If x, y ∈ ℝ and x³ < y³, then x < y.",
+      "answer": "True.",
+      "answer_ref": "hammack: Solutions, Chapter 9, pp. 333–334, no. 23 (PDF 345–346)",
+      "solution": "Proof. (Contrapositive) Suppose x ≥ y. We need to show x³ ≥ y³. Case 1. Suppose x and y have opposite signs, that is one of x and y is positive and the other is negative. Then since x ≥ y, x is positive and y is negative. Then, since the powers are odd, x³ is positive and y³ is negative, so x³ ≥ y³. Case 2. Suppose x and y do not have opposite signs. Then x² + xy + y² ≥ 0 and also x − y ≥ 0 because x ≥ y. Thus we have x³ − y³ = (x − y)(x² + xy + y²) ≥ 0. From this we get x³ − y³ ≥ 0, so x³ ≥ y³. In either case we have x³ ≥ y³.",
+      "solution_ref": "hammack: Solutions, Chapter 9, pp. 333–334, no. 23 (PDF 345–346)",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Необходимо обосновать монотонность куба для всех действительных чисел, в том числе отрицательных.",
+      "skill_ids": [
+        "logic.contrapositive_proof.construct",
+        "logic.cases.partition",
+        "logic.cases.prove",
+        "algebra.factor.identities",
+        "algebra.quadratic.complete_square"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Контрапозиция и случаи",
+          "solution": "Proof. (Contrapositive) Suppose x ≥ y. We need to show x³ ≥ y³. Case 1. Suppose x and y have opposite signs, that is one of x and y is positive and the other is negative. Then since x ≥ y, x is positive and y is negative. Then, since the powers are odd, x³ is positive and y³ is negative, so x³ ≥ y³. Case 2. Suppose x and y do not have opposite signs. Then x² + xy + y² ≥ 0 and also x − y ≥ 0 because x ≥ y. Thus we have x³ − y³ = (x − y)(x² + xy + y²) ≥ 0. From this we get x³ − y³ ≥ 0, so x³ ≥ y³. In either case we have x³ ≥ y³.",
+          "origin": "author",
+          "source_ref": "hammack: Solutions, Chapter 9, pp. 333–334, no. 23 (PDF 345–346)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.contrapositive_proof.construct",
+            "logic.cases.partition",
+            "logic.cases.prove",
+            "algebra.factor.identities"
+          ],
+          "checks": [
+            "Сверено с авторским решением в приложенном PDF; математические обозначения нормализованы."
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Контрапозиция без разбиения на случаи",
+          "solution": "Suppose x≥y. Then x³−y³=(x−y)(x²+xy+y²), where x²+xy+y²=(x+y/2)²+3y²/4≥0. Hence x³≥y³, proving the contrapositive.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.contrapositive_proof.construct",
+            "algebra.factor.identities",
+            "algebra.quadratic.complete_square"
+          ],
+          "checks": [
+            "Проверены разложение разности кубов и выделение квадрата."
+          ]
+        }
+      ],
+      "statement_original": "If x, y ∈ ℝ and x³ < y³, then x < y.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:24",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "24",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 24",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.counterexample",
+        "algebra.topic.ineq"
+      ],
+      "statement": "The inequality 2^x ≥ x + 1 is true for all positive real numbers x.",
+      "answer": "False; x=1/2.",
+      "answer_ref": null,
+      "solution": "Take x=1/2. Then 2^x=√2 and x+1=3/2. Both are positive and 2<9/4, so √2<3/2. Hence the inequality fails.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно рассмотреть положительные нецелые x и строго сравнить √2 с 3/2.",
+      "skill_ids": [
+        "logic.counterexample.construct",
+        "algebra.ineq.square_comparison"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Дробный контрпример",
+          "solution": "Take x=1/2. Then 2^x=√2 and x+1=3/2. Both are positive and 2<9/4, so √2<3/2. Hence the inequality fails.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.counterexample.construct",
+            "algebra.ineq.square_comparison"
+          ],
+          "checks": [
+            "Сравнение квадратов положительных величин проверено."
+          ]
+        }
+      ],
+      "statement_original": "The inequality 2^x ≥ x + 1 is true for all positive real numbers x.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:25",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "25",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 25",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "logic.topic.counterexample",
+        "arithmetic.topic.divisibility"
+      ],
+      "statement": "For all a, b, c ∈ ℤ, if a | bc, then a | b or a | c.",
+      "answer": "False.",
+      "answer_ref": "hammack: Solutions, Chapter 9, p. 334, no. 25 (PDF 346)",
+      "solution": "Disproof: Let a = 6, b = 3 and c = 4. Note that a | bc, but a ∤ b and a ∤ c.",
+      "solution_ref": "hammack: Solutions, Chapter 9, p. 334, no. 25 (PDF 346)",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Достаточно взять составной делитель, простые множители которого распределены между двумя сомножителями.",
+      "skill_ids": [
+        "logic.counterexample.construct",
+        "arithmetic.divisibility.divisibility_remainder"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Контрпример по делимости",
+          "solution": "Disproof: Let a = 6, b = 3 and c = 4. Note that a | bc, but a ∤ b and a ∤ c.",
+          "origin": "author",
+          "source_ref": "hammack: Solutions, Chapter 9, p. 334, no. 25 (PDF 346)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.counterexample.construct",
+            "arithmetic.divisibility.divisibility_remainder"
+          ],
+          "checks": [
+            "Сверено с авторским решением в приложенном PDF; математические обозначения нормализованы."
+          ]
+        }
+      ],
+      "statement_original": "For all a, b, c ∈ ℤ, if a | bc, then a | b or a | c.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:26",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "26",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 26",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.sets"
+      ],
+      "topics": [
+        "logic.topic.counterexample",
+        "sets.topic.operations",
+        "sets.topic.notation"
+      ],
+      "statement": "Suppose A, B and C are sets. If A = B − C, then B = A ∪ C.",
+      "answer": "False.",
+      "answer_ref": null,
+      "solution": "Let B={1}, C={2}, A={1}. Then A=B−C, but A∪C={1,2}≠B.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно понять, что C может содержать элементы вне B, отсутствующие в разности.",
+      "skill_ids": [
+        "logic.counterexample.construct",
+        "sets.operations.compound",
+        "sets.notation.equality"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Контрпример с внешним элементом",
+          "solution": "Let B={1}, C={2}, A={1}. Then A=B−C, but A∪C={1,2}≠B.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.counterexample.construct",
+            "sets.operations.compound",
+            "sets.notation.equality"
+          ],
+          "checks": [
+            "Проверены предпосылка и нарушение вывода."
+          ]
+        }
+      ],
+      "statement_original": "Suppose A, B and C are sets. If A = B − C, then B = A ∪ C.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:27",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "27",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 27",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.analysis",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.existence",
+        "analysis.topic.continuous_properties",
+        "algebra.topic.exp_eq",
+        "analysis.topic.functions",
+        "algebra.topic.logarithm",
+        "analysis.topic.expanded_34",
+        "analysis.topic.derivative_rules"
+      ],
+      "statement": "The equation x² = 2^x has three real solutions.",
+      "answer": "True; x=2, x=4, and exactly one negative root in (−1,0).",
+      "answer_ref": "hammack: Solutions, Chapter 9, p. 334, no. 27 (PDF 346)",
+      "solution": "Direct substitution gives the roots 2 and 4. For x≤0, F(x)=x²−2^x is strictly decreasing: as x increases to 0, x² decreases and 2^x increases. Since F(−1)=1−1/2>0 and F(0)=−1<0, continuity and the intermediate value theorem give exactly one root in (−1,0). For x>0 the equation is equivalent to H(x)=2 ln x−x ln 2=0. Here H″(x)=−2/x²<0, so H is strictly concave. A strictly concave function cannot have three distinct zeros: if the outer two were zeros the middle value would be strictly positive. Since H(2)=H(4)=0, these are exactly its two positive zeros. Hence the original equation has exactly three real solutions.",
+      "solution_ref": "hammack: Solutions, Chapter 9, p. 334, no. 27 (PDF 346)",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 3,
+      "difficulty_basis": "Ключевая трудность — доказать существование отрицательного корня и исключить лишние положительные; автор использует теорему о промежуточных значениях из анализа, не изложенную в главах 1–9.",
+      "skill_ids": [
+        "logic.existence.witness",
+        "logic.existence.nonconstructive",
+        "logic.existence.uniqueness",
+        "analysis.continuous_functions.root_existence",
+        "algebra.exp_eq.equations",
+        "analysis.functions.monotonicity",
+        "algebra.logarithm.properties_change",
+        "analysis.convexity.second_derivative_test",
+        "analysis.differentiation.higher_derivatives",
+        "candidate:hammack:chapter_09:apply_rolle_root_count"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Три корня: непрерывность и строгая вогнутость",
+          "solution": "Direct substitution gives the roots 2 and 4. For x≤0, F(x)=x²−2^x is strictly decreasing: as x increases to 0, x² decreases and 2^x increases. Since F(−1)=1−1/2>0 and F(0)=−1<0, continuity and the intermediate value theorem give exactly one root in (−1,0). For x>0 the equation is equivalent to H(x)=2 ln x−x ln 2=0. Here H″(x)=−2/x²<0, so H is strictly concave. A strictly concave function cannot have three distinct zeros: if the outer two were zeros the middle value would be strictly positive. Since H(2)=H(4)=0, these are exactly its two positive zeros. Hence the original equation has exactly three real solutions.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions, Chapter 9, p. 334, no. 27 (PDF 346)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.existence.witness",
+            "logic.existence.nonconstructive",
+            "logic.existence.uniqueness",
+            "analysis.continuous_functions.root_existence",
+            "algebra.exp_eq.equations",
+            "analysis.functions.monotonicity",
+            "algebra.logarithm.properties_change",
+            "analysis.convexity.second_derivative_test",
+            "analysis.differentiation.higher_derivatives"
+          ],
+          "checks": [
+            "Сверена истинность с автором; проверены знаки F, монотонность на отрицательной полуоси, эквивалентность логарифмирования и строгая вогнутость."
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Три корня через теорему Ролля",
+          "solution": "As above, x=2,4 are roots. For x≤0 the continuous function F(x)=x²−2^x strictly decreases, with F(−1)>0>F(0); so it has exactly one nonpositive root. For x>0 take square roots and logarithms to obtain g(x)=ln x−(x/2)ln 2=0. Its derivative g′(x)=1/x−(ln 2)/2 is strictly decreasing and has at most one zero. If g had three distinct positive zeros, Rolle’s theorem would give two distinct zeros of g′, impossible. Therefore 2 and 4 are the only positive roots.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.existence.witness",
+            "logic.existence.nonconstructive",
+            "logic.existence.uniqueness",
+            "analysis.continuous_functions.root_existence",
+            "algebra.exp_eq.equations",
+            "analysis.functions.monotonicity",
+            "algebra.logarithm.properties_change",
+            "candidate:hammack:chapter_09:apply_rolle_root_count"
+          ],
+          "checks": [
+            "Проверены условия Ролля, производная и эквивалентность на x>0."
+          ]
+        }
+      ],
+      "author_source_excerpt": "Proof. By inspection, the numbers x = 2 and x = 4 are two solutions of this equation. But there is a third solution. Let m be a positive real number for which m2^m = 1/2. (The existence of such an m is guaranteed by the intermediate value theorem of calculus.) Then negative number x = −2m is a solution, as x² = (−2m)² = 4m² = 4(m2^m/2^m)² = 4((1/2)/2^m)² = 1/2^(2m) = 2^(−2m) = 2^x. Therefore we have three solutions 2, 4 and m.",
+      "limitations": [
+        "В последней строке автор указывает m вместо −2m; также не исключены дополнительные корни. Основное решение исправляет оба недостатка и явно использует анализ."
+      ],
+      "statement_original": "The equation x² = 2^x has three real solutions.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:28",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "28",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 28",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "logic.topic.counterexample",
+        "arithmetic.topic.divisibility"
+      ],
+      "statement": "Suppose a, b ∈ ℤ. If a | b and b | a, then a = b.",
+      "answer": "False.",
+      "answer_ref": null,
+      "solution": "Take a=1 and b=−1. Since −1=1·(−1) and 1=(−1)·(−1), both divisibility relations hold, but a≠b.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 1,
+      "difficulty_basis": "В определении делимости допустимы отрицательные целые; достаточно пары противоположных ненулевых чисел.",
+      "skill_ids": [
+        "logic.counterexample.construct",
+        "arithmetic.divisibility.divisibility_remainder"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Контрпример с противоположными числами",
+          "solution": "Take a=1 and b=−1. Since −1=1·(−1) and 1=(−1)·(−1), both divisibility relations hold, but a≠b.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.counterexample.construct",
+            "arithmetic.divisibility.divisibility_remainder"
+          ],
+          "checks": [
+            "Проверены оба целочисленных частных."
+          ]
+        }
+      ],
+      "statement_original": "Suppose a, b ∈ ℤ. If a | b and b | a, then a = b.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:29",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "29",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 29",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.counterexample",
+        "algebra.topic.absolute_value",
+        "algebra.topic.identities"
+      ],
+      "statement": "If x, y ∈ ℝ and |x + y| = |x − y|, then y = 0.",
+      "answer": "False.",
+      "answer_ref": "hammack: Solutions, Chapter 9, p. 334, no. 29 (PDF 346)",
+      "solution": "Disproof: Let x = 0 and y = 1. Then |x + y| = |x − y|, but y = 1.",
+      "solution_ref": "hammack: Solutions, Chapter 9, p. 334, no. 29 (PDF 346)",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 1,
+      "difficulty_basis": "Достаточно взять x=0 и ненулевой y.",
+      "skill_ids": [
+        "logic.counterexample.construct",
+        "algebra.absolute_value.interpret",
+        "algebra.identities.square_sum"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Контрпример",
+          "solution": "Disproof: Let x = 0 and y = 1. Then |x + y| = |x − y|, but y = 1.",
+          "origin": "author",
+          "source_ref": "hammack: Solutions, Chapter 9, p. 334, no. 29 (PDF 346)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.counterexample.construct",
+            "algebra.absolute_value.interpret"
+          ],
+          "checks": [
+            "Сверено с авторским решением в приложенном PDF; математические обозначения нормализованы."
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Равенство после возведения в квадрат",
+          "solution": "Both absolute values are nonnegative, so equality is equivalent to (x+y)²=(x−y)², or 4xy=0. Thus the hypothesis says x=0 or y=0, not necessarily y=0. In particular x=0,y=1 is a counterexample.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.counterexample.construct",
+            "algebra.identities.square_sum"
+          ],
+          "checks": [
+            "Проверено равносильное возведение в квадрат, приведён допустимый контрпример."
+          ]
+        }
+      ],
+      "statement_original": "If x, y ∈ ℝ and |x + y| = |x − y|, then y = 0.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:30",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "30",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 30",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "logic.topic.counterexample",
+        "arithmetic.topic.divisibility",
+        "logic.topic.contradiction"
+      ],
+      "statement": "There exist integers a and b for which 42a + 7b = 1.",
+      "answer": "False.",
+      "answer_ref": null,
+      "solution": "For arbitrary integers a,b, the left side is 42a+7b=7(6a+b), a multiple of 7. The number 1 is not divisible by 7. Thus no such pair exists.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно доказать невозможность для всех целых пар, выделив общий делитель.",
+      "skill_ids": [
+        "logic.counterexample.disprove_existence",
+        "arithmetic.divisibility.divisibility_remainder",
+        "logic.contradiction.assume",
+        "logic.contradiction.derive",
+        "logic.contradiction.conclude"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Опровержение существования через делимость",
+          "solution": "For arbitrary integers a,b, the left side is 42a+7b=7(6a+b), a multiple of 7. The number 1 is not divisible by 7. Thus no such pair exists.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.counterexample.disprove_existence",
+            "arithmetic.divisibility.divisibility_remainder"
+          ],
+          "checks": [
+            "Проверено разложение и отсутствие целого частного 1/7."
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Противоречие",
+          "solution": "Assume such integers exist. Dividing the equation by 7 gives 6a+b=1/7. The left side is an integer and the right side is not, a contradiction.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.counterexample.disprove_existence",
+            "logic.contradiction.assume",
+            "logic.contradiction.derive",
+            "logic.contradiction.conclude"
+          ],
+          "checks": [
+            "Проверены целочисленность и невозможное равенство."
+          ]
+        }
+      ],
+      "statement_original": "There exist integers a and b for which 42a + 7b = 1.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:31",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "31",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 31",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.combinatorics"
+      ],
+      "topics": [
+        "logic.topic.counterexample",
+        "topic.comb.combinations"
+      ],
+      "statement": "No number (other than 1) appears in Pascal’s triangle more than four times.",
+      "answer": "False; 120 occurs six times.",
+      "answer_ref": "hammack: Solutions, Chapter 9, p. 334, no. 31 (PDF 346)",
+      "solution": "This is false. Disproof: The number 120 appears six times. Check that C(10,3) = C(10,7) = C(16,2) = C(16,14) = C(120,1) = C(120,119) = 120.",
+      "solution_ref": "hammack: Solutions, Chapter 9, p. 334, no. 31 (PDF 346)",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 3,
+      "difficulty_basis": "Нужно самостоятельно обнаружить повторение коэффициента в нескольких строках; симметрия Паскаля удваивает найденные вхождения.",
+      "skill_ids": [
+        "logic.counterexample.construct",
+        "skill.comb.combinations.unordered_selection.compute_binomial_coefficient",
+        "skill.comb.combinations.properties.apply_binomial_symmetry"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Повторяющийся биномиальный коэффициент",
+          "solution": "This is false. Disproof: The number 120 appears six times. Check that C(10,3) = C(10,7) = C(16,2) = C(16,14) = C(120,1) = C(120,119) = 120.",
+          "origin": "author",
+          "source_ref": "hammack: Solutions, Chapter 9, p. 334, no. 31 (PDF 346)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.counterexample.construct",
+            "skill.comb.combinations.unordered_selection.compute_binomial_coefficient",
+            "skill.comb.combinations.properties.apply_binomial_symmetry"
+          ],
+          "checks": [
+            "Сверено с авторским решением в приложенном PDF; математические обозначения нормализованы."
+          ]
+        }
+      ],
+      "source_notation": "C(n,k) represents the printed binomial coefficient.",
+      "statement_original": "No number (other than 1) appears in Pascal’s triangle more than four times.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:32",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "32",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 32",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.arithmetic",
+        "math.combinatorics"
+      ],
+      "topics": [
+        "logic.topic.contradiction",
+        "arithmetic.topic.divisibility",
+        "topic.comb.combinations",
+        "logic.topic.contrapositive_proof"
+      ],
+      "statement": "If n, k ∈ ℕ and C(n,k) is a prime number, then k = 1 or k = n − 1.",
+      "answer": "True.",
+      "answer_ref": null,
+      "solution": "Suppose C(n,k) is prime. For k>n its value is 0, and for k=n its value is 1, so 1≤k≤n−1. Assume for contradiction that 2≤k≤n−2. Then n≥4. By symmetry and the ratio C(n,j+1)/C(n,j)=(n−j)/(j+1), the binomial coefficients increase up to the middle and then decrease, so C(n,k)≥C(n,2)=n(n−1)/2>n. On the other hand C(n,k)·k!·(n−k)!=n!, so if C(n,k)=p is prime then p divides n!. By Euclid’s lemma applied to the product 1·2···n, p divides at least one of its factors, implying p≤n. This contradiction proves k=1 or k=n−1.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 3,
+      "difficulty_basis": "Нужно совместить оценку внутренних биномиальных коэффициентов с ограничением простого делителя n!, а не просто вычислить несколько строк.",
+      "skill_ids": [
+        "logic.contradiction.assume",
+        "logic.contradiction.derive",
+        "logic.contradiction.conclude",
+        "arithmetic.divisibility.prime_factorization",
+        "skill.comb.combinations.unordered_selection.compute_binomial_coefficient",
+        "skill.comb.combinations.properties.apply_binomial_symmetry",
+        "skill.comb.combinations.properties.relate_adjacent_coefficients",
+        "skill.comb.combinations.properties.analyze_coefficient_sequence",
+        "skill.comb.combinations.properties.evaluate_boundary_cases",
+        "logic.contrapositive_proof.construct",
+        "skill.comb.combinations.properties.apply_marked_element_identity",
+        "arithmetic.divisibility.divisibility_remainder",
+        "arithmetic.divisibility.gcd"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Оценка коэффициента и разложение факториала",
+          "solution": "Suppose C(n,k) is prime. For k>n its value is 0, and for k=n its value is 1, so 1≤k≤n−1. Assume for contradiction that 2≤k≤n−2. Then n≥4. By symmetry and the ratio C(n,j+1)/C(n,j)=(n−j)/(j+1), the binomial coefficients increase up to the middle and then decrease, so C(n,k)≥C(n,2)=n(n−1)/2>n. On the other hand C(n,k)·k!·(n−k)!=n!, so if C(n,k)=p is prime then p divides n!. By Euclid’s lemma applied to the product 1·2···n, p divides at least one of its factors, implying p≤n. This contradiction proves k=1 or k=n−1.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.contradiction.assume",
+            "logic.contradiction.derive",
+            "logic.contradiction.conclude",
+            "arithmetic.divisibility.prime_factorization",
+            "skill.comb.combinations.unordered_selection.compute_binomial_coefficient",
+            "skill.comb.combinations.properties.apply_binomial_symmetry",
+            "skill.comb.combinations.properties.relate_adjacent_coefficients",
+            "skill.comb.combinations.properties.analyze_coefficient_sequence",
+            "skill.comb.combinations.properties.evaluate_boundary_cases"
+          ],
+          "checks": [
+            "Проверены границы k, рост коэффициентов, оценка и делимость n! простым."
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Контрапозиция через тождество с выделенным элементом",
+          "solution": "For 2≤k≤n−2, n≥4; by symmetry and adjacent coefficient ratios, C(n,k)≥C(n,2)>n. If C(n,k)=p were prime, k p=n C(n−1,k−1). Since p>n, gcd(p,n)=1. Hence n divides k, impossible for 0<k<n. Thus no interior coefficient can be prime. The cases k≥n give 1 or 0, not primes. This is the contrapositive of the assertion.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.contrapositive_proof.construct",
+            "logic.contradiction.assume",
+            "logic.contradiction.derive",
+            "logic.contradiction.conclude",
+            "skill.comb.combinations.unordered_selection.compute_binomial_coefficient",
+            "skill.comb.combinations.properties.apply_binomial_symmetry",
+            "skill.comb.combinations.properties.relate_adjacent_coefficients",
+            "skill.comb.combinations.properties.apply_marked_element_identity",
+            "arithmetic.divisibility.divisibility_remainder",
+            "arithmetic.divisibility.gcd"
+          ],
+          "checks": [
+            "Проверены тождество kC(n,k)=nC(n−1,k−1), взаимная простота и невозможность n|k."
+          ]
+        }
+      ],
+      "statement_original": "If n, k ∈ ℕ and C(n,k) is a prime number, then k = 1 or k = n − 1.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:33",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "33",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 33",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.arithmetic",
+        "math.algebra"
+      ],
+      "topics": [
+        "logic.topic.existence",
+        "arithmetic.topic.divisibility",
+        "algebra.topic.polynomials",
+        "arithmetic.topic.modular"
+      ],
+      "statement": "Suppose f(x) = a₀ + a₁x + a₂x² + · · · + aₙxⁿ is a polynomial of degree 1 or greater, and for which each coefficient aᵢ is in ℕ. Then there is a k ∈ ℕ for which the integer f(k) is not prime.",
+      "answer": "True; for example, k=f(1)+1.",
+      "answer_ref": "hammack: Solutions, Chapter 9, p. 334, no. 33 (PDF 346)",
+      "solution": "Let b=f(1)=a₀+···+aₙ>1 because n≥1 and all aᵢ are positive integers. Since x^i−1=(x−1)(1+x+···+x^(i−1)) for i≥1, we have f(x)−b=(x−1)g(x), where g(x)=Σ_{i=1}^{n} aᵢ(1+x+···+x^(i−1)) has integer coefficients. Take k=b+1. Then f(k)=b(g(k)+1). As k≥3 and aₙ≥1, g(k) is a positive integer, so both factors are integers greater than 1. Hence f(k) is composite.",
+      "solution_ref": "hammack: Solutions, Chapter 9, p. 334, no. 33 (PDF 346)",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 3,
+      "difficulty_basis": "Нужно построить аргумент в зависимости от коэффициентов и гарантировать два множителя больше 1 для любого допустимого многочлена.",
+      "skill_ids": [
+        "logic.existence.witness",
+        "arithmetic.divisibility.prime_factorization",
+        "arithmetic.divisibility.divisibility_remainder",
+        "algebra.polynomials.common_factor",
+        "arithmetic.modular.residue_arithmetic",
+        "arithmetic.modular.euclidean_algorithm_integer_problems"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Дополнение авторского разложения",
+          "solution": "Let b=f(1)=a₀+···+aₙ>1 because n≥1 and all aᵢ are positive integers. Since x^i−1=(x−1)(1+x+···+x^(i−1)) for i≥1, we have f(x)−b=(x−1)g(x), where g(x)=Σ_{i=1}^{n} aᵢ(1+x+···+x^(i−1)) has integer coefficients. Take k=b+1. Then f(k)=b(g(k)+1). As k≥3 and aₙ≥1, g(k) is a positive integer, so both factors are integers greater than 1. Hence f(k) is composite.",
+          "origin": "adapted",
+          "source_ref": "hammack: Solutions, Chapter 9, p. 334, no. 33 (PDF 346)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.existence.witness",
+            "arithmetic.divisibility.prime_factorization",
+            "arithmetic.divisibility.divisibility_remainder",
+            "algebra.polynomials.common_factor"
+          ],
+          "checks": [
+            "Сверена идея с автором, доказаны целочисленность g и строгие оценки множителей; покрыта степень 1."
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Конгруэнция по модулю f(1)",
+          "solution": "Set b=f(1)>1 and k=b+1. Since k≡1 (mod b), each k^i≡1 (mod b), so f(k)≡f(1)≡0 (mod b). Moreover, since k>1 and f has a positive coefficient of positive degree, f(k)>f(1)=b. Thus b is a proper divisor greater than 1 of f(k), which is composite.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.existence.witness",
+            "arithmetic.divisibility.prime_factorization",
+            "arithmetic.divisibility.divisibility_remainder",
+            "arithmetic.modular.residue_arithmetic",
+            "arithmetic.modular.euclidean_algorithm_integer_problems"
+          ],
+          "checks": [
+            "Проверены положительность коэффициентов, конгруэнция и собственность делителя."
+          ]
+        }
+      ],
+      "author_source_excerpt": "Proof. (Outline) Because the coefficients are all positive and the degree is greater than 1, we have f(1)>1. Let b=f(1)>1. The polynomial f(x)−b has a root 1, so f(x)−b=(x−1)g(x) for some polynomial g. Then f(x)=(x−1)g(x)+b. Note that f(b+1)=bg(b+1)+b=b(g(b+1)+1). If we can show that g(b+1)+1 is an integer greater than 1, then we have a nontrivial factoring f(b+1)=b(g(b+1)+1), so f(b+1) is not prime. To complete the proof, use the fact that f(x)−b=(x−1)g(x) has integer coefficients, and deduce that g(x) must also have integer coefficients.",
+      "limitations": [
+        "В ключе дан только план и сказано «degree is greater than 1», хотя условие допускает степень 1. Полное адаптированное доказательство охватывает n≥1."
+      ],
+      "statement_original": "Suppose f(x) = a₀ + a₁x + a₂x² + · · · + aₙxⁿ is a polynomial of degree 1 or greater, and for which each coefficient aᵢ is in ℕ. Then there is a k ∈ ℕ for which the integer f(k) is not prime.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:34",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "34",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 34",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.sets"
+      ],
+      "topics": [
+        "logic.topic.counterexample",
+        "sets.topic.inclusion",
+        "sets.topic.operations"
+      ],
+      "statement": "If X ⊆ A ∪ B, then X ⊆ A or X ⊆ B.",
+      "answer": "False.",
+      "answer_ref": null,
+      "solution": "Let A={1}, B={2} and X={1,2}. Then X=A∪B, so X⊆A∪B. But 2∈X and 2∉A, hence X⊈A; likewise 1∈X and 1∉B, hence X⊈B. The conclusion is false.",
+      "solution_ref": null,
+      "solution_origin": "generated",
+      "solution_status": "independently_solved",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно распределить элементы X между двумя множествами так, чтобы ни одно не покрывало X целиком.",
+      "skill_ids": [
+        "logic.counterexample.construct",
+        "sets.inclusion.counterexample",
+        "sets.operations.union"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Контрпример по включению",
+          "solution": "Let A={1}, B={2} and X={1,2}. Then X=A∪B, so X⊆A∪B. But 2∈X and 2∉A, hence X⊈A; likewise 1∈X and 1∉B, hence X⊈B. The conclusion is false.",
+          "origin": "generated",
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "logic.counterexample.construct",
+            "sets.inclusion.counterexample",
+            "sets.operations.union"
+          ],
+          "checks": [
+            "Проверены предпосылка и оба ложных включения."
+          ]
+        }
+      ],
+      "statement_original": "If X ⊆ A ∪ B, then X ⊆ A or X ⊆ B.",
+      "instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+    },
+    {
+      "exercise_id": "hammack:ch09:ex:35",
+      "section": "9",
+      "section_title": "Exercises for Chapter 9",
+      "number": "35",
+      "printed_page": 179,
+      "pdf_page": 191,
+      "source_ref": "hammack: Chapter 9 Exercises, p. 179, no. 35",
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.logic",
+        "math.arithmetic"
+      ],
+      "topics": [
+        "logic.topic.conditionals",
+        "logic.topic.counterexample",
+        "arithmetic.topic.divisibility"
+      ],
+      "statement": "In Chapter 5, Exercise 25 asked you to prove that if 2^n − 1 is prime, then n is prime. Is the converse true?",
+      "answer": "No; the converse is false.",
+      "answer_ref": "hammack: Solutions, Chapter 9, p. 334, no. 35 (PDF 346)",
+      "solution": "The converse is false. The number n = 11 is a counterexample: It is prime, but 2^11 − 1 = 2047 = 23 · 89 is not prime. (See also the table on page 166.)",
+      "solution_ref": "hammack: Solutions, Chapter 9, p. 334, no. 35 (PDF 346)",
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "difficulty": 2,
+      "difficulty_basis": "Нужно построить обратную импликацию и подобрать простое n, дающее составное число Мерсенна.",
+      "skill_ids": [
+        "logic.conditionals.converse",
+        "logic.counterexample.construct",
+        "arithmetic.divisibility.prime_factorization"
+      ],
+      "parts": [],
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Контрпример к обратному утверждению",
+          "solution": "The converse is false. The number n = 11 is a counterexample: It is prime, but 2^11 − 1 = 2047 = 23 · 89 is not prime. (See also the table on page 166.)",
+          "origin": "author",
+          "source_ref": "hammack: Solutions, Chapter 9, p. 334, no. 35 (PDF 346)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "logic.conditionals.converse",
+            "logic.counterexample.construct",
+            "arithmetic.divisibility.prime_factorization"
+          ],
+          "checks": [
+            "Сверено с авторским решением в приложенном PDF; математические обозначения нормализованы."
+          ]
+        }
+      ],
+      "related_source_refs": [
+        "hammack: Chapter 5, Exercise 25",
+        "hammack: p. 166"
+      ],
+      "statement_original": "In Chapter 5, Exercise 25 asked you to prove that if 2^n − 1 is prime, then n is prime. Is the converse true?"
+    }
+  ],
+  "index_profile": "method-links-v1",
+  "coverage": {
+    "status": "complete",
+    "theory": {
+      "sections": [
+        "Introduction",
+        "9.1 Disproving Universal Statements: Counterexamples",
+        "9.2 Disproving Existence Statements",
+        "9.3 Disproof by Contradiction"
+      ],
+      "printed_pages": [
+        172,
+        178
+      ],
+      "pdf_pages": [
+        184,
+        190
+      ],
+      "examples": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "blocks": [
+      {
+        "source": "hammack",
+        "section": "Exercises for Chapter 9",
+        "printed_pages": [
+          178,
+          179
+        ],
+        "pdf_pages": [
+          190,
+          191
+        ],
+        "expected_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26",
+          "27",
+          "28",
+          "29",
+          "30",
+          "31",
+          "32",
+          "33",
+          "34",
+          "35"
+        ],
+        "included_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26",
+          "27",
+          "28",
+          "29",
+          "30",
+          "31",
+          "32",
+          "33",
+          "34",
+          "35"
+        ],
+        "parts": {},
+        "excluded": [],
+        "unavailable": [],
+        "common_instruction": "Each of the following statements is either true or false. If a statement is true, prove it. If a statement is false, disprove it. These exercises are cumulative, covering all topics addressed in Chapters 1–9."
+      },
+      {
+        "source": "hammack",
+        "section": "Solutions, Chapter 9 Exercises",
+        "printed_pages": [
+          332,
+          334
+        ],
+        "pdf_pages": [
+          344,
+          346
+        ],
+        "expected_numbers": [
+          "1",
+          "3",
+          "5",
+          "7",
+          "9",
+          "11",
+          "13",
+          "15",
+          "17",
+          "19",
+          "21",
+          "23",
+          "25",
+          "27",
+          "29",
+          "31",
+          "33",
+          "35"
+        ],
+        "included_numbers": [
+          "1",
+          "3",
+          "5",
+          "7",
+          "9",
+          "11",
+          "13",
+          "15",
+          "17",
+          "19",
+          "21",
+          "23",
+          "25",
+          "27",
+          "29",
+          "31",
+          "33",
+          "35"
+        ],
+        "excluded": [
+          "Повторные условия в ключе не являются самостоятельными заданиями."
+        ],
+        "unavailable": []
+      },
+      {
+        "source": "hammack",
+        "section": "Theory, Examples 9.1–9.5",
+        "printed_pages": [
+          172,
+          178
+        ],
+        "excluded": [
+          "Примеры 9.1–9.5 полностью разобраны в учебнике; самостоятельных заданий внутри теории нет."
+        ],
+        "included_numbers": [],
+        "unavailable": []
+      }
+    ],
+    "checks_done": [
+      "Ведомость составлена до решений по печатным стр. 178–179, сверены 35 номеров без частей; сверены 18 нечётных ответов в авторском ключе (стр. 332–334).",
+      "Проверены оригиналы и формулы с PDF; математическая нотация нормализована (степени, C(n,k), символы множеств).",
+      "Проверены уникальность ID в файле, ссылки методов, объединения ссылок задач, допустимые уровни, отсутствие частей/циклов, совпадение первого метода и полей совместимости.",
+      "Сверены название, критерий и иерархия matched-навыков с JSON карты KC на SHA a6a8ee6a205d9f71598617bd0b7ff1bf47ea6710; кандидаты отделены.",
+      "Фактически вызван read_chapter_index из lessons/kc_bank_discovery.py Learning System (полный полученный исходник, подстановка локальных байтов вместо сетевого _read); проверена допустимость всех 35 задач через solution_eligible.",
+      "Фактически запущен check_book.check с отдельно сохранённой ведомостью и временной проекцией sources object → array; категории получены из зафиксированной карты.",
+      "Вручную проверены приведённые собственные решения и альтернативы; вычислительно проверены остатки №20, биномиальные коэффициенты №31 и произведения №2,4,35."
+    ],
+    "checks_unavailable": [
+      "Полная python tools/validate_index_report.py по реестрам/отчётам KC: локального полного checkout нет; отдельный вызов validate_flat_exercise_bank выполнен внутри check_book.check на временной проекции.",
+      "Глобальная сверка со всеми ранее опубликованными задачами по полному дереву KC не выполнялась."
+    ]
+  },
+  "limitations": [
+    "Предыдущий chapter_index.json главы 9 по стандартному пути в зафиксированном снимке KC возвращает 404; во входных материалах его нет. ID новых задач повторяют стиль главы 8 hammack:ch08:ex:NN.",
+    "Номера 27 и 33: авторский ключ содержит указанные в записях неполноту и/или опечатки; исходные тексты сохранены, основные методы исправлены.",
+    "Для №27 полное доказательство точного числа решений требует теорем анализа, не изученных в главах 1–9.",
+    "Предыдущий плоский exercises.json главы 9 также возвращает 404 на том же снимке; межиндексная уникальность выстроена по префиксу hammack:ch09, но полное дерево банков не выгружалось."
+  ],
+  "review_queue": [
+    {
+      "ref": "hammack:ch09:ex:27",
+      "reason": "В авторском ключе в заключении указано m вместо −2m. Основное решение исправлено и доказывает ровно три корня; требует предварительного знания непрерывности и производных.",
+      "severity": "needs_caveat",
+      "blocking": false
+    },
+    {
+      "ref": "hammack:ch09:ex:33",
+      "reason": "Авторский план ошибочно говорит о степени больше 1 вместо не меньше 1; основной метод дополнен и охватывает линейный случай.",
+      "severity": "editorial",
+      "blocking": false
+    },
+    {
+      "ref": "candidate:hammack:chapter_09:irrational_between_rationals",
+      "reason": "В карте есть более широкий навык доказательства плотности иррациональных чисел на ℝ; задача ограничивает концы интервала рациональными. Нужно решить, считать ли это частным диагностическим заданием существующего навыка.",
+      "candidate_ids": [
+        "analysis.density.prove_irrational_density"
+      ],
+      "severity": "editorial",
+      "blocking": false
+    },
+    {
+      "ref": "candidate:hammack:chapter_09:apply_rolle_root_count",
+      "reason": "В карте найдена запись о доказательстве теоремы Ролля, но не её применении к ограничению числа корней; критерии различны.",
+      "candidate_ids": [
+        "analysis.mean_value.prove_rolle"
+      ],
+      "severity": "editorial",
+      "blocking": false
+    }
+  ]
+}
