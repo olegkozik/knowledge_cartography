@@ -7,7 +7,7 @@
   "edition": "2015, неофициальный русский перевод главы; избранные решения © 2014",
   "chapter_title": "Условная вероятность",
   "language": "ru; en (Stat 110 и избранные решения)",
-  "map_commit": "55c40f3fa9b5512d29f0efa139e5b29f28d56c3e",
+  "map_commit": "5f0415ccac38e7462dba423b95f0326ace6b4cb1",
   "index_profile": "method-links-v1",
   "sources": {
     "book": {
@@ -69,7 +69,7 @@
       "role": [
         "skill_map"
       ],
-      "commit": "55c40f3fa9b5512d29f0efa139e5b29f28d56c3e"
+      "commit": "5f0415ccac38e7462dba423b95f0326ace6b4cb1"
     }
   },
   "personal_extensions": {},
@@ -95,7 +95,8 @@
         "book: 2.11, №50, печ. с. 37, PDF 37, (a)",
         "book: 2.11, №50, печ. с. 37, PDF 37, (b)",
         "stat110: HW2, №3, печ. с. 1, PDF 11, (b)"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.bayes.reverse_condition.interpret_evidence_update",
@@ -117,7 +118,8 @@
         "book: 2.11, №19, печ. с. 31, PDF 31",
         "book: 2.11, №50, печ. с. 37, PDF 37, (b)",
         "book: 2.11, №61, печ. с. 40, PDF 40, (a)"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.conditional.conditional_space.compute_conditional_probability",
@@ -155,7 +157,8 @@
         "stat110: SP2.3, №5, печ. с. 2, PDF 2, (b)",
         "stat110: HW2, №3, печ. с. 1, PDF 11, (b)",
         "stat110: HW2, №6, печ. с. 2, PDF 12, (b)"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.conditional.conditional_space.restrict_sample_space",
@@ -182,7 +185,8 @@
         "book: 2.11, №29, печ. с. 32, PDF 32",
         "book: 2.11, №39, печ. с. 34, PDF 34, (b)",
         "book: 2.11, №65, печ. с. 42, PDF 42, (b)"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.conditional.conditional_space.check_positive_condition",
@@ -198,7 +202,8 @@
       ],
       "source_refs": [
         "book: §2.2, PDF 2–7"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.conditional.multiplication_rule.compute_joint_from_conditionals",
@@ -216,7 +221,8 @@
       "source_refs": [
         "book: §2.2, PDF 2–7",
         "book: 2.11, №58, печ. с. 39, PDF 39, (b)"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.conditional.multiplication_rule.apply_chain_rule",
@@ -232,7 +238,8 @@
       ],
       "source_refs": [
         "book: §2.2, PDF 2–7"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.conditional.multiplication_rule.construct_probability_tree",
@@ -250,7 +257,8 @@
       "source_refs": [
         "book: §2.2, PDF 2–7",
         "book: 2.11, №39, печ. с. 34, PDF 34, (b)"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.conditional.thinking.prove_chain",
@@ -266,14 +274,15 @@
       ],
       "source_refs": [
         "book: §2.2, PDF 2–7"
-      ]
+      ],
+      "candidate": false
     },
     {
-      "id": "candidate:blitzstein:chapter_02:selection_protocol",
+      "id": "skill.prob.bayes.thinking.model_observation_protocol",
       "title": "Учитывать механизм получения свидетельства",
       "criterion": "Различить факты о результате и способ его сообщения, построив правдоподобие наблюдения при каждом возможном исходе.",
-      "status": "candidate",
-      "map_source": null,
+      "status": "matched",
+      "map_source": "kc",
       "roles": [
         "taught",
         "exercise"
@@ -293,7 +302,11 @@
         "book: 2.11, №41, печ. с. 35, PDF 35, (a)",
         "book: 2.11, №41, печ. с. 35, PDF 35, (b)",
         "book: 2.11, №56, печ. с. 38, PDF 38"
-      ]
+      ],
+      "candidate": false,
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.bayes"
     },
     {
       "id": "skill.prob.bayes.reverse_condition.distinguish_conditional_directions",
@@ -313,7 +326,8 @@
         "book: §2.8, PDF 21–24",
         "book: 2.11, №13, печ. с. 29, PDF 29, (b)",
         "book: 2.11, №14, печ. с. 30, PDF 30, (d)"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.bayes.reverse_condition.identify_prior_likelihood_posterior",
@@ -345,7 +359,8 @@
         "stat110: SP2.3, №4, печ. с. 2, PDF 2, (a)",
         "stat110: HW2, №4, печ. с. 2, PDF 12, (a)",
         "stat110: HW2, №5, печ. с. 2, PDF 12"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.bayes.formula_application.compute_bayes_numerator",
@@ -376,7 +391,8 @@
         "stat110: SP2.3, №4, печ. с. 2, PDF 2, (a)",
         "stat110: HW2, №4, печ. с. 2, PDF 12, (a)",
         "stat110: HW2, №5, печ. с. 2, PDF 12"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.bayes.formula_application.normalize_posterior",
@@ -428,7 +444,8 @@
         "stat110: SP2.3, №4, печ. с. 2, PDF 2, (a)",
         "stat110: HW2, №4, печ. с. 2, PDF 12, (a)",
         "stat110: HW2, №5, печ. с. 2, PDF 12"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.bayes.formula_application.check_bayes_applicability",
@@ -444,7 +461,8 @@
       ],
       "source_refs": [
         "book: §2.3, PDF 7–12"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.bayes.thinking.prove_bayes",
@@ -460,7 +478,8 @@
       ],
       "source_refs": [
         "book: §2.3, PDF 7–12"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.bayes.thinking.base_rate",
@@ -479,14 +498,15 @@
         "book: §2.3, PDF 7–12",
         "book: 2.11, №13, печ. с. 29, PDF 29, (b)",
         "book: 2.11, №28, печ. с. 32, PDF 32, (b)"
-      ]
+      ],
+      "candidate": false
     },
     {
-      "id": "candidate:blitzstein:chapter_02:odds",
+      "id": "skill.prob.bayes.thinking.update_odds_and_odds_ratio",
       "title": "Работать с шансами и отношением шансов",
       "criterion": "Перевести вероятности в шансы, вывести обновление шансов через отношение правдоподобий или перекрёстное произведение и отличить от относительного риска.",
-      "status": "candidate",
-      "map_source": null,
+      "status": "matched",
+      "map_source": "kc",
       "roles": [
         "taught",
         "exercise"
@@ -498,7 +518,11 @@
         "book: 2.11, №59, печ. с. 39, PDF 39, (b)",
         "book: 2.11, №59, печ. с. 39, PDF 39, (c)",
         "book: 2.11, №61, печ. с. 40, PDF 40, (c)"
-      ]
+      ],
+      "candidate": false,
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.bayes"
     },
     {
       "id": "skill.prob.total.partition.identify_partition",
@@ -514,7 +538,8 @@
       ],
       "source_refs": [
         "book: §2.3, PDF 7–12"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.total.partition.construct_event_partition",
@@ -539,7 +564,8 @@
         "book: 2.11, №35, печ. с. 33, PDF 33, (a)",
         "stat110: SP2.3, №4, печ. с. 2, PDF 2, (b)",
         "stat110: SP2.3, №5, печ. с. 2, PDF 2, (a)"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.total.partition.verify_partition",
@@ -555,7 +581,8 @@
       ],
       "source_refs": [
         "book: §2.3, PDF 7–12"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.total.marginalization.identify_total_probability_terms",
@@ -580,7 +607,8 @@
         "book: 2.11, №35, печ. с. 33, PDF 33, (a)",
         "stat110: SP2.3, №4, печ. с. 2, PDF 2, (b)",
         "stat110: SP2.3, №5, печ. с. 2, PDF 2, (a)"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.total.marginalization.compute_total_probability",
@@ -640,7 +668,8 @@
         "stat110: SP2.3, №5, печ. с. 2, PDF 2, (a)",
         "stat110: SP2.3, №5, печ. с. 2, PDF 2, (b)",
         "stat110: HW2, №4, печ. с. 2, PDF 12, (c)"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.total.thinking.prove_total",
@@ -657,7 +686,8 @@
       "source_refs": [
         "book: §2.3, PDF 7–12",
         "book: §2.4, PDF 12–14"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.total.marginalization.verify_weight_normalization",
@@ -673,7 +703,8 @@
       ],
       "source_refs": [
         "book: §2.3, PDF 7–12"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.conditional.thinking.condition_space",
@@ -689,20 +720,25 @@
       ],
       "source_refs": [
         "book: §2.4, PDF 12–14"
-      ]
+      ],
+      "candidate": false
     },
     {
-      "id": "candidate:blitzstein:chapter_02:conditional_axioms",
-      "title": "Устанавливать аксиомы условной меры",
-      "criterion": "При положительном условии доказать нормировку, неотрицательность и аддитивность P(·∣B) и корректно перенести правила вероятностной меры.",
-      "status": "candidate",
-      "map_source": null,
+      "id": "skill.prob.conditional.thinking.prove_conditional_measure_axioms",
+      "title": "Доказывать аксиомы условной вероятностной меры",
+      "criterion": "Для события B положительной вероятности доказать, что P(·|B) неотрицательна, нормирована и счётно аддитивна на попарно несовместных событиях.",
+      "status": "matched",
+      "map_source": "kc",
       "roles": [
         "taught"
       ],
       "source_refs": [
         "book: §2.4, PDF 12–14"
-      ]
+      ],
+      "candidate": false,
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.conditional"
     },
     {
       "id": "skill.prob.independence.independence_check.check_product_equality",
@@ -723,7 +759,8 @@
         "book: 2.11, №55, печ. с. 38, PDF 38, (b)",
         "stat110: SP2.2, №1, печ. с. 1, PDF 1",
         "stat110: SP2.2, №4, печ. с. 1, PDF 1"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.independence.independence_check.use_independent_event_product",
@@ -760,7 +797,8 @@
         "book: 2.11, №64, печ. с. 41, PDF 41, (c)",
         "stat110: HW2, №6, печ. с. 2, PDF 12, (a)",
         "stat110: HW2, №6, печ. с. 2, PDF 12, (b)"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.independence.independence_check.check_conditional_equivalence",
@@ -783,7 +821,8 @@
         "book: 2.11, №36, печ. с. 33, PDF 33, (b)",
         "book: 2.11, №52, печ. с. 37, PDF 37, (a)",
         "book: 2.11, №52, печ. с. 37, PDF 37, (b)"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.independence.disjointness_independence.distinguish_disjoint_independent",
@@ -799,7 +838,8 @@
       ],
       "source_refs": [
         "book: §2.5, PDF 14–16"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.independence.disjointness_independence.check_pairwise_independence",
@@ -817,7 +857,8 @@
       "source_refs": [
         "book: §2.5, PDF 14–16",
         "stat110: SP2.2, №3, печ. с. 1, PDF 1"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.independence.disjointness_independence.check_mutual_independence",
@@ -836,7 +877,8 @@
         "book: §2.5, PDF 14–16",
         "stat110: SP2.2, №3, печ. с. 1, PDF 1",
         "stat110: SP2.2, №4, печ. с. 1, PDF 1"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.independence.disjointness_independence.identify_independent_repetitions",
@@ -852,7 +894,8 @@
       ],
       "source_refs": [
         "book: §2.5, PDF 14–16"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.independence.thinking.prove_complements",
@@ -870,7 +913,8 @@
       "source_refs": [
         "book: §2.5, PDF 14–16",
         "stat110: SP2.2, №2, печ. с. 1, PDF 1"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.independence.thinking.pairwise_counter",
@@ -888,7 +932,8 @@
       "source_refs": [
         "book: §2.5, PDF 14–16",
         "stat110: SP2.2, №3, печ. с. 1, PDF 1"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.independence.thinking.conditional_independence",
@@ -916,7 +961,8 @@
         "book: 2.11, №55, печ. с. 38, PDF 38, (a)",
         "book: 2.11, №55, печ. с. 38, PDF 38, (c)",
         "stat110: SP2.3, №5, печ. с. 2, PDF 2, (b)"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.independence.thinking.conditioning_counter",
@@ -935,7 +981,8 @@
         "book: §2.5, PDF 14–16",
         "book: 2.11, №36, печ. с. 33, PDF 33, (a)",
         "book: 2.11, №36, печ. с. 33, PDF 33, (b)"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.bayes.thinking.sequential",
@@ -954,14 +1001,15 @@
         "book: §2.6, PDF 16–17",
         "book: 2.11, №26, печ. с. 31, PDF 31, (c)",
         "stat110: SP2.3, №3, печ. с. 2, PDF 2, (b)"
-      ]
+      ],
+      "candidate": false
     },
     {
-      "id": "candidate:blitzstein:chapter_02:conditional_mixture",
-      "title": "Различать независимость в слоях и в смеси",
+      "id": "skill.prob.independence.thinking.latent_type_dependence",
+      "title": "Различать независимость внутри групп и в их смеси",
       "criterion": "Объяснить или вычислить влияние наблюдения об общем скрытом типе на вероятность другого события при заданной условной независимости.",
-      "status": "candidate",
-      "map_source": null,
+      "status": "matched",
+      "map_source": "kc",
       "roles": [
         "taught",
         "exercise"
@@ -972,14 +1020,18 @@
         "book: 2.11, №35, печ. с. 33, PDF 33, (c)",
         "stat110: SP2.3, №5, печ. с. 2, PDF 2, (c)",
         "stat110: HW2, №4, печ. с. 2, PDF 12, (b)"
-      ]
+      ],
+      "candidate": false,
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.independence"
     },
     {
-      "id": "candidate:blitzstein:chapter_02:first_step",
-      "title": "Строить уравнение вероятности через первый шаг",
-      "criterion": "Выделить взаимоисключающие переходы и записать условную рекурсию с корректными начальными или граничными условиями.",
-      "status": "candidate",
-      "map_source": null,
+      "id": "skill.prob.total.thinking.first_step_analysis",
+      "title": "Составлять и решать вероятностную рекурсию по первому шагу",
+      "criterion": "Разбить процесс по взаимоисключающим и исчерпывающим переходам первого шага, записать уравнения для искомой вероятности с корректными граничными или начальными условиями и решить их, если требуется найти вероятность.",
+      "status": "matched",
+      "map_source": "kc",
       "roles": [
         "taught",
         "exercise"
@@ -998,14 +1050,18 @@
         "book: 2.11, №62, печ. с. 40, PDF 40, (a)",
         "book: 2.11, №63, печ. с. 41, PDF 41, (a)",
         "book: 2.11, №63, печ. с. 41, PDF 41, (b)"
-      ]
+      ],
+      "candidate": false,
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.total"
     },
     {
-      "id": "candidate:blitzstein:chapter_02:ruin",
+      "id": "skill.prob.random_walk.boundary_hitting.gambler_ruin",
       "title": "Решать задачу о разорении игрока",
       "criterion": "Свести достижение границы к случайному блужданию, применить формулу вероятности достижения с учётом начального состояния, обеих границ и случая равных вероятностей шагов.",
-      "status": "candidate",
-      "map_source": null,
+      "status": "matched",
+      "map_source": "kc",
       "roles": [
         "taught",
         "exercise"
@@ -1017,14 +1073,18 @@
         "book: 2.11, №46, печ. с. 36, PDF 36",
         "book: 2.11, №47, печ. с. 36, PDF 36",
         "book: 2.11, №48, печ. с. 36, PDF 36, (b)"
-      ]
+      ],
+      "candidate": false,
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.future_2"
     },
     {
-      "id": "candidate:blitzstein:chapter_02:simpson",
-      "title": "Анализировать обращение условной ассоциации при смешивании групп",
-      "criterion": "Разложить сравниваемые условные вероятности по слоям и показать, как различные веса слоёв позволяют обратить знак неравенства либо почему при одинаковых весах это невозможно.",
-      "status": "candidate",
-      "map_source": null,
+      "id": "skill.prob.total.thinking.simpson_paradox",
+      "title": "Анализировать парадокс Симпсона",
+      "criterion": "Разложить сравниваемые условные вероятности по слоям и объяснить или построить обращение знака неравенства при разных весах слоёв; показать, почему такое обращение невозможно при одинаковых весах.",
+      "status": "matched",
+      "map_source": "kc",
       "roles": [
         "taught",
         "exercise"
@@ -1041,7 +1101,11 @@
         "book: 2.11, №52, печ. с. 37, PDF 37, (c)",
         "book: 2.11, №53, печ. с. 37, PDF 37, (a)",
         "book: 2.11, №53, печ. с. 37, PDF 37, (b)"
-      ]
+      ],
+      "candidate": false,
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.total"
     },
     {
       "id": "skill.prob.conditional.thinking.condition_counter",
@@ -1062,7 +1126,8 @@
         "book: 2.11, №23, печ. с. 31, PDF 31",
         "book: 2.11, №24, печ. с. 31, PDF 31",
         "stat110: SP2.3, №3, печ. с. 2, PDF 2, (a)"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.conditional.thinking.information_effect",
@@ -1081,7 +1146,8 @@
         "book: §2.8, PDF 21–24",
         "book: 2.11, №16, печ. с. 30, PDF 30",
         "stat110: HW2, №3, печ. с. 1, PDF 11, (a)"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.simulation.event_frequency.design_random_generator",
@@ -1097,7 +1163,8 @@
       ],
       "source_refs": [
         "book: §2.10, PDF 26–27"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.simulation.event_frequency.implement_event_indicator",
@@ -1113,7 +1180,8 @@
       ],
       "source_refs": [
         "book: §2.10, PDF 26–27"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.simulation.event_frequency.run_repeated_simulation",
@@ -1129,7 +1197,8 @@
       ],
       "source_refs": [
         "book: §2.10, PDF 26–27"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.simulation.event_frequency.validate_simulation_estimate",
@@ -1145,7 +1214,8 @@
       ],
       "source_refs": [
         "book: §2.10, PDF 26–27"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.count.equiprobable_model.count_probability_ratio",
@@ -1172,7 +1242,8 @@
         "stat110: SP2.1, №1, печ. с. 1, PDF 1",
         "stat110: SP2.1, №2, печ. с. 1, PDF 1",
         "stat110: HW2, №2, печ. с. 1, PDF 11"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.count.equiprobable_model.justify_equiprobability",
@@ -1198,7 +1269,8 @@
         "book: 2.11, №65, печ. с. 42, PDF 42, (a)",
         "book: 2.11, №65, печ. с. 42, PDF 42, (b)",
         "book: 2.11, №65, печ. с. 42, PDF 42, (d)"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.axioms.addition_complement.compute_complement_probability",
@@ -1220,7 +1292,8 @@
         "book: 2.11, №33, печ. с. 33, PDF 33, (b)",
         "book: 2.11, №33, печ. с. 33, PDF 33, (c)",
         "stat110: HW2, №6, печ. с. 2, PDF 12, (b)"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.axioms.addition_complement.compute_union_probability",
@@ -1237,7 +1310,8 @@
       ],
       "source_refs": [
         "book: 2.11, №24, печ. с. 31, PDF 31"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "analysis.sequences.representation",
@@ -1255,7 +1329,8 @@
       "source_refs": [
         "book: 2.11, №42, печ. с. 35, PDF 35, (b)",
         "book: 2.11, №62, печ. с. 40, PDF 40, (b)"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "logic.induction.base",
@@ -1272,7 +1347,8 @@
       ],
       "source_refs": [
         "book: 2.11, №43, печ. с. 35, PDF 35, (b)"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "logic.induction.step",
@@ -1289,7 +1365,8 @@
       ],
       "source_refs": [
         "book: 2.11, №43, печ. с. 35, PDF 35, (b)"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.axioms.thinking.continuity",
@@ -1306,7 +1383,8 @@
       ],
       "source_refs": [
         "book: 2.11, №48, печ. с. 36, PDF 36, (b)"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "analysis.monotone_sequences.recursive_limit",
@@ -1323,7 +1401,8 @@
       ],
       "source_refs": [
         "book: 2.11, №63, печ. с. 41, PDF 41, (c)"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.comb.combinations.unordered_selection.compute_binomial_coefficient",
@@ -1341,7 +1420,8 @@
       "source_refs": [
         "book: 2.11, №65, печ. с. 42, PDF 42, (c)",
         "stat110: SP2.1, №2, печ. с. 1, PDF 1"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.axioms.addition_complement.apply_inclusion_exclusion",
@@ -1360,7 +1440,8 @@
         "stat110: SP2.1, №1, печ. с. 1, PDF 1",
         "stat110: SP2.1, №2, печ. с. 1, PDF 1",
         "stat110: HW2, №2, печ. с. 1, PDF 11"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.comb.combinations.unordered_selection.model_composition_constraints",
@@ -1377,7 +1458,8 @@
       ],
       "source_refs": [
         "stat110: SP2.1, №2, печ. с. 1, PDF 1"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.axioms.probability_frequency.state_probability_axioms",
@@ -1394,7 +1476,8 @@
       ],
       "source_refs": [
         "stat110: HW2, №1, печ. с. 1, PDF 11"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.axioms.probability_frequency.check_axiom_constraints",
@@ -1411,7 +1494,8 @@
       ],
       "source_refs": [
         "stat110: HW2, №1, печ. с. 1, PDF 11"
-      ]
+      ],
+      "candidate": false
     },
     {
       "id": "skill.prob.binomial.success_count_probabilities.compute_binomial_mass",
@@ -1428,7 +1512,8 @@
       ],
       "source_refs": [
         "stat110: HW2, №4, печ. с. 2, PDF 12, (c)"
-      ]
+      ],
+      "candidate": false
     }
   ],
   "exercises": [
@@ -2216,7 +2301,7 @@
           "status": "independently_solved",
           "skill_ids": [
             "skill.prob.bayes.formula_application.normalize_posterior",
-            "candidate:blitzstein:chapter_02:selection_protocol"
+            "skill.prob.bayes.thinking.model_observation_protocol"
           ],
           "checks": [
             "Выполнен собственный вывод из условия; проверена применимость используемой формулы."
@@ -2225,7 +2310,7 @@
       ],
       "skill_ids": [
         "skill.prob.bayes.formula_application.normalize_posterior",
-        "candidate:blitzstein:chapter_02:selection_protocol"
+        "skill.prob.bayes.thinking.model_observation_protocol"
       ],
       "difficulty": 2,
       "difficulty_basis": "Опора: Байес и нормировка правдоподобий. Проверяется: Вычислять вероятность наблюдения по гипотезам и нормировать апостериорные веса; Учитывать механизм получения свидетельства. Нужно самостоятельно выбрать или адаптировать опору к условию; это не прямое применение, но ключевая идея уже известна.",
@@ -2619,7 +2704,7 @@
               "status": "independently_solved",
               "skill_ids": [
                 "skill.prob.bayes.reverse_condition.distinguish_conditional_directions",
-                "candidate:blitzstein:chapter_02:selection_protocol"
+                "skill.prob.bayes.thinking.model_observation_protocol"
               ],
               "checks": [
                 "Выполнен собственный вывод из условия; проверена применимость используемой формулы."
@@ -2628,7 +2713,7 @@
           ],
           "skill_ids": [
             "skill.prob.bayes.reverse_condition.distinguish_conditional_directions",
-            "candidate:blitzstein:chapter_02:selection_protocol"
+            "skill.prob.bayes.thinking.model_observation_protocol"
           ],
           "difficulty": 2,
           "difficulty_basis": "Опора: интерпретация свидетельств и вероятностная модель. Проверяется: Различать вероятность наблюдения при гипотезе и вероятность гипотезы при наблюдении; Учитывать механизм получения свидетельства. Нужно самостоятельно выбрать или адаптировать опору к условию; это не прямое применение, но ключевая идея уже известна.",
@@ -2651,7 +2736,7 @@
         "skill.prob.conditional.conditional_space.identify_condition",
         "skill.prob.conditional.conditional_space.compute_conditional_probability",
         "skill.prob.bayes.reverse_condition.distinguish_conditional_directions",
-        "candidate:blitzstein:chapter_02:selection_protocol"
+        "skill.prob.bayes.thinking.model_observation_protocol"
       ],
       "disciplines": [
         "mathematics"
@@ -3174,7 +3259,7 @@
               "source_ref": null,
               "status": "independently_solved",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:selection_protocol",
+                "skill.prob.bayes.thinking.model_observation_protocol",
                 "skill.prob.independence.independence_check.use_independent_event_product"
               ],
               "checks": [
@@ -3198,7 +3283,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:selection_protocol",
+            "skill.prob.bayes.thinking.model_observation_protocol",
             "skill.prob.independence.independence_check.use_independent_event_product",
             "skill.prob.bayes.formula_application.normalize_posterior",
             "skill.prob.total.marginalization.identify_total_probability_terms"
@@ -3221,7 +3306,7 @@
       "skill_ids": [
         "skill.prob.conditional.conditional_space.restrict_sample_space",
         "skill.prob.count.equiprobable_model.count_probability_ratio",
-        "candidate:blitzstein:chapter_02:selection_protocol",
+        "skill.prob.bayes.thinking.model_observation_protocol",
         "skill.prob.independence.independence_check.use_independent_event_product",
         "skill.prob.bayes.formula_application.normalize_posterior",
         "skill.prob.total.marginalization.identify_total_probability_terms"
@@ -3267,7 +3352,7 @@
           "status": "verified_against_author",
           "skill_ids": [
             "skill.prob.bayes.formula_application.normalize_posterior",
-            "candidate:blitzstein:chapter_02:selection_protocol"
+            "skill.prob.bayes.thinking.model_observation_protocol"
           ],
           "checks": [
             "Сопоставлены номер, условие и результат с решением в соответствующем блоке источника; формулы перенабраны в линейной записи."
@@ -3291,7 +3376,7 @@
       ],
       "skill_ids": [
         "skill.prob.bayes.formula_application.normalize_posterior",
-        "candidate:blitzstein:chapter_02:selection_protocol",
+        "skill.prob.bayes.thinking.model_observation_protocol",
         "skill.prob.conditional.conditional_space.restrict_sample_space",
         "skill.prob.count.equiprobable_model.count_probability_ratio"
       ],
@@ -3756,7 +3841,7 @@
               "source_ref": null,
               "status": "independently_solved",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:odds",
+                "skill.prob.bayes.thinking.update_odds_and_odds_ratio",
                 "skill.prob.bayes.formula_application.normalize_posterior"
               ],
               "checks": [
@@ -3765,7 +3850,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:odds",
+            "skill.prob.bayes.thinking.update_odds_and_odds_ratio",
             "skill.prob.bayes.formula_application.normalize_posterior"
           ],
           "difficulty": 1,
@@ -3818,7 +3903,7 @@
       "difficulty": 2,
       "difficulty_basis": "Максимум обязательных пунктов: a — 1, b — 2. Самостоятельной трудности объединения нет.",
       "skill_ids": [
-        "candidate:blitzstein:chapter_02:odds",
+        "skill.prob.bayes.thinking.update_odds_and_odds_ratio",
         "skill.prob.bayes.formula_application.normalize_posterior",
         "skill.prob.bayes.thinking.base_rate"
       ],
@@ -4332,7 +4417,7 @@
               "source_ref": null,
               "status": "independently_solved",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:conditional_mixture"
+                "skill.prob.independence.thinking.latent_type_dependence"
               ],
               "checks": [
                 "Выполнен собственный вывод из условия; проверена применимость используемой формулы."
@@ -4340,7 +4425,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:conditional_mixture"
+            "skill.prob.independence.thinking.latent_type_dependence"
           ],
           "difficulty": 2,
           "difficulty_basis": "Опора: интерпретация свидетельств и вероятностная модель. Проверяется: Различать независимость в слоях и в смеси. Нужно самостоятельно выбрать или адаптировать опору к условию; это не прямое применение, но ключевая идея уже известна.",
@@ -4430,7 +4515,7 @@
       "difficulty": 2,
       "difficulty_basis": "Максимум обязательных пунктов: a — 2, b — 1, c — 2. Самостоятельной трудности объединения нет.",
       "skill_ids": [
-        "candidate:blitzstein:chapter_02:conditional_mixture",
+        "skill.prob.independence.thinking.latent_type_dependence",
         "skill.prob.bayes.reverse_condition.identify_prior_likelihood_posterior",
         "skill.prob.bayes.formula_application.compute_bayes_numerator",
         "skill.prob.bayes.formula_application.normalize_posterior",
@@ -4553,7 +4638,7 @@
               "source_ref": "selected: гл. 2, №35, печ. с. 14, PDF 16, (c)",
               "status": "verified_against_author",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:conditional_mixture"
+                "skill.prob.independence.thinking.latent_type_dependence"
               ],
               "checks": [
                 "Сопоставлены номер, условие и результат с решением в соответствующем блоке источника; формулы перенабраны в линейной записи."
@@ -4561,7 +4646,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:conditional_mixture"
+            "skill.prob.independence.thinking.latent_type_dependence"
           ],
           "difficulty": 1,
           "difficulty_basis": "Опора: интерпретация свидетельств и вероятностная модель. Проверяется: Различать независимость в слоях и в смеси. Метод следует непосредственно из условия; отдельного поиска модели не требуется (в отличие от уровня 2).",
@@ -4584,7 +4669,7 @@
         "skill.prob.total.marginalization.compute_total_probability",
         "skill.prob.conditional.conditional_space.compute_conditional_probability",
         "skill.prob.independence.thinking.conditional_independence",
-        "candidate:blitzstein:chapter_02:conditional_mixture"
+        "skill.prob.independence.thinking.latent_type_dependence"
       ],
       "disciplines": [
         "mathematics"
@@ -4786,7 +4871,7 @@
               "source_ref": "selected: гл. 2, №38, печ. с. 15, PDF 17, (a)",
               "status": "verified_against_author",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:selection_protocol",
+                "skill.prob.bayes.thinking.model_observation_protocol",
                 "skill.prob.count.equiprobable_model.justify_equiprobability",
                 "skill.prob.total.marginalization.compute_total_probability"
               ],
@@ -4796,7 +4881,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:selection_protocol",
+            "skill.prob.bayes.thinking.model_observation_protocol",
             "skill.prob.count.equiprobable_model.justify_equiprobability",
             "skill.prob.total.marginalization.compute_total_probability"
           ],
@@ -4822,7 +4907,7 @@
               "source_ref": "selected: гл. 2, №38, печ. с. 15, PDF 17, (b)",
               "status": "verified_against_author",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:selection_protocol",
+                "skill.prob.bayes.thinking.model_observation_protocol",
                 "skill.prob.count.equiprobable_model.justify_equiprobability"
               ],
               "checks": [
@@ -4831,7 +4916,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:selection_protocol",
+            "skill.prob.bayes.thinking.model_observation_protocol",
             "skill.prob.count.equiprobable_model.justify_equiprobability"
           ],
           "difficulty": 2,
@@ -4852,7 +4937,7 @@
       "difficulty": 2,
       "difficulty_basis": "Максимум обязательных пунктов: a — 2, b — 2. Самостоятельной трудности объединения нет.",
       "skill_ids": [
-        "candidate:blitzstein:chapter_02:selection_protocol",
+        "skill.prob.bayes.thinking.model_observation_protocol",
         "skill.prob.count.equiprobable_model.justify_equiprobability",
         "skill.prob.total.marginalization.compute_total_probability"
       ],
@@ -4864,7 +4949,8 @@
       ],
       "topics": [
         "topic.prob.count",
-        "topic.prob.total"
+        "topic.prob.total",
+        "topic.prob.bayes"
       ]
     },
     {
@@ -4928,7 +5014,7 @@
               "status": "verified_against_author",
               "skill_ids": [
                 "skill.prob.bayes.formula_application.normalize_posterior",
-                "candidate:blitzstein:chapter_02:selection_protocol"
+                "skill.prob.bayes.thinking.model_observation_protocol"
               ],
               "checks": [
                 "Сопоставлены номер, условие и результат с решением в соответствующем блоке источника; формулы перенабраны в линейной записи."
@@ -4952,7 +5038,7 @@
           ],
           "skill_ids": [
             "skill.prob.bayes.formula_application.normalize_posterior",
-            "candidate:blitzstein:chapter_02:selection_protocol",
+            "skill.prob.bayes.thinking.model_observation_protocol",
             "skill.prob.conditional.multiplication_rule.construct_probability_tree",
             "skill.prob.conditional.conditional_space.restrict_sample_space"
           ],
@@ -4979,7 +5065,7 @@
               "status": "verified_against_author",
               "skill_ids": [
                 "skill.prob.bayes.formula_application.normalize_posterior",
-                "candidate:blitzstein:chapter_02:selection_protocol"
+                "skill.prob.bayes.thinking.model_observation_protocol"
               ],
               "checks": [
                 "Сопоставлены номер, условие и результат с решением в соответствующем блоке источника; формулы перенабраны в линейной записи."
@@ -4988,7 +5074,7 @@
           ],
           "skill_ids": [
             "skill.prob.bayes.formula_application.normalize_posterior",
-            "candidate:blitzstein:chapter_02:selection_protocol"
+            "skill.prob.bayes.thinking.model_observation_protocol"
           ],
           "difficulty": 2,
           "difficulty_basis": "Опора: Байес и нормировка правдоподобий. Проверяется: Вычислять вероятность наблюдения по гипотезам и нормировать апостериорные веса; Учитывать механизм получения свидетельства. Нужно самостоятельно выбрать или адаптировать опору к условию; это не прямое применение, но ключевая идея уже известна.",
@@ -5010,7 +5096,7 @@
       "skill_ids": [
         "skill.prob.total.marginalization.compute_total_probability",
         "skill.prob.bayes.formula_application.normalize_posterior",
-        "candidate:blitzstein:chapter_02:selection_protocol",
+        "skill.prob.bayes.thinking.model_observation_protocol",
         "skill.prob.conditional.multiplication_rule.construct_probability_tree",
         "skill.prob.conditional.conditional_space.restrict_sample_space"
       ],
@@ -5053,7 +5139,7 @@
           "status": "independently_solved",
           "skill_ids": [
             "skill.prob.bayes.formula_application.normalize_posterior",
-            "candidate:blitzstein:chapter_02:selection_protocol"
+            "skill.prob.bayes.thinking.model_observation_protocol"
           ],
           "checks": [
             "Выполнен собственный вывод из условия; проверена применимость используемой формулы."
@@ -5062,7 +5148,7 @@
       ],
       "skill_ids": [
         "skill.prob.bayes.formula_application.normalize_posterior",
-        "candidate:blitzstein:chapter_02:selection_protocol"
+        "skill.prob.bayes.thinking.model_observation_protocol"
       ],
       "difficulty": 2,
       "difficulty_basis": "Опора: Байес и нормировка правдоподобий. Проверяется: Вычислять вероятность наблюдения по гипотезам и нормировать апостериорные веса; Учитывать механизм получения свидетельства. Нужно самостоятельно выбрать или адаптировать опору к условию; это не прямое применение, но ключевая идея уже известна.",
@@ -5104,7 +5190,7 @@
               "source_ref": null,
               "status": "independently_solved",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:selection_protocol",
+                "skill.prob.bayes.thinking.model_observation_protocol",
                 "skill.prob.conditional.conditional_space.compute_conditional_probability"
               ],
               "checks": [
@@ -5113,7 +5199,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:selection_protocol",
+            "skill.prob.bayes.thinking.model_observation_protocol",
             "skill.prob.conditional.conditional_space.compute_conditional_probability"
           ],
           "difficulty": 2,
@@ -5138,7 +5224,7 @@
               "source_ref": null,
               "status": "independently_solved",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:selection_protocol",
+                "skill.prob.bayes.thinking.model_observation_protocol",
                 "skill.prob.bayes.formula_application.normalize_posterior"
               ],
               "checks": [
@@ -5147,7 +5233,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:selection_protocol",
+            "skill.prob.bayes.thinking.model_observation_protocol",
             "skill.prob.bayes.formula_application.normalize_posterior"
           ],
           "difficulty": 2,
@@ -5166,7 +5252,7 @@
       "difficulty": 2,
       "difficulty_basis": "Максимум обязательных пунктов: a — 2, b — 2. Самостоятельной трудности объединения нет.",
       "skill_ids": [
-        "candidate:blitzstein:chapter_02:selection_protocol",
+        "skill.prob.bayes.thinking.model_observation_protocol",
         "skill.prob.conditional.conditional_space.compute_conditional_probability",
         "skill.prob.bayes.formula_application.normalize_posterior"
       ],
@@ -5209,7 +5295,7 @@
               "source_ref": "selected: гл. 2, №42, печ. с. 16–17, PDF 18–19, (a)",
               "status": "verified_against_author",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:first_step",
+                "skill.prob.total.thinking.first_step_analysis",
                 "skill.prob.total.marginalization.compute_total_probability"
               ],
               "checks": [
@@ -5218,7 +5304,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:first_step",
+            "skill.prob.total.thinking.first_step_analysis",
             "skill.prob.total.marginalization.compute_total_probability"
           ],
           "difficulty": 2,
@@ -5243,7 +5329,7 @@
               "source_ref": "selected: гл. 2, №42, печ. с. 16–17, PDF 18–19, (b)",
               "status": "verified_against_author",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:first_step",
+                "skill.prob.total.thinking.first_step_analysis",
                 "analysis.sequences.representation"
               ],
               "checks": [
@@ -5252,7 +5338,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:first_step",
+            "skill.prob.total.thinking.first_step_analysis",
             "analysis.sequences.representation"
           ],
           "difficulty": 1,
@@ -5279,7 +5365,7 @@
               "source_ref": "selected: гл. 2, №42, печ. с. 16–17, PDF 18–19, (c)",
               "status": "verified_against_author",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:first_step"
+                "skill.prob.total.thinking.first_step_analysis"
               ],
               "checks": [
                 "Сопоставлены номер, условие и результат с решением в соответствующем блоке источника; формулы перенабраны в линейной записи."
@@ -5287,7 +5373,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:first_step"
+            "skill.prob.total.thinking.first_step_analysis"
           ],
           "difficulty": 2,
           "difficulty_basis": "Опора: обусловливание первым шагом и рекурсии. Проверяется: Строить уравнение вероятности через первый шаг. Нужно самостоятельно выбрать или адаптировать опору к условию; это не прямое применение, но ключевая идея уже известна.",
@@ -5305,7 +5391,7 @@
       "difficulty": 2,
       "difficulty_basis": "Максимум обязательных пунктов: a — 2, b — 1, c — 2. Самостоятельной трудности объединения нет.",
       "skill_ids": [
-        "candidate:blitzstein:chapter_02:first_step",
+        "skill.prob.total.thinking.first_step_analysis",
         "skill.prob.total.marginalization.compute_total_probability",
         "analysis.sequences.representation"
       ],
@@ -5381,7 +5467,7 @@
               "source_ref": null,
               "status": "independently_solved",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:first_step",
+                "skill.prob.total.thinking.first_step_analysis",
                 "skill.prob.independence.independence_check.use_independent_event_product",
                 "logic.induction.base",
                 "logic.induction.step"
@@ -5392,7 +5478,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:first_step",
+            "skill.prob.total.thinking.first_step_analysis",
             "skill.prob.independence.independence_check.use_independent_event_product",
             "logic.induction.base",
             "logic.induction.step"
@@ -5450,7 +5536,7 @@
       "difficulty_basis": "Максимум обязательных пунктов: a — 1, b — 2, c — 1. Самостоятельной трудности объединения нет.",
       "skill_ids": [
         "skill.prob.independence.independence_check.use_independent_event_product",
-        "candidate:blitzstein:chapter_02:first_step",
+        "skill.prob.total.thinking.first_step_analysis",
         "logic.induction.base",
         "logic.induction.step"
       ],
@@ -5463,7 +5549,8 @@
       ],
       "topics": [
         "topic.prob.independence",
-        "logic.topic.induction"
+        "logic.topic.induction",
+        "topic.prob.total"
       ]
     },
     {
@@ -5494,7 +5581,7 @@
               "source_ref": "selected: гл. 2, №44, печ. с. 17–18, PDF 19–20, (a)",
               "status": "verified_against_author",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:first_step",
+                "skill.prob.total.thinking.first_step_analysis",
                 "skill.prob.total.marginalization.compute_total_probability"
               ],
               "checks": [
@@ -5518,7 +5605,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:first_step",
+            "skill.prob.total.thinking.first_step_analysis",
             "skill.prob.total.marginalization.compute_total_probability",
             "skill.prob.independence.independence_check.use_independent_event_product"
           ],
@@ -5544,7 +5631,7 @@
               "source_ref": "selected: гл. 2, №44, печ. с. 17–18, PDF 19–20, (b)",
               "status": "verified_against_author",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:ruin"
+                "skill.prob.random_walk.boundary_hitting.gambler_ruin"
               ],
               "checks": [
                 "Сопоставлены номер, условие и результат с решением в соответствующем блоке источника; формулы перенабраны в линейной записи."
@@ -5552,7 +5639,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:ruin"
+            "skill.prob.random_walk.boundary_hitting.gambler_ruin"
           ],
           "difficulty": 2,
           "difficulty_basis": "Опора: обусловливание первым шагом и рекурсии. Проверяется: Решать задачу о разорении игрока. Нужно самостоятельно выбрать или адаптировать опору к условию; это не прямое применение, но ключевая идея уже известна.",
@@ -5570,10 +5657,10 @@
       "difficulty": 2,
       "difficulty_basis": "Максимум обязательных пунктов: a — 2, b — 2. Самостоятельной трудности объединения нет.",
       "skill_ids": [
-        "candidate:blitzstein:chapter_02:first_step",
+        "skill.prob.total.thinking.first_step_analysis",
         "skill.prob.total.marginalization.compute_total_probability",
         "skill.prob.independence.independence_check.use_independent_event_product",
-        "candidate:blitzstein:chapter_02:ruin"
+        "skill.prob.random_walk.boundary_hitting.gambler_ruin"
       ],
       "disciplines": [
         "mathematics"
@@ -5583,7 +5670,8 @@
       ],
       "topics": [
         "topic.prob.total",
-        "topic.prob.independence"
+        "topic.prob.independence",
+        "topic.prob.future_2"
       ]
     },
     {
@@ -5612,7 +5700,7 @@
           "source_ref": null,
           "status": "independently_solved",
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:ruin"
+            "skill.prob.random_walk.boundary_hitting.gambler_ruin"
           ],
           "checks": [
             "Выполнен собственный вывод из условия; проверена применимость используемой формулы."
@@ -5620,13 +5708,19 @@
         }
       ],
       "skill_ids": [
-        "candidate:blitzstein:chapter_02:ruin"
+        "skill.prob.random_walk.boundary_hitting.gambler_ruin"
       ],
       "difficulty": 2,
       "difficulty_basis": "Опора: обусловливание первым шагом и рекурсии. Проверяется: Решать задачу о разорении игрока. Нужно самостоятельно выбрать или адаптировать опору к условию; это не прямое применение, но ключевая идея уже известна.",
-      "disciplines": [],
-      "categories": [],
-      "topics": []
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.probability"
+      ],
+      "topics": [
+        "topic.prob.future_2"
+      ]
     },
     {
       "exercise_id": "blitzstein:2:46",
@@ -5654,7 +5748,7 @@
           "source_ref": null,
           "status": "independently_solved",
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:ruin"
+            "skill.prob.random_walk.boundary_hitting.gambler_ruin"
           ],
           "checks": [
             "Выполнен собственный вывод из условия; проверена применимость используемой формулы."
@@ -5662,13 +5756,19 @@
         }
       ],
       "skill_ids": [
-        "candidate:blitzstein:chapter_02:ruin"
+        "skill.prob.random_walk.boundary_hitting.gambler_ruin"
       ],
       "difficulty": 2,
       "difficulty_basis": "Опора: обусловливание первым шагом и рекурсии. Проверяется: Решать задачу о разорении игрока. Нужно самостоятельно выбрать или адаптировать опору к условию; это не прямое применение, но ключевая идея уже известна.",
-      "disciplines": [],
-      "categories": [],
-      "topics": []
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.probability"
+      ],
+      "topics": [
+        "topic.prob.future_2"
+      ]
     },
     {
       "exercise_id": "blitzstein:2:47",
@@ -5696,8 +5796,8 @@
           "source_ref": null,
           "status": "independently_solved",
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:ruin",
-            "candidate:blitzstein:chapter_02:first_step"
+            "skill.prob.random_walk.boundary_hitting.gambler_ruin",
+            "skill.prob.total.thinking.first_step_analysis"
           ],
           "checks": [
             "Выполнен собственный вывод из условия; проверена применимость используемой формулы."
@@ -5705,14 +5805,21 @@
         }
       ],
       "skill_ids": [
-        "candidate:blitzstein:chapter_02:ruin",
-        "candidate:blitzstein:chapter_02:first_step"
+        "skill.prob.random_walk.boundary_hitting.gambler_ruin",
+        "skill.prob.total.thinking.first_step_analysis"
       ],
       "difficulty": 3,
       "difficulty_basis": "Опора: обусловливание первым шагом и рекурсии. Проверяется: Решать задачу о разорении игрока; Строить уравнение вероятности через первый шаг. Ключевое разбиение или контрпример нужно найти самостоятельно; одного стандартного применения недостаточно.",
-      "disciplines": [],
-      "categories": [],
-      "topics": []
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.probability"
+      ],
+      "topics": [
+        "topic.prob.future_2",
+        "topic.prob.total"
+      ]
     },
     {
       "exercise_id": "blitzstein:2:48",
@@ -5742,7 +5849,7 @@
               "source_ref": null,
               "status": "independently_solved",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:first_step",
+                "skill.prob.total.thinking.first_step_analysis",
                 "skill.prob.total.marginalization.compute_total_probability"
               ],
               "checks": [
@@ -5751,7 +5858,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:first_step",
+            "skill.prob.total.thinking.first_step_analysis",
             "skill.prob.total.marginalization.compute_total_probability"
           ],
           "difficulty": 2,
@@ -5776,7 +5883,7 @@
               "source_ref": null,
               "status": "independently_solved",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:ruin",
+                "skill.prob.random_walk.boundary_hitting.gambler_ruin",
                 "skill.prob.axioms.thinking.continuity"
               ],
               "checks": [
@@ -5785,7 +5892,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:ruin",
+            "skill.prob.random_walk.boundary_hitting.gambler_ruin",
             "skill.prob.axioms.thinking.continuity"
           ],
           "difficulty": 2,
@@ -5804,9 +5911,9 @@
       "difficulty": 2,
       "difficulty_basis": "Максимум обязательных пунктов: a — 2, b — 2. Самостоятельной трудности объединения нет.",
       "skill_ids": [
-        "candidate:blitzstein:chapter_02:first_step",
+        "skill.prob.total.thinking.first_step_analysis",
         "skill.prob.total.marginalization.compute_total_probability",
-        "candidate:blitzstein:chapter_02:ruin",
+        "skill.prob.random_walk.boundary_hitting.gambler_ruin",
         "skill.prob.axioms.thinking.continuity"
       ],
       "disciplines": [
@@ -5817,7 +5924,8 @@
       ],
       "topics": [
         "topic.prob.total",
-        "topic.prob.axioms"
+        "topic.prob.axioms",
+        "topic.prob.future_2"
       ]
     },
     {
@@ -5849,7 +5957,7 @@
               "status": "verified_against_author",
               "skill_ids": [
                 "skill.prob.total.marginalization.compute_total_probability",
-                "candidate:blitzstein:chapter_02:simpson"
+                "skill.prob.total.thinking.simpson_paradox"
               ],
               "checks": [
                 "Сопоставлены номер, условие и результат с решением в соответствующем блоке источника; формулы перенабраны в линейной записи."
@@ -5858,7 +5966,7 @@
           ],
           "skill_ids": [
             "skill.prob.total.marginalization.compute_total_probability",
-            "candidate:blitzstein:chapter_02:simpson"
+            "skill.prob.total.thinking.simpson_paradox"
           ],
           "difficulty": 1,
           "difficulty_basis": "Опора: формула полной вероятности. Проверяется: Суммировать условные вероятности с весами по корректному разбиению; Анализировать обращение условной ассоциации при смешивании групп. Метод следует непосредственно из условия; отдельного поиска модели не требуется (в отличие от уровня 2).",
@@ -5882,7 +5990,7 @@
               "source_ref": "selected: гл. 2, №49, печ. с. 18, PDF 20, (b)",
               "status": "verified_against_author",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:simpson"
+                "skill.prob.total.thinking.simpson_paradox"
               ],
               "checks": [
                 "Сопоставлены номер, условие и результат с решением в соответствующем блоке источника; формулы перенабраны в линейной записи."
@@ -5890,7 +5998,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:simpson"
+            "skill.prob.total.thinking.simpson_paradox"
           ],
           "difficulty": 2,
           "difficulty_basis": "Опора: интерпретация свидетельств и вероятностная модель. Проверяется: Анализировать обращение условной ассоциации при смешивании групп. Нужно самостоятельно выбрать или адаптировать опору к условию; это не прямое применение, но ключевая идея уже известна.",
@@ -5911,7 +6019,7 @@
       "difficulty_basis": "Максимум обязательных пунктов: a — 1, b — 2. Самостоятельной трудности объединения нет.",
       "skill_ids": [
         "skill.prob.total.marginalization.compute_total_probability",
-        "candidate:blitzstein:chapter_02:simpson"
+        "skill.prob.total.thinking.simpson_paradox"
       ],
       "disciplines": [
         "mathematics"
@@ -6019,7 +6127,7 @@
               "source_ref": "selected: гл. 2, №50, печ. с. 18–19, PDF 20–21, (c)",
               "status": "verified_against_author",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:simpson"
+                "skill.prob.total.thinking.simpson_paradox"
               ],
               "checks": [
                 "Сопоставлены номер, условие и результат с решением в соответствующем блоке источника; формулы перенабраны в линейной записи."
@@ -6027,7 +6135,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:simpson"
+            "skill.prob.total.thinking.simpson_paradox"
           ],
           "difficulty": 2,
           "difficulty_basis": "Опора: интерпретация свидетельств и вероятностная модель. Проверяется: Анализировать обращение условной ассоциации при смешивании групп. Нужно самостоятельно выбрать или адаптировать опору к условию; это не прямое применение, но ключевая идея уже известна.",
@@ -6050,7 +6158,7 @@
       "skill_ids": [
         "skill.prob.conditional.conditional_space.identify_condition",
         "skill.prob.bayes.reverse_condition.interpret_evidence_update",
-        "candidate:blitzstein:chapter_02:simpson"
+        "skill.prob.total.thinking.simpson_paradox"
       ],
       "disciplines": [
         "mathematics"
@@ -6060,7 +6168,8 @@
       ],
       "topics": [
         "topic.prob.conditional",
-        "topic.prob.bayes"
+        "topic.prob.bayes",
+        "topic.prob.total"
       ]
     },
     {
@@ -6091,7 +6200,7 @@
               "source_ref": null,
               "status": "independently_solved",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:simpson"
+                "skill.prob.total.thinking.simpson_paradox"
               ],
               "checks": [
                 "Выполнен собственный вывод из условия; проверена применимость используемой формулы."
@@ -6099,7 +6208,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:simpson"
+            "skill.prob.total.thinking.simpson_paradox"
           ],
           "difficulty": 2,
           "difficulty_basis": "Опора: интерпретация свидетельств и вероятностная модель. Проверяется: Анализировать обращение условной ассоциации при смешивании групп. Нужно самостоятельно выбрать или адаптировать опору к условию; это не прямое применение, но ключевая идея уже известна.",
@@ -6123,7 +6232,7 @@
               "source_ref": null,
               "status": "independently_solved",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:simpson",
+                "skill.prob.total.thinking.simpson_paradox",
                 "skill.prob.total.marginalization.compute_total_probability"
               ],
               "checks": [
@@ -6132,7 +6241,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:simpson",
+            "skill.prob.total.thinking.simpson_paradox",
             "skill.prob.total.marginalization.compute_total_probability"
           ],
           "difficulty": 2,
@@ -6153,7 +6262,7 @@
       "difficulty": 2,
       "difficulty_basis": "Максимум обязательных пунктов: a — 2, b — 2. Самостоятельной трудности объединения нет.",
       "skill_ids": [
-        "candidate:blitzstein:chapter_02:simpson",
+        "skill.prob.total.thinking.simpson_paradox",
         "skill.prob.total.marginalization.compute_total_probability"
       ],
       "disciplines": [
@@ -6195,7 +6304,7 @@
               "status": "independently_solved",
               "skill_ids": [
                 "skill.prob.independence.independence_check.check_conditional_equivalence",
-                "candidate:blitzstein:chapter_02:simpson"
+                "skill.prob.total.thinking.simpson_paradox"
               ],
               "checks": [
                 "Выполнен собственный вывод из условия; проверена применимость используемой формулы."
@@ -6204,7 +6313,7 @@
           ],
           "skill_ids": [
             "skill.prob.independence.independence_check.check_conditional_equivalence",
-            "candidate:blitzstein:chapter_02:simpson"
+            "skill.prob.total.thinking.simpson_paradox"
           ],
           "difficulty": 1,
           "difficulty_basis": "Опора: интерпретация свидетельств и вероятностная модель. Проверяется: Использовать равенство условной и безусловной вероятностей при положительном условии для проверки независимости; Анализировать обращение условной ассоциации при смешивании групп. Метод следует непосредственно из условия; отдельного поиска модели не требуется (в отличие от уровня 2).",
@@ -6228,7 +6337,7 @@
               "source_ref": null,
               "status": "independently_solved",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:simpson",
+                "skill.prob.total.thinking.simpson_paradox",
                 "skill.prob.total.marginalization.compute_total_probability",
                 "skill.prob.independence.independence_check.check_conditional_equivalence"
               ],
@@ -6238,7 +6347,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:simpson",
+            "skill.prob.total.thinking.simpson_paradox",
             "skill.prob.total.marginalization.compute_total_probability",
             "skill.prob.independence.independence_check.check_conditional_equivalence"
           ],
@@ -6264,7 +6373,7 @@
               "source_ref": null,
               "status": "independently_solved",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:simpson",
+                "skill.prob.total.thinking.simpson_paradox",
                 "skill.prob.total.marginalization.compute_total_probability"
               ],
               "checks": [
@@ -6273,7 +6382,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:simpson",
+            "skill.prob.total.thinking.simpson_paradox",
             "skill.prob.total.marginalization.compute_total_probability"
           ],
           "difficulty": 2,
@@ -6293,7 +6402,7 @@
       "difficulty_basis": "Максимум обязательных пунктов: a — 1, b — 3, c — 2. Самостоятельной трудности объединения нет.",
       "skill_ids": [
         "skill.prob.independence.independence_check.check_conditional_equivalence",
-        "candidate:blitzstein:chapter_02:simpson",
+        "skill.prob.total.thinking.simpson_paradox",
         "skill.prob.total.marginalization.compute_total_probability"
       ],
       "disciplines": [
@@ -6335,7 +6444,7 @@
               "source_ref": "selected: гл. 2, №53, печ. с. 19–20, PDF 21–22, (a)",
               "status": "verified_against_author",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:simpson"
+                "skill.prob.total.thinking.simpson_paradox"
               ],
               "checks": [
                 "Сопоставлены номер, условие и результат с решением в соответствующем блоке источника; формулы перенабраны в линейной записи."
@@ -6343,7 +6452,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:simpson"
+            "skill.prob.total.thinking.simpson_paradox"
           ],
           "difficulty": 2,
           "difficulty_basis": "Опора: интерпретация свидетельств и вероятностная модель. Проверяется: Анализировать обращение условной ассоциации при смешивании групп. Нужно самостоятельно выбрать или адаптировать опору к условию; это не прямое применение, но ключевая идея уже известна.",
@@ -6367,7 +6476,7 @@
               "source_ref": "selected: гл. 2, №53, печ. с. 19–20, PDF 21–22, (b)",
               "status": "verified_against_author",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:simpson",
+                "skill.prob.total.thinking.simpson_paradox",
                 "skill.prob.total.marginalization.compute_total_probability"
               ],
               "checks": [
@@ -6376,7 +6485,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:simpson",
+            "skill.prob.total.thinking.simpson_paradox",
             "skill.prob.total.marginalization.compute_total_probability"
           ],
           "difficulty": 2,
@@ -6397,7 +6506,7 @@
       "difficulty": 2,
       "difficulty_basis": "Максимум обязательных пунктов: a — 2, b — 2. Самостоятельной трудности объединения нет.",
       "skill_ids": [
-        "candidate:blitzstein:chapter_02:simpson",
+        "skill.prob.total.thinking.simpson_paradox",
         "skill.prob.total.marginalization.compute_total_probability"
       ],
       "disciplines": [
@@ -6685,7 +6794,7 @@
           "source_ref": null,
           "status": "independently_solved",
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:selection_protocol",
+            "skill.prob.bayes.thinking.model_observation_protocol",
             "skill.prob.count.equiprobable_model.count_probability_ratio"
           ],
           "checks": [
@@ -6694,7 +6803,7 @@
         }
       ],
       "skill_ids": [
-        "candidate:blitzstein:chapter_02:selection_protocol",
+        "skill.prob.bayes.thinking.model_observation_protocol",
         "skill.prob.count.equiprobable_model.count_probability_ratio"
       ],
       "difficulty": 2,
@@ -6706,7 +6815,8 @@
         "math.probability"
       ],
       "topics": [
-        "topic.prob.count"
+        "topic.prob.count",
+        "topic.prob.bayes"
       ]
     },
     {
@@ -6737,7 +6847,7 @@
               "source_ref": null,
               "status": "independently_solved",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:first_step",
+                "skill.prob.total.thinking.first_step_analysis",
                 "skill.prob.total.marginalization.compute_total_probability"
               ],
               "checks": [
@@ -6746,7 +6856,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:first_step",
+            "skill.prob.total.thinking.first_step_analysis",
             "skill.prob.total.marginalization.compute_total_probability"
           ],
           "difficulty": 1,
@@ -6803,7 +6913,7 @@
               "source_ref": null,
               "status": "independently_solved",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:first_step",
+                "skill.prob.total.thinking.first_step_analysis",
                 "skill.prob.total.marginalization.compute_total_probability"
               ],
               "checks": [
@@ -6812,7 +6922,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:first_step",
+            "skill.prob.total.thinking.first_step_analysis",
             "skill.prob.total.marginalization.compute_total_probability"
           ],
           "difficulty": 1,
@@ -6831,7 +6941,7 @@
       "difficulty": 1,
       "difficulty_basis": "Максимум обязательных пунктов: a — 1, b — 1, c — 1. Самостоятельной трудности объединения нет.",
       "skill_ids": [
-        "candidate:blitzstein:chapter_02:first_step",
+        "skill.prob.total.thinking.first_step_analysis",
         "skill.prob.total.marginalization.compute_total_probability",
         "skill.prob.count.equiprobable_model.justify_equiprobability"
       ],
@@ -6977,7 +7087,7 @@
               "source_ref": null,
               "status": "independently_solved",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:odds"
+                "skill.prob.bayes.thinking.update_odds_and_odds_ratio"
               ],
               "checks": [
                 "Выполнен собственный вывод из условия; проверена применимость используемой формулы."
@@ -6985,7 +7095,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:odds"
+            "skill.prob.bayes.thinking.update_odds_and_odds_ratio"
           ],
           "difficulty": 1,
           "difficulty_basis": "Опора: определение условной вероятности. Проверяется: Работать с шансами и отношением шансов. Метод следует непосредственно из условия; отдельного поиска модели не требуется (в отличие от уровня 2).",
@@ -7009,7 +7119,7 @@
               "source_ref": null,
               "status": "independently_solved",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:odds"
+                "skill.prob.bayes.thinking.update_odds_and_odds_ratio"
               ],
               "checks": [
                 "Выполнен собственный вывод из условия; проверена применимость используемой формулы."
@@ -7017,7 +7127,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:odds"
+            "skill.prob.bayes.thinking.update_odds_and_odds_ratio"
           ],
           "difficulty": 1,
           "difficulty_basis": "Опора: определение условной вероятности. Проверяется: Работать с шансами и отношением шансов. Метод следует непосредственно из условия; отдельного поиска модели не требуется (в отличие от уровня 2).",
@@ -7041,7 +7151,7 @@
               "source_ref": null,
               "status": "independently_solved",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:odds"
+                "skill.prob.bayes.thinking.update_odds_and_odds_ratio"
               ],
               "checks": [
                 "Выполнен собственный вывод из условия; проверена применимость используемой формулы."
@@ -7049,7 +7159,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:odds"
+            "skill.prob.bayes.thinking.update_odds_and_odds_ratio"
           ],
           "difficulty": 1,
           "difficulty_basis": "Опора: определение условной вероятности. Проверяется: Работать с шансами и отношением шансов. Метод следует непосредственно из условия; отдельного поиска модели не требуется (в отличие от уровня 2).",
@@ -7069,11 +7179,17 @@
       "difficulty": 1,
       "difficulty_basis": "Максимум обязательных пунктов: a — 1, b — 1, c — 1. Самостоятельной трудности объединения нет.",
       "skill_ids": [
-        "candidate:blitzstein:chapter_02:odds"
+        "skill.prob.bayes.thinking.update_odds_and_odds_ratio"
       ],
-      "disciplines": [],
-      "categories": [],
-      "topics": [],
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.probability"
+      ],
+      "topics": [
+        "topic.prob.bayes"
+      ],
       "statement_extracted": "Пусть D — развитие болезни у человека, C — воздействие определённого\nвещества (например, D — рак лёгких, C — курение сигарет). Интересует связь\nвоздействия с болезнью. Отношение шансов (odds ratio) — широко используемая в эпидемиологии мера связи болезни с воздействием:\n                           odds(D | C)                         P (A | B)\n                    OR =                  ,    odds(A | B) =              .\n                           odds(D | C c )                      P (Ac | B)\nОтносительный риск для подвергшихся воздействию — другая распространённая мера:\n                                  P (D | C)\n                             RR =              .\n                                  P (D | C c )\nЕго особенно легко интерпретировать: RR = 2 означает, что у подвергшегося\nвоздействию человека болезнь развивается вдвое чаще, чем у не подвергшегося (хотя это не обязательно означает причинную связь, как и для отношения\nшансов).\n\n(a) Покажите, что при редкой болезни в обеих группах относительный риск\nприблизительно равен отношению шансов.\n\n(b) Пусть pij , i, j = 0, 1, — вероятности в следующей таблице 2 × 2:\n\n                                              D     Dc\n                                         C    p11   p10\n                                         Cc   p01   p00\n\nНапример, p10 = P (C, D c ). Покажите, что отношение шансов выражается отношением перекрёстных произведений: OR = p11 p00 /(p10 p01 ).\n\n(c) Покажите симметрию отношения шансов: перестановка ролей C, D не меняет его, то есть OR = odds(C | D)/ odds(C | Dc ). Это одна из главных причин\nширокого применения отношения шансов: оно позволяет оценить его во многих задачах, где относительный риск было бы трудно хорошо оценить."
     },
     {
@@ -7302,7 +7418,7 @@
               "source_ref": null,
               "status": "independently_solved",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:odds",
+                "skill.prob.bayes.thinking.update_odds_and_odds_ratio",
                 "skill.prob.bayes.formula_application.normalize_posterior"
               ],
               "checks": [
@@ -7311,7 +7427,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:odds",
+            "skill.prob.bayes.thinking.update_odds_and_odds_ratio",
             "skill.prob.bayes.formula_application.normalize_posterior"
           ],
           "difficulty": 2,
@@ -7334,7 +7450,7 @@
         "skill.prob.bayes.reverse_condition.identify_prior_likelihood_posterior",
         "skill.prob.bayes.formula_application.normalize_posterior",
         "skill.prob.independence.independence_check.use_independent_event_product",
-        "candidate:blitzstein:chapter_02:odds"
+        "skill.prob.bayes.thinking.update_odds_and_odds_ratio"
       ],
       "disciplines": [
         "mathematics"
@@ -7375,7 +7491,7 @@
               "source_ref": null,
               "status": "independently_solved",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:first_step",
+                "skill.prob.total.thinking.first_step_analysis",
                 "skill.prob.total.marginalization.compute_total_probability"
               ],
               "checks": [
@@ -7384,7 +7500,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:first_step",
+            "skill.prob.total.thinking.first_step_analysis",
             "skill.prob.total.marginalization.compute_total_probability"
           ],
           "difficulty": 2,
@@ -7437,7 +7553,7 @@
       "difficulty": 2,
       "difficulty_basis": "Максимум обязательных пунктов: a — 2, b — 1. Самостоятельной трудности объединения нет.",
       "skill_ids": [
-        "candidate:blitzstein:chapter_02:first_step",
+        "skill.prob.total.thinking.first_step_analysis",
         "skill.prob.total.marginalization.compute_total_probability",
         "analysis.sequences.representation"
       ],
@@ -7482,7 +7598,7 @@
               "status": "independently_solved",
               "skill_ids": [
                 "skill.prob.total.marginalization.compute_total_probability",
-                "candidate:blitzstein:chapter_02:first_step"
+                "skill.prob.total.thinking.first_step_analysis"
               ],
               "checks": [
                 "Выполнен собственный вывод из условия; проверена применимость используемой формулы."
@@ -7491,7 +7607,7 @@
           ],
           "skill_ids": [
             "skill.prob.total.marginalization.compute_total_probability",
-            "candidate:blitzstein:chapter_02:first_step"
+            "skill.prob.total.thinking.first_step_analysis"
           ],
           "difficulty": 2,
           "difficulty_basis": "Опора: формула полной вероятности. Проверяется: Суммировать условные вероятности с весами по корректному разбиению; Строить уравнение вероятности через первый шаг. Нужно самостоятельно выбрать или адаптировать опору к условию; это не прямое применение, но ключевая идея уже известна.",
@@ -7515,7 +7631,7 @@
               "source_ref": null,
               "status": "independently_solved",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:first_step"
+                "skill.prob.total.thinking.first_step_analysis"
               ],
               "checks": [
                 "Выполнен собственный вывод из условия; проверена применимость используемой формулы."
@@ -7523,7 +7639,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:first_step"
+            "skill.prob.total.thinking.first_step_analysis"
           ],
           "difficulty": 2,
           "difficulty_basis": "Опора: обусловливание первым шагом и рекурсии. Проверяется: Строить уравнение вероятности через первый шаг. Нужно самостоятельно выбрать или адаптировать опору к условию; это не прямое применение, но ключевая идея уже известна.",
@@ -7578,7 +7694,7 @@
       "difficulty_basis": "Максимум обязательных пунктов: a — 2, b — 2, c — 1. Самостоятельной трудности объединения нет.",
       "skill_ids": [
         "skill.prob.total.marginalization.compute_total_probability",
-        "candidate:blitzstein:chapter_02:first_step",
+        "skill.prob.total.thinking.first_step_analysis",
         "analysis.monotone_sequences.recursive_limit"
       ],
       "disciplines": [
@@ -8666,7 +8782,7 @@
               "source_ref": "stat110: Strategic Practice 2 Solutions, №5, печ. с. 6–7, PDF 9–10, (c)",
               "status": "verified_against_author",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:conditional_mixture"
+                "skill.prob.independence.thinking.latent_type_dependence"
               ],
               "checks": [
                 "Сопоставлены номер, условие и результат с решением в соответствующем блоке источника; формулы перенабраны в линейной записи."
@@ -8674,7 +8790,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:conditional_mixture"
+            "skill.prob.independence.thinking.latent_type_dependence"
           ],
           "difficulty": 1,
           "difficulty_basis": "Опора: интерпретация свидетельств и вероятностная модель. Проверяется: Различать независимость в слоях и в смеси. Метод следует непосредственно из условия; отдельного поиска модели не требуется (в отличие от уровня 2).",
@@ -8697,7 +8813,7 @@
         "skill.prob.total.marginalization.compute_total_probability",
         "skill.prob.conditional.conditional_space.compute_conditional_probability",
         "skill.prob.independence.thinking.conditional_independence",
-        "candidate:blitzstein:chapter_02:conditional_mixture"
+        "skill.prob.independence.thinking.latent_type_dependence"
       ],
       "disciplines": [
         "mathematics"
@@ -8984,7 +9100,7 @@
               "source_ref": "stat110: Homework 2 Solutions, №4, печ. с. 3–4, PDF 15–16, (b)",
               "status": "verified_against_author",
               "skill_ids": [
-                "candidate:blitzstein:chapter_02:conditional_mixture"
+                "skill.prob.independence.thinking.latent_type_dependence"
               ],
               "checks": [
                 "Сопоставлены номер, условие и результат с решением в соответствующем блоке источника; формулы перенабраны в линейной записи."
@@ -8992,7 +9108,7 @@
             }
           ],
           "skill_ids": [
-            "candidate:blitzstein:chapter_02:conditional_mixture"
+            "skill.prob.independence.thinking.latent_type_dependence"
           ],
           "difficulty": 1,
           "difficulty_basis": "Опора: интерпретация свидетельств и вероятностная модель. Проверяется: Различать независимость в слоях и в смеси. Метод следует непосредственно из условия; отдельного поиска модели не требуется (в отличие от уровня 2).",
@@ -9047,7 +9163,7 @@
         "skill.prob.bayes.reverse_condition.identify_prior_likelihood_posterior",
         "skill.prob.bayes.formula_application.compute_bayes_numerator",
         "skill.prob.bayes.formula_application.normalize_posterior",
-        "candidate:blitzstein:chapter_02:conditional_mixture",
+        "skill.prob.independence.thinking.latent_type_dependence",
         "skill.prob.total.marginalization.compute_total_probability",
         "skill.prob.binomial.success_count_probabilities.compute_binomial_mass"
       ],
@@ -9060,7 +9176,8 @@
       "topics": [
         "topic.prob.bayes",
         "topic.prob.total",
-        "topic.prob.binomial"
+        "topic.prob.binomial",
+        "topic.prob.independence"
       ]
     },
     {
@@ -9902,7 +10019,14 @@
       "Сверены 82 задачи и 120 явных пунктов с независимой ведомостью: 65 + 11 + 6, пропусков и дублей внутри источника нет.",
       "Фактически выполнена функция lessons/kc_bank_discovery.py::read_chapter_index из olegkozik/learning-system: оригинальный код загрузчика, локальный файл вместо HTTP-транспорта, корректный путь library/blitzstein/chapter_02/chapter_index.json. Все записи проходят solution_eligible(chapter_index=True).",
       "Проверены типы, уникальность ID, ссылки методов, равенство основному методу, объединения снизу вверх, порядок зависимостей без циклов, уровни 1–3, критерии matched по снимку KC.",
-      "Численная проверка контрольных ответов точными дробями: учебник №1, 10(b), 12(b), Strategic Practice 1.2, Homework 6(b)."
+      "Численная проверка контрольных ответов точными дробями: учебник №1, 10(b), 12(b), Strategic Practice 1.2, Homework 6(b).",
+      "Миграция кандидатов, 25.12.2026: актуальный KC main 2216355a3ea4f0fcb163406b5507458a55641488; сверены все 57 опубликованных ID, точные названия, критерии и фактическая иерархия; изменений в этих записях карты нет. Просмотрены все дисциплины (математика, ИИ, информатика), 1515 навыков.",
+      "7 прежних временных идентификаторов кандидатов заменены на семантические предложения KC v2; 136 вхождений ID обновлено во всём индексе, включая корневые записи, задачи, пункты, методы и review_queue. Все предложения проверены на отсутствие коллизий в снимке и наличие соседней группы.",
+      "У всех 64 навыков установлено логическое candidate; проверена согласованность status/map_source, отсутствие повторных ID, разрешимость всех skill_ids и объединения навыков снизу вверх. Близкие официальные критерии вынесены на ревью без изменения опубликованных ID.",
+      "Сверено с исходным индексом и независимой ведомостью: 82 задания, 120 пунктов, 161 метод; условия, ответы, ID заданий/пунктов/методов, уровни и обоснования сложности, содержание решений, зависимости и остальные педагогические поля сохранены без изменений (кроме согласованной замены ID навыков).",
+      "Повторно выполнен актуальный read_chapter_index Learning System (main 3bd25b5fc05308c5f365081dadbe4ea98bbfdc7f), с локальным файлом вместо сетевого транспорта, и solution_eligible для всех 82 упражнений.",
+      "Согласование 25.12.2026: 7 навыков главы сопоставлены с опубликованными записями снимка карты 5f0415ccac38e7462dba423b95f0326ace6b4cb1; все candidate=false, обновлены ID и ссылки в пределах индекса. Добавлены только ранее неподтверждённые, теперь согласованные классификации задач.",
+      "Фактически запущен lessons/kc_bank_discovery.py::read_chapter_index из LS 3bd25b5fc05308c5f365081dadbe4ea98bbfdc7f на итоговом файле; только HTTP-транспорт заменён чтением локального файла. Проверены все ссылки навыков, в том числе методов, и соответствие критериям карты."
     ],
     "checks_unavailable": [
       "Полные инструменты KC check_book.py и validate_index_report.py не запускались: нет локального checkout реестров и зависимостей."
@@ -9924,48 +10048,64 @@
     "Авторские решения изложены адаптированно на английском с линейной записью формул, а не представлены дословной транскрипцией; решения без авторского ключа самостоятельные.",
     "PDF-текст извлечён с сохранением формулировок и структуры; некоторые математические индексы/степени утратили типографику при извлечении, наиболее заметные исправлены или сохранены в statement_extracted.",
     "Связанные задачи из разных заданных документов сохранены отдельно; решебник не порождает новые задачи.",
-    "Совместимость проверена на фактической функции загрузчика Learning System с заменой только HTTP-транспорта локальным чтением; удалённая публикация индекса не выполнялась. Проверен охват всех оригиналов; независимая перепроверка всех авторских решений не требовалась."
+    "Согласование навыков 25.12.2026: ранее предложенные кандидаты добавлены в зафиксированный снимок KC и сопоставлены с ним. Это не независимая экспертная валидация критериев; исходные условия, решения, оценки сложности и охват не переиндексировались."
   ],
   "review_queue": [
     {
-      "ref": "candidate:blitzstein:chapter_02:selection_protocol",
-      "reason": "В снимке карты не найдено точного критерия этого самостоятельного навыка; временный кандидат для ревью. Использовать как временный диагностический навык, не считать подтверждённым постоянным ID карты.",
+      "ref": "skill.prob.bayes.thinking.model_observation_protocol",
+      "reason": "Предложение кандидата KC v2, не опубликованный навык. В отличие от выделения правдоподобия, требуется построить его по механизму отбора или сообщения наблюдения. Предлагаемое место в карте: topic.prob.bayes. Использовать с оговоркой о несогласованном статусе; требуется согласование владельцем карты.",
       "severity": "needs_caveat",
       "blocking": false
     },
     {
-      "ref": "candidate:blitzstein:chapter_02:odds",
-      "reason": "В снимке карты не найдено точного критерия этого самостоятельного навыка; временный кандидат для ревью. Использовать как временный диагностический навык, не считать подтверждённым постоянным ID карты.",
+      "ref": "skill.prob.bayes.thinking.update_odds_and_odds_ratio",
+      "reason": "Предложение кандидата KC v2, не опубликованный навык. Формулы Байеса для вероятностей и нормировка апостериорных весов не охватывают преобразование шансов, OR и сравнение с относительным риском. Предлагаемое место в карте: topic.prob.bayes. Использовать с оговоркой о несогласованном статусе; требуется согласование владельцем карты.",
       "severity": "needs_caveat",
       "blocking": false
     },
     {
-      "ref": "candidate:blitzstein:chapter_02:conditional_axioms",
-      "reason": "В снимке карты не найдено точного критерия этого самостоятельного навыка; временный кандидат для ревью. Использовать как временный диагностический навык, не считать подтверждённым постоянным ID карты.",
+      "ref": "skill.prob.conditional.thinking.prove_conditional_measure_axioms",
+      "reason": "Предложение кандидата KC v2, не опубликованный навык. Интерпретация условной меры как перенормировки и проверка аксиом обычной меры не равнозначны доказательству всех аксиом условной меры. Предлагаемое место в карте: topic.prob.conditional. Использовать с оговоркой о несогласованном статусе; требуется согласование владельцем карты.",
       "severity": "needs_caveat",
       "blocking": false
     },
     {
-      "ref": "candidate:blitzstein:chapter_02:conditional_mixture",
-      "reason": "В снимке карты не найдено точного критерия этого самостоятельного навыка; временный кандидат для ревью. Использовать как временный диагностический навык, не считать подтверждённым постоянным ID карты.",
+      "ref": "skill.prob.independence.thinking.latent_type_dependence",
+      "reason": "Предложение кандидата KC v2, не опубликованный навык. Проверка условной независимости и контрпримеры зависимости после обусловливания не проверяют обратный эффект смешивания условно независимых слоёв со скрытым типом. Предлагаемое место в карте: topic.prob.independence. Использовать с оговоркой о несогласованном статусе; требуется согласование владельцем карты.",
       "severity": "needs_caveat",
       "blocking": false
     },
     {
-      "ref": "candidate:blitzstein:chapter_02:first_step",
-      "reason": "В снимке карты не найдено точного критерия этого самостоятельного навыка; временный кандидат для ревью. Использовать как временный диагностический навык, не считать подтверждённым постоянным ID карты.",
+      "ref": "skill.prob.total.thinking.first_step_analysis",
+      "reason": "Предложение кандидата KC v2, не опубликованный навык. Общий закон полной вероятности не требует построить рекурсию для достижимости по первому шагу; соседняя тема рекуррентных последовательностей не задаёт вероятностные переходы. Предлагаемое место в карте: topic.prob.total. Использовать с оговоркой о несогласованном статусе; требуется согласование владельцем карты.",
       "severity": "needs_caveat",
       "blocking": false
     },
     {
-      "ref": "candidate:blitzstein:chapter_02:ruin",
-      "reason": "В снимке карты не найдено точного критерия этого самостоятельного навыка; временный кандидат для ревью. Использовать как временный диагностический навык, не считать подтверждённым постоянным ID карты.",
+      "ref": "skill.prob.random_walk.boundary_hitting.gambler_ruin",
+      "reason": "Предложение кандидата KC v2, не опубликованный навык. Формула достижения границы случайным блужданием не представлена отдельным навыком. Предлагаемое место рядом с анализом первого шага временное: отдельной темы случайных блужданий в снимке нет. Предлагаемое место в карте: topic.prob.total. Использовать с оговоркой о несогласованном статусе; требуется согласование владельцем карты.",
       "severity": "needs_caveat",
       "blocking": false
     },
     {
-      "ref": "candidate:blitzstein:chapter_02:simpson",
-      "reason": "В снимке карты не найдено точного критерия этого самостоятельного навыка; временный кандидат для ревью. Использовать как временный диагностический навык, не считать подтверждённым постоянным ID карты.",
+      "ref": "skill.prob.total.thinking.simpson_paradox",
+      "reason": "Предложение кандидата KC v2, не опубликованный навык. Общее суммирование по разбиению не проверяет обращение условной ассоциации из-за меняющихся весов. Численное интегрирование методом Симпсона — другой объект. Предлагаемое место в карте: topic.prob.total. Использовать с оговоркой о несогласованном статусе; требуется согласование владельцем карты.",
+      "severity": "needs_caveat",
+      "blocking": false
+    },
+    {
+      "ref": "skill.prob.conditional.conditional_space.restrict_sample_space",
+      "candidate_ids": [
+        "skill.prob.conditional.conditional_space.restrict_sample_space",
+        "skill.prob.conditional.thinking.condition_space"
+      ],
+      "reason": "Два опубликованных навыка KC имеют близкие критерии перенормировки условной меры. Оба ID сохранены без объединения, чтобы не менять существующую педагогическую привязку. Владелец карты может согласовать семантическое объединение отдельно.",
+      "severity": "editorial",
+      "blocking": false
+    },
+    {
+      "ref": "skill.prob.conditional.thinking.information_effect",
+      "reason": "Критерий опубликованной записи KC в зафиксированном снимке текстуально обрывается: «Сравнить P(A) и P(A». Сохранён дословно согласно протоколу; перед диагностикой применять с оговоркой, что критерий нуждается в редакторском уточнении владельцем KC.",
       "severity": "needs_caveat",
       "blocking": false
     }
