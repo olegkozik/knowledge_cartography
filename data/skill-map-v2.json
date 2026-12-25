@@ -13656,6 +13656,20 @@
                 "review_status": "draft",
                 "origin": "KC: авторский черновой критерий; требуется ревью",
                 "sources": []
+              },
+              {
+                "id": "analysis.asymptotics.stirling",
+                "title": "Применять приближение Стирлинга",
+                "criterion": "Подставить асимптотику факториала и сократить множители, сохранив ведущий коэффициент.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, главы 2–3; согласовано владельцем 25.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_03/chapter_index.json",
+                    "locator": "Индекс главы 3, Introduction to Probability: §3.12, Named distributions, printed p. 132, PDF p. 150, №36 (b)"
+                  }
+                ]
               }
             ]
           },
@@ -17543,6 +17557,28 @@
                 "review_status": "draft",
                 "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.space.experiment_model.construct_common_probability_model",
+                "title": "Строить доказательство через вероятностную историю",
+                "criterion": "Представить величины в общей модели с сохранением распределений и сделать вывод из тождества событий или перестановки эксперимента.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, главы 2–3; согласовано владельцем 25.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_03/chapter_index.json",
+                    "locator": "Индекс главы 3, Introduction to Probability — Chapter 3: Random variables and their distributions: §3.8, pp. 117–121; §3.9, pp. 121–124"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_03/chapter_index.json",
+                    "locator": "Индекс главы 3, Introduction to Probability: §3.12, Named distributions, printed p. 130, PDF p. 148, №18 (a); §3.12, Named distributions, printed p. 130, PDF p. 148, №18 (b); §3.12, Named distributions, printed p. 132, PDF p. 150, №34 (b)"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_03/chapter_index.json",
+                    "locator": "Индекс главы 3, Stat 110 Strategic Practice 3 and Homework 3, Fall 2011: Bernoulli and Binomial, PDF p. 3, printed p. 3, №1 (a); Bernoulli and Binomial, PDF p. 3, printed p. 3, №1 (b); Bernoulli and Binomial, PDF p. 3, printed p. 3, №3 (a)"
+                  }
+                ]
               }
             ]
           },
@@ -17981,6 +18017,20 @@
                 "review_status": "draft",
                 "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.conditional.thinking.prove_conditional_measure_axioms",
+                "title": "Доказывать аксиомы условной вероятностной меры",
+                "criterion": "Для события B положительной вероятности доказать, что P(·|B) неотрицательна, нормирована и счётно аддитивна на попарно несовместных событиях.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, главы 2–3; согласовано владельцем 25.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_02/chapter_index.json",
+                    "locator": "Индекс главы 2, Введение в вероятность. Глава 2. Условная вероятность: §2.4, PDF 12–14"
+                  }
+                ]
               }
             ]
           },
@@ -18127,6 +18177,24 @@
                 "review_status": "draft",
                 "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.independence.thinking.latent_type_dependence",
+                "title": "Различать независимость внутри групп и в их смеси",
+                "criterion": "Объяснить или вычислить влияние наблюдения об общем скрытом типе на вероятность другого события при заданной условной независимости.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, главы 2–3; согласовано владельцем 25.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_02/chapter_index.json",
+                    "locator": "Индекс главы 2, Введение в вероятность. Глава 2. Условная вероятность: §2.7.1, PDF 18–19; 2.11, №34, печ. с. 33, PDF 33, (a); 2.11, №35, печ. с. 33, PDF 33, (c)"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_02/chapter_index.json",
+                    "locator": "Индекс главы 2, Stat 110 Strategic Practice 2 and Homework 2, Fall 2011: SP2.3, №5, печ. с. 2, PDF 2, (c); HW2, №4, печ. с. 2, PDF 12, (b)"
+                  }
+                ]
               }
             ]
           },
@@ -18335,6 +18403,46 @@
                 "review_status": "draft",
                 "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.total.thinking.first_step_analysis",
+                "title": "Составлять и решать вероятностную рекурсию по первому шагу",
+                "criterion": "Разбить процесс по взаимоисключающим и исчерпывающим переходам первого шага, записать уравнения для искомой вероятности с корректными граничными или начальными условиями и решить их, если требуется найти вероятность.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, главы 2–3; согласовано владельцем 25.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_02/chapter_index.json",
+                    "locator": "Индекс главы 2, Введение в вероятность. Глава 2. Условная вероятность: §2.7.2, PDF 19–21; 2.11, №42, печ. с. 35, PDF 35, (a); 2.11, №42, печ. с. 35, PDF 35, (b); 2.11, №42, печ. с. 35, PDF 35, (c); 2.11, №43, печ. с. 35, PDF 35, (b); 2.11, №44, печ. с. 36, PDF 36, (a); 2.11, №47, печ. с. 36, PDF 36; 2.11, №48, печ. с. 36, PDF 36, (a); 2.11, №57, печ. с. 38, PDF 38, (a); 2.11, №57, печ. с. 38, PDF 38, (c); 2.11, №62, печ. с. 40, PDF 40, (a); 2.11, №63, печ. с. 41, PDF 41, (a); 2.11, №63, печ. с. 41, PDF 41, (b)"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_03/chapter_index.json",
+                    "locator": "Индекс главы 3, Introduction to Probability: §3.12, Named distributions, printed p. 132, PDF p. 150, №35 (c); §3.12, Mixed practice, printed p. 134, PDF p. 152, №46 (b)"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_03/chapter_index.json",
+                    "locator": "Индекс главы 3, Stat 110 Strategic Practice 3 and Homework 3, Fall 2011: Gambler’s Ruin, PDF p. 3, printed p. 3, №1; Homework 3, PDF p. 14, printed p. 2, №4 (a); Homework 3, PDF p. 14, printed p. 2, №5 (a); Homework 3, PDF p. 14, printed p. 2, №5 (b); Homework 3, PDF p. 14, printed p. 2, №6 (c)"
+                  }
+                ]
+              },
+              {
+                "id": "skill.prob.total.thinking.simpson_paradox",
+                "title": "Анализировать парадокс Симпсона",
+                "criterion": "Разложить сравниваемые условные вероятности по слоям и объяснить или построить обращение знака неравенства при разных весах слоёв; показать, почему такое обращение невозможно при одинаковых весах.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, главы 2–3; согласовано владельцем 25.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_02/chapter_index.json",
+                    "locator": "Индекс главы 2, Введение в вероятность. Глава 2. Условная вероятность: §2.8, PDF 21–24; 2.11, №49, печ. с. 36, PDF 36, (a); 2.11, №49, печ. с. 36, PDF 36, (b); 2.11, №50, печ. с. 37, PDF 37, (c); 2.11, №51, печ. с. 37, PDF 37, (a); 2.11, №51, печ. с. 37, PDF 37, (b); 2.11, №52, печ. с. 37, PDF 37, (a); 2.11, №52, печ. с. 37, PDF 37, (b); 2.11, №52, печ. с. 37, PDF 37, (c); 2.11, №53, печ. с. 37, PDF 37, (a); 2.11, №53, печ. с. 37, PDF 37, (b)"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_03/chapter_index.json",
+                    "locator": "Индекс главы 3, Stat 110 Strategic Practice 3 and Homework 3, Fall 2011: Simpson’s Paradox, PDF p. 2, printed p. 2, №1 (b); Simpson’s Paradox, PDF p. 2, printed p. 2, №2 (c)"
+                  }
+                ]
               }
             ]
           },
@@ -18476,6 +18584,34 @@
                 "review_status": "draft",
                 "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.bayes.thinking.model_observation_protocol",
+                "title": "Учитывать механизм получения свидетельства",
+                "criterion": "Различить факты о результате и способ его сообщения, построив правдоподобие наблюдения при каждом возможном исходе.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, главы 2–3; согласовано владельцем 25.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_02/chapter_index.json",
+                    "locator": "Индекс главы 2, Введение в вероятность. Глава 2. Условная вероятность: §2.2, PDF 2–7; §2.8, PDF 21–24; 2.11, №11, печ. с. 29, PDF 29; 2.11, №14, печ. с. 30, PDF 30, (d); 2.11, №21, печ. с. 31, PDF 31, (b); 2.11, №22, печ. с. 31, PDF 31; 2.11, №38, печ. с. 34, PDF 34, (a); 2.11, №38, печ. с. 34, PDF 34, (b); 2.11, №39, печ. с. 34, PDF 34, (b); 2.11, №39, печ. с. 34, PDF 34, (c); 2.11, №40, печ. с. 35, PDF 35; 2.11, №41, печ. с. 35, PDF 35, (a); 2.11, №41, печ. с. 35, PDF 35, (b); 2.11, №56, печ. с. 38, PDF 38"
+                  }
+                ]
+              },
+              {
+                "id": "skill.prob.bayes.thinking.update_odds_and_odds_ratio",
+                "title": "Работать с шансами и отношением шансов",
+                "criterion": "Перевести вероятности в шансы, вывести обновление шансов через отношение правдоподобий или перекрёстное произведение и отличить от относительного риска.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, главы 2–3; согласовано владельцем 25.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_02/chapter_index.json",
+                    "locator": "Индекс главы 2, Введение в вероятность. Глава 2. Условная вероятность: §2.3, PDF 7–12; 2.11, №28, печ. с. 32, PDF 32, (a); 2.11, №59, печ. с. 39, PDF 39, (a); 2.11, №59, печ. с. 39, PDF 39, (b); 2.11, №59, печ. с. 39, PDF 39, (c); 2.11, №61, печ. с. 40, PDF 40, (c)"
+                  }
+                ]
               }
             ]
           },
@@ -18587,6 +18723,60 @@
                 "review_status": "draft",
                 "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.rv.discrete_distribution.convert_mass_and_cdf",
+                "title": "Переходить между PMF и CDF",
+                "criterion": "Вычислить F(x)=P(X≤x) суммированием масс, восстановить скачки и корректно обработать строгие неравенства.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, главы 2–3; согласовано владельцем 25.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_03/chapter_index.json",
+                    "locator": "Индекс главы 3, Introduction to Probability — Chapter 3: Random variables and their distributions: §3.6, pp. 108–111; §3.7, pp. 111–117"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_03/chapter_index.json",
+                    "locator": "Индекс главы 3, Introduction to Probability: §3.12, PMFs and CDFs, printed p. 128, PDF p. 146, №3; §3.12, PMFs and CDFs, printed p. 128, PDF p. 146, №4; §3.12, PMFs and CDFs, printed p. 128, PDF p. 146, №5 (b); §3.12, PMFs and CDFs, printed p. 128, PDF p. 146, №8; §3.12, PMFs and CDFs, printed p. 129, PDF p. 147, №9 (b); §3.12, PMFs and CDFs, printed p. 129, PDF p. 147, №11; §3.12, PMFs and CDFs, printed p. 129, PDF p. 147, №12 (a); §3.12, Named distributions, printed p. 129, PDF p. 147, №15; §3.12, Independence of r.v.s, printed p. 133, PDF p. 151, №43 (a); §3.12, Mixed practice, printed p. 135, PDF p. 153, №47 (a)"
+                  }
+                ]
+              },
+              {
+                "id": "skill.prob.rv.discrete_distribution.compute_probability_with_software",
+                "title": "Вычислять дискретные вероятности программно",
+                "criterion": "Выбрать PMF/CDF соответствующего закона с правильными параметрами, обработать границы и получить численное значение.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, главы 2–3; согласовано владельцем 25.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_03/chapter_index.json",
+                    "locator": "Индекс главы 3, Introduction to Probability — Chapter 3: Random variables and their distributions: §3.11, pp. 126–128"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_03/chapter_index.json",
+                    "locator": "Индекс главы 3, Introduction to Probability: §3.12, Named distributions, printed p. 131, PDF p. 149, №32 (b); §3.12, Mixed practice, printed p. 135, PDF p. 153, №47 (b)"
+                  }
+                ]
+              },
+              {
+                "id": "skill.prob.rv.discrete_distribution.model_binary_parity",
+                "title": "Моделировать чётность через двоичные случайные величины",
+                "criterion": "Связать чётность числа ошибок или XOR с событием и определить распределение.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, главы 2–3; согласовано владельцем 25.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_03/chapter_index.json",
+                    "locator": "Индекс главы 3, Introduction to Probability: §3.12, Named distributions, printed p. 133, PDF p. 151, №37 (a); §3.12, Named distributions, printed p. 133, PDF p. 151, №37 (b); §3.12, Named distributions, printed p. 133, PDF p. 151, №37 (c); §3.12, Independence of r.v.s, printed p. 134, PDF p. 152, №44 (c)"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_03/chapter_index.json",
+                    "locator": "Индекс главы 3, Stat 110 Strategic Practice 3 and Homework 3, Fall 2011: Homework 3, PDF p. 14, printed p. 2, №7 (a); Homework 3, PDF p. 14, printed p. 2, №7 (b); Homework 3, PDF p. 14, printed p. 2, №7 (c)"
+                  }
+                ]
               }
             ]
           },
@@ -19098,6 +19288,24 @@
                 "review_status": "draft",
                 "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.geometric_dist.waiting_for_success.sum_geometric_event_probabilities",
+                "title": "Суммировать геометрический ряд вероятностей",
+                "criterion": "Разложить событие на несовместные повторяющиеся случаи и суммировать геометрический ряд.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, главы 2–3; согласовано владельцем 25.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_03/chapter_index.json",
+                    "locator": "Индекс главы 3, Introduction to Probability: §3.12, Named distributions, printed p. 132, PDF p. 150, №35 (c)"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_03/chapter_index.json",
+                    "locator": "Индекс главы 3, Stat 110 Strategic Practice 3 and Homework 3, Fall 2011: Homework 3, PDF p. 14, printed p. 2, №6 (c)"
+                  }
+                ]
               }
             ]
           },
@@ -19569,6 +19777,28 @@
                 "review_status": "draft",
                 "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.joint.independent_sums.convolve_discrete_distributions",
+                "title": "Свёртывать независимые дискретные распределения",
+                "criterion": "Записать P(X+Y=k) как сумму произведений масс с допустимыми пределами.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, главы 2–3; согласовано владельцем 25.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_03/chapter_index.json",
+                    "locator": "Индекс главы 3, Introduction to Probability — Chapter 3: Random variables and their distributions: §3.8, pp. 117–121"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_03/chapter_index.json",
+                    "locator": "Индекс главы 3, Introduction to Probability: §3.12, Named distributions, printed p. 132, PDF p. 150, №35 (b)"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_03/chapter_index.json",
+                    "locator": "Индекс главы 3, Stat 110 Strategic Practice 3 and Homework 3, Fall 2011: Homework 3, PDF p. 14, printed p. 2, №6 (b)"
+                  }
+                ]
               }
             ]
           },
@@ -19859,6 +20089,24 @@
                 "review_status": "draft",
                 "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.additional_distributions.discrete_uniform.apply_discrete_uniform",
+                "title": "Применять дискретное равномерное распределение",
+                "criterion": "Определить конечный носитель, одинаковые массы и вероятность подмножества.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, главы 2–3; согласовано владельцем 25.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_03/chapter_index.json",
+                    "locator": "Индекс главы 3, Introduction to Probability — Chapter 3: Random variables and their distributions: §3.5, pp. 106–108"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_03/chapter_index.json",
+                    "locator": "Индекс главы 3, Introduction to Probability: §3.12, Named distributions, printed p. 129, PDF p. 147, №15; §3.12, Named distributions, printed p. 130, PDF p. 148, №16; §3.12, Independence of r.v.s, printed p. 133, PDF p. 151, №42"
+                  }
+                ]
               }
             ]
           },
@@ -19942,7 +20190,40 @@
           {
             "id": "topic.prob.future_2",
             "title": "Случайные блуждания",
-            "skills": []
+            "skills": [
+              {
+                "id": "skill.prob.random_walk.boundary_hitting.gambler_ruin",
+                "title": "Решать задачу о разорении игрока",
+                "criterion": "Свести достижение границы к случайному блужданию, применить формулу вероятности достижения с учётом начального состояния, обеих границ и случая равных вероятностей шагов.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, главы 2–3; согласовано владельцем 25.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_02/chapter_index.json",
+                    "locator": "Индекс главы 2, Введение в вероятность. Глава 2. Условная вероятность: §2.7.2, PDF 19–21; 2.11, №44, печ. с. 36, PDF 36, (b); 2.11, №45, печ. с. 36, PDF 36; 2.11, №46, печ. с. 36, PDF 36; 2.11, №47, печ. с. 36, PDF 36; 2.11, №48, печ. с. 36, PDF 36, (b)"
+                  }
+                ]
+              },
+              {
+                "id": "skill.prob.random_walk.boundary_hitting.model_first_passage",
+                "title": "Моделировать достижение границы случайным блужданием",
+                "criterion": "Перевести условие достижения цели в состояние и вероятность достижения поглощающей границы, включая условия остановки.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, главы 2–3; согласовано владельцем 25.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_03/chapter_index.json",
+                    "locator": "Индекс главы 3, Introduction to Probability: §3.12, Mixed practice, printed p. 134, PDF p. 152, №46 (a); §3.12, Mixed practice, printed p. 134, PDF p. 152, №46 (b); §3.12, Mixed practice, printed p. 134, PDF p. 152, №46 (c)"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_03/chapter_index.json",
+                    "locator": "Индекс главы 3, Stat 110 Strategic Practice 3 and Homework 3, Fall 2011: Gambler’s Ruin, PDF p. 3, printed p. 3, №1; Homework 3, PDF p. 14, printed p. 2, №4 (b); Homework 3, PDF p. 14, printed p. 2, №5 (c)"
+                  }
+                ]
+              }
+            ]
           },
           {
             "id": "topic.prob.future_3",
