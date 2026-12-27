@@ -18777,6 +18777,20 @@
                     "locator": "Индекс главы 3, Stat 110 Strategic Practice 3 and Homework 3, Fall 2011: Homework 3, PDF p. 14, printed p. 2, №7 (a); Homework 3, PDF p. 14, printed p. 2, №7 (b); Homework 3, PDF p. 14, printed p. 2, №7 (c)"
                   }
                 ]
+              },
+              {
+                "id": "skill.prob.rv.discrete_distribution.compare_laws_and_values",
+                "title": "Различать равенство распределений и равенство случайных величин",
+                "criterion": "Сравнить PMF/CDF двух величин и, если задан общий вероятностный эксперимент, отдельно установить вероятность их равенства; построить контрпример к выводу о равенстве почти наверное из равенства законов.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 4; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 4; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): P: §4.1, предложение 4.1.2, с. 138–139; H: Distributions and Expected Values for Discrete Random Variables, №1, печ. с. 1 (PDF 1); H: Distributions and Expected Values for Discrete Random Variables, №2, печ. с. 1 (PDF 1)"
+                  }
+                ]
               }
             ]
           },
@@ -18906,6 +18920,132 @@
                 "review_status": "draft",
                 "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.expectation.thinking.tail_sum",
+                "title": "Вычислять ожидание через сумму хвостовых вероятностей",
+                "criterion": "Для неотрицательной целочисленной величины обосновать и применить E[X]=Σ_{n≥0}P(X>n), включая расходимость.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 4; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 4; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): P: §4.4, теорема 4.4.8, с. 155–156; H: Distributions and Expected Values for Discrete Random Variables, №5, печ. с. 1 (PDF 1); H: Distributions and Expected Values for Discrete Random Variables, №6, печ. с. 1–2 (PDF 1–2); HW: Homework 4, №3, печ. с. 1 (PDF 10)"
+                  }
+                ]
+              },
+              {
+                "id": "skill.prob.expectation.thinking.lotus",
+                "title": "Применять LOTUS к дискретной случайной величине",
+                "criterion": "Вычислить E[g(X)] суммированием g(x)P(X=x), не выводя закон g(X), с проверкой существования ожидания.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 4; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 4; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): P: §4.5, теорема 4.5.1, с. 156–157"
+                  }
+                ]
+              },
+              {
+                "id": "skill.prob.expectation.thinking.monotonicity",
+                "title": "Применять монотонность математического ожидания",
+                "criterion": "Из почти наверное X≤Y и существования ожиданий вывести E(X)≤E(Y); применять к оценке ожидания.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 4; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 4; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): P: §4.2, предложение 4.2.4, с. 144; HW: Homework 4, №6, печ. с. 2 (PDF 11)(b)"
+                  }
+                ]
+              },
+              {
+                "id": "skill.prob.expectation.thinking.probabilistic_existence",
+                "title": "Доказывать существование вероятностным методом",
+                "criterion": "Задать случайный выбор допустимого объекта; доказать положительную вероятность нужного свойства либо с помощью конечного ожидания оценки и порога доказать существование объекта, удовлетворяющего требованию.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 4; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 4; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): P: §4.9, с. 168–170"
+                  }
+                ]
+              },
+              {
+                "id": "skill.prob.expectation.thinking.indicator_identities",
+                "title": "Преобразовывать алгебру событий в алгебру индикаторов",
+                "criterion": "Представить дополнение, пересечение и объединение через индикаторы и вывести вероятностные тождества взятием ожидания.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 4; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 4; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): P: §4.4, теорема 4.4.1, пример 4.4.3, с. 151–153"
+                  }
+                ]
+              },
+              {
+                "id": "skill.prob.expectation.thinking.coupon_collector",
+                "title": "Находить среднее время сбора коллекции",
+                "criterion": "При независимых равновероятных выборах из конечного числа типов разбить время сбора всех типов на времена ожидания очередного нового типа, определить вероятности успеха и сложить ожидания.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 4; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 4; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): P: §4.3, пример 4.3.11, с. 148–149"
+                  }
+                ]
+              },
+              {
+                "id": "skill.prob.expectation.thinking.compare_mean_and_probability_order",
+                "title": "Различать порядок математических ожиданий и вероятность сравнения величин",
+                "criterion": "При конечных ожиданиях построить или проверить пример E[X]>cE[Y] при заданном c>0 и большой вероятности P(Y>X), вычислив оба ожидания и вероятность события; показать, что сравнение ожиданий само по себе её не определяет.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 4; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 4; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): H: Strategic Practice 4, §1, №4, PDF 1; H: Distributions and Expected Values for Discrete Random Variables, №4, печ. с. 1 (PDF 1)"
+                  }
+                ]
+              },
+              {
+                "id": "skill.prob.expectation.thinking.lotus_continuous",
+                "title": "Вычислять ожидание функции непрерывной величины по LOTUS",
+                "criterion": "Записать интеграл g(x)f(x) по носителю исходной величины, проверить существование и вычислить без нахождения закона g(X).",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 5; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 5; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): textbook: §5.1 pp.195–201; textbook: §5.2 pp.201–205; textbook: §5.4 pp.211–217; textbook: §5.5 pp.217–222; textbook: §5.8 pp.226–228; selected: Ch.5, №11, p.43 (PDF 45); selected: Ch.5, №11(a), printed pp. 43, PDF 45; selected: Ch.5, №12, p.43 (PDF 45); selected: Ch.5, №16, p.43 (PDF 45); selected: Ch.5, №16(a), printed pp. 43–44, PDF 45–46; selected: Ch.5, №19, p.44 (PDF 46); selected: Ch.5, №19, printed pp. 44, PDF 46; selected: Ch.5, №34, p.45 (PDF 47); selected: Ch.5, №34(b), printed pp. 45, PDF 47; selected: Ch.5, №36, p.45 (PDF 47); selected: Ch.5, №36, printed pp. 45–46, PDF 47–48; selected: Ch.5, №50, p.47 (PDF 49); selected: Ch.5, №50, printed pp. 47, PDF 49; selected: Ch.5, №57, p.49 (PDF 51); selected: Ch.5, №57(b), printed pp. 49–50, PDF 51–52; strategic: Strategic Practice 5, §3 №4, PDF 3; strategic: Strategic Practice 5, §4 №2, PDF 3; strategic: Strategic Practice 5 Solutions, §4 №2, printed pp. 6, PDF 9; strategic: Homework 5, №3, PDF 10; strategic: Homework 5 Solutions, №3(a), printed pp. 3, PDF 13; strategic: Homework 5, №4, PDF 10; strategic: Homework 5 Solutions, №4, printed pp. 3–4, PDF 13–14; strategic: Homework 5, №5, PDF 10; strategic: Homework 5 Solutions, №5, printed pp. 4, PDF 14"
+                  }
+                ]
+              },
+              {
+                "id": "skill.prob.expectation.thinking.estimator_bias",
+                "title": "Вычислять смещение оценки параметра",
+                "criterion": "В заданной статистической модели для оценки T=g(X) параметра θ при существующем ожидании вычислить Eθ[T]−θ и проверить, равен ли результат нулю для всех допустимых θ.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 5; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 5; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): strategic: Strategic Practice 5, §1 №3, PDF 1–2; strategic: Strategic Practice 5 Solutions, §1 №3(a), printed pp. 2–3, PDF 5–6; strategic: Strategic Practice 5 Solutions, §1 №3(b), printed pp. 2–3, PDF 5–6; strategic: Strategic Practice 5 Solutions, §1 №3(c), printed pp. 2–3, PDF 5–6"
+                  }
+                ]
               }
             ]
           },
@@ -19030,6 +19170,20 @@
                 "review_status": "draft",
                 "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.variance.thinking.bias_variance_decomposition",
+                "title": "Разлагать среднеквадратичную ошибку оценки",
+                "criterion": "Вывести E[(T−θ)²]=Var(T)+(E[T]−θ)² при конечных моментах и объяснить вклад двух слагаемых.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 5; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 5; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): selected: Ch.5, №55, p.48 (PDF 50); selected: Ch.5, №55, printed pp. 48, PDF 50"
+                  }
+                ]
               }
             ]
           },
@@ -19306,6 +19460,24 @@
                     "locator": "Индекс главы 3, Stat 110 Strategic Practice 3 and Homework 3, Fall 2011: Homework 3, PDF p. 14, printed p. 2, №6 (c)"
                   }
                 ]
+              },
+              {
+                "id": "skill.prob.geometric_dist.waiting_for_success.compute_waiting_moments",
+                "title": "Вычислять моменты времени ожидания первого успеха",
+                "criterion": "Для независимых испытаний Бернулли с постоянным 0<p≤1 выбрать отсчёт и вывести или применить E[Geom(p)]=(1−p)/p, E[FS(p)]=1/p и Var=(1−p)/p², где Geom считает неудачи, а FS — номер первого успеха.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 4 и 5; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 4; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): P: §4.3, примеры 4.3.5–6; §4.6, пример 4.6.4; HW: Homework 4, №3, печ. с. 1 (PDF 10)"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 5; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): selected: Ch.5, №41, p.46 (PDF 48); selected: Ch.5, №41(a), printed pp. 46–47, PDF 48–49; selected: Ch.5, №57, p.49 (PDF 51); selected: Ch.5, №57(a), printed pp. 49–50, PDF 51–52"
+                  }
+                ]
               }
             ]
           },
@@ -19378,6 +19550,34 @@
                 "review_status": "draft",
                 "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.continuous.thinking.inverse_cdf_sampling",
+                "title": "Получать заданный закон обратным преобразованием равномерной величины",
+                "criterion": "Для U~Unif(0,1) построить X=F⁻¹(U), используя обобщённую обратную функцию распределения при необходимости, и обосновать P(X≤x)=F(x) и носитель.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 5; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 5; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): textbook: §5.3 pp.205–211; textbook: §5.9 pp.228–231; selected: Ch.5, №19, p.44 (PDF 46); selected: Ch.5, №19, printed pp. 44, PDF 46; strategic: Strategic Practice 5, §3 №2, PDF 3; strategic: Strategic Practice 5 Solutions, §3 №2, printed pp. 5, PDF 8; strategic: Homework 5, №4, PDF 10; strategic: Homework 5 Solutions, №4, printed pp. 3–4, PDF 13–14"
+                  }
+                ]
+              },
+              {
+                "id": "skill.prob.continuous.thinking.iid_rank_symmetry",
+                "title": "Использовать равновозможность рангов независимых одинаково распределённых непрерывных величин",
+                "criterion": "Обосновать отсутствие совпадений, равновозможность n! порядков и посчитать вероятность рангового события.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 5; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 5; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): textbook: §5.7 pp.225–226; selected: Ch.5, №38, p.46 (PDF 48); selected: Ch.5, №38(a), printed pp. 46, PDF 48; selected: Ch.5, №59, p.50 (PDF 52); selected: Ch.5, №59(a), printed pp. 50, PDF 52; selected: Ch.5, №59(b), printed pp. 50, PDF 52"
+                  }
+                ]
               }
             ]
           },
@@ -19471,6 +19671,34 @@
                 "review_status": "draft",
                 "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.gaussian.graphical_probabilities.apply_empirical_rule",
+                "title": "Оценивать нормальные вероятности по правилу 68–95–99,7",
+                "criterion": "Для нормальной величины использовать приблизительные центральные вероятности 68%, 95%, 99,7% в пределах одного, двух и трёх стандартных отклонений и их симметричные разности.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 5; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 5; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): textbook: §5.4 pp.211–217; selected: Ch.5, №34, p.45 (PDF 47); selected: Ch.5, №34(a), printed pp. 45, PDF 47"
+                  }
+                ]
+              },
+              {
+                "id": "skill.prob.gaussian.thinking.normal_symmetry",
+                "title": "Использовать симметрию стандартной нормальной величины",
+                "criterion": "Обосновать -Z~N(0,1), Φ(-z)=1−Φ(z) и равенство симметричных хвостов.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 5; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 5; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): textbook: §5.4 pp.211–217; selected: Ch.5, №32, p.44 (PDF 46); selected: Ch.5, №32, printed pp. 44, PDF 46; selected: Ch.5, №33, p.44 (PDF 46); selected: Ch.5, №36, p.45 (PDF 47); selected: Ch.5, №36, printed pp. 45–46, PDF 47–48; strategic: Strategic Practice 5, §2 №1, PDF 2; strategic: Strategic Practice 5 Solutions, §2 №1, printed pp. 4, PDF 7; strategic: Strategic Practice 5, §3 №3, PDF 3; strategic: Strategic Practice 5, §4 №2, PDF 3; strategic: Strategic Practice 5 Solutions, §4 №2, printed pp. 6, PDF 9; strategic: Homework 5, №5, PDF 10; strategic: Homework 5 Solutions, №5, printed pp. 4, PDF 14"
+                  }
+                ]
               }
             ]
           },
@@ -19573,6 +19801,20 @@
                 "review_status": "draft",
                 "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.exponential_dist.thinking.independent_minimum",
+                "title": "Находить минимум независимых экспоненциальных величин",
+                "criterion": "Для конечного семейства независимых экспоненциальных величин с положительными интенсивностями перейти к пересечению хвостовых событий, перемножить хвосты и получить экспоненциальный закон минимума с суммарной интенсивностью.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 5; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 5; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): textbook: §5.6 pp.222–224; selected: Ch.5, №38, p.46 (PDF 48); selected: Ch.5, №38(b), printed pp. 46, PDF 48"
+                  }
+                ]
               }
             ]
           },
@@ -19990,6 +20232,20 @@
                 "review_status": "draft",
                 "origin": "KC: авторский черновой критерий; требуется независимое ревью",
                 "sources": []
+              },
+              {
+                "id": "skill.prob.simulation.event_frequency.estimate_expectation",
+                "title": "Оценивать математическое ожидание методом симуляции",
+                "criterion": "Сгенерировать независимые реализации дискретной величины с конечным ожиданием, вычислить выборочное среднее и сопоставить с теоретическим ожиданием или аналитическим ориентиром.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 4; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 4; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): P: §4.11, с. 177–178"
+                  }
+                ]
               }
             ]
           },
@@ -20105,6 +20361,80 @@
                   {
                     "url": "https://github.com/olegkozik/knowledge_cartography/blob/main/library/blitzstein/chapter_03/chapter_index.json",
                     "locator": "Индекс главы 3, Introduction to Probability: §3.12, Named distributions, printed p. 129, PDF p. 147, №15; §3.12, Named distributions, printed p. 130, PDF p. 148, №16; §3.12, Independence of r.v.s, printed p. 133, PDF p. 151, №42"
+                  }
+                ]
+              },
+              {
+                "id": "skill.prob.additional_distributions.thinking.negative_binomial",
+                "title": "Моделировать отрицательным биномиальным законом",
+                "criterion": "Для независимых испытаний Бернулли с постоянным 0<p≤1 и целым r≥1 вывести PMF числа неудач до r-го успеха и представить его как сумму r независимых геометрических величин для вычисления моментов.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 4; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 4; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): P: §4.3, теоремы 4.3.8–9, пример 4.3.10; §4.6, пример 4.6.4"
+                  }
+                ]
+              },
+              {
+                "id": "skill.prob.additional_distributions.thinking.poisson_moments",
+                "title": "Вычислять математическое ожидание и дисперсию закона Пуассона",
+                "criterion": "Из PMF или факториальных моментов вывести E[X]=Var(X)=λ.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 4; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 4; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): P: §4.7, пример 4.7.2, с. 163–164"
+                  }
+                ]
+              },
+              {
+                "id": "skill.prob.additional_distributions.thinking.poisson_approximation",
+                "title": "Аппроксимировать редкие события законом Пуассона",
+                "criterion": "Для счётчика редких событий определить λ=np или сумму вероятностей индикаторов, обосновать применимость приближения (независимость или достаточное ограничение зависимости, малость индивидуальных вероятностей) и оценить вероятность по пуассоновской PMF.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 4 и 5; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 4; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): P: §§4.7–4.8, теорема 4.8.3, с. 164–168"
+                  },
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 5; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): strategic: Strategic Practice 5, §1 №2, PDF 1; strategic: Strategic Practice 5 Solutions, §1 №2(b), printed pp. 1–2, PDF 4–5; strategic: Strategic Practice 5 Solutions, §1 №2(c), printed pp. 1–2, PDF 4–5; strategic: Homework 5, №1, PDF 10; strategic: Homework 5 Solutions, №1(b), printed pp. 1–2, PDF 11–12; strategic: Homework 5 Solutions, №1(c), printed pp. 1–2, PDF 11–12"
+                  }
+                ]
+              },
+              {
+                "id": "skill.prob.additional_distributions.thinking.poisson_sums",
+                "title": "Связывать независимые пуассоновские величины с законом их суммы и условным биномиальным законом",
+                "criterion": "Для независимых X~Pois(λ), Y~Pois(μ) вывести закон X+Y~Pois(λ+μ) и условный закон X при X+Y=n: Bin(n,λ/(λ+μ)) при λ+μ>0 и положительной вероятности условия.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 4; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 4; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): P: §4.8, теоремы 4.8.1–2, с. 166–167"
+                  }
+                ]
+              },
+              {
+                "id": "skill.prob.additional_distributions.thinking.negative_hypergeometric",
+                "title": "Вычислять ожидание числа успехов до остановки при выборке без возвращения",
+                "criterion": "Представить число объектов до первого или заданного объекта другого типа индикаторами и обосновать их вероятности симметрией.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 4; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 4; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): P: §4.4, пример 4.4.7, с. 155"
                   }
                 ]
               }
@@ -20233,7 +20563,22 @@
           {
             "id": "topic.prob.future_4",
             "title": "Пуассоновские процессы",
-            "skills": []
+            "skills": [
+              {
+                "id": "skill.prob.poisson_process.thinking.count_time_duality",
+                "title": "Связывать число прибытий и время ожидания в пуассоновском процессе",
+                "criterion": "Для однородного пуассоновского процесса интенсивности λ>0 использовать T₁>t ⇔ N(t)=0 при t≥0, связать пуассоновский закон счётчика с экспоненциальным законом времени первого и межсобытийных ожиданий с учётом предпосылок процесса.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 5; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 5; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): textbook: §5.6 pp.222–224; textbook: §5.9 pp.228–231"
+                  }
+                ]
+              }
+            ]
           },
           {
             "id": "topic.prob.future_5",
@@ -20278,7 +20623,50 @@
           {
             "id": "topic.prob.future_13",
             "title": "Теория информации",
-            "skills": []
+            "skills": [
+              {
+                "id": "skill.prob.space.thinking.random_code_existence",
+                "title": "Обосновывать существование надёжного случайного кода",
+                "criterion": "Для двоичного симметричного канала с вероятностью ошибки 0<p<1/2 связать скорость кода R<1−H₂(p) и вероятность ошибки декодирования по расстоянию Хэмминга через случайный код, оценку объединения и аргумент существования кода с малой средней ошибкой.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 4; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 4; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): P: §4.9.1, определения 4.9.2–4 и теорема 4.9.5, с. 170–174"
+                  }
+                ]
+              },
+              {
+                "id": "skill.prob.space.thinking.binary_entropy",
+                "title": "Вычислять бинарную энтропию",
+                "criterion": "Для 0<p<1 вычислить H(p)=−p log₂p−(1−p)log₂(1−p) и интерпретировать её в ограничении скорости передачи.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 4; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 4; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): P: §4.9.1, определение 4.9.4, с. 171"
+                  }
+                ]
+              },
+              {
+                "id": "skill.prob.space.thinking.hamming_distance",
+                "title": "Вычислять расстояние Хэмминга",
+                "criterion": "Подсчитать число различающихся координат двух двоичных векторов одинаковой длины и сравнить расстояния для декодирования.",
+                "validated": false,
+                "review_status": "draft",
+                "origin": "KC: индексация Блицстайна и Хван, глава 4; согласовано владельцем 27.12.2026, содержательное ревью ИИ; независимая экспертная валидация не выполнена.",
+                "sources": [
+                  {
+                    "url": "https://github.com/olegkozik/knowledge_cartography/blob/4c79d64be94e3a09992ecc545e3a3f6df97b708a/library/blitzstein/source.json",
+                    "locator": "Блицстайн и Хван, Introduction to Probability, глава 4; локаторы из предоставленного индекса (издание и первоисточники независимо не сверены): P: §4.9.1, определение 4.9.3, с. 171"
+                  }
+                ]
+              }
+            ]
           },
           {
             "id": "topic.prob.future_14",
