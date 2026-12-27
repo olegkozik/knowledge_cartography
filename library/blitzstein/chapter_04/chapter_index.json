@@ -1,0 +1,3103 @@
+{
+  "schema_version": 1,
+  "source_id": "blitzstein",
+  "title": "Introduction to Probability",
+  "author": "Joseph K. Blitzstein; Jessica Hwang",
+  "edition": "First edition, 2015 (предположительно по предоставленному фрагменту)",
+  "chapter": 4,
+  "chapter_title": "Expectation",
+  "language": "en",
+  "map_commit": "a2b1ab1f233a5a6afa2de696ef0c7e21bda800f0",
+  "sources": {
+    "P": {
+      "title": "Introduction to Probability — Chapter 4: Expectation",
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "edition": "First edition (2015; extract without title page; edition inferred from pagination)",
+      "file": "Chapter4.pdf",
+      "pdf_pages": [
+        1,
+        42
+      ],
+      "role": [
+        "theory"
+      ],
+      "printed_pages": [
+        137,
+        178
+      ],
+      "source_id": "blitzstein"
+    },
+    "S": {
+      "title": "Solutions to Exercises Marked with s — Chapter 4: Expectation",
+      "author": "Joseph K. Blitzstein; Jessica Hwang",
+      "edition": "Copyright 2014, Chapman & Hall/CRC Press",
+      "file": "selected_solutions_blitzstein_hwang_probability.pdf",
+      "pdf_pages": [
+        29,
+        44
+      ],
+      "role": [
+        "selected_solutions"
+      ],
+      "printed_pages": [
+        27,
+        42
+      ],
+      "matching": "Только глава 4; не найдено нумерованных оригиналов в P, поэтому привязок S к задачам нет."
+    },
+    "H": {
+      "title": "Stat 110 Strategic Practice 4",
+      "author": "Joe Blitzstein",
+      "edition": "Fall 2011",
+      "file": "strategic_practice_and_homework_4.pdf",
+      "pdf_pages": [
+        1,
+        3
+      ],
+      "role": [
+        "exercises"
+      ],
+      "printed_pages": [
+        1,
+        3
+      ]
+    },
+    "HS": {
+      "title": "Stat 110 Strategic Practice 4 Solutions",
+      "author": "Joe Blitzstein",
+      "edition": "Fall 2011",
+      "file": "strategic_practice_and_homework_4.pdf",
+      "pdf_pages": [
+        4,
+        9
+      ],
+      "role": [
+        "solutions"
+      ],
+      "printed_pages": [
+        1,
+        6
+      ]
+    },
+    "HW": {
+      "title": "Stat 110 Homework 4",
+      "author": "Joe Blitzstein",
+      "edition": "Fall 2011",
+      "file": "strategic_practice_and_homework_4.pdf",
+      "pdf_pages": [
+        10,
+        11
+      ],
+      "role": [
+        "exercises"
+      ],
+      "printed_pages": [
+        1,
+        2
+      ]
+    },
+    "HH": {
+      "title": "Stat 110 Homework 4 Solutions",
+      "author": "Joe Blitzstein",
+      "edition": "Fall 2011",
+      "file": "strategic_practice_and_homework_4.pdf",
+      "pdf_pages": [
+        12,
+        16
+      ],
+      "role": [
+        "solutions"
+      ],
+      "printed_pages": [
+        1,
+        5
+      ]
+    },
+    "kc": {
+      "title": "Knowledge Cartography",
+      "url": "https://olegkozik.github.io/knowledge_cartography/",
+      "commit": "e9fa9e79afc14657c3c469381680b17976f84711",
+      "role": [
+        "skill_map"
+      ]
+    }
+  },
+  "personal_extensions": {},
+  "skills": [
+    {
+      "id": "skill.prob.expectation.thinking.tail_sum",
+      "title": "Вычислять ожидание через сумму хвостовых вероятностей",
+      "criterion": "Для неотрицательной целочисленной величины обосновать и применить E[X]=Σ_{n≥0}P(X>n), включая расходимость.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.expectation",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P: §4.4, теорема 4.4.8, с. 155–156",
+        "H: Distributions and Expected Values for Discrete Random Variables, №5, печ. с. 1 (PDF 1)",
+        "H: Distributions and Expected Values for Discrete Random Variables, №6, печ. с. 1–2 (PDF 1–2)",
+        "HW: Homework 4, №3, печ. с. 1 (PDF 10)"
+      ]
+    },
+    {
+      "id": "skill.prob.expectation.thinking.lotus",
+      "title": "Применять LOTUS к дискретной случайной величине",
+      "criterion": "Вычислить E[g(X)] суммированием g(x)P(X=x), не выводя закон g(X), с проверкой существования ожидания.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.expectation",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.5, теорема 4.5.1, с. 156–157"
+      ]
+    },
+    {
+      "id": "skill.prob.expectation.thinking.monotonicity",
+      "title": "Применять монотонность математического ожидания",
+      "criterion": "Из почти наверное X≤Y и существования ожиданий вывести E(X)≤E(Y); применять к оценке ожидания.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.expectation",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P: §4.2, предложение 4.2.4, с. 144",
+        "HW: Homework 4, №6, печ. с. 2 (PDF 11)(b)"
+      ]
+    },
+    {
+      "id": "skill.prob.expectation.thinking.probabilistic_existence",
+      "title": "Доказывать существование вероятностным методом",
+      "criterion": "Построить случайный выбор объекта и доказать положительную вероятность нужного свойства либо достаточное среднее значение оценки.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.expectation",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.9, с. 168–170"
+      ]
+    },
+    {
+      "id": "skill.prob.geometric_dist.waiting_for_success.compute_waiting_moments",
+      "title": "Вычислять моменты времени ожидания первого успеха",
+      "criterion": "Для независимых испытаний Бернулли с постоянным 0<p≤1 выбрать отсчёт и вывести или применить E[Geom(p)]=(1−p)/p, E[FS(p)]=1/p и Var=(1−p)/p², где Geom считает неудачи, а FS — номер первого успеха.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.geometric_dist",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P: §4.3, примеры 4.3.5–6; §4.6, пример 4.6.4",
+        "HW: Homework 4, №3, печ. с. 1 (PDF 10)"
+      ]
+    },
+    {
+      "id": "skill.prob.additional_distributions.thinking.negative_binomial",
+      "title": "Моделировать отрицательным биномиальным законом",
+      "criterion": "Вывести PMF числа неудач до r-го успеха в независимых испытаниях и представить его как сумму r независимых геометрических величин для вычисления моментов.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.additional_distributions",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.3, теоремы 4.3.8–9, пример 4.3.10; §4.6, пример 4.6.4"
+      ]
+    },
+    {
+      "id": "skill.prob.additional_distributions.thinking.poisson_moments",
+      "title": "Вычислять математическое ожидание и дисперсию закона Пуассона",
+      "criterion": "Из PMF или факториальных моментов вывести E[X]=Var(X)=λ.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.additional_distributions",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.7, пример 4.7.2, с. 163–164"
+      ]
+    },
+    {
+      "id": "skill.prob.additional_distributions.thinking.poisson_approximation",
+      "title": "Аппроксимировать редкие события законом Пуассона",
+      "criterion": "Для счётчика редких событий определить λ=np или сумму вероятностей индикаторов, обосновать применимость приближения (независимость или достаточное ограничение зависимости, малость индивидуальных вероятностей) и оценить вероятность по пуассоновской PMF.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.additional_distributions",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §§4.7–4.8, теорема 4.8.3, с. 164–168"
+      ]
+    },
+    {
+      "id": "skill.prob.additional_distributions.thinking.poisson_sums",
+      "title": "Связывать независимые пуассоновские величины с законом их суммы и условным биномиальным законом",
+      "criterion": "Вывести распределение суммы и условный закон компоненты при фиксированной сумме с корректными параметрами.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.additional_distributions",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.8, теоремы 4.8.1–2, с. 166–167"
+      ]
+    },
+    {
+      "id": "skill.prob.simulation.event_frequency.estimate_expectation",
+      "title": "Оценивать математическое ожидание методом симуляции",
+      "criterion": "Сгенерировать независимые реализации дискретной величины, вычислить среднее и сопоставить с теоретическим ожиданием.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.simulation",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.11, с. 177–178"
+      ]
+    },
+    {
+      "id": "skill.prob.expectation.thinking.indicator_identities",
+      "title": "Преобразовывать алгебру событий в алгебру индикаторов",
+      "criterion": "Представить дополнение, пересечение и объединение через индикаторы и вывести вероятностные тождества взятием ожидания.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.expectation",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.4, теорема 4.4.1, пример 4.4.3, с. 151–153"
+      ]
+    },
+    {
+      "id": "skill.prob.expectation.thinking.coupon_collector",
+      "title": "Находить среднее время сбора коллекции",
+      "criterion": "Разбить время до получения всех типов на времена ожидания очередного нового типа и сложить их ожидания.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.expectation",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.3, пример 4.3.11, с. 148–149"
+      ]
+    },
+    {
+      "id": "skill.prob.additional_distributions.thinking.negative_hypergeometric",
+      "title": "Вычислять ожидание числа успехов до остановки при выборке без возвращения",
+      "criterion": "Представить число объектов до первого или заданного объекта другого типа индикаторами и обосновать их вероятности симметрией.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.additional_distributions",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.4, пример 4.4.7, с. 155"
+      ]
+    },
+    {
+      "id": "skill.prob.rv.discrete_distribution.compare_laws_and_values",
+      "title": "Различать равенство распределений и равенство случайных величин",
+      "criterion": "Проверить одинаковость PMF/CDF двух величин и независимо установить вероятность их равенства, в том числе построить контрпример.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.rv",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P: §4.1, предложение 4.1.2, с. 138–139",
+        "H: Distributions and Expected Values for Discrete Random Variables, №1, печ. с. 1 (PDF 1)",
+        "H: Distributions and Expected Values for Discrete Random Variables, №2, печ. с. 1 (PDF 1)"
+      ]
+    },
+    {
+      "id": "skill.prob.space.thinking.random_code_existence",
+      "title": "Обосновывать существование надёжного случайного кода",
+      "criterion": "Связать скорость кода, бинарную энтропию и вероятность ошибки декодирования по расстоянию Хэмминга через случайный код и оценку объединения.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.future_13",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.9.1, определения 4.9.2–4 и теорема 4.9.5, с. 170–174"
+      ]
+    },
+    {
+      "id": "skill.prob.expectation.thinking.compare_mean_and_probability_order",
+      "title": "Различать порядок математических ожиданий и вероятность сравнения величин",
+      "criterion": "Построить или проверить пример E(X)>cE(Y) при большой P(Y>X), вычислив оба ожидания и вероятность события.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.expectation",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "H: Strategic Practice 4, §1, №4, PDF 1",
+        "H: Distributions and Expected Values for Discrete Random Variables, №4, печ. с. 1 (PDF 1)"
+      ]
+    },
+    {
+      "id": "skill.prob.space.thinking.binary_entropy",
+      "title": "Вычислять бинарную энтропию",
+      "criterion": "Для 0<p<1 вычислить H(p)=−p log₂p−(1−p)log₂(1−p) и интерпретировать её в ограничении скорости передачи.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.future_13",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.9.1, определение 4.9.4, с. 171"
+      ]
+    },
+    {
+      "id": "skill.prob.space.thinking.hamming_distance",
+      "title": "Вычислять расстояние Хэмминга",
+      "criterion": "Подсчитать число различающихся координат двух двоичных векторов одинаковой длины и сравнить расстояния для декодирования.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.future_13",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.9.1, определение 4.9.3, с. 171"
+      ]
+    },
+    {
+      "id": "skill.prob.expectation.weighted_mean.compute_weighted_expectation",
+      "title": "Вычислять математическое ожидание как взвешенную сумму значений",
+      "criterion": "Вычислять математическое ожидание как взвешенную сумму значений.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.expectation",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P: §4.1, с. 137–141",
+        "P: §4.5, с. 156–157",
+        "H: Distributions and Expected Values for Discrete Random Variables, №4, печ. с. 1 (PDF 1)",
+        "H: Distributions and Expected Values for Discrete Random Variables, №5, печ. с. 1 (PDF 1)",
+        "H: Distributions and Expected Values for Discrete Random Variables, №6, печ. с. 1–2 (PDF 1–2)"
+      ]
+    },
+    {
+      "id": "skill.prob.expectation.weighted_mean.check_expectation_existence",
+      "title": "Проверять существование конечного ожидания в счётном случае по абсолютной суммируемости",
+      "criterion": "Проверять существование конечного ожидания в счётном случае по абсолютной суммируемости.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.expectation",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P: §4.1, с. 137–141",
+        "P: §4.3, с. 144–150",
+        "H: Distributions and Expected Values for Discrete Random Variables, №6, печ. с. 1–2 (PDF 1–2)"
+      ]
+    },
+    {
+      "id": "skill.prob.expectation.weighted_mean.interpret_expectation_value",
+      "title": "Интерпретировать полученное ожидание в единицах величины и контексте модели",
+      "criterion": "Интерпретировать полученное ожидание в единицах величины и контексте модели.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.expectation",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.1, с. 137–141"
+      ]
+    },
+    {
+      "id": "skill.prob.expectation.interpretation.distinguish_mean_guarantee",
+      "title": "Отличать ожидаемое среднее от гарантированного результата отдельного опыта",
+      "criterion": "Отличать ожидаемое среднее от гарантированного результата отдельного опыта.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.expectation",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P: §4.1, с. 137–141",
+        "H: Distributions and Expected Values for Discrete Random Variables, №4, печ. с. 1 (PDF 1)"
+      ]
+    },
+    {
+      "id": "skill.prob.expectation.thinking.expectation_counter",
+      "title": "Исследовать смысл ожидания",
+      "criterion": "Построить распределение, где ожидание не принадлежит множеству возможных значений.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.expectation",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.1, с. 137–141",
+        "P: §4.3, с. 144–150"
+      ]
+    },
+    {
+      "id": "skill.prob.expectation.interpretation.apply_linearity",
+      "title": "Применять линейность ожидания к суммам и линейным комбинациям без необоснованного требования независимости",
+      "criterion": "Применять линейность ожидания к суммам и линейным комбинациям без необоснованного требования независимости.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.expectation",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P: §4.2, с. 141–144",
+        "P: §4.4, с. 151–156",
+        "P: §4.9, с. 168–174",
+        "H: Distributions and Expected Values for Discrete Random Variables, №5, печ. с. 1 (PDF 1)",
+        "H: Indicator Random Variables and Linearity of Expectation, №1, печ. с. 2 (PDF 2)",
+        "H: Indicator Random Variables and Linearity of Expectation, №2, печ. с. 2 (PDF 2)",
+        "H: Indicator Random Variables and Linearity of Expectation, №3, печ. с. 2 (PDF 2)",
+        "H: Indicator Random Variables and Linearity of Expectation, №4, печ. с. 2–3 (PDF 2–3)",
+        "HW: Homework 4, №3, печ. с. 1 (PDF 10)",
+        "HW: Homework 4, №4, печ. с. 1 (PDF 10)",
+        "HW: Homework 4, №6, печ. с. 2 (PDF 11)(a)",
+        "HW: Homework 4, №6, печ. с. 2 (PDF 11)(b)",
+        "HW: Homework 4, №7, печ. с. 2 (PDF 11)(b)"
+      ]
+    },
+    {
+      "id": "skill.prob.expectation.thinking.prove_linearity",
+      "title": "Доказывать линейность ожидания",
+      "criterion": "Вывести формулу для интегрируемых величин из суммы или интеграла без предположения независимости.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.expectation",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.2, с. 141–144"
+      ]
+    },
+    {
+      "id": "skill.prob.binomial.distribution_properties.derive_moments_with_indicators",
+      "title": "Выводить характеристики числа успехов через сумму индикаторов и независимость для дисперсии",
+      "criterion": "Выводить характеристики числа успехов через сумму индикаторов и независимость для дисперсии.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.binomial",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.2, с. 141–144",
+        "P: §4.6, с. 157–163"
+      ]
+    },
+    {
+      "id": "skill.prob.geometric_dist.waiting_for_success.choose_waiting_convention",
+      "title": "Различать отсчёт номера первого успеха и числа неудач до него",
+      "criterion": "Различать отсчёт номера первого успеха и числа неудач до него.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.geometric_dist",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P: §4.3, с. 144–150",
+        "H: Distributions and Expected Values for Discrete Random Variables, №3, печ. с. 1 (PDF 1)",
+        "HW: Homework 4, №3, печ. с. 1 (PDF 10)"
+      ]
+    },
+    {
+      "id": "skill.prob.geometric_dist.waiting_for_success.compute_first_success_mass",
+      "title": "Вычислять вероятность первого успеха на заданном испытании в допустимой геометрической модели",
+      "criterion": "Вычислять вероятность первого успеха на заданном испытании в допустимой геометрической модели.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.geometric_dist",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.3, с. 144–150"
+      ]
+    },
+    {
+      "id": "skill.prob.geometric_dist.waiting_for_success.derive_geometric_mass",
+      "title": "Обосновывать формулу последовательностью неудач и успеха и учитывать граничные параметры",
+      "criterion": "Обосновывать формулу последовательностью неудач и успеха и учитывать граничные параметры.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.geometric_dist",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P: §4.3, с. 144–150",
+        "H: Distributions and Expected Values for Discrete Random Variables, №3, печ. с. 1 (PDF 1)"
+      ]
+    },
+    {
+      "id": "skill.prob.geometric_dist.tail_properties.compute_geometric_tail",
+      "title": "Вычислять хвостовые вероятности с учётом соглашения об отсчёте",
+      "criterion": "Вычислять хвостовые вероятности с учётом соглашения об отсчёте.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.geometric_dist",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P: §4.3, с. 144–150",
+        "H: Distributions and Expected Values for Discrete Random Variables, №3, печ. с. 1 (PDF 1)"
+      ]
+    },
+    {
+      "id": "skill.prob.geometric_dist.tail_properties.justify_geometric_memorylessness",
+      "title": "Обосновывать отсутствие памяти при положительной вероятности условия",
+      "criterion": "Обосновывать отсутствие памяти при положительной вероятности условия.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.geometric_dist",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.3, с. 144–150"
+      ]
+    },
+    {
+      "id": "skill.prob.geometric_dist.waiting_for_success.sum_geometric_event_probabilities",
+      "title": "Суммировать геометрический ряд вероятностей",
+      "criterion": "Разложить событие на несовместные повторяющиеся случаи и суммировать геометрический ряд.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.geometric_dist",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P: §4.3, с. 144–150",
+        "H: Distributions and Expected Values for Discrete Random Variables, №3, печ. с. 1 (PDF 1)",
+        "HW: Homework 4, №3, печ. с. 1 (PDF 10)"
+      ]
+    },
+    {
+      "id": "skill.prob.expectation.interpretation.use_indicator_expectation",
+      "title": "Представлять счётчик суммой индикаторов и использовать E[I_A]=P(A)",
+      "criterion": "Представлять счётчик суммой индикаторов и использовать E[I_A]=P(A).",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.expectation",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P: §4.4, с. 151–156",
+        "P: §4.9, с. 168–174",
+        "H: Distributions and Expected Values for Discrete Random Variables, №5, печ. с. 1 (PDF 1)",
+        "H: Indicator Random Variables and Linearity of Expectation, №1, печ. с. 2 (PDF 2)",
+        "H: Indicator Random Variables and Linearity of Expectation, №2, печ. с. 2 (PDF 2)",
+        "H: Indicator Random Variables and Linearity of Expectation, №3, печ. с. 2 (PDF 2)",
+        "H: Indicator Random Variables and Linearity of Expectation, №4, печ. с. 2–3 (PDF 2–3)",
+        "HW: Homework 4, №4, печ. с. 1 (PDF 10)",
+        "HW: Homework 4, №6, печ. с. 2 (PDF 11)(a)",
+        "HW: Homework 4, №7, печ. с. 2 (PDF 11)(b)"
+      ]
+    },
+    {
+      "id": "skill.prob.expectation.thinking.prove_indicator",
+      "title": "Доказывать формулу ожидания индикатора",
+      "criterion": "Получить E[1_A]=P(A) из двухточечного распределения.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.expectation",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.4, с. 151–156"
+      ]
+    },
+    {
+      "id": "skill.prob.axioms.addition_complement.apply_inclusion_exclusion",
+      "title": "Применять формулу включений–исключений для конечного семейства событий, корректно учитывая кратности пересечений и чередование знаков",
+      "criterion": "Применять формулу включений–исключений для конечного семейства событий, корректно учитывая кратности пересечений и чередование знаков.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.axioms",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.4, с. 151–156",
+        "P: §4.9, с. 168–174"
+      ]
+    },
+    {
+      "id": "skill.prob.space.experiment_model.probability_preserving_symmetry",
+      "title": "Обосновывать симметрию вероятностной модели: задавать преобразование исходов или переходов, проверять сохранение вероятностей и соответствие событий",
+      "criterion": "Обосновывать симметрию вероятностной модели: задавать преобразование исходов или переходов, проверять сохранение вероятностей и соответствие событий; не считать все траектории равновозможными без основания.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.space",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P: §4.4, с. 151–156",
+        "H: Distributions and Expected Values for Discrete Random Variables, №1, печ. с. 1 (PDF 1)",
+        "H: Distributions and Expected Values for Discrete Random Variables, №2, печ. с. 1 (PDF 1)",
+        "H: Distributions and Expected Values for Discrete Random Variables, №6, печ. с. 1–2 (PDF 1–2)",
+        "HW: Homework 4, №6, печ. с. 2 (PDF 11)(a)",
+        "HW: Homework 4, №7, печ. с. 2 (PDF 11)(a)",
+        "HW: Homework 4, №7, печ. с. 2 (PDF 11)(b)"
+      ]
+    },
+    {
+      "id": "skill.prob.variance.computation.compute_centered_second_moment",
+      "title": "Вычислять дисперсию как ожидание квадрата отклонения от среднего",
+      "criterion": "Вычислять дисперсию как ожидание квадрата отклонения от среднего.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.variance",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.6, с. 157–163"
+      ]
+    },
+    {
+      "id": "skill.prob.variance.computation.compute_variance_from_moments",
+      "title": "Использовать разность второго момента и квадрата первого при существовании нужных моментов",
+      "criterion": "Использовать разность второго момента и квадрата первого при существовании нужных моментов.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.variance",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.6, с. 157–163"
+      ]
+    },
+    {
+      "id": "skill.prob.variance.computation.compute_standard_deviation",
+      "title": "Вычислять стандартное отклонение и различать его единицы и единицы дисперсии",
+      "criterion": "Вычислять стандартное отклонение и различать его единицы и единицы дисперсии.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.variance",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.6, с. 157–163"
+      ]
+    },
+    {
+      "id": "skill.prob.variance.computation.check_variance_validity",
+      "title": "Проверять существование, неотрицательность и вырожденный случай дисперсии",
+      "criterion": "Проверять существование, неотрицательность и вырожденный случай дисперсии.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.variance",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.6, с. 157–163"
+      ]
+    },
+    {
+      "id": "skill.prob.variance.transformations.transform_variance",
+      "title": "Применять Var(aX+b)=a²Var(X) и объяснять изменение масштаба разброса",
+      "criterion": "Применять Var(aX+b)=a²Var(X) и объяснять изменение масштаба разброса.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.variance",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.6, с. 157–163"
+      ]
+    },
+    {
+      "id": "skill.prob.variance.transformations.combine_variances",
+      "title": "Вычислять дисперсию суммы с учётом ковариаций и условий их исчезновения",
+      "criterion": "Вычислять дисперсию суммы с учётом ковариаций и условий их исчезновения.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.variance",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.6, с. 157–163"
+      ]
+    },
+    {
+      "id": "skill.prob.variance.transformations.interpret_spread_change",
+      "title": "Интерпретировать изменение разброса при сдвиге и масштабировании",
+      "criterion": "Интерпретировать изменение разброса при сдвиге и масштабировании.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.variance",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.6, с. 157–163"
+      ]
+    },
+    {
+      "id": "skill.prob.variance.thinking.prove_second",
+      "title": "Доказывать формулу дисперсии через второй момент",
+      "criterion": "Раскрыть квадрат отклонения и применить линейность ожидания.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.variance",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.6, с. 157–163"
+      ]
+    },
+    {
+      "id": "skill.prob.variance.thinking.prove_scale",
+      "title": "Доказывать преобразование дисперсии",
+      "criterion": "Вывести Var(aX+b)=a²Var(X) при конечном втором моменте.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.variance",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.6, с. 157–163"
+      ]
+    },
+    {
+      "id": "skill.prob.variance.thinking.moments",
+      "title": "Вычислять начальные и центральные моменты",
+      "criterion": "Различать степени X и X−EX и проверять существование соответствующих моментов.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.variance",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.6, с. 157–163"
+      ]
+    },
+    {
+      "id": "skill.prob.binomial.distribution_properties.compute_binomial_moments",
+      "title": "Вычислять ожидание и дисперсию числа успехов по параметрам n,p",
+      "criterion": "Вычислять ожидание и дисперсию числа успехов по параметрам n,p.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.binomial",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P: §4.6, с. 157–163",
+        "H: Indicator Random Variables and Linearity of Expectation, №2, печ. с. 2 (PDF 2)"
+      ]
+    },
+    {
+      "id": "skill.prob.additional_distributions.thinking.poisson",
+      "title": "Моделировать пуассоновским законом",
+      "criterion": "Указать параметр, область значений и предпосылки модели.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.additional_distributions",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.7, с. 163–166"
+      ]
+    },
+    {
+      "id": "skill.prob.joint.independent_sums.convolve_discrete_distributions",
+      "title": "Свёртывать независимые дискретные распределения",
+      "criterion": "Записать P(X+Y=k) как сумму произведений масс с допустимыми пределами.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.joint",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.8, с. 166–168"
+      ]
+    },
+    {
+      "id": "skill.prob.conditional.conditional_space.compute_conditional_probability",
+      "title": "Вычислять условную вероятность через отношение совместной вероятности к вероятности условия при положительном знаменателе",
+      "criterion": "Вычислять условную вероятность через отношение совместной вероятности к вероятности условия при положительном знаменателе.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.conditional",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught",
+        "exercise"
+      ],
+      "source_refs": [
+        "P: §4.8, с. 166–168",
+        "HW: Homework 4, №5, печ. с. 1–2 (PDF 10–11)(a)"
+      ]
+    },
+    {
+      "id": "skill.prob.rv.discrete_distribution.compute_probability_with_software",
+      "title": "Вычислять дискретные вероятности программно",
+      "criterion": "Выбрать PMF/CDF соответствующего закона с правильными параметрами, обработать границы и получить численное значение.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.rv",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.11, с. 176–178"
+      ]
+    },
+    {
+      "id": "skill.prob.simulation.event_frequency.design_random_generator",
+      "title": "Задавать генератор исходов, сохраняющий вероятностную модель и правила возвращения",
+      "criterion": "Задавать генератор исходов, сохраняющий вероятностную модель и правила возвращения.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.simulation",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.11, с. 176–178"
+      ]
+    },
+    {
+      "id": "skill.prob.simulation.event_frequency.validate_simulation_estimate",
+      "title": "Сопоставлять имитационную оценку с точным значением или проверяемым ориентиром, анализировать изменение при числе повторений",
+      "criterion": "Сопоставлять имитационную оценку с точным значением или проверяемым ориентиром, анализировать изменение при числе повторений.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.simulation",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.11, с. 176–178"
+      ]
+    },
+    {
+      "id": "skill.prob.lln.frequency_mean.explain_mean_stabilization",
+      "title": "Объяснять стабилизацию выборочного среднего около математического ожидания при подходящих предпосылках",
+      "criterion": "Объяснять стабилизацию выборочного среднего около математического ожидания при подходящих предпосылках.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.lln",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "taught"
+      ],
+      "source_refs": [
+        "P: §4.11, с. 176–178"
+      ]
+    },
+    {
+      "id": "skill.prob.rv.random_variable.define_random_variable",
+      "title": "Задавать числовое отображение исходов случайного эксперимента",
+      "criterion": "Задавать числовое отображение исходов случайного эксперимента.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.rv",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "P: §§4.1–4.3, с. 137–150"
+      ]
+    },
+    {
+      "id": "skill.prob.rv.discrete_distribution.construct_probability_mass",
+      "title": "Строить распределение дискретной величины, агрегируя вероятности исходов с одинаковым значением",
+      "criterion": "Строить распределение дискретной величины, агрегируя вероятности исходов с одинаковым значением.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.rv",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "P: §§4.1–4.3, с. 137–150",
+        "H: Distributions and Expected Values for Discrete Random Variables, №1, печ. с. 1 (PDF 1)"
+      ]
+    },
+    {
+      "id": "skill.prob.rv.discrete_distribution.convert_mass_and_cdf",
+      "title": "Переходить между PMF и CDF",
+      "criterion": "Вычислить F(x)=P(X≤x) суммированием масс, восстановить скачки и корректно обработать строгие неравенства.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.rv",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "P: §§4.1–4.3, с. 137–150",
+        "H: Distributions and Expected Values for Discrete Random Variables, №3, печ. с. 1 (PDF 1)",
+        "H: Distributions and Expected Values for Discrete Random Variables, №6, печ. с. 1–2 (PDF 1–2)",
+        "HW: Homework 4, №1, печ. с. 1 (PDF 10)"
+      ]
+    },
+    {
+      "id": "skill.prob.independence.disjointness_independence.identify_independent_repetitions",
+      "title": "Устанавливать предпосылки независимых повторений, не выводя независимость из одинаковости вероятностей",
+      "criterion": "Устанавливать предпосылки независимых повторений, не выводя независимость из одинаковости вероятностей.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.independence",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "P: §§4.1–4.3, с. 137–150"
+      ]
+    },
+    {
+      "id": "skill.prob.binomial.success_count_probabilities.compute_binomial_mass",
+      "title": "Вычислять вероятность заданного числа успехов в биномиальной модели",
+      "criterion": "Вычислять вероятность заданного числа успехов в биномиальной модели.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.binomial",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "prerequisite",
+        "exercise"
+      ],
+      "source_refs": [
+        "P: §§4.1–4.3, с. 137–150",
+        "H: Indicator Random Variables and Linearity of Expectation, №1, печ. с. 2 (PDF 2)",
+        "H: Indicator Random Variables and Linearity of Expectation, №4, печ. с. 2–3 (PDF 2–3)",
+        "HW: Homework 4, №2, печ. с. 1 (PDF 10)",
+        "HW: Homework 4, №5, печ. с. 1–2 (PDF 10–11)(a)"
+      ]
+    },
+    {
+      "id": "analysis.series.geometric_sum",
+      "title": "Вычислять геометрический ряд",
+      "criterion": "Вывести сумму и проверить модуль знаменателя прогрессии",
+      "discipline_id": "mathematics",
+      "category_id": "math.analysis",
+      "topic_id": "analysis.topic.series",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "P: §4.3, пример 4.3.5; §4.6, пример 4.6.4"
+      ]
+    },
+    {
+      "id": "analysis.power_series.differentiate",
+      "title": "Дифференцировать степенной ряд",
+      "criterion": "Указать внутренность интервала и новый ряд",
+      "discipline_id": "mathematics",
+      "category_id": "math.analysis",
+      "topic_id": "analysis.topic.power_series",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "prerequisite"
+      ],
+      "source_refs": [
+        "P: §4.3, пример 4.3.5; §4.6, пример 4.6.4"
+      ]
+    },
+    {
+      "id": "skill.prob.additional_distributions.discrete_uniform.apply_discrete_uniform",
+      "title": "Применять дискретное равномерное распределение",
+      "criterion": "Определить конечный носитель, одинаковые массы и вероятность подмножества.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.additional_distributions",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "H: Distributions and Expected Values for Discrete Random Variables, №1, печ. с. 1 (PDF 1)",
+        "H: Distributions and Expected Values for Discrete Random Variables, №2, печ. с. 1 (PDF 1)"
+      ]
+    },
+    {
+      "id": "skill.prob.axioms.addition_complement.compute_complement_probability",
+      "title": "Вычислять вероятность дополнения события как единицу минус вероятность события",
+      "criterion": "Вычислять вероятность дополнения события как единицу минус вероятность события.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.axioms",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "H: Distributions and Expected Values for Discrete Random Variables, №3, печ. с. 1 (PDF 1)",
+        "H: Indicator Random Variables and Linearity of Expectation, №1, печ. с. 2 (PDF 2)",
+        "H: Indicator Random Variables and Linearity of Expectation, №2, печ. с. 2 (PDF 2)",
+        "H: Indicator Random Variables and Linearity of Expectation, №4, печ. с. 2–3 (PDF 2–3)"
+      ]
+    },
+    {
+      "id": "skill.prob.count.equiprobable_model.count_probability_ratio",
+      "title": "Вычислять вероятность события как отношение числа благоприятных элементарных исходов к общему числу исходов в заданной конечной равновозможной модели",
+      "criterion": "Вычислять вероятность события как отношение числа благоприятных элементарных исходов к общему числу исходов в заданной конечной равновозможной модели.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.count",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "H: Indicator Random Variables and Linearity of Expectation, №3, печ. с. 2 (PDF 2)",
+        "HW: Homework 4, №5, печ. с. 1–2 (PDF 10–11)(b)",
+        "HW: Homework 4, №7, печ. с. 2 (PDF 11)(a)"
+      ]
+    },
+    {
+      "id": "skill.prob.count.equiprobable_model.justify_equiprobability",
+      "title": "Обосновывать равные вероятности элементарных исходов выбранной конечной модели по механизму эксперимента",
+      "criterion": "Обосновывать равные вероятности элементарных исходов выбранной конечной модели по механизму эксперимента.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.count",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "H: Indicator Random Variables and Linearity of Expectation, №3, печ. с. 2 (PDF 2)",
+        "HW: Homework 4, №5, печ. с. 1–2 (PDF 10–11)(b)"
+      ]
+    },
+    {
+      "id": "skill.prob.rv.random_variable.describe_preimage_event",
+      "title": "Представлять условие на значение случайной величины как событие в пространстве исходов",
+      "criterion": "Представлять условие на значение случайной величины как событие в пространстве исходов.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.rv",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "HW: Homework 4, №1, печ. с. 1 (PDF 10)"
+      ]
+    },
+    {
+      "id": "skill.prob.bernoulli.trial_model.identify_success_event",
+      "title": "Задавать бинарный успех и неудачу и параметр вероятности успеха",
+      "criterion": "Задавать бинарный успех и неудачу и параметр вероятности успеха.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.bernoulli",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "HW: Homework 4, №2, печ. с. 1 (PDF 10)"
+      ]
+    },
+    {
+      "id": "skill.prob.conditional.multiplication_rule.compute_joint_from_conditionals",
+      "title": "Вычислять совместную вероятность через начальную и условную вероятности",
+      "criterion": "Вычислять совместную вероятность через начальную и условную вероятности.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.conditional",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "HW: Homework 4, №2, печ. с. 1 (PDF 10)"
+      ]
+    },
+    {
+      "id": "skill.prob.bernoulli.trial_model.verify_trial_independence",
+      "title": "Проверять предпосылку независимости серии и выявлять модели, где она нарушается",
+      "criterion": "Проверять предпосылку независимости серии и выявлять модели, где она нарушается.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.bernoulli",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "HW: Homework 4, №2, печ. с. 1 (PDF 10)"
+      ]
+    },
+    {
+      "id": "skill.prob.total.marginalization.compute_total_probability",
+      "title": "Суммировать условные вероятности с весами по корректному разбиению",
+      "criterion": "Суммировать условные вероятности с весами по корректному разбиению.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.total",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "HW: Homework 4, №2, печ. с. 1 (PDF 10)"
+      ]
+    },
+    {
+      "id": "skill.prob.independence.independence_check.use_independent_event_product",
+      "title": "Вычислять совместную вероятность явно независимых событий произведением",
+      "criterion": "Вычислять совместную вероятность явно независимых событий произведением.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.independence",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "HW: Homework 4, №3, печ. с. 1 (PDF 10)",
+        "HW: Homework 4, №4, печ. с. 1 (PDF 10)"
+      ]
+    },
+    {
+      "id": "skill.prob.conditional.conditional_space.check_positive_condition",
+      "title": "Проверять положительность вероятности условия и объяснять неопределённость при нулевом знаменателе",
+      "criterion": "Проверять положительность вероятности условия и объяснять неопределённость при нулевом знаменателе.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.conditional",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "HW: Homework 4, №5, печ. с. 1–2 (PDF 10–11)(a)"
+      ]
+    },
+    {
+      "id": "skill.prob.additional_distributions.thinking.hypergeometric",
+      "title": "Выводить гипергеометрический закон",
+      "criterion": "Подсчитать выборки без возвращения по числу успехов.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.additional_distributions",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "HW: Homework 4, №5, печ. с. 1–2 (PDF 10–11)(a)",
+        "HW: Homework 4, №5, печ. с. 1–2 (PDF 10–11)(b)"
+      ]
+    },
+    {
+      "id": "skill.prob.conditional.conditional_space.restrict_sample_space",
+      "title": "Интерпретировать условную вероятность как перенормировку весов на событии-условии",
+      "criterion": "Интерпретировать условную вероятность как перенормировку весов на событии-условии.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.conditional",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "HW: Homework 4, №5, печ. с. 1–2 (PDF 10–11)(b)",
+        "HW: Homework 4, №7, печ. с. 2 (PDF 11)(a)"
+      ]
+    },
+    {
+      "id": "skill.prob.independence.independence_check.check_product_equality",
+      "title": "Проверять независимость событий сравнением P(A∩B) с P(A)P(B), включая граничные вероятности",
+      "criterion": "Проверять независимость событий сравнением P(A∩B) с P(A)P(B), включая граничные вероятности.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.independence",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "HW: Homework 4, №7, печ. с. 2 (PDF 11)(a)"
+      ]
+    },
+    {
+      "id": "skill.prob.independence.independence_check.check_conditional_equivalence",
+      "title": "Использовать равенство условной и безусловной вероятностей при положительном условии для проверки независимости",
+      "criterion": "Использовать равенство условной и безусловной вероятностей при положительном условии для проверки независимости.",
+      "discipline_id": "mathematics",
+      "category_id": "math.probability",
+      "topic_id": "topic.prob.independence",
+      "status": "matched",
+      "candidate": false,
+      "map_source": "kc",
+      "roles": [
+        "exercise"
+      ],
+      "source_refs": [
+        "HW: Homework 4, №7, печ. с. 2 (PDF 11)(a)"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "exercise_id": "blitzstein.stat110.2011.sp04.sec01.ex01",
+      "section": "Distributions and Expected Values for Discrete Random Variables",
+      "section_title": "Distributions and Expected Values for Discrete Random Variables",
+      "number": "1",
+      "printed_page": 1,
+      "pdf_page": 1,
+      "source_ref": "H: Distributions and Expected Values for Discrete Random Variables, №1, печ. с. 1 (PDF 1)",
+      "statement": "Find an example of two discrete random variables X and Y (on the same sample space) such that X and Y have the same distribution (i.e., same PMF and same CDF), but the event X = Y never occurs.",
+      "parts": [],
+      "answer": "Yes; X~Bern(1/2), Y=1−X.",
+      "answer_ref": "HS: Strategic Practice 4 Solutions, Distributions and Expected Values for Discrete Random Variables, №1, печ. с. 1 (PDF 4)",
+      "solution": "Let X have the Bernoulli(1/2) law and set Y=1−X. Both random variables take 0 and 1 with probability 1/2; their PMFs and CDFs agree. For every outcome X+Y=1, and since both are integers X=Y is impossible.",
+      "solution_ref": "HS: Strategic Practice 4 Solutions, Distributions and Expected Values for Discrete Random Variables, №1, печ. с. 1 (PDF 4)",
+      "solution_status": "verified_against_author",
+      "solution_origin": "verified",
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Симметричная бернуллиевская пара",
+          "solution": "Let X have the Bernoulli(1/2) law and set Y=1−X. Both random variables take 0 and 1 with probability 1/2; their PMFs and CDFs agree. For every outcome X+Y=1, and since both are integers X=Y is impossible.",
+          "origin": "adapted",
+          "checks": [
+            "Сопоставлены номер, условие и результат с решением в соответствующем блоке Stat 110."
+          ],
+          "source_ref": "HS: Strategic Practice 4 Solutions, Distributions and Expected Values for Discrete Random Variables, №1, печ. с. 1 (PDF 4)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "skill.prob.rv.discrete_distribution.compare_laws_and_values",
+            "skill.prob.rv.discrete_distribution.construct_probability_mass",
+            "skill.prob.space.experiment_model.probability_preserving_symmetry"
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Циклический сдвиг равномерного закона",
+          "solution": "On the uniform sample space {0,1,2}, take X(ω)=ω and Y(ω)=(ω+1) mod 3. Each is uniform on the three values because cyclic shift is a bijection. No value is fixed by the shift, so P(X=Y)=0.",
+          "origin": "generated",
+          "checks": [
+            "Проверены три исхода: (0,1),(1,2),(2,0), одинаковые маргиналы и отсутствие диагонали."
+          ],
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "skill.prob.rv.discrete_distribution.compare_laws_and_values",
+            "skill.prob.additional_distributions.discrete_uniform.apply_discrete_uniform",
+            "skill.prob.space.experiment_model.probability_preserving_symmetry"
+          ]
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Нужно построить совместную модель с одинаковыми маргиналами и запретом совпадений, а не только вычислить PMF.",
+      "skill_ids": [
+        "skill.prob.rv.discrete_distribution.compare_laws_and_values",
+        "skill.prob.rv.discrete_distribution.construct_probability_mass",
+        "skill.prob.space.experiment_model.probability_preserving_symmetry",
+        "skill.prob.additional_distributions.discrete_uniform.apply_discrete_uniform"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.probability"
+      ],
+      "topics": [
+        "topic.prob.rv",
+        "topic.prob.space",
+        "topic.prob.additional_distributions"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.stat110.2011.sp04.sec01.ex02",
+      "section": "Distributions and Expected Values for Discrete Random Variables",
+      "section_title": "Distributions and Expected Values for Discrete Random Variables",
+      "number": "2",
+      "printed_page": 1,
+      "pdf_page": 1,
+      "source_ref": "H: Distributions and Expected Values for Discrete Random Variables, №2, печ. с. 1 (PDF 1)",
+      "statement": "Let X be a random day of the week, coded so that Monday is 1, Tuesday is 2, etc. (so X takes values 1, 2, …, 7, with equal probabilities). Let Y be the next day after X (again represented as an integer between 1 and 7). Do X and Y have the same distribution? What is P(X < Y)?",
+      "parts": [],
+      "answer": "Yes; P(X<Y)=6/7.",
+      "answer_ref": "HS: Strategic Practice 4 Solutions, Distributions and Expected Values for Discrete Random Variables, №2, печ. с. 1 (PDF 4)",
+      "solution": "Y is also uniform on {1,…,7}: the map 1→2→…→7→1 is a permutation. X<Y exactly when X≠7, so P(X<Y)=6/7.",
+      "solution_ref": "HS: Strategic Practice 4 Solutions, Distributions and Expected Values for Discrete Random Variables, №2, печ. с. 1 (PDF 4)",
+      "solution_status": "verified_against_author",
+      "solution_origin": "verified",
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Циклическая перестановка дней",
+          "solution": "Y is also uniform on {1,…,7}: the map 1→2→…→7→1 is a permutation. X<Y exactly when X≠7, so P(X<Y)=6/7.",
+          "origin": "adapted",
+          "checks": [
+            "Сопоставлены номер, условие и результат с решением в соответствующем блоке Stat 110."
+          ],
+          "source_ref": "HS: Strategic Practice 4 Solutions, Distributions and Expected Values for Discrete Random Variables, №2, печ. с. 1 (PDF 4)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "skill.prob.rv.discrete_distribution.compare_laws_and_values",
+            "skill.prob.additional_distributions.discrete_uniform.apply_discrete_uniform",
+            "skill.prob.space.experiment_model.probability_preserving_symmetry"
+          ]
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Задано конкретное преобразование; требуется непосредственно перечислить исходы.",
+      "skill_ids": [
+        "skill.prob.rv.discrete_distribution.compare_laws_and_values",
+        "skill.prob.additional_distributions.discrete_uniform.apply_discrete_uniform",
+        "skill.prob.space.experiment_model.probability_preserving_symmetry"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.probability"
+      ],
+      "topics": [
+        "topic.prob.additional_distributions",
+        "topic.prob.space"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.stat110.2011.sp04.sec01.ex03",
+      "section": "Distributions and Expected Values for Discrete Random Variables",
+      "section_title": "Distributions and Expected Values for Discrete Random Variables",
+      "number": "3",
+      "printed_page": 1,
+      "pdf_page": 1,
+      "source_ref": "H: Distributions and Expected Values for Discrete Random Variables, №3, печ. с. 1 (PDF 1)",
+      "statement": "A coin is tossed repeatedly until it lands Heads for the first time. Let X be the number of tosses that are required (including the toss that landed Heads), and let p be the probability of Heads. Find the CDF of X, and for p = 1/2 sketch its graph.",
+      "parts": [],
+      "answer": "F(x)=0 for x<1; F(x)=1−(1−p)^⌊x⌋ for x≥1. For p=1/2, step heights 1−2^(−j) on [j,j+1), j≥1.",
+      "answer_ref": "HS: Strategic Practice 4 Solutions, Distributions and Expected Values for Discrete Random Variables, №3, печ. с. 1–2 (PDF 4–5)",
+      "solution": "For x≥1, let k=⌊x⌋. X>x exactly if all first k flips are tails. Thus P(X>x)=(1−p)^k and F(x)=1−(1−p)^k. For x<1 F(x)=0. With p=1/2 the graph is a right-continuous staircase: zero on (−∞,1), then 1/2 on [1,2), 3/4 on [2,3), 7/8 on [3,4), etc., tending to 1; each step is closed at its left endpoint and open at its right.",
+      "solution_ref": "HS: Strategic Practice 4 Solutions, Distributions and Expected Values for Discrete Random Variables, №3, печ. с. 1–2 (PDF 4–5)",
+      "solution_status": "verified_against_author",
+      "solution_origin": "verified",
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Дополнение события первого успеха",
+          "solution": "For x≥1, let k=⌊x⌋. X>x exactly if all first k flips are tails. Thus P(X>x)=(1−p)^k and F(x)=1−(1−p)^k. For x<1 F(x)=0. With p=1/2 the graph is a right-continuous staircase: zero on (−∞,1), then 1/2 on [1,2), 3/4 on [2,3), 7/8 on [3,4), etc., tending to 1; each step is closed at its left endpoint and open at its right.",
+          "origin": "adapted",
+          "checks": [
+            "Сопоставлены номер, условие и результат с решением в соответствующем блоке Stat 110."
+          ],
+          "source_ref": "HS: Strategic Practice 4 Solutions, Distributions and Expected Values for Discrete Random Variables, №3, печ. с. 1–2 (PDF 4–5)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "skill.prob.geometric_dist.waiting_for_success.choose_waiting_convention",
+            "skill.prob.geometric_dist.tail_properties.compute_geometric_tail",
+            "skill.prob.axioms.addition_complement.compute_complement_probability",
+            "skill.prob.rv.discrete_distribution.convert_mass_and_cdf"
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Суммирование PMF",
+          "solution": "For j≥1, P(X=j)=p(1−p)^(j−1), by j−1 tails followed by heads. For x≥1 summing j=1,…,⌊x⌋ gives 1−(1−p)^⌊x⌋ (the finite geometric sum); the sum is empty below 1. At p=1/2 use the step levels 1−2^(−j) for j≥1, with F=0 to the left of 1.",
+          "origin": "adapted",
+          "checks": [
+            "Сопоставлены номер, условие и результат с решением в соответствующем блоке Stat 110."
+          ],
+          "source_ref": "HS: Strategic Practice 4 Solutions, Distributions and Expected Values for Discrete Random Variables, №3, печ. с. 1–2 (PDF 4–5)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "skill.prob.geometric_dist.waiting_for_success.derive_geometric_mass",
+            "skill.prob.rv.discrete_distribution.convert_mass_and_cdf",
+            "skill.prob.geometric_dist.waiting_for_success.sum_geometric_event_probabilities"
+          ]
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Нужно учесть целочисленную границу и построить правонепрерывную ступенчатую CDF, не спутать Geom и FS.",
+      "skill_ids": [
+        "skill.prob.geometric_dist.waiting_for_success.choose_waiting_convention",
+        "skill.prob.geometric_dist.tail_properties.compute_geometric_tail",
+        "skill.prob.axioms.addition_complement.compute_complement_probability",
+        "skill.prob.rv.discrete_distribution.convert_mass_and_cdf",
+        "skill.prob.geometric_dist.waiting_for_success.derive_geometric_mass",
+        "skill.prob.geometric_dist.waiting_for_success.sum_geometric_event_probabilities"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.probability"
+      ],
+      "topics": [
+        "topic.prob.geometric_dist",
+        "topic.prob.axioms",
+        "topic.prob.rv"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.stat110.2011.sp04.sec01.ex04",
+      "section": "Distributions and Expected Values for Discrete Random Variables",
+      "section_title": "Distributions and Expected Values for Discrete Random Variables",
+      "number": "4",
+      "printed_page": 1,
+      "pdf_page": 1,
+      "source_ref": "H: Distributions and Expected Values for Discrete Random Variables, №4, печ. с. 1 (PDF 1)",
+      "statement": "Are there discrete random variables X and Y such that E(X) > 100E(Y) but Y is greater than X with probability at least 0.99?",
+      "parts": [],
+      "answer": "Yes; e.g. X=10^6 with probability 0.01 and 0 otherwise, Y=1.",
+      "answer_ref": "HS: Strategic Practice 4 Solutions, Distributions and Expected Values for Discrete Random Variables, №4, печ. с. 2 (PDF 5)",
+      "solution": "Let X be 10^6 with probability 1/100 and 0 with probability 99/100. Let Y=1 constantly on the same space. Then E[X]=10^4>100E[Y]=100, but P(Y>X)=99/100.",
+      "solution_ref": "HS: Strategic Practice 4 Solutions, Distributions and Expected Values for Discrete Random Variables, №4, печ. с. 2 (PDF 5)",
+      "solution_status": "verified_against_author",
+      "solution_origin": "verified",
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Редкое большое значение",
+          "solution": "Let X be 10^6 with probability 1/100 and 0 with probability 99/100. Let Y=1 constantly on the same space. Then E[X]=10^4>100E[Y]=100, but P(Y>X)=99/100.",
+          "origin": "adapted",
+          "checks": [
+            "Сопоставлены номер, условие и результат с решением в соответствующем блоке Stat 110."
+          ],
+          "source_ref": "HS: Strategic Practice 4 Solutions, Distributions and Expected Values for Discrete Random Variables, №4, печ. с. 2 (PDF 5)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "skill.prob.expectation.thinking.compare_mean_and_probability_order",
+            "skill.prob.expectation.weighted_mean.compute_weighted_expectation",
+            "skill.prob.expectation.interpretation.distinguish_mean_guarantee"
+          ]
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Нужно самостоятельно построить пример, разъединяющий типичный исход и среднее; проверка ожиданий прямая.",
+      "skill_ids": [
+        "skill.prob.expectation.thinking.compare_mean_and_probability_order",
+        "skill.prob.expectation.weighted_mean.compute_weighted_expectation",
+        "skill.prob.expectation.interpretation.distinguish_mean_guarantee"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.probability"
+      ],
+      "topics": [
+        "topic.prob.expectation"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.stat110.2011.sp04.sec01.ex05",
+      "section": "Distributions and Expected Values for Discrete Random Variables",
+      "section_title": "Distributions and Expected Values for Discrete Random Variables",
+      "number": "5",
+      "printed_page": 1,
+      "pdf_page": 1,
+      "source_ref": "H: Distributions and Expected Values for Discrete Random Variables, №5, печ. с. 1 (PDF 1)",
+      "statement": "Let X be a discrete r.v. with possible values 1,2,3,… . Let F(x) = P(X ≤ x) be the CDF of X. Show that E(X) = Σ_{n=0}^∞ (1 − F(n)).\n\nHint: organize the order of summation carefully, using the fact that, for example, P(X > 3) = P(X = 4) + P(X = 5) + … .",
+      "parts": [],
+      "answer": "E(X)=Σ_{n≥0}(1−F(n)), including +∞.",
+      "answer_ref": "HS: Strategic Practice 4 Solutions, Distributions and Expected Values for Discrete Random Variables, №5, печ. с. 2–3 (PDF 5–6)",
+      "solution": "Write 1−F(n)=P(X>n)=Σ_{k=n+1}^∞P(X=k). All summands are nonnegative, so changing the order is valid even when the sum is infinite. For fixed k≥1 there are exactly k indices n=0,…,k−1. Therefore Σ_{n=0}^∞(1−F(n))=Σ_{k=1}^∞kP(X=k)=E[X].",
+      "solution_ref": "HS: Strategic Practice 4 Solutions, Distributions and Expected Values for Discrete Random Variables, №5, печ. с. 2–3 (PDF 5–6)",
+      "solution_status": "verified_against_author",
+      "solution_origin": "verified",
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Перестановка неотрицательных сумм",
+          "solution": "Write 1−F(n)=P(X>n)=Σ_{k=n+1}^∞P(X=k). All summands are nonnegative, so changing the order is valid even when the sum is infinite. For fixed k≥1 there are exactly k indices n=0,…,k−1. Therefore Σ_{n=0}^∞(1−F(n))=Σ_{k=1}^∞kP(X=k)=E[X].",
+          "origin": "adapted",
+          "checks": [
+            "Сопоставлены номер, условие и результат с решением в соответствующем блоке Stat 110."
+          ],
+          "source_ref": "HS: Strategic Practice 4 Solutions, Distributions and Expected Values for Discrete Random Variables, №5, печ. с. 2–3 (PDF 5–6)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "skill.prob.expectation.thinking.tail_sum",
+            "skill.prob.expectation.weighted_mean.compute_weighted_expectation"
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Разложение величины по индикаторам",
+          "solution": "For each outcome X=Σ_{n=0}^∞1_{X>n}. The partial sums increase to X. Taking expectations by monotone convergence gives E[X]=lim_{m→∞}Σ_{n=0}^m P(X>n)=Σ_{n≥0}(1−F(n)).",
+          "origin": "generated",
+          "checks": [
+            "Поточечное равенство проверено: при X=k имеется ровно k единиц; неотрицательность оправдывает предельный переход."
+          ],
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "skill.prob.expectation.thinking.tail_sum",
+            "skill.prob.expectation.interpretation.use_indicator_expectation",
+            "skill.prob.expectation.interpretation.apply_linearity"
+          ]
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Подсказка даёт хвостовую вероятность, но нужно корректно перегруппировать бесконечную сумму.",
+      "skill_ids": [
+        "skill.prob.expectation.thinking.tail_sum",
+        "skill.prob.expectation.weighted_mean.compute_weighted_expectation",
+        "skill.prob.expectation.interpretation.use_indicator_expectation",
+        "skill.prob.expectation.interpretation.apply_linearity"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.probability"
+      ],
+      "topics": [
+        "topic.prob.expectation"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.stat110.2011.sp04.sec01.ex06",
+      "section": "Distributions and Expected Values for Discrete Random Variables",
+      "section_title": "Distributions and Expected Values for Discrete Random Variables",
+      "number": "6",
+      "printed_page": 1,
+      "pdf_page": 1,
+      "source_ref": "H: Distributions and Expected Values for Discrete Random Variables, №6, печ. с. 1–2 (PDF 1–2)",
+      "statement": "Job candidates C₁, C₂, … are interviewed one by one, and the interviewer compares them and keeps an updated list of rankings (if n candidates have been interviewed so far, this is a list of the n candidates, from best to worst). Assume that there is no limit on the number of candidates available, that for any n the candidates C₁, C₂, …, Cₙ are equally likely to arrive in any order, and that there are no ties in the rankings given by the interview.\n\nLet X be the index of the first candidate to come along who ranks as better than the very first candidate C₁ (so C_X is better than C₁, but the candidates after 1 but prior to X (if any) are worse than C₁). For example, if C₂ and C₃ are worse than C₁ but C₄ is better than C₁, then X = 4. All 4! orderings of the first 4 candidates are equally likely, so it could have happened that the first candidate was the best out of the first 4 candidates, in which case X > 4.\n\nWhat is E(X) (which is a measure of how long, on average, the interviewer needs to wait to find someone better than the very first candidate)? Hint: find P(X > n) by interpreting what X > n says about how C₁ compares with other candidates, and then apply the result of the previous problem.",
+      "parts": [],
+      "answer": "E(X)=∞.",
+      "answer_ref": "HS: Strategic Practice 4 Solutions, Distributions and Expected Values for Discrete Random Variables, №6, печ. с. 3–4 (PDF 6–7)",
+      "solution": "For n≥1, X>n means C₁ is the best among the first n candidates. Their rankings are equally likely, hence P(X>n)=1/n. Also P(X>0)=1. In particular P(X=∞)=lim P(X>n)=0. The preceding tail-sum identity yields E[X]=1+Σ_{n=1}^∞1/n=∞, since the harmonic series diverges.",
+      "solution_ref": "HS: Strategic Practice 4 Solutions, Distributions and Expected Values for Discrete Random Variables, №6, печ. с. 3–4 (PDF 6–7)",
+      "solution_status": "verified_against_author",
+      "solution_origin": "verified",
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Хвост и гармонический ряд",
+          "solution": "For n≥1, X>n means C₁ is the best among the first n candidates. Their rankings are equally likely, hence P(X>n)=1/n. Also P(X>0)=1. In particular P(X=∞)=lim P(X>n)=0. The preceding tail-sum identity yields E[X]=1+Σ_{n=1}^∞1/n=∞, since the harmonic series diverges.",
+          "origin": "adapted",
+          "checks": [
+            "Сопоставлены номер, условие и результат с решением в соответствующем блоке Stat 110."
+          ],
+          "source_ref": "HS: Strategic Practice 4 Solutions, Distributions and Expected Values for Discrete Random Variables, №6, печ. с. 3–4 (PDF 6–7)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "skill.prob.expectation.thinking.tail_sum",
+            "skill.prob.space.experiment_model.probability_preserving_symmetry",
+            "skill.prob.expectation.weighted_mean.check_expectation_existence"
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "PMF и взвешенная сумма",
+          "solution": "For k≥2, P(X=k)=P(X>k−1)−P(X>k)=1/[(k−1)k], using uniform ranking. The probabilities telescope to 1. Thus E[X]=Σ_{k=2}^∞k/[(k−1)k]=Σ_{k=2}^∞1/(k−1)=∞.",
+          "origin": "generated",
+          "checks": [
+            "Телескопическая сумма PMF равна 1; взвешенная сумма сводится к гармоническому ряду."
+          ],
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "skill.prob.space.experiment_model.probability_preserving_symmetry",
+            "skill.prob.rv.discrete_distribution.convert_mass_and_cdf",
+            "skill.prob.expectation.weighted_mean.compute_weighted_expectation",
+            "skill.prob.expectation.weighted_mean.check_expectation_existence"
+          ]
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Подсказка направляет к хвосту; требуется распознать равномерный ранг и расходимость ряда.",
+      "skill_ids": [
+        "skill.prob.expectation.thinking.tail_sum",
+        "skill.prob.space.experiment_model.probability_preserving_symmetry",
+        "skill.prob.expectation.weighted_mean.check_expectation_existence",
+        "skill.prob.rv.discrete_distribution.convert_mass_and_cdf",
+        "skill.prob.expectation.weighted_mean.compute_weighted_expectation"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.probability"
+      ],
+      "topics": [
+        "topic.prob.space",
+        "topic.prob.expectation",
+        "topic.prob.rv"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.stat110.2011.sp04.sec02.ex01",
+      "section": "Indicator Random Variables and Linearity of Expectation",
+      "section_title": "Indicator Random Variables and Linearity of Expectation",
+      "number": "1",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "source_ref": "H: Indicator Random Variables and Linearity of Expectation, №1, печ. с. 2 (PDF 2)",
+      "statement": "A group of 50 people are comparing their birthdays (as usual, assume their birthdays are independent, are not February 29, etc.). Find the expected number of pairs of people with the same birthday, and the expected number of days in the year on which at least two of these people were born.",
+      "parts": [],
+      "answer": "C(50,2)/365; 365[1−(364/365)^50−(50/365)(364/365)^49].",
+      "answer_ref": "HS: Strategic Practice 4 Solutions, Indicator Random Variables and Linearity of Expectation, №1, печ. с. 4 (PDF 7)",
+      "solution": "For each unordered pair of people let I=1 if the pair shares a birthday, with probability 1/365. The expected number of matching pairs is C(50,2)/365 by linearity. For each of 365 days let J indicate at least two births on that day. Its count of births is Bin(50,1/365), so P(J=1)=1−(364/365)^50−50(1/365)(364/365)^49. Sum these identical expectations over all days.",
+      "solution_ref": "HS: Strategic Practice 4 Solutions, Indicator Random Variables and Linearity of Expectation, №1, печ. с. 4 (PDF 7)",
+      "solution_status": "verified_against_author",
+      "solution_origin": "verified",
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Индикаторы пар и дней",
+          "solution": "For each unordered pair of people let I=1 if the pair shares a birthday, with probability 1/365. The expected number of matching pairs is C(50,2)/365 by linearity. For each of 365 days let J indicate at least two births on that day. Its count of births is Bin(50,1/365), so P(J=1)=1−(364/365)^50−50(1/365)(364/365)^49. Sum these identical expectations over all days.",
+          "origin": "adapted",
+          "checks": [
+            "Сопоставлены номер, условие и результат с решением в соответствующем блоке Stat 110."
+          ],
+          "source_ref": "HS: Strategic Practice 4 Solutions, Indicator Random Variables and Linearity of Expectation, №1, печ. с. 4 (PDF 7)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "skill.prob.expectation.interpretation.use_indicator_expectation",
+            "skill.prob.expectation.interpretation.apply_linearity",
+            "skill.prob.binomial.success_count_probabilities.compute_binomial_mass",
+            "skill.prob.axioms.addition_complement.compute_complement_probability"
+          ]
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Две разные единицы подсчёта (пара и день); для дня нужно дополнение биномиальной вероятности.",
+      "skill_ids": [
+        "skill.prob.expectation.interpretation.use_indicator_expectation",
+        "skill.prob.expectation.interpretation.apply_linearity",
+        "skill.prob.binomial.success_count_probabilities.compute_binomial_mass",
+        "skill.prob.axioms.addition_complement.compute_complement_probability"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.probability"
+      ],
+      "topics": [
+        "topic.prob.expectation",
+        "topic.prob.binomial",
+        "topic.prob.axioms"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.stat110.2011.sp04.sec02.ex02",
+      "section": "Indicator Random Variables and Linearity of Expectation",
+      "section_title": "Indicator Random Variables and Linearity of Expectation",
+      "number": "2",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "source_ref": "H: Indicator Random Variables and Linearity of Expectation, №2, печ. с. 2 (PDF 2)",
+      "statement": "A total of 20 bags of Haribo gummi bears are randomly distributed to the 20 students in a certain Stat 110 section. Each bag is obtained by a random student, and the outcomes of who gets which bag are independent. Find the average number of bags of gummi bears that the first three students get in total, and find the average number of students who get at least one bag.",
+      "parts": [],
+      "answer": "3; 20[1−(19/20)^20].",
+      "answer_ref": "HS: Strategic Practice 4 Solutions, Indicator Random Variables and Linearity of Expectation, №2, печ. с. 4 (PDF 7)",
+      "solution": "Let X_j count bags received by student j. Each X_j~Bin(20,1/20), so E[X_j]=1 and E[X₁+X₂+X₃]=3. Let I_j indicate X_j≥1. P(I_j=1)=1−(19/20)^20. The number of recipients is Σ_j I_j; its expectation is 20[1−(19/20)^20].",
+      "solution_ref": "HS: Strategic Practice 4 Solutions, Indicator Random Variables and Linearity of Expectation, №2, печ. с. 4 (PDF 7)",
+      "solution_status": "verified_against_author",
+      "solution_origin": "verified",
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Биномиальные счётчики и индикаторы занятости",
+          "solution": "Let X_j count bags received by student j. Each X_j~Bin(20,1/20), so E[X_j]=1 and E[X₁+X₂+X₃]=3. Let I_j indicate X_j≥1. P(I_j=1)=1−(19/20)^20. The number of recipients is Σ_j I_j; its expectation is 20[1−(19/20)^20].",
+          "origin": "adapted",
+          "checks": [
+            "Сопоставлены номер, условие и результат с решением в соответствующем блоке Stat 110."
+          ],
+          "source_ref": "HS: Strategic Practice 4 Solutions, Indicator Random Variables and Linearity of Expectation, №2, печ. с. 4 (PDF 7)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "skill.prob.binomial.distribution_properties.compute_binomial_moments",
+            "skill.prob.expectation.interpretation.apply_linearity",
+            "skill.prob.expectation.interpretation.use_indicator_expectation",
+            "skill.prob.axioms.addition_complement.compute_complement_probability"
+          ]
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Суммарное число пакетов и число получателей — различные счётчики; второй требует индикаторов.",
+      "skill_ids": [
+        "skill.prob.binomial.distribution_properties.compute_binomial_moments",
+        "skill.prob.expectation.interpretation.apply_linearity",
+        "skill.prob.expectation.interpretation.use_indicator_expectation",
+        "skill.prob.axioms.addition_complement.compute_complement_probability"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.probability"
+      ],
+      "topics": [
+        "topic.prob.binomial",
+        "topic.prob.expectation",
+        "topic.prob.axioms"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.stat110.2011.sp04.sec02.ex03",
+      "section": "Indicator Random Variables and Linearity of Expectation",
+      "section_title": "Indicator Random Variables and Linearity of Expectation",
+      "number": "3",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "source_ref": "H: Indicator Random Variables and Linearity of Expectation, №3, печ. с. 2 (PDF 2)",
+      "statement": "There are 100 shoelaces in a box. At each stage, you pick two random ends and tie them together. Either this results in a longer shoelace (if the two ends came from different pieces), or it results in a loop (if the two ends came from the same piece). What are the expected number of steps until everything is in loops, and the expected number of loops after everything is in loops? (This is a famous interview problem; leave the latter answer as a sum.)\nHint: for each step, create an indicator r.v. for whether a loop was created then, and note that the number of free ends goes down by 2 after each step.",
+      "parts": [],
+      "answer": "100 steps; Σ_{j=1}^{100} 1/(2j−1) loops in expectation.",
+      "answer_ref": "HS: Strategic Practice 4 Solutions, Indicator Random Variables and Linearity of Expectation, №3, печ. с. 5 (PDF 8)",
+      "solution": "There are initially 200 free ends and each tie removes exactly two, so precisely 100 steps are required. When j unlooped pieces remain, there are 2j free ends. There are C(2j,2) equally likely unordered pairs, of which j close a single piece, so conditional on the current pieces the probability of a loop is j/C(2j,2)=1/(2j−1). This probability is the same for every possible configuration at that step. Let I_j indicate that this tie makes a loop. The total number of loops is Σ_{j=1}^{100} I_j; linearity gives Σ_{j=1}^{100}1/(2j−1).",
+      "solution_ref": "HS: Strategic Practice 4 Solutions, Indicator Random Variables and Linearity of Expectation, №3, печ. с. 5 (PDF 8)",
+      "solution_status": "verified_against_author",
+      "solution_origin": "verified",
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Инвариант числа концов и индикаторы шагов",
+          "solution": "There are initially 200 free ends and each tie removes exactly two, so precisely 100 steps are required. When j unlooped pieces remain, there are 2j free ends. There are C(2j,2) equally likely unordered pairs, of which j close a single piece, so conditional on the current pieces the probability of a loop is j/C(2j,2)=1/(2j−1). This probability is the same for every possible configuration at that step. Let I_j indicate that this tie makes a loop. The total number of loops is Σ_{j=1}^{100} I_j; linearity gives Σ_{j=1}^{100}1/(2j−1).",
+          "origin": "adapted",
+          "checks": [
+            "Сопоставлены номер, условие и результат с решением в соответствующем блоке Stat 110."
+          ],
+          "source_ref": "HS: Strategic Practice 4 Solutions, Indicator Random Variables and Linearity of Expectation, №3, печ. с. 5 (PDF 8)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "skill.prob.expectation.interpretation.use_indicator_expectation",
+            "skill.prob.expectation.interpretation.apply_linearity",
+            "skill.prob.count.equiprobable_model.count_probability_ratio",
+            "skill.prob.count.equiprobable_model.justify_equiprobability"
+          ]
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Подсказка задаёт индикаторы, но нужно вычислить вероятность замыкания при меняющемся числе концов.",
+      "skill_ids": [
+        "skill.prob.expectation.interpretation.use_indicator_expectation",
+        "skill.prob.expectation.interpretation.apply_linearity",
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.prob.count.equiprobable_model.justify_equiprobability"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.probability"
+      ],
+      "topics": [
+        "topic.prob.expectation",
+        "topic.prob.count"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.stat110.2011.sp04.sec02.ex04",
+      "section": "Indicator Random Variables and Linearity of Expectation",
+      "section_title": "Indicator Random Variables and Linearity of Expectation",
+      "number": "4",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "source_ref": "H: Indicator Random Variables and Linearity of Expectation, №4, печ. с. 2–3 (PDF 2–3)",
+      "statement": "A hash table is a commonly used data structure in computer science, allowing for fast information retrieval. For example, suppose we want to store some people’s phone numbers. Assume that no two of the people have the same name. For each name x, a hash function h is used, where h(x) is the location to store x’s phone number. After such a table has been computed, to look up x’s phone number one just recomputes h(x) and then looks up what is stored in that location.\n\nThe hash function h is deterministic, since we don’t want to get different results every time we compute h(x). But h is often chosen to be pseudorandom. For this problem, assume that true randomness is used. So let there be k people, with each person’s phone number stored in a random location (independently), represented by an integer between 1 and n. It then might happen that one location has more than one phone number stored there, if two different people x and y end up with the same random location for their information to be stored.\n\nFind the expected number of locations with no phone numbers stored, the expected number with exactly one phone number, and the expected number with more than one phone number (should these quantities add up to n?).",
+      "parts": [],
+      "answer": "E₀=n(1−1/n)^k; E₁=k(1−1/n)^(k−1); E_{≥2}=n−E₀−E₁. Yes, sum n (E₁=0 for k=0).",
+      "answer_ref": "HS: Strategic Practice 4 Solutions, Indicator Random Variables and Linearity of Expectation, №4, печ. с. 5–6 (PDF 8–9)",
+      "solution": "For each location j, let N_j count phone numbers; N_j~Bin(k,1/n). The probabilities of being empty and singly occupied are (1−1/n)^k and k(1/n)(1−1/n)^(k−1) for k≥1. Introduce indicators of these two properties. Summing expectations over n locations gives E₀=n(1−1/n)^k and E₁=k(1−1/n)^(k−1). For k=0 E₀=n and E₁=0. Every location belongs to exactly one of the classes 0,1,≥2, so the last expectation is n−E₀−E₁ and the three add to n. Interpret powers with exponent zero as 1, including n=1.",
+      "solution_ref": "HS: Strategic Practice 4 Solutions, Indicator Random Variables and Linearity of Expectation, №4, печ. с. 5–6 (PDF 8–9)",
+      "solution_status": "verified_against_author",
+      "solution_origin": "verified",
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Индикаторы заполненности ячеек",
+          "solution": "For each location j, let N_j count phone numbers; N_j~Bin(k,1/n). The probabilities of being empty and singly occupied are (1−1/n)^k and k(1/n)(1−1/n)^(k−1) for k≥1. Introduce indicators of these two properties. Summing expectations over n locations gives E₀=n(1−1/n)^k and E₁=k(1−1/n)^(k−1). For k=0 E₀=n and E₁=0. Every location belongs to exactly one of the classes 0,1,≥2, so the last expectation is n−E₀−E₁ and the three add to n. Interpret powers with exponent zero as 1, including n=1.",
+          "origin": "adapted",
+          "checks": [
+            "Сопоставлены номер, условие и результат с решением в соответствующем блоке Stat 110."
+          ],
+          "source_ref": "HS: Strategic Practice 4 Solutions, Indicator Random Variables and Linearity of Expectation, №4, печ. с. 5–6 (PDF 8–9)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "skill.prob.expectation.interpretation.use_indicator_expectation",
+            "skill.prob.expectation.interpretation.apply_linearity",
+            "skill.prob.binomial.success_count_probabilities.compute_binomial_mass",
+            "skill.prob.axioms.addition_complement.compute_complement_probability"
+          ]
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Нужно выбрать индикаторы по категориям заполненности и использовать разбиение числа ячеек.",
+      "skill_ids": [
+        "skill.prob.expectation.interpretation.use_indicator_expectation",
+        "skill.prob.expectation.interpretation.apply_linearity",
+        "skill.prob.binomial.success_count_probabilities.compute_binomial_mass",
+        "skill.prob.axioms.addition_complement.compute_complement_probability"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.probability"
+      ],
+      "topics": [
+        "topic.prob.expectation",
+        "topic.prob.binomial",
+        "topic.prob.axioms"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.stat110.2011.hw04.ex01",
+      "section": "Homework 4",
+      "section_title": "Homework 4",
+      "number": "1",
+      "printed_page": 1,
+      "pdf_page": 10,
+      "source_ref": "HW: Homework 4, №1, печ. с. 1 (PDF 10)",
+      "statement": "Let X be a r.v. whose possible values are 0, 1, 2, …, with CDF F. In some countries, rather than using a CDF, the convention is to use the function G defined by G(x) = P(X < x) to specify a distribution. Find a way to convert from F to G, i.e., if F is a known function show how to obtain G(x) for all real x.",
+      "parts": [],
+      "answer": "G(x)=F(⌈x⌉−1) for all real x; equivalently G(x)=F(x−).",
+      "answer_ref": "HH: Homework 4 Solutions, №1, печ. с. 1 (PDF 12)",
+      "solution": "Since X is a nonnegative integer, X<x iff X≤⌈x⌉−1. Hence G(x)=F(⌈x⌉−1). Equivalently, G(x)=F(x)−P(X=x), and when x is an integer ≥0 this is F(x−1/2), while at any other x it is F(x). More generally G(x)=lim_{t↑x}F(t).",
+      "solution_ref": "HH: Homework 4 Solutions, №1, печ. с. 1 (PDF 12)",
+      "solution_status": "verified_against_author",
+      "solution_origin": "verified",
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Строгая граница и скачок CDF",
+          "solution": "Since X is a nonnegative integer, X<x iff X≤⌈x⌉−1. Hence G(x)=F(⌈x⌉−1). Equivalently, G(x)=F(x)−P(X=x), and when x is an integer ≥0 this is F(x−1/2), while at any other x it is F(x). More generally G(x)=lim_{t↑x}F(t).",
+          "origin": "adapted",
+          "checks": [
+            "Сопоставлены номер, условие и результат с решением в соответствующем блоке Stat 110."
+          ],
+          "source_ref": "HH: Homework 4 Solutions, №1, печ. с. 1 (PDF 12)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "skill.prob.rv.discrete_distribution.convert_mass_and_cdf",
+            "skill.prob.rv.random_variable.describe_preimage_event"
+          ]
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Достаточно преобразовать строгое неравенство для целочисленной величины и учесть скачок.",
+      "skill_ids": [
+        "skill.prob.rv.discrete_distribution.convert_mass_and_cdf",
+        "skill.prob.rv.random_variable.describe_preimage_event"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.probability"
+      ],
+      "topics": [
+        "topic.prob.rv"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.stat110.2011.hw04.ex02",
+      "section": "Homework 4",
+      "section_title": "Homework 4",
+      "number": "2",
+      "printed_page": 1,
+      "pdf_page": 10,
+      "source_ref": "HW: Homework 4, №2, печ. с. 1 (PDF 10)",
+      "statement": "There are n eggs, each of which hatches a chick with probability p (independently). Each of these chicks survives with probability r, independently. What is the distribution of the number of chicks that hatch? What is the distribution of the number of chicks that survive? (Give the PMFs; also give the names of the distributions and their parameters, if they are distributions we have seen in class.)",
+      "parts": [],
+      "answer": "H~Bin(n,p), S~Bin(n,pr); P(H=k)=C(n,k)p^k(1−p)^(n−k), P(S=k)=C(n,k)(pr)^k(1−pr)^(n−k), 0≤k≤n.",
+      "answer_ref": "HH: Homework 4 Solutions, №2, печ. с. 1 (PDF 12)",
+      "solution": "For each egg, define success for H to be hatching. These n independent trials have success probability p, so H~Bin(n,p). For S define success to be hatching and surviving, with probability pr; these events are independent across eggs, so S~Bin(n,pr). Their PMFs are C(n,k)p^k(1−p)^(n−k) and C(n,k)(pr)^k(1−pr)^(n−k) for k=0,…,n and zero otherwise.",
+      "solution_ref": "HH: Homework 4 Solutions, №2, печ. с. 1 (PDF 12)",
+      "solution_status": "verified_against_author",
+      "solution_origin": "verified",
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Два определения успеха",
+          "solution": "For each egg, define success for H to be hatching. These n independent trials have success probability p, so H~Bin(n,p). For S define success to be hatching and surviving, with probability pr; these events are independent across eggs, so S~Bin(n,pr). Their PMFs are C(n,k)p^k(1−p)^(n−k) and C(n,k)(pr)^k(1−pr)^(n−k) for k=0,…,n and zero otherwise.",
+          "origin": "adapted",
+          "checks": [
+            "Сопоставлены номер, условие и результат с решением в соответствующем блоке Stat 110."
+          ],
+          "source_ref": "HH: Homework 4 Solutions, №2, печ. с. 1 (PDF 12)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "skill.prob.bernoulli.trial_model.identify_success_event",
+            "skill.prob.conditional.multiplication_rule.compute_joint_from_conditionals",
+            "skill.prob.bernoulli.trial_model.verify_trial_independence",
+            "skill.prob.binomial.success_count_probabilities.compute_binomial_mass"
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Смешивание условных биномиальных законов",
+          "solution": "H~Bin(n,p) and S|H=h~Bin(h,r). For 0≤k≤n, sum over h≥k: P(S=k)=Σ_{h=k}^n C(n,h)p^h(1−p)^(n−h) C(h,k)r^k(1−r)^(h−k). Using C(n,h)C(h,k)=C(n,k)C(n−k,h−k), this equals C(n,k)(pr)^k Σ_{j=0}^{n−k} C(n−k,j)[p(1−r)]^j(1−p)^(n−k−j)=C(n,k)(pr)^k(1−pr)^(n−k).",
+          "origin": "generated",
+          "checks": [
+            "Биномиальная теорема проверяет суммирование; при r=1 получается исходный закон H, при r=0 S=0."
+          ],
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "skill.prob.total.marginalization.compute_total_probability",
+            "skill.prob.binomial.success_count_probabilities.compute_binomial_mass"
+          ]
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Нужно переопределить успех как совместное событие вылупления и выживания, сохранив независимость.",
+      "skill_ids": [
+        "skill.prob.bernoulli.trial_model.identify_success_event",
+        "skill.prob.conditional.multiplication_rule.compute_joint_from_conditionals",
+        "skill.prob.bernoulli.trial_model.verify_trial_independence",
+        "skill.prob.binomial.success_count_probabilities.compute_binomial_mass",
+        "skill.prob.total.marginalization.compute_total_probability"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.probability"
+      ],
+      "topics": [
+        "topic.prob.bernoulli",
+        "topic.prob.conditional",
+        "topic.prob.binomial",
+        "topic.prob.total"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.stat110.2011.hw04.ex03",
+      "section": "Homework 4",
+      "section_title": "Homework 4",
+      "number": "3",
+      "printed_page": 1,
+      "pdf_page": 10,
+      "source_ref": "HW: Homework 4, №3, печ. с. 1 (PDF 10)",
+      "statement": "A couple decides to keep having children until they have at least one boy and at least one girl, and then stop. Assume they never have twins, that the “trials” are independent with probability 1/2 of a boy, and that they are fertile enough to keep producing children indefinitely. What is the expected number of children?",
+      "parts": [],
+      "answer": "3 children.",
+      "answer_ref": "HH: Homework 4 Solutions, №3, печ. с. 2 (PDF 13)",
+      "solution": "After the first child, wait until a child of the opposite sex is born. On each subsequent trial that event has probability 1/2 independently, so the remaining count including the final success has FS(1/2) law and mean 2. Including the first child gives 1+2=3.",
+      "solution_ref": "HH: Homework 4 Solutions, №3, печ. с. 2 (PDF 13)",
+      "solution_status": "verified_against_author",
+      "solution_origin": "verified",
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Первый успех после первенца",
+          "solution": "After the first child, wait until a child of the opposite sex is born. On each subsequent trial that event has probability 1/2 independently, so the remaining count including the final success has FS(1/2) law and mean 2. Including the first child gives 1+2=3.",
+          "origin": "adapted",
+          "checks": [
+            "Сопоставлены номер, условие и результат с решением в соответствующем блоке Stat 110."
+          ],
+          "source_ref": "HH: Homework 4 Solutions, №3, печ. с. 2 (PDF 13)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "skill.prob.geometric_dist.waiting_for_success.choose_waiting_convention",
+            "skill.prob.geometric_dist.waiting_for_success.compute_waiting_moments",
+            "skill.prob.expectation.interpretation.apply_linearity"
+          ]
+        },
+        {
+          "solution_id": "S02",
+          "method": "Хвостовая сумма",
+          "solution": "Let N be the total number of children. P(N>0)=1 and for n≥1, N>n iff all first n children have the same sex; this has probability 2(1/2)^n. Then E[N]=1+Σ_{n≥1}2(1/2)^n=3.",
+          "origin": "generated",
+          "checks": [
+            "Хвост для n=1 равен 1, для n=2 равен 1/2; сумма геометрического ряда равна 2."
+          ],
+          "source_ref": null,
+          "status": "independently_solved",
+          "skill_ids": [
+            "skill.prob.expectation.thinking.tail_sum",
+            "skill.prob.independence.independence_check.use_independent_event_product",
+            "skill.prob.geometric_dist.waiting_for_success.sum_geometric_event_probabilities"
+          ]
+        }
+      ],
+      "difficulty": 2,
+      "difficulty_basis": "Нужно распознать момент начала геометрического ожидания и правильный отсчёт.",
+      "skill_ids": [
+        "skill.prob.geometric_dist.waiting_for_success.choose_waiting_convention",
+        "skill.prob.geometric_dist.waiting_for_success.compute_waiting_moments",
+        "skill.prob.expectation.interpretation.apply_linearity",
+        "skill.prob.expectation.thinking.tail_sum",
+        "skill.prob.independence.independence_check.use_independent_event_product",
+        "skill.prob.geometric_dist.waiting_for_success.sum_geometric_event_probabilities"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.probability"
+      ],
+      "topics": [
+        "topic.prob.geometric_dist",
+        "topic.prob.expectation",
+        "topic.prob.independence"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.stat110.2011.hw04.ex04",
+      "section": "Homework 4",
+      "section_title": "Homework 4",
+      "number": "4",
+      "printed_page": 1,
+      "pdf_page": 10,
+      "source_ref": "HW: Homework 4, №4, печ. с. 1 (PDF 10)",
+      "statement": "Randomly, k distinguishable balls are placed into n distinguishable boxes, with all possibilities equally likely. Find the expected number of empty boxes.",
+      "parts": [],
+      "answer": "n(1−1/n)^k.",
+      "answer_ref": "HH: Homework 4 Solutions, №4, печ. с. 2 (PDF 13)",
+      "solution": "Define I_j=1 if box j is empty and 0 otherwise. Every ball independently avoids that box with probability 1−1/n, so E[I_j]=P(I_j=1)=(1−1/n)^k. The number of empty boxes is Σ_{j=1}^n I_j. Linearity gives n(1−1/n)^k (for k=0 it equals n).",
+      "solution_ref": "HH: Homework 4 Solutions, №4, печ. с. 2 (PDF 13)",
+      "solution_status": "verified_against_author",
+      "solution_origin": "verified",
+      "solutions": [
+        {
+          "solution_id": "S01",
+          "method": "Индикаторы пустых коробок",
+          "solution": "Define I_j=1 if box j is empty and 0 otherwise. Every ball independently avoids that box with probability 1−1/n, so E[I_j]=P(I_j=1)=(1−1/n)^k. The number of empty boxes is Σ_{j=1}^n I_j. Linearity gives n(1−1/n)^k (for k=0 it equals n).",
+          "origin": "adapted",
+          "checks": [
+            "Сопоставлены номер, условие и результат с решением в соответствующем блоке Stat 110."
+          ],
+          "source_ref": "HH: Homework 4 Solutions, №4, печ. с. 2 (PDF 13)",
+          "status": "verified_against_author",
+          "skill_ids": [
+            "skill.prob.expectation.interpretation.use_indicator_expectation",
+            "skill.prob.expectation.interpretation.apply_linearity",
+            "skill.prob.independence.independence_check.use_independent_event_product"
+          ]
+        }
+      ],
+      "difficulty": 1,
+      "difficulty_basis": "Прямая типовая задача на индикаторы пустых ячеек после примеров главы.",
+      "skill_ids": [
+        "skill.prob.expectation.interpretation.use_indicator_expectation",
+        "skill.prob.expectation.interpretation.apply_linearity",
+        "skill.prob.independence.independence_check.use_independent_event_product"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.probability"
+      ],
+      "topics": [
+        "topic.prob.expectation",
+        "topic.prob.independence"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.stat110.2011.hw04.ex05",
+      "section": "Homework 4",
+      "section_title": "Homework 4",
+      "number": "5",
+      "printed_page": 1,
+      "pdf_page": 10,
+      "source_ref": "HW: Homework 4, №5, печ. с. 1–2 (PDF 10–11)",
+      "statement": "A scientist wishes to study whether men or women are more likely to have a certain disease, or whether they are equally likely. A random sample of m women and n men is gathered, and each person is tested for the disease (assume for this problem that the test is completely accurate). The numbers of women and men in the sample who have the disease are X and Y respectively, with X ~ Bin(m,p₁) and Y ~ Bin(n,p₂). Here p₁ and p₂ are unknown, and we are interested in testing the “null hypothesis” p₁ = p₂.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Consider a 2 by 2 table listing with rows corresponding to disease status and columns corresponding to gender, with each entry the count of how many people have that disease status and gender (so m + n is the sum of all 4 entries). Suppose that it is observed that X + Y = r.\nThe Fisher exact test is based on conditioning on both the row and column sums, so m, n, r are all treated as fixed, and then seeing if the observed value of X is “extreme” compared to this conditional distribution. Assuming the null hypothesis, use Bayes’ Rule to find the conditional PMF of X given X + Y = r. Is this a distribution we have studied in class? If so, say which (and give its parameters).",
+          "answer": "Hypergeometric(m,n,r): P(X=x|X+Y=r)=C(m,x)C(n,r−x)/C(m+n,r), max(0,r−n)≤x≤min(m,r).",
+          "answer_ref": "HH: Homework 4 Solutions, №5(a), печ. с. 3 (PDF 14)",
+          "solution": "Under the null p₁=p₂=p, use independent binomials X~Bin(m,p) and Y~Bin(n,p), so X+Y~Bin(m+n,p). The table has diseased row (x,r−x,r) and non-diseased row (m−x,n−r+x,m+n−r); column totals m,n,m+n. For a feasible x and P(X+Y=r)>0, Bayes gives P(X=x|X+Y=r)=P(X=x)P(Y=r−x)/P(X+Y=r). Substituting binomial PMFs cancels p^r(1−p)^(m+n−r), leaving C(m,x)C(n,r−x)/C(m+n,r). The support is max(0,r−n)≤x≤min(m,r), and the law is Hypergeometric(m,n,r). At p=0 or 1 only r=0 or m+n, respectively, has positive probability; the corresponding law is degenerate.",
+          "solution_ref": "HH: Homework 4 Solutions, №5(a), печ. с. 3 (PDF 14)",
+          "solution_status": "verified_against_author",
+          "solution_origin": "verified",
+          "solutions": [
+            {
+              "solution_id": "S01",
+              "method": "Условная PMF по Байесу",
+              "solution": "Under the null p₁=p₂=p, use independent binomials X~Bin(m,p) and Y~Bin(n,p), so X+Y~Bin(m+n,p). The table has diseased row (x,r−x,r) and non-diseased row (m−x,n−r+x,m+n−r); column totals m,n,m+n. For a feasible x and P(X+Y=r)>0, Bayes gives P(X=x|X+Y=r)=P(X=x)P(Y=r−x)/P(X+Y=r). Substituting binomial PMFs cancels p^r(1−p)^(m+n−r), leaving C(m,x)C(n,r−x)/C(m+n,r). The support is max(0,r−n)≤x≤min(m,r), and the law is Hypergeometric(m,n,r). At p=0 or 1 only r=0 or m+n, respectively, has positive probability; the corresponding law is degenerate.",
+              "origin": "adapted",
+              "checks": [
+                "Сопоставлены номер, условие и результат с решением в соответствующем блоке Stat 110."
+              ],
+              "source_ref": "HH: Homework 4 Solutions, №5(a), печ. с. 3 (PDF 14)",
+              "status": "verified_against_author",
+              "skill_ids": [
+                "skill.prob.conditional.conditional_space.compute_conditional_probability",
+                "skill.prob.conditional.conditional_space.check_positive_condition",
+                "skill.prob.binomial.success_count_probabilities.compute_binomial_mass",
+                "skill.prob.additional_distributions.thinking.hypergeometric"
+              ]
+            }
+          ],
+          "difficulty": 2,
+          "difficulty_basis": "Необходимо составить условное распределение, сократить неизвестный параметр p и распознать гипергеометрический закон.",
+          "skill_ids": [
+            "skill.prob.conditional.conditional_space.compute_conditional_probability",
+            "skill.prob.conditional.conditional_space.check_positive_condition",
+            "skill.prob.binomial.success_count_probabilities.compute_binomial_mass",
+            "skill.prob.additional_distributions.thinking.hypergeometric"
+          ],
+          "dependencies": []
+        },
+        {
+          "part_id": "b",
+          "statement": "Give an intuitive explanation for the distribution of (a), explaining how this problem relates to other problems we’ve seen, and why p₁ disappears (magically?) in the distribution found in (a).",
+          "answer": "Conditional on r diseases, each r-person subset is equally likely; sampling without replacement gives the hypergeometric law, independent of p.",
+          "answer_ref": "HH: Homework 4 Solutions, №5(b), печ. с. 3–4 (PDF 14–15)",
+          "solution": "Every specific set of r diseased people has the same probability p^r(1−p)^(m+n−r) under the independent common-p null model. Given the count r, all C(m+n,r) sets are equally likely. Count r-person subsets containing x women: C(m,x)C(n,r−x), analogously to sampling r elk without replacement from m tagged and n untagged elk. The common probability cancels on conditioning, so no p remains.",
+          "solution_ref": "HH: Homework 4 Solutions, №5(b), печ. с. 3–4 (PDF 14–15)",
+          "solution_status": "verified_against_author",
+          "solution_origin": "verified",
+          "solutions": [
+            {
+              "solution_id": "S01",
+              "method": "Равномерная условная выборка",
+              "solution": "Every specific set of r diseased people has the same probability p^r(1−p)^(m+n−r) under the independent common-p null model. Given the count r, all C(m+n,r) sets are equally likely. Count r-person subsets containing x women: C(m,x)C(n,r−x), analogously to sampling r elk without replacement from m tagged and n untagged elk. The common probability cancels on conditioning, so no p remains.",
+              "origin": "adapted",
+              "checks": [
+                "Сопоставлены номер, условие и результат с решением в соответствующем блоке Stat 110."
+              ],
+              "source_ref": "HH: Homework 4 Solutions, №5(b), печ. с. 3–4 (PDF 14–15)",
+              "status": "verified_against_author",
+              "skill_ids": [
+                "skill.prob.additional_distributions.thinking.hypergeometric",
+                "skill.prob.conditional.conditional_space.restrict_sample_space",
+                "skill.prob.count.equiprobable_model.justify_equiprobability",
+                "skill.prob.count.equiprobable_model.count_probability_ratio"
+              ]
+            }
+          ],
+          "difficulty": 2,
+          "difficulty_basis": "Нужно перенести историю выборки без возвращения на условную совокупность и объяснить исчезновение параметра.",
+          "skill_ids": [
+            "skill.prob.additional_distributions.thinking.hypergeometric",
+            "skill.prob.conditional.conditional_space.restrict_sample_space",
+            "skill.prob.count.equiprobable_model.justify_equiprobability",
+            "skill.prob.count.equiprobable_model.count_probability_ratio"
+          ],
+          "dependencies": [
+            "a"
+          ]
+        }
+      ],
+      "answer": null,
+      "answer_ref": null,
+      "solution": null,
+      "solution_ref": null,
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [],
+      "difficulty": 2,
+      "difficulty_basis": "Максимум сложности обязательных пунктов; отдельного препятствия при объединении нет.",
+      "skill_ids": [
+        "skill.prob.conditional.conditional_space.compute_conditional_probability",
+        "skill.prob.conditional.conditional_space.check_positive_condition",
+        "skill.prob.binomial.success_count_probabilities.compute_binomial_mass",
+        "skill.prob.additional_distributions.thinking.hypergeometric",
+        "skill.prob.conditional.conditional_space.restrict_sample_space",
+        "skill.prob.count.equiprobable_model.justify_equiprobability",
+        "skill.prob.count.equiprobable_model.count_probability_ratio"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.probability"
+      ],
+      "topics": [
+        "topic.prob.conditional",
+        "topic.prob.binomial",
+        "topic.prob.additional_distributions",
+        "topic.prob.count"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.stat110.2011.hw04.ex06",
+      "section": "Homework 4",
+      "section_title": "Homework 4",
+      "number": "6",
+      "printed_page": 2,
+      "pdf_page": 11,
+      "source_ref": "HW: Homework 4, №6, печ. с. 2 (PDF 11)",
+      "statement": "Consider the following algorithm for sorting a list of n distinct numbers into increasing order. Initially they are in a random order, with all orders equally likely. The algorithm compares the numbers in positions 1 and 2, and swaps them if needed, then it compares the new numbers in positions 2 and 3, and swaps them if needed, etc., until it has gone through the whole list. Call this one “sweep” through the list. After the first sweep, the largest number is at the end, so the second sweep (if needed) only needs to work with the first n − 1 positions. Similarly, the third sweep (if needed) only needs to work with the first n − 2 positions, etc. Sweeps are performed until n − 1 sweeps have been completed or there is a swapless sweep.\nFor example, if the initial list is 53241 (omitting commas), then the following 4 sweeps are performed to sort the list, with a total of 10 comparisons:\n53241 → 35241 → 32541 → 32451 → 32415.\n32415 → 23415 → 23415 → 23145.\n23145 → 23145 → 21345.\n21345 → 12345.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "An inversion is a pair of numbers that are out of order (e.g., 12345 has no inversions, while 53241 has 8 inversions). Find the expected number of inversions in the original list.",
+          "answer": "E[V]=(1/2) C(n,2)=n(n−1)/4.",
+          "answer_ref": "HH: Homework 4 Solutions, №6(a), печ. с. 4 (PDF 15)",
+          "solution": "For each unordered pair of values let I=1 if the larger comes first. The pair is equally likely to be in either relative order, so E[I]=1/2. The inversion count V is the sum of C(n,2) such indicators. Thus E[V]=C(n,2)/2.",
+          "solution_ref": "HH: Homework 4 Solutions, №6(a), печ. с. 4 (PDF 15)",
+          "solution_status": "verified_against_author",
+          "solution_origin": "verified",
+          "solutions": [
+            {
+              "solution_id": "S01",
+              "method": "Индикаторы инверсий",
+              "solution": "For each unordered pair of values let I=1 if the larger comes first. The pair is equally likely to be in either relative order, so E[I]=1/2. The inversion count V is the sum of C(n,2) such indicators. Thus E[V]=C(n,2)/2.",
+              "origin": "adapted",
+              "checks": [
+                "Сопоставлены номер, условие и результат с решением в соответствующем блоке Stat 110."
+              ],
+              "source_ref": "HH: Homework 4 Solutions, №6(a), печ. с. 4 (PDF 15)",
+              "status": "verified_against_author",
+              "skill_ids": [
+                "skill.prob.space.experiment_model.probability_preserving_symmetry",
+                "skill.prob.expectation.interpretation.use_indicator_expectation",
+                "skill.prob.expectation.interpretation.apply_linearity"
+              ]
+            }
+          ],
+          "difficulty": 2,
+          "difficulty_basis": "Нужно выбрать индикатор на пару и обосновать симметрию порядка.",
+          "skill_ids": [
+            "skill.prob.space.experiment_model.probability_preserving_symmetry",
+            "skill.prob.expectation.interpretation.use_indicator_expectation",
+            "skill.prob.expectation.interpretation.apply_linearity"
+          ],
+          "dependencies": []
+        },
+        {
+          "part_id": "b",
+          "statement": "Show that the expected number of comparisons is between (1/2) C(n,2) and C(n,2).\nHint for (b): for one bound, think about how many comparisons are made if n − 1 sweeps are done; for the other bound, use Part (a).",
+          "answer": "C(n,2)/2 ≤ E[X] ≤ C(n,2).",
+          "answer_ref": "HH: Homework 4 Solutions, №6(b), печ. с. 5 (PDF 16)",
+          "solution": "Let X be the number of comparisons and V the initial inversion count. Each adjacent swap of an inverted pair removes exactly one inversion and changes no other pair’s relative order; sorting requires V swaps. At most one swap occurs per comparison, so X≥V. For at most n−1 sweeps, X≤(n−1)+(n−2)+…+1=C(n,2). Taking expectations and using (a) gives C(n,2)/2≤E[X]≤C(n,2).",
+          "solution_ref": "HH: Homework 4 Solutions, №6(b), печ. с. 5 (PDF 16)",
+          "solution_status": "verified_against_author",
+          "solution_origin": "verified",
+          "solutions": [
+            {
+              "solution_id": "S01",
+              "method": "Поточечные оценки числа сравнений",
+              "solution": "Let X be the number of comparisons and V the initial inversion count. Each adjacent swap of an inverted pair removes exactly one inversion and changes no other pair’s relative order; sorting requires V swaps. At most one swap occurs per comparison, so X≥V. For at most n−1 sweeps, X≤(n−1)+(n−2)+…+1=C(n,2). Taking expectations and using (a) gives C(n,2)/2≤E[X]≤C(n,2).",
+              "origin": "adapted",
+              "checks": [
+                "Сопоставлены номер, условие и результат с решением в соответствующем блоке Stat 110."
+              ],
+              "source_ref": "HH: Homework 4 Solutions, №6(b), печ. с. 5 (PDF 16)",
+              "status": "verified_against_author",
+              "skill_ids": [
+                "skill.prob.expectation.thinking.monotonicity",
+                "skill.prob.expectation.interpretation.apply_linearity"
+              ]
+            }
+          ],
+          "difficulty": 2,
+          "difficulty_basis": "Подсказка указывает обе границы; нужно обосновать связь инверсии с соседним обменом и перейти к ожиданию.",
+          "skill_ids": [
+            "skill.prob.expectation.thinking.monotonicity",
+            "skill.prob.expectation.interpretation.apply_linearity"
+          ],
+          "dependencies": [
+            "a"
+          ]
+        }
+      ],
+      "answer": null,
+      "answer_ref": null,
+      "solution": null,
+      "solution_ref": null,
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [],
+      "difficulty": 2,
+      "difficulty_basis": "Максимум сложности обязательных пунктов; отдельного препятствия при объединении нет.",
+      "skill_ids": [
+        "skill.prob.space.experiment_model.probability_preserving_symmetry",
+        "skill.prob.expectation.interpretation.use_indicator_expectation",
+        "skill.prob.expectation.interpretation.apply_linearity",
+        "skill.prob.expectation.thinking.monotonicity"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.probability"
+      ],
+      "topics": [
+        "topic.prob.space",
+        "topic.prob.expectation"
+      ]
+    },
+    {
+      "exercise_id": "blitzstein.stat110.2011.hw04.ex07",
+      "section": "Homework 4",
+      "section_title": "Homework 4",
+      "number": "7",
+      "printed_page": 2,
+      "pdf_page": 11,
+      "source_ref": "HW: Homework 4, №7, печ. с. 2 (PDF 11)",
+      "statement": "Athletes compete one at a time at the high jump. Let X_j be how high the jth jumper jumped, with X₁, X₂, … i.i.d. with a continuous distribution. We say that the jth jumper set a record if X_j is greater than all of X_{j−1}, …, X₁.",
+      "parts": [
+        {
+          "part_id": "a",
+          "statement": "Is the event “the 110th jumper sets a record” independent of the event “the 111th jumper sets a record”? Justify your answer by finding the relevant probabilities in the definition of independence and with an intuitive explanation.",
+          "answer": "Yes: P(A)=1/110; P(B)=1/111; P(A∩B)=1/(110·111).",
+          "answer_ref": "HH: Homework 4 Solutions, №7(a), печ. с. 5 (PDF 16)",
+          "solution": "The continuous i.i.d. jumps have no ties and all relative orders of the first j jumps are equally likely, hence the j-th record has probability 1/j. For records at 110 and 111, the top jump of the first 111 must be at 111 and the second highest at 110. There are 109! such rankings out of 111!, so the joint probability is 109!/111!=1/(110·111), equal to the product. Intuitively, knowing the 111th jump is the overall maximum does not change the internal ordering of the first 110.",
+          "solution_ref": "HH: Homework 4 Solutions, №7(a), печ. с. 5 (PDF 16)",
+          "solution_status": "verified_against_author",
+          "solution_origin": "verified",
+          "solutions": [
+            {
+              "solution_id": "S01",
+              "method": "Подсчёт равновозможных рангов",
+              "solution": "The continuous i.i.d. jumps have no ties and all relative orders of the first j jumps are equally likely, hence the j-th record has probability 1/j. For records at 110 and 111, the top jump of the first 111 must be at 111 and the second highest at 110. There are 109! such rankings out of 111!, so the joint probability is 109!/111!=1/(110·111), equal to the product. Intuitively, knowing the 111th jump is the overall maximum does not change the internal ordering of the first 110.",
+              "origin": "adapted",
+              "checks": [
+                "Сопоставлены номер, условие и результат с решением в соответствующем блоке Stat 110."
+              ],
+              "source_ref": "HH: Homework 4 Solutions, №7(a), печ. с. 5 (PDF 16)",
+              "status": "verified_against_author",
+              "skill_ids": [
+                "skill.prob.space.experiment_model.probability_preserving_symmetry",
+                "skill.prob.count.equiprobable_model.count_probability_ratio",
+                "skill.prob.independence.independence_check.check_product_equality"
+              ]
+            },
+            {
+              "solution_id": "S02",
+              "method": "Условная симметрия",
+              "solution": "Condition on the event B that jumper 111 is best among the first 111. The first 110 rankings remain uniformly ordered by symmetry, so P(A|B)=1/110=P(A); B has probability 1/111>0. Therefore A and B are independent.",
+              "origin": "generated",
+              "checks": [
+                "При условии B остаются ровно 110! равновозможных внутренних порядков; из них 109! дают A."
+              ],
+              "source_ref": null,
+              "status": "independently_solved",
+              "skill_ids": [
+                "skill.prob.conditional.conditional_space.restrict_sample_space",
+                "skill.prob.space.experiment_model.probability_preserving_symmetry",
+                "skill.prob.independence.independence_check.check_conditional_equivalence"
+              ]
+            }
+          ],
+          "difficulty": 2,
+          "difficulty_basis": "Нужно вычислить совместное событие через ранги либо условную симметрию, а не объявлять независимость без доказательства.",
+          "skill_ids": [
+            "skill.prob.space.experiment_model.probability_preserving_symmetry",
+            "skill.prob.count.equiprobable_model.count_probability_ratio",
+            "skill.prob.independence.independence_check.check_product_equality",
+            "skill.prob.conditional.conditional_space.restrict_sample_space",
+            "skill.prob.independence.independence_check.check_conditional_equivalence"
+          ],
+          "dependencies": []
+        },
+        {
+          "part_id": "b",
+          "statement": "Find the mean number of records among the first n jumpers (as a sum). What happens to the mean as n → ∞?",
+          "answer": "Σ_{j=1}^n 1/j → ∞.",
+          "answer_ref": "HH: Homework 4 Solutions, №7(b), печ. с. 5 (PDF 16)",
+          "solution": "Let I_j indicate a record at jump j. With i.i.d. continuous heights, all first j positions are equally likely to contain their maximum, so E[I_j]=1/j (including I₁=1). The expected record count is E[Σ_{j=1}^n I_j]=Σ_{j=1}^n 1/j. The harmonic series diverges, hence the mean tends to infinity.",
+          "solution_ref": "HH: Homework 4 Solutions, №7(b), печ. с. 5 (PDF 16)",
+          "solution_status": "verified_against_author",
+          "solution_origin": "verified",
+          "solutions": [
+            {
+              "solution_id": "S01",
+              "method": "Индикаторы рекордов",
+              "solution": "Let I_j indicate a record at jump j. With i.i.d. continuous heights, all first j positions are equally likely to contain their maximum, so E[I_j]=1/j (including I₁=1). The expected record count is E[Σ_{j=1}^n I_j]=Σ_{j=1}^n 1/j. The harmonic series diverges, hence the mean tends to infinity.",
+              "origin": "adapted",
+              "checks": [
+                "Сопоставлены номер, условие и результат с решением в соответствующем блоке Stat 110."
+              ],
+              "source_ref": "HH: Homework 4 Solutions, №7(b), печ. с. 5 (PDF 16)",
+              "status": "verified_against_author",
+              "skill_ids": [
+                "skill.prob.space.experiment_model.probability_preserving_symmetry",
+                "skill.prob.expectation.interpretation.use_indicator_expectation",
+                "skill.prob.expectation.interpretation.apply_linearity"
+              ]
+            }
+          ],
+          "difficulty": 1,
+          "difficulty_basis": "После симметрии для одного рекорда остаётся непосредственная линейность и известный гармонический ряд.",
+          "skill_ids": [
+            "skill.prob.space.experiment_model.probability_preserving_symmetry",
+            "skill.prob.expectation.interpretation.use_indicator_expectation",
+            "skill.prob.expectation.interpretation.apply_linearity"
+          ],
+          "dependencies": []
+        }
+      ],
+      "answer": null,
+      "answer_ref": null,
+      "solution": null,
+      "solution_ref": null,
+      "solution_origin": "verified",
+      "solution_status": "verified_against_author",
+      "solutions": [],
+      "difficulty": 2,
+      "difficulty_basis": "Максимум сложности обязательных пунктов; отдельного препятствия при объединении нет.",
+      "skill_ids": [
+        "skill.prob.space.experiment_model.probability_preserving_symmetry",
+        "skill.prob.count.equiprobable_model.count_probability_ratio",
+        "skill.prob.independence.independence_check.check_product_equality",
+        "skill.prob.conditional.conditional_space.restrict_sample_space",
+        "skill.prob.independence.independence_check.check_conditional_equivalence",
+        "skill.prob.expectation.interpretation.use_indicator_expectation",
+        "skill.prob.expectation.interpretation.apply_linearity"
+      ],
+      "disciplines": [
+        "mathematics"
+      ],
+      "categories": [
+        "math.probability"
+      ],
+      "topics": [
+        "topic.prob.space",
+        "topic.prob.count",
+        "topic.prob.independence",
+        "topic.prob.conditional",
+        "topic.prob.expectation"
+      ]
+    }
+  ],
+  "index_profile": "method-links-v1",
+  "coverage": {
+    "status": "partial",
+    "blocks": [
+      {
+        "source": "P",
+        "bounds": "§§4.1–4.11, PDF 1–42 = печ. с.137–178",
+        "theory_sections": [
+          "4.1",
+          "4.2",
+          "4.3",
+          "4.4",
+          "4.5",
+          "4.6",
+          "4.7",
+          "4.8",
+          "4.9",
+          "4.10",
+          "4.11"
+        ],
+        "expected_numbers": [],
+        "included": [],
+        "excluded": [
+          {
+            "ref": "§§4.1–4.11",
+            "reason": "Разобранные примеры и выводы формул — теория, не самостоятельные оригиналы."
+          },
+          {
+            "ref": "§4.11, печ. с.177",
+            "reason": "Фраза You can verify… продолжает полностью разобранную симуляцию Matching; самостоятельного нового условия и неизвестного ответа нет."
+          }
+        ],
+        "unavailable": [
+          "Раздел нумерованных упражнений главы после печ. с.178; диапазон и пункты не установлены."
+        ]
+      },
+      {
+        "source": "H",
+        "bounds": "Strategic Practice 4 §1, PDF 1–2",
+        "expected_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "included": [
+          {
+            "number": "1",
+            "parts": []
+          },
+          {
+            "number": "2",
+            "parts": []
+          },
+          {
+            "number": "3",
+            "parts": []
+          },
+          {
+            "number": "4",
+            "parts": []
+          },
+          {
+            "number": "5",
+            "parts": []
+          },
+          {
+            "number": "6",
+            "parts": []
+          }
+        ],
+        "excluded": [],
+        "unavailable": []
+      },
+      {
+        "source": "H",
+        "bounds": "Strategic Practice 4 §2, PDF 2–3",
+        "expected_numbers": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "included": [
+          {
+            "number": "1",
+            "parts": []
+          },
+          {
+            "number": "2",
+            "parts": []
+          },
+          {
+            "number": "3",
+            "parts": []
+          },
+          {
+            "number": "4",
+            "parts": []
+          }
+        ],
+        "excluded": [],
+        "unavailable": []
+      },
+      {
+        "source": "HW",
+        "bounds": "Homework 4, PDF 10–11",
+        "expected_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "included": [
+          {
+            "number": "1",
+            "parts": []
+          },
+          {
+            "number": "2",
+            "parts": []
+          },
+          {
+            "number": "3",
+            "parts": []
+          },
+          {
+            "number": "4",
+            "parts": []
+          },
+          {
+            "number": "5",
+            "parts": [
+              "a",
+              "b"
+            ]
+          },
+          {
+            "number": "6",
+            "parts": [
+              "a",
+              "b"
+            ]
+          },
+          {
+            "number": "7",
+            "parts": [
+              "a",
+              "b"
+            ]
+          }
+        ],
+        "excluded": [],
+        "unavailable": []
+      },
+      {
+        "source": "HS",
+        "bounds": "PDF 4–9",
+        "included": [],
+        "excluded": [
+          "Повтор условий в блоке решений — не новые задачи; сопоставлено 10 решений H."
+        ],
+        "unavailable": []
+      },
+      {
+        "source": "HH",
+        "bounds": "PDF 12–16",
+        "included": [],
+        "excluded": [
+          "Повтор условий в блоке решений — не новые задачи; сопоставлено 7 решений HW (в том числе 6 пунктов)."
+        ],
+        "unavailable": []
+      },
+      {
+        "source": "S",
+        "bounds": "Только Chapter 4, PDF 29–44, печ. с.27–42",
+        "included": [],
+        "excluded": [
+          {
+            "number": "13",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "17",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "18",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "20",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "21",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "22",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "24",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "26",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "29",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "30",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "31",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "32",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "33",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "40",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "44",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "47",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "50",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "52",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "53",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "56",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "59",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "60",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "61",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "62",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "63",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "65",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "68",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "69",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "70",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "71",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "72",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "75",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "76",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "77",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "78",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          },
+          {
+            "number": "79",
+            "reason": "Не найден оригинал с этим номером в предоставленном P; разрешено использовать только как ключ P."
+          }
+        ],
+        "unavailable": [
+          "Оригиналы упражнений P с совпадающими номерами."
+        ]
+      }
+    ],
+    "theory": "§4.1–4.11 (вся доступная теория)",
+    "exercises": "17 из 17 доступных заданий H/HW; 6 явно обозначенных пунктов, 20 единиц решения; нумерованные задачи P отсутствуют",
+    "checks_done": [
+      "Составлена и сохранена до решений независимая ведомость по PDF 1–3 и 10–11; совпали 17 номеров в трёх блоках и все 6 явно обозначенных пунктов, без дублей.",
+      "Проверена структурная схема Learning System, включая корневые объекты, уникальность локаторов и ID, типы сложности, ссылки на навыки, зависимости пунктов и совместимость основного метода с legacy-полями.",
+      "Фактически вызван lessons/kc_bank_discovery.py::read_chapter_index из репозитория olegkozik/learning-system: подставлены байты локального файла на границе _read; остальной код загрузчика не изменён. Проверка пройдена. solution_eligible допускает все 17 включённых задач.",
+      "Сопоставление навыков выполнено по снимку KC e9fa9e79afc14657c3c469381680b17976f84711; совпавшие поля id/title/criterion/discipline/category/topic проверены против записей снимка. Предложенные ID проверены на отсутствие коллизий со всеми ID снимка; смысловые совпадения просмотрены поиском по названиям и критериям.",
+      "KC: фактически вызвана функция tools/check_book.py::check из снимка KC с независимой ведомостью и категориями снимка; на временной проекции sources объект→массив проверка прошла: 17 задач, 6 пунктов. 3 составные задачи отмечены старой проверкой как review из-за намеренно пустых ответов/решений родителя (поля хранятся в пунктах по INDEX_SCHEMA).",
+      "Проверены ID относительно доступного предыдущего индекса Blitzstein chapter_01; пересечений нет.",
+      "Отдельные проверки вычислений: конечные геометрические суммы и телескопический PMF; биномиальная смесь при n≤7; полное перечисление перестановок при n≤6 для инверсий, bubble sort и независимости соседних рекордов; циклический сдвиг трёх исходов. Авторские решения не перепроверялись полностью независимо.",
+      "Актуализированы ссылки на навыки по снимку KC a2b1ab1f233a5a6afa2de696ef0c7e21bda800f0; принятые кандидаты переведены в matched, составной критерий сдвига и масштаба сопоставлен с тремя существующими навыками."
+    ],
+    "checks_unavailable": [
+      "Полная проверка реестра KC: полное дерево и файлы отчётов отсутствуют.",
+      "Общее число упражнений P и номерное сопоставление авторских решений S: в P отсутствуют страницы упражнений.",
+      "Дословная сверка всего текста решений не заявляется: решения адаптированы."
+    ],
+    "kc_projection_result": {
+      "exercises": 17,
+      "parts": 6,
+      "review": [
+        "blitzstein.stat110.2011.hw04.ex05",
+        "blitzstein.stat110.2011.hw04.ex06",
+        "blitzstein.stat110.2011.hw04.ex07"
+      ]
+    }
+  },
+  "limitations": [
+    "P (Chapter4.pdf, PDF 1–42, печ. с. 137–178): доступны §§4.1–4.11, но отсутствует следующий раздел упражнений главы. Общее число и номера задач учебника не установлены; нельзя подтвердить полный охват главы.",
+    "S (PDF 29–44, печ. с. 27–42): в главе 4 найдены выбранные авторские решения № 13, 17, 18, 20, 21, 22, 24, 26, 29, 30, 31, 32, 33, 40, 44, 47, 50, 52, 53, 56, 59, 60, 61, 62, 63, 65, 68, 69, 70, 71, 72, 75, 76, 77, 78, 79. Пользователь разрешил использовать их только как решения задач P с совпадающими номерами. В P нет соответствующих оригиналов, поэтому эти записи не добавлены как самостоятельные задачи и не переиспользованы как решения H/HW.",
+    "Некоторые условия H/HW содержательно совпадают с задачами S, но независимая нумерация не позволяет использовать S как номерной ключ P. Все включённые решения сверены с HS/HH по собственным блокам и номерам.",
+    "Авторские решения HS/HH представлены как полные англоязычные адаптации с нормализованными математическими символами и явными границами применимости, не дословные цитаты. Альтернативные самостоятельно построенные решения выделены отдельно.",
+    "Издание P указано предположительно (по пагинации и соответствию названиям глав); приложенный фрагмент не содержит титульного листа.",
+    "Для главы 4 в KC на снимке e9fa9e79afc14657c3c469381680b17976f84711 не найдены library/blitzstein/chapter_04/chapter_index.json и exercises.json (GitHub API 404). Новые идентификаторы сформированы в отдельном пространстве имён главы и блоков. Личного справочника навыков в источниках нет.",
+    "Рисунок CDF к SP1 №3 в HS (PDF 5) передан точным текстовым описанием ступенчатого графика; картинка не является частью условия.",
+    "KC check_book проверяет старый корневой тип sources (массив), поэтому отдельная временная проекция применена только для этой проверки; основной индекс сохраняет объект sources.",
+    "Материал §4.9.1 включает определения теории кодирования и доказательство существования кодов. Отдельная область теории информации не представлена в доступной карте; предложенная классификация навыка вероятностного доказательства требует ревью.",
+    "Полная проверка реестра KC и межфайловой уникальности всех индексов недоступна без полного дерева репозитория; уникальность внутри файла и отсутствие пересечения с доступным индексом главы 1 проверяются отдельно."
+  ],
+  "review_queue": [
+    {
+      "ref": "P: после печ. с.178",
+      "reason": "Предоставить страницы раздела Exercises главы 4; затем сопоставить номера с S и дополнять индекс без изменения ID H/HW.",
+      "severity": "needs_caveat",
+      "blocking": false
+    }
+  ]
+}
