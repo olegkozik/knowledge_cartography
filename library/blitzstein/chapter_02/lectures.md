@@ -1,1433 +1,726 @@
-# Harvard STAT 110 · Lecture 01 · Probability and Counting
+# Chapter 02 · Conditional probability · Lectures
 
-Joseph K. Blitzstein · [Harvard recording](https://www.youtube.com/watch?v=KbB0FjPg0mw) · Local duration 00:46:28
+English transcript excerpts from the local SRT files. Timestamps refer to the original recordings. Topic headings and paragraph breaks are editorial.
 
-[Course profile](pedagogical_profile.md)
+## Lecture 4 · Conditional Probability · Conditional probability
 
-English transcription from the local audio. Chalkboard reconstructions follow each speech block. The board text and mathematical clarifications are editorial annotations. The chapter references are to Blitzstein and Hwang, *Introduction to Probability*, [2nd edition](https://probabilitybook.net/).
-
-Speech labels are based on recognizable conversational turns. “Speaker uncertain” marks audience-area speech or a turn whose speaker could not be established. “Unclear in audio” marks apparent recognition problems. Timecodes locate the original audio approximately to the displayed second.
-
-<a id="lec01.block001"></a>
-
-## lec01.block001 · Strategic practice and pattern recognition
-
-**[00:00:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=0s)–00:01:03** · Practice design and mathematical strategy
-
-**Textbook.** Course-specific material.
+**Range:** `00:00:00,499`–`00:49:45,710`  
+**Source:** `004 - Lecture 4： Conditional Probability ｜ Statistics 110.en.srt`
 
 ### Transcript
 
-**[00:00:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=0s) · Blitzstein.** And the reason I call it strategic practice is kind of that they're going to be grouped by theme. Like, these are problems that help you practice this topic. These are problems that help you practice that topic and so on. Which was like, you know, as I said, I'm a chess player and my favorite chess tactics books, they'll start out with like a chapter on pins and then a chapter on forks and chapter on skewers. Or you're just practicing individual chess tactics. And then towards the end, you get the chapters that mix everything together and you don't know whether it's going to be a fork or a pin or a skewer.
+**[00:00:00,499]** SPEAKER: So at the end of last time, we were doing this matching problem, De Montmort. And then I wanted to say a little bit more about that problem, because it was a little rushed at the end of last time. So let's finish talking about that. That was an example of inclusion-exclusion. And then, for the rest of today, I want to introduce independents. We've already been talking informally about independence. When we say things are independent, what does that really mean.
 
-**[00:00:29](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=29s) · Blitzstein.** Well, you know, like on an exam, I'm not going to tell you whether it's a fork or a pin or a skewer. But, you know, by doing a lot of problems, you're going to be improving your pattern recognition skills. So a lot of this course is about pattern recognition, and that just takes practice, right? You have to practice as much as you can, so the more practice problems you do, the better. Right? I'm not trying to torture anyone with a lot of problems, but as I said last time, this is a difficult course.
+**[00:00:29,520]** And then the big main topic for this entire week is conditional probability and conditioning. So that will be the rest of today. First, let me just quickly remind you of this De Montmort problem, a matching problem continued from last time. Because I had to explain it a little too fast last time. And there were a couple more comments about this. This is the most famous example of an inclusion-exclusion.
 
-**[00:00:57](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=57s) · Blitzstein.** And the best way to learn it is just by doing a lot of problems.
+**[00:00:59,149]** If you read the strategic practice, and if you go to section, you'll be seeing lots more examples of inclusion, exclusion. But this is probably the most famous one, and it's a nice one. So I'm not going to write the whole thing again. But I'll just remind you of our notation from last time in case you forgot. It's hard to remember notation over the weekend, so I'll just remind you briefly. We had we have a deck of n cards. The cards are labeled 1 through n. And you're just playing this game, where you're just flipping cards over one by one.
 
-### Chalkboard and formulas
+**[00:01:25,639]** And you say, 1, 2, 3, whatever. And you win, if in fact at some point, the card that you name is the card that appears. That's the game. You want to know what's the probability that you win that game. So I define Aj to be the event that the jth card matches. In other words, the jth card in the deck is labeled with the number j on it. And we were trying to find the probability of the union.
 
-No mathematical diagram in the sampled frames.
+**[00:01:56,220]** And I want to explain this a slightly different way and then make a couple more comments about it. So so what we're interested in is the union. And you can think about how to do this directly, but it's pretty hard. And inclusion-exclusion is the easiest way to do this. So if you remember your inclusion-exclusion, it says that this probability of the union is going to be something that looks like-- first, you're going to add up the individual probabilities.
 
-<a id="lec01.block002"></a>
+**[00:02:27,470]** Then you're going to subtract the probabilities of different intersections. And then you're going to add triple intersections. And you're going to subtract, and add, and keep going like that. So in order to compute what we need for inclusion-exclusion, basically what we need is the probability of A1 intersect A2, intersect blah, blah, blah, intersect Ak. This is a handy trick. This is like really, really simple, and yet students, for some reason, don't like doing this.
 
-## lec01.block002 · How to write up a solution
+**[00:03:00,810]** I highly recommend-- what did I do here? I picked the first k of them for concreteness. Well, what makes this problem doable, without spending weeks on it, is the symmetry of the problem. So I could have written A7, and A9, and whatever subset of k of them I wanted. But for concreteness, I'm just picking the first k. By symmetry, it wouldn't change. We could start introducing some doubt-- if we wanted to be really formal, I could start writing like A sub j sub 1, A sub j sub 2.
 
-**[00:01:03](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=63s)–00:04:43** · Exposition and justification
+**[00:03:34,551]** And you'd get all these double subscripts, and then people start to get confused. But by symmetry, it's the same as just writing this one down. So it really helps to make it concrete. Now, this is just n minus k factorial over n factorial. That's immediate from the naive definition of probability. Because we're assuming that all orders of the deck of cards are equally likely. That's the denominator.
 
-**Textbook.** Course-specific material.
+**[00:04:00,810]** And the numerator, what this says, is that card one is labeled 1, card two is labeled 2, blah, blah, blah. Card k is labeled k. So that means the rest of the n minus k cards could be in any order, but the first k are constrained. So so that's immediate from the naive definition. So that's what we did last time. And then I'm going explain it in a slightly different way now. I just noticed that there are-- how many of these terms are there?
+
+**[00:04:30,400]** Well, if you look back at your inclusion-exclusion, we don't just do this for 1 through k, obviously. We do this for all subsets of size k. So we're going to have n choose k terms that look like this. And n choose k, remember, is n factorial over n minus k factorial k factorial, such terms. And they're all the same by symmetry, so symmetry is the key to this problem, plus inclusion-exclusion.
+
+**[00:05:05,210]** And now that this makes it easier to see than what I wrote last time-- easier to see why it's going to cancel into something very nice. Because we have n minus k factorial over n factorial. We have n factorial over n minus k factorial. It cancels. The only thing that's left is the 1 over k factorial. So now by inclusion-exclusion, it's immediate that the probability of the union equals 1 minus 1 over 2 factorial plus 1 over 3 factorial minus dot dot dot plus negative 1.
+
+**[00:05:39,620]** And then if you look at the last-- the last term of inclusion-exclusion had a negative 1 to the n plus 1. And I think I forgot the plus one last time, because I was writing in a hurry at the end of class. So you may want to fix your notes. There's a plus 1 there. That's the last term. And let's just do a quick sanity check. Does this 1 over n factorial make sense? Well, this 1 over n factorial term is saying, the cards are perfectly ordered 1 through n. This is the case where all of them match.
+
+**[00:06:08,960]** Well, there's only one way that could happen, that the cards are 1 through n. So this term should make sense So that's what we did. And then suppose we wanted the probability-- often the problem is phrased the other way, as what's the probability that there are no matches. So, of course, that's just going to be 1 minus this no match equals. And just for practice, let's write that in set theory notation. Remember from your math review, if you take the complement of a union, it's the intersection of the complements.
+
+**[00:06:47,290]** So the complement of that is the intersection of Aj complement, and that's just 1 minus this. So I'm just going to write 1 minus 1 plus 1 over 2 factorial minus 1 over 3 factorial plus dot, dot, dot plus-- now it's negative 1 to the n, because the signs flip. All right, so this is the exact answer for the probability of no match. Now, this thing looks pretty complicated.
+
+**[00:07:15,200]** So what if we wanted an approximate answer? Then you have to recognize the pattern here. Whenever you see something that looks like factorials in the bottom, that should be making you think of various Taylor series. And the two Taylor series that we need over and over again in this class are the geometric series and the Taylor series for e to the x. So when you see something like this, this should immediately remind you of the Taylor series for e to the x. Of course, we could put a 1 in factorial here and a 0 factorial there without changing anything.
+
+**[00:07:47,860]** That's exactly the Taylor series for e to the x evaluated at x equals minus 1. So this is approximately 1 over e, which is about 0.37. And most people find this result pretty surprising. Because first of all, where did the e come from? It seems like you have a pretty discrete-- e is making you think of logarithms and maybe some calculus continuous stuff. But it just seems like a discrete problem, just like arranging these cards randomly.
+
+**[00:08:20,480]** What does a deck of cards have to do with the number e? The other thing that's surprising about it-- well, actually, I haven't done a survey of this, not formally. It would be interesting to see what people's intuition is if you let n goes to infinity. I'm pretty sure most people who haven't seen this would guess that the probability of no match either goes to zero, or it goes to one. And it depends whether you're a pessimist or an optimist. Because if n is getting very large, you have a billion cards.
+
+**[00:08:54,230]** Now each one of those cards is extremely unlikely to be in its position, but you have so many chances. So who's winning that competition between the fact that it's so unlikely for each one but you have so many of them? Somehow those two competing forces reduce to one over e. And we're going to see the number one over e a lot in this class. Sometimes I like to say that if you have no idea whatsoever on a problem and you had to guess, you should guess 1 over e.
+
+**[00:09:26,420]** You don't have a good chance of getting it right, and you're supposed to justify your answer. But probably 1 over e is going to give you a better chance than anything else. So this is exact. As n goes to infinity, it will converge to 1 over e. But even if n is 10, 10 factorial is over 3 million. It's a huge number. So even if n is 10, I this number is correct to within something like 2 out of 100 million accuracy, something on the order of 10 to the minus eighth.
+
+**[00:09:59,930]** The difference between this and this event is 10, so it converges to 1 over e extremely fast. So that's just an illustration. I like this problem because, well, it's cute, it illustrates 1 over e, it illustrates inclusion-exclusion, it illustrates the symmetry, and those are all things we're going to see a lot of. So that's that problem. So now I say we define independence. And it's very easy to define.
+
+**[00:10:28,020]** It's not so easy to understand fully the definition. So the definition is very, very simple. So we already have some intuition about what does it mean to have independent events. That is one of them gives you no information about the other one, basically. But that definition is too vague to actually verify are these events independent or not.
+
+**[00:10:55,780]** So if we have two events, A and B, we say that they're independent-- we're assuming that we have a sample space and a probability function P that we're working with. So it's within the context of one experiment and one probability, P, that satisfies the axioms we've been talking about. They're independent if-- and the definition is just that the probability of A intersect B equals p of A p of B.
+
+**[00:11:35,090]** So that's pretty intuitive. It just says, what's the probability that both A and B occur? Well, the probability that A occurs times the probability that B occurs. So they have nothing to do with each other. It's independent, so we just multiply. That's the definition. Well, we'll see some equivalent forms of it later. [SIDE CONVERSATION] I want to contrast this with disjoint. Because that's a common mistake, and that's a terrible, disastrous blunder.
+
+**[00:12:06,370]** This is a completely different from disjointness. If I say that A and B are disjoint, that means that if A occurred then B cannot possibly occur. That's opposite to independence. Independence says, if we know that A occurs, it tells us nothing whatsoever about whether B occurs. Disjointness says, if A occur, then B can't occur. So they're completely different concepts.
+
+**[00:12:36,520]** But for some reason, they get confused a lot. So that's why I was mentioning that. That's for two events. Let's just define what happens with more than two. If we have events A,B,C-- this is the definition of what does it mean for three events to be independent. Well, first of all, we want any two of them to be independent. It would be weird to say that all three are independent but A and B are not independent.
+
+**[00:13:09,140]** So we have P of A, B. And by the way, sometimes it's fun to write commas instead of intersections, and that doesn't cause any problems unless we start bringing in unions and things like that. So sometimes I'll write probability of A and. Because I'm interpreting intersection as and, so sometimes I'll just write it as a comma. Mathematically, this means the intersection, but intuitively it means what's the probability that both A and B occur. So this says A and B are independent.
+
+**[00:13:40,530]** And, of course, we want A and C to be independent. And, of course, we want B and C to be independent. And then the question is, is that enough? If we just had these equations, we'd say that that's pairwise independent. That is, we have three events, and if we take any two of them, they're independent. And the question is whether that's enough? And the answer is no.
+
+**[00:14:09,710]** We also need one more equation. P of A,B,C equals P of A P of B P of C. So a slogan that some people sometimes say is, independence means multiply. That's a little too vague though, because it depends what you're doing. But if you have independent events, and you and you want the probability of all of them happening, then you just multiply.
+
+**[00:14:38,940]** So clearly, we want this to be true. Now there's a question of do these pairwise ones imply this one? And the answer is that it doesn't in general. So there are some examples of things like this in the strategic practice. And I would suggest that, first, I think it's just good practice with the definitions to try to construct your own counter example. And if you get stuck, you can look at the solution in the strategic practice too. And I might come back to this later. But it would be better to think about it first, and I want to get to conditioning.
+
+**[00:15:10,660]** But in general, we can't get rid of any of these conditions. And you also can't say that this one will imply these ones. So we just need pairwise independence, and we need all three of them at once. So that's just the definition. Similarly, for events A1 up to An-- so if we have n events-- I'm not going to write down all the equations, because it's completely analogous.
+
+**[00:15:38,430]** Once you understand the case with three of them, you could do n of them. But we would say, well, first of all, any two of these have to be independent, and any three of them have to be independent, and any four of them. So no matter how many of them you take, when you do something like this, it's just the product. So that looks pretty unwieldy. We have lots of different equations. So later we'll see other ways to think about independence. But just the basic rule is, independent means multiply when we're trying to find the probability of an intersection. So that should be true no matter how many of the events we take.
+
+**[00:16:13,470]** We could take any subset of these. Yes? AUDIENCE: Can you show them the other way? SPEAKER: What's the other way? AUDIENCE: So if you multiply [INAUDIBLE].. SPEAKER: So the question is, whether this holds the other way too. Yeah, we're using-- And this is just a slogan. This is not a math statement. But this slogan is just paraphrasing the definition. It's saying, if all these multiplication rules hold, that's the definition of independence.
+
+**[00:16:40,850]** So it's true both ways. So we'll see other ways to think about independence later. But for now, that's just the definition. And hopefully it makes some sense. You can also think about the naive definition. Think about the naive definition of probability and your naive intuition of independence. Put those together and see whether it's consistent with this. And I think it will be.
+
+**[00:17:08,569]** But if not, let me know. But just for now, that's the definition. But I think you should think about it. So I want to do one example, one more famous example, and then we'll do conditional probability. So this is another famous problem. I think it's from 1693, very old problem. This was called the Newton-Pepys problem, and I think it's from 1693.
+
+**[00:17:50,100]** Samuel Pepys was this famous diarist, who you might have heard about in a history course. Well, anyway, he wanted to know the answer to a problem involving gambling, involving dice. I wrote down some numbers here. He wanted to know the answer, and he couldn't solve it. So he wrote to Isaac Newton, and Newton solved the problem for him. So I wanted to talk a little bit about that problem. So here's my problem. We have fair dice, just usual six-sided dice.
+
+**[00:18:23,740]** So the sides are numbered 1 through 6, all equally likely. And the question is, which of these is most likely of these three possibilities? The first possibility-- let's call this event A-- A is the event of getting at least one six with six dice. So you roll six dice.
+
+**[00:18:52,880]** And the question is, will at least one of the six dice have a six on it? So at least one six with six dice, that's the first possibility. The second possibility is at least two sixes-- I won't write the at least again-- at least two sixes with 12 dice. And the third possibility, you might guess, is at least three sixes with 18 dice.
+
+**[00:19:29,800]** So you roll 18 dice. And you want to know, are there at least three sixes? So in 1693, this was a hard problem. And this guy wanted to know the answer, so he wrote to Newton. And Pepys had a strong belief about which one of these was the most likely, but he didn't know any of the math to be able to back that up. And I'm curious what your intuition is. If you had to guess A, B, or C, which is the most likely? How many of you would guess A?
+
+**[00:20:02,070]** OK. How many of you would guess B? OK. How many of you would guess C? so I think C-- definitely, B did not win. So I think C beats out A according to that informal poll. Now, C, this is what Pepys strongly believed. And he was asking Newton, is that correct? Can we back that up?
+
+**[00:20:31,240]** And the answer is A. [LAUGHTER] Now, it's not at all obvious though. That's why he had to write to Newton. And what actually happened is, Newton wrote back a letter deriving it and showing that A was the largest. And apparently, Pepys had some other bet, based on this, that he reneged on when he found out that he was wrong. So now let's solve the problem.
+
+**[00:21:02,440]** So let's just find-- at this point, this should be a pretty easy calculation for us, so it shouldn't take too long. Let's find the probability of A. Well, this is similar to other problems we've done. You can use the naive definition, because all six outcomes are equally likely. But let's do it using independence instead. Implicitly, I'm assuming that the rolls of the dice are independent. In this case, either you roll one dice six times independently, or you have six independent dice.
+
+**[00:21:34,580]** So we're assuming we don't have some weird situation where we have six dice that are magnetically joined together so that they're all going to land the same way. So the six dice are independent of each other intuitively. But that intuition corresponds to that definition there. So I'm going to use independence. You could also use the naive definition, and you'll get the same thing. Now as far as our strategy, when we see a probability of at least one, whenever you see at least one, that should make you think of a union.
+
+**[00:22:06,410]** And when you see a union, one approaches inclusion-exclusion. But like I said last time, I try to find simpler ways when possible. So the first thing I think when I see at least one is, it's a union. But if I do the complement, it will be the intersection. And in this case, we're taking an intersection of independent stuff. So that means we just multiply. So that's going to be the most straightforward way to do it. So I'm going to do 1 minus, because I'm doing the complement. It's 1 minus the probability that all of the dice are non-sixes. Now for each individual die, there's a 5/6 chance that it's not a six.
+
+**[00:22:41,590]** Independence says we can just multiply those. So it's 1 minus 5/6 to the 6, which agrees with what we get from the naive definition. Because in the naive definition, we would say there are 6 to the 6 possible outcomes. And each die has five possibilities if we're excluding sixes. So that should be basically immediate. And now let's do P of B. And by the way, I computed the number, and it's 0.665. So it's about a 2/3 chance of having at least one six if you roll six dice, which might not be what most people would guess if they had to guess what this probability is.
+
+**[00:23:25,510]** But that's an easy calculation. Now lets do P of B. Again, at least two sixes, that means that the number of sixes could be anything from 2 to 12. That seems a little unwieldy. So let's do the complement. So we're going to do 1 minus-- So we're going to do 1 minus the probability of no sixes and then minus the probability of exactly one 6. That's going to be easier. So to do no sixes is very easy. That's just 5/6 to the 12th. That's just saying all all the dice are non-sixes minus the probability of exactly one.
+
+**[00:24:01,070]** And here, we have to think a little bit more, but hopefully not too much more. We want exactly one 6 and exactly 11 non-sixes. So let's think of a specific way to do that. A specific way would be, suppose that we labeled the dice 1 through 12. So one way to have one six would be if die number one has a 6, and the other 11 dice are non-sixes. But that was just one possibility.
+
+**[00:24:33,400]** The six could have been any of the 12 dice, so we just have to multiply this by 12. And this works out, if you compute this with a calculator, this is 0.619. So this is a bit less likely, 5% less likely. Lastly, let let's do P of C. Again I'm going to do 1 minus. And this time, just to save some writing, I'm going to write this as a sum.
+
+**[00:25:04,040]** So I'm going to subtract off the possibilities where there are zero, exactly zero, exactly one, or exactly two sixes. So we're just going to subtract off those cases. So now here I want to know, if I have 18 dice, what's the probability that exactly k of them are sixes? So if we draw a little picture, we're going to number the dice 1 through 18. So I won't draw all 18 of them.
+
+**[00:25:40,110]** Here's the first two and the eighteenth. And it's pretty easy to draw dice. Just draw squares. Now, one possible case, for example, of k is 2. And I want the probability of exactly two sixes. One possibility would be to have sixes here and here. And everywhere else-- I don't know how to write non-six, but everywhere else, other than these two, is not a six. That would be one way.
+
+**[00:26:08,980]** But it didn't have to be die number one and number two. It could have been any of the 18. Choose two. So choose any two positions to put the sixes. And then put the non-sixes everywhere else. That's what we're doing. Therefore, we can then immediately write down, this is just going to be 18 choose k. We're very familiar with 18 choose k by now. It's the number of ways to choose where the sixes are. And then for the sixes, it's 1/6 to the k. And then for the non-sixes it's 5/6 to the 18 minus k.
+
+**[00:26:45,170]** This thing that I just wrote down is called a binomial probability, and we're going to be seeing a lot of these later. And I know some of you have seen binomials before. But it doesn't matter at all whether you've seen the binomial before in this class. What matters is that you understand where this comes from, not that you memorized it. And so whether you've seen the binomial or not, this should be something that-- just from understanding the concept, this should be something that you can just write down fairly easily without memorizing it. But we are going to see expressions that look like this a lot in this class.
+
+**[00:27:17,820]** So that's just introducing it. And if you compute this one numerically, it's 0.597. So that means A is the most likely, and c is actually the least likely. So that's the answer. And so what happened was that Newton basically did the same calculation and sent it back.
+
+**[00:27:46,490]** This was in the very, very early days of probability. So there are a couple of things I find interesting about this, aside from the fact that it's just good practice with writing these things down. First of all, at the time, 1693, if you wanted to solve a problem like this, you had to go to a genius, like Isaac Newton. Whereas now, all you have to do is take STAT 110. [LAUGHTER] So we've come a long way since 1693. That's nice.
+
+**[00:28:12,860]** The other interesting aspect to this problem is that Newton did the calculation correctly, but he actually gave an intuitive argument which is wrong. And I'm not going to take the time to go through his wrong intuitive argument because it's confusing and wrong. [LAUGHTER] But Newton got the intuition wrong. He got the calculation right. And there's an interesting way-- if you try to read his intuition, it's very confusing.
+
+**[00:28:41,240]** I mean, I actually read the original a couple of years ago. And I was trying to understand what he was saying. It's just this very confusing intuition. I mean, I like the fact that he did the calculation and was trying to provide intuition, but the intuition was very confusing. So at first, I couldn't tell is this intuition correct or incorrect. And then another statistician, Steve Stigler, had a very beautiful argument showing that Newton's intuition had to be wrong, even if you couldn't understand it.
+
+**[00:29:09,390]** [LAUGHTER] The reason that Stigler gave was that, if you look at Newton's argument, whether you understand it or not, nothing in that argument depends on the fact that the dice are fair. So if you changed the probabilities for the six sides of the dice, Newton's argument would still claim that this one is the most likely. But if you change this-- you can easily do a similar calculation where the probabilities are not equally likely for the six sides of the dice.
+
+**[00:29:40,970]** You can play around with it. And if you want, you can make C the most likely when it's not a fair dice. But Newton's argument would not reflect that. So therefore it couldn't be correct. That is, Newton's argument is invariant if you change the probabilities, but this result is not. So anyway, even Newton didn't find probability that intuitive. But he was able to do the calculation correctly.
+
+**[00:30:08,750]** And now all of you can do that easily too. So that's just another famous gambling problem. So now the topic for the rest of today, and the rest of this week, is conditional probability. And I have a lot to say about conditional probability. We're going to use this concept over, and over, and over again for the whole semester.
+
+**[00:30:37,490]** And hopefully you'll continue to use it even after the class is over. The question that we're trying to address is-- we have all these probabilities. but in practice, you live each day of your life. And, hopefully, you learn new things every day. Hopefully, you learn new things every day. Now, I said on the very first day of class that statistics is the study of uncertainty.
+
+**[00:31:09,050]** So unless you're completely, extremely dogmatic, and you're 100% sure of everything, unless that's the case, you have uncertainty about a lot of things. But you keep learning every day. At least, that's what I consider the ideal. You have an open mind. You have some beliefs, but you have a lot of uncertainty. You learn new things every day. So that's a very, very generic situation.
+
+**[00:31:38,310]** The question is, how should you update your uncertainty, and update your probabilities, based on new evidence? That's the question. So you can see why that's a central question in science, and in philosophy, and just in thinking. Just how do you update your beliefs? So how should you update your probability, slash beliefs, slash uncertainty when you receive new evidence?
+
+**[00:32:14,370]** If you're doing science and you do an experiment, then you'll learn something. If you're investigating a crime you find clues and things like that. You have to update your uncertainties based on new evidence. And it's generally a sequential process. Because you may have some probabilities today, and you learn things later today, and you update your probabilities.
+
+**[00:32:43,110]** And then you'll learn more stuff tomorrow, and you update again. So your old probabilities get updated to new ones. But then the new one becomes the old one. You update that. And you keep updating and updating, hopefully, in a coherent, consistent, logical manner. So we're going to develop the mathematical and statistical ideas of how do you do that. So you can see, this is a very deep, very broad question. And, in fact, I like to say that conditioning is the soul of statistics.
+
+**[00:33:13,280]** So possibly that says more about me than it says about conditioning. But I don't really know how to quote myself. But anyway, I'm going to quote myself. That is a good motivating principle for this course. Everything relates to conditioning in one way or another. So now I've set this up as something very important. And let's say, OK, what's the definition? How do we do math?
+
+**[00:33:43,390]** This sounds philosophical. It's like the philosophy of science. Philosophy of science is all based on conditioning. But how do we do math, not philosophy? Well, we want to write down, what's the probability of A given B. So this is the notation we use. We have we have one event given another event. So we pronounce-- we just draw a vertical stroke and pronounce that as given.
+
+**[00:34:10,540]** So this is the probability that A occurs given that B occurs. So our interpretation is that we-- initially, we had some probability, P of A, for A occurring. Initially, we don't know whether B is going to occur or not. Then suppose that we observe that, oh, B actually did indeed occur. Now if A and B are independent, then that's going to be irrelevant.
+
+**[00:34:41,790]** But if A and B are not independent, then that's valuable information. And the question is, how do we update our probability for A? And the definition is that this is just the probability of A and B divided by the probability of B, as long as P of B is greater than 0, since we don't want to divide by 0. So that's a very simple looking definition.
+
+**[00:35:10,880]** It's just this over this. And it sounds like this very complicated, general, deep, subject, but all it reduces to is just a fraction, this over this. And we're going to prove some theorems today. We're going to prove, actually, many theorems today. But each theorem is so easy, that it may not seem like how can this be useful? But then we're going to be seeing examples over and over again for the rest of the semester why this is a useful concept. So just to quickly give you some intuition for this definition, I'll explain this in two ways.
+
+**[00:35:45,940]** I'll call it intuition 1 and intuition 2. Here's intuition 1. Just like, why define it this way? Because we already have some intuition-- I already told you the intuition of what this means. It's the probability of A given B. So you could say it's a definition, but I want this definition to actually correspond to what we might intuitively think is a reasonable way to do conditioning. So intuition 1 I call pebble world. And for that, we just need to draw a sample space, S. S is our sample space.
+
+**[00:36:23,940]** Now, we've moved beyond the naive definition of probability. So we no longer assume that all outcomes are equally likely. But let's assume that there are a finitely many possible outcomes. Each one is represented by a pebble. So I'm going to explain what this picture means. So just for the sake of example, I drew nine pebbles. Nine pebbles, and the constraint on the pebbles is that the total mass equals 1.
+
+**[00:37:00,182]** Each pebble has a certain weight or mass. The assumption is that the total mass is 1. But that's not much of an assumption. Because we can always define the units of mass so that the total is one. But anyway, we're assuming that we are using units where the total mass is 1. That's all we have. This is a sample space. So if you were paying attention when we talked about sample spaces, that's all possible outcomes of our experiment. So in this example, there are nine possible outcomes.
+
+**[00:37:28,580]** And each one, it might be that they're all 1/9, or they might be different probabilities. That is, some of the pebbles are more massive than others. That's the setup. Now, we've talked about the correspondence between probabilities, between events and subsets. So an event is just a subset. So, for example, let's suppose that this is event B. So I'll just circle these four pebbles. Because an event is a subset.
+
+**[00:37:56,360]** Therefore an event is a set of pebbles. So suppose that's B, and we want to do P of A given B. And think about, what does that mean? Well, what that means is, first of all, the interpretation is that we learned that B occurred. Therefore, all the pebbles that are outside of B, that's the other five of them, are now irrelevant. Because they didn't occur.
+
+**[00:38:24,740]** We know that one of these ones occurred. So all we have to do is get rid of pebbles that are not in B, in other words, pebbles in B compliment. And anything in B complement is now completely irrelevant. We are restricting to the part of the space that did occur, and we don't care about the part of the space that didn't occur. So we just erased these five pebbles. And I could erase them, but then you wouldn't see them anymore.
+
+**[00:38:55,600]** I'll put X's. You know that they were there, but now they're gone. Now we just have these four pebbles. That's our world. We're thinking of the sample space is the universe, but our universe got restricted to B. That's what we're doing. Now this is our new universe right here. We're just going to do the usual laws of probability, everything the same as before. And if we want the probability of A, maybe A looked like this. If this was A, just for example, three of the pebbles in A were outside of B. Those are just irrelevant now.
+
+**[00:39:31,600]** The only part that matters is the part that's A. That's what this is. A intersects B. That's the pebbles-- in this example there was only one, but I could have circled this one too. In this example, there's only one pebble that's in A and B. And we're working with that. The only question is, why do we divide by P of B? And the reason is an obvious technical difficulty. I said, get rid of these pebbles that are not in B, and then just do what we were doing before.
+
+**[00:39:59,050]** The only problem is, when we got rid of those, now these ones don't have total mass 1. So all we all we do is renormalize. Renormalizing is just a fancy word saying, multiply by a constant so that the new total mass equals 1. And you can check for yourself, just with easy algebra, that this is the correct normalization. That if you divide by P of B, you are going to make the total mass 1 again. The reason is just that, if we let A equal B, that's P of B over P of B equals 1.
+
+**[00:40:30,340]** So renormalize to make total mass 1 again. And that's it. That's the end. So this seems like an intuitive thing to do. We get rid of the part of the space that was irrelevant, and then restrict to that part, and we need it to add up to 1. That's all we're doing. That's what that definition is. I promised you two intuitions. Some people don't like pebble world. It may have seemed abstract at first. But I promise you that the more you think about it, the more helpful it will be, until you finally feel that it makes sense to you.
+
+**[00:41:07,140]** But it's also helpful to have another intuition, so here's intuition 2. There are different perspectives on what does probability really mean. This is one perspective. Here's another perspective that I call intuition 2. Rather than pebble world, let's do what I call frequentist world. In pebble world, we just do the experiment once, and we play around with the pebbles, and we see what is the rational probabilities to use.
+
+**[00:41:48,960]** In frequentist world, we don't just do the experiment once. We repeat the experiment over and over again. I'll just say, many times. One philosophical objection to this is, how many is many? Is it infinitely many? Is it a million times? And is it really possible? It gets into all that, is it possible to step into the same river twice? Remember, that ancient Greek asked that, because you've changed it after the first time you step in.
+
+**[00:42:18,470]** So can you do the same experiment over and over again? That's a deep philosophical question, but let's just assume you can. You can do the same experiment over and over again. And here here's what we do. Assuming that we can, indeed, repeat exactly the same experiment over and over again, then one interpretation of probability is long-run frequency. And that's a pretty intuitive-- if you flipped a coin 1,000 times, and 612 of them were heads, then you might say, OK, that probability is about 612 over 1,000.
+
+**[00:42:51,990]** So you're interpreting probability as, in the long-run, what fraction of the time does the event occur if you repeat the experiment over and over again. So now all we need to do is make a list of all the repetitions. So you do the experiment. I don't actually know-- I mean, it depends on what the actual experiment is. What do the results of the experiment look like?
+
+**[00:43:20,650]** Well, let's suppose we're just generating some binary data. I'm just making up some numbers here. I'm just pretending it's binary for some reason. It doesn't actually matter. 0 0 1 1, it's just whatever, 1 1 1. We're repeating over and over again. We're generating lots of data. Now what we do is circle the repetitions where B occurred. And I haven't defined what B is, but I am just drawing a picture for illustrative purposes.
+
+**[00:43:54,970]** So I suppose that if this was the outcome, then, in fact, B occurred. So this one, B did not occur, this one B did occur, and so on. So you're just repeating many, many times. Only select the ones where B occurred. Now among those, just the circled ones, what fraction of time did A also occur? So that should be a pretty intuitive way to think of it.
+
+**[00:44:26,250]** Because we're just thinking, well, given that B occurred, then we should restrict our attention to just the circled experiments where B occurred, because we're given that B occurred. Among those, what fraction of time did A occur? If you think about this intuition a little more, you can also see why this corresponds to this. So now, let's get some theorems.
+
+**[00:44:55,460]** We only have five minutes left, but the theorems are extremely easy. So we're OK. So theorem 1, suppose that we wanted to find the probability of A and B, how would we go about that?
+
+**[00:45:24,590]** Well, basically I would take this equation, and I want this, so I would multiply both sides by P of B. So that's theorem 1. The probability of A intersect B equals-- let's see if I get this right-- P of A given B times P of B. I'll write it the other way, P of B times P of A given B, using the commutative property of multiplication. So that's true.
+
+**[00:45:52,280]** We just proved it. Let's actually prove another theorem. Just to save some writing, I'm going to prove it in the same line. We could have instead used P of B given A here. And to do that, you'll just swap the A and the B. But A intersect B is the same thing as B intersect A. So I've just swapped the A's and B's. So if we did it that way, we would get P of A times P of B given A. It's the same thing.
+
+**[00:46:25,510]** I just swapped A and B. So therefore, we've just derived two theorems in less than a minute about how to get the probability of an intersection. Question? Stretching. Don't worry, we only have five minutes left, then you can take a nap. So that's good. Notice, by the way, that if A and B are independent-- remember the definition of independent from earlier today? That that would have just said here, P of B times P of A. So independent is the case where P of A given B is P of A. That says intuitively-- that says conditioning on B does nothing.
+
+**[00:47:03,240]** Well, we're on a roll here. So let's do some more theorems. Theorem 2-- let me just generalize this to n of them, A1 through An. So I want to know, what's the probability that all of these events occur? Well, just applying this multiple times-- formally, you can use induction, but I'm just using this repeatedly-- we're just going to get P of A1. And then we're going to do P of A2 given A1. And then we're going to do P of A3 given A1 and A2. And we're going to keep going like that, An given all the previous ones.
+
+**[00:47:43,060]** And actually, this is not just one theorem, but n factorial theorems. So we are extremely efficient today. [LAUGHTER] It's n factorial, because I could have started with A7, and then done A4 given A7, and kept going like that. As long as you're adding a new one each time, conditional on all the previous ones. So, hopefully, you all see the pattern here. There are n factorial ways to do it. I mean, I'm kidding about the n factorial-- but I'm not. I mean, first of all, it's true. And secondly, for some problems, if you try to do it in one order, it's going to be really hard.
+
+**[00:48:12,850]** And if you try a different permutation, it'll be really easy. So it is useful to think about these different orderings. Now, last theorem for today, theorem 3. I would like to relate P of A given B to P of B given A. So I'm going to go back up here, and I'm going to say, let's see, I want P of A given B in terms of P of B given A. So I'm going to divide both sides by P of B. P of A given B equals P of B given A P of A over P of B.
+
+**[00:48:57,466]** I just proved it. I just divided both sides by P of B, end of proof. This theorem is called Bayes' rule. And it was discovered in 1760-something by Bayes, who was a Presbyterian minister, who was doing probability on the side. So the proof is completely obvious. I just divided by P of B. The implications are extremely deep. There's a whole field of statistics, Bayesian Statistics.
+
+**[00:49:26,470]** Controversies have raged for centuries just about this kind of thing. As I wrote it here, it's uncontroversial. But the question of how to use it and how to think about it is very deep. So this is one of the most useful theorems you will ever see. And yet, it's just easy algebra. All right, so that's all for today. I'll see you on Wednesday.
+
+## Lecture 5 · Conditioning Continued, Law of Total Probability · Conditioning and the law of total probability
+
+**Range:** `00:00:00,490`–`00:50:00,930`  
+**Source:** `005 - Lecture 5： Conditioning Continued, Law of Total Probability ｜ Statistics 110.en.srt`
 
 ### Transcript
 
-**[00:01:03](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=63s) · Blitzstein.** So anyway, those are there. That also serves, if you look at the solutions to these strategic practice problems, it also, you can think of that as kind of an example of what ideally I would like to see on the homework. So when you're writing up your homeworks, what I don't want to see is like, the kind of thing I see sometimes, You have $x+3=4$, and then you kind of decide to subtract 3 from both sides.
+**[00:00:00,490]** So last time we proved a lot of theorems last time right, Bayes Rule at least n factorial plus 3 theorems or something like that for any n. So that was a very productive day and I wanna continue with conditional probability. Thinking conditionally, we did Bayes Rule. But I want to do some examples of conditional probability and some more stuff on conditional probability. So basically the topic for today is not just probability, but it's thinking.
 
-**[00:01:30](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=90s) · Blitzstein.** Minus 3 equals 1, and then I need to square it for some reason. Well, 1 squared is still 1, so that's okay. Then add 7 equals 8. Put a box around it, then that's the answer. That's what you should not do. So what you should do is actually have words and sentences. Just because this is a mathematical class doesn't mean you shouldn't be using English and explaining
+**[00:00:40,518]** So [COUGH] probability is how to think about uncertainty and randomness, right? That's the topic for this entire course. So, this is not just a statistics course, this is a thinking course and you know the math we were doing last time, the math is extremely easy, right. I like multiply both sides by something and then there's our theorem. So it looked really easy but to actually think about it and how to apply it is not always easy, in fact it's often subtle.
 
-**[00:01:59](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=119s) · Blitzstein.** things as well as equations. So I'd like you to be as clear and detailed as possible in just fully justifying your answers, right? Like if the answer is 42, well, the TF knows that the answer is 42. The question is, what reasoning led you to think that? So clarity is a good word. And I'd even say honesty.
+**[00:01:12,695]** So I wanna do some examples and a few more theorems along those lines. So I like to say thinking conditionally that that's one of the biggest themes in this whole course, using conditional probability, conditional thinking. It is a condition for thinking. That is you can't really think clearly except under the condition that you understand how to think conditionally. Okay, so that's kind of a general statement.
 
-**[00:02:31](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=151s) · Blitzstein.** I hate it when students kind of like have very, so we say sloppy argument that I think the answer should work out to 12. And so just like, you know, put in some stuff somewhere and write in a very messy way and come up with 12, put a box around it. That's very bad. So just, you know, if you don't understand something,
+**[00:01:47,580]** Now, here's a general way to solve a problem. This is also a course in problem solving, okay? So I wanna just say, in general, how do you solve a problem? And there are different strategies for solving problems, right? Now one strategy that we already talked a little bit about is to try simple and extreme cases that is extremely useful in a wide variety of problems.
 
-**[00:02:52](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=172s) · Blitzstein.** [unclear in audio] then I'd much rather that you, well of course, try to talk to people and figure it out, but rather we say you don't understand it, then try to make something up like random gibberish.
+**[00:02:30,874]** So I did my undergrad at Cal Tech. And at Cal Tech, everyone's hero is Richard Feynman, who was one of the greatest physicists of the 20th century. And people like to say that Feynman also had an algorithm, a general problem solving algorithm that Feynman used. Does anyone know the Feynman algorithm? Okay the Feynman algorithm is, write down the problem, think hard about it, write down the solution. So, that worked really well for Richard Feynman, but it doesn't work for anyone else that I know, okay?
 
-**[00:03:06](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=186s) · Blitzstein.** I always think of it as like, you know, if I were considering hiring you to build a bridge for me, and thinking of three possibilities, like either, if you just tell me, here's the specifications, you do this, this and this, I'm not going to have much confidence if you just say that that's the answer. I'm not going to have blind faith, even if you've successfully built bridges before, I want to see why this is going to work.
+**[00:03:06,800]** So we need better, so this is one strategy, and this is a strategy that we'll be using over and over again in the course. A second strategy that we'll be using over and over again that's useful in statistics but it's useful in computer science, it's useful in math. It's useful in econ, it's useful all over the place, is to try to break the problem up into simpler pieces. If you have a problem that seems too difficult and complicated try to decompose it into smaller pieces. Try and solve the smaller, it's recursive, right.
 
-**[00:03:32](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=212s) · Blitzstein.** On the other hand, if you tell me a bridge design and it collapses, do you think I'd prefer that or would I prefer if you tell me you don't know how to build the bridge? If you tell me you don't know how to build the bridge, then I would much rather have that happen. So clarity, honesty, and words. words. You may be used in other math classes. You just write all the derivative of x squared is 2x and maybe you don't need to write any words. But I like to see words,
+**[00:03:34,470]** If the smaller pieces are still too difficult, then break up the smaller pieces into simpler problems. So you have more problems, but each problem is easier. And hopefully eventually you'll reach a point where you can solve each of those problems, put the pieces back together. So that's a very, very general strategy for solving problems. So break up problem into simpler pieces. Okay, so that's just a general strategy.
 
-**[00:03:59](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=239s) · Blitzstein.** justifications, and thinking, not just equations.
+**[00:04:03,480]** But let me write down, what does that mean in the context of what we're doing right now? Well, let's draw a picture, here's one of our Venn diagrams, here's the sample space S. And supposedly, we want to find the probability of B which is Blob, B for Blob. So suppose that our problem, this is a very general strategy. But suppose that our problem is still a generic problem but less generic than this, we have this complicated looking Blob, B, and we want to find the probability of B.
 
-**[00:04:04](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=244s) · Blitzstein.** [unclear in audio] so that's the style of the homework, and you can look, as I said, you can look at the strategic practice for some examples of what that should look like. It doesn't mean we're going to be grading based on your grammar and spelling and things like that, and it doesn't mean you have to write a great American novel, but it should be something that you could actually take your homework.
+**[00:04:36,650]** We don't know how to do it because it's this complicated blob. So instead of giving up, what we would do is to break B up into pieces, find the probability of each piece and add them up. So that's a very simple idea, right? Just break it up into pieces, add up the pieces. It's a very, very powerful idea. So we are going to break this up into pieces. Let's say this is A1 is this rectangle, A2, A3 and here's A4. A4 doesn't actually intersect B, that's fine.
 
-**[00:04:25](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=265s) · Blitzstein.** [unclear in audio] should be able to actually read it out loud, and it would actually sound like English, with some equations thrown in. But even equations, you can read out the equations. In principle, you should be able to do that. That's what it should look like. Whereas if you did this, then you just can't read that.
+**[00:05:08,340]** We're gonna let A1 through An be a partition of S. The word partition just means that these sets a which are rectangles are disjoint and their union is all of S. So we are just chopping up the space into disjoint pieces. They don't have to look like rectangles. Chop it up however you want, as long as those pieces are disjoint and their union is the whole space, that's called a partition of S.
 
-### Chalkboard and formulas
+**[00:05:39,440]** So that's a partition of S. Then I don't need to do any kind of calculation, I can just immediately write down what the decomposition says. P(B), just by the second axiom of probability says, if you partition a set, and you want its probability, then you can just add up all the pieces. That's all we're doing. So I can write P(B) = P (BnA1) + blah blah blah + P (BnAn).
 
-[01:30](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=90s)–[02:30](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=150s). Blitzstein writes an equation beginning with $x+3=4$ and appends an unexplained chain that ends in a boxed $8$. The spoken example subtracts $3$, squares $1$, and adds $7$. The chain is a deliberately bad write-up. The board contrasts it with the words “Words, sentences, clarity, honesty.”
+**[00:06:12,796]** I don't need to write a proof for this. This is just immediate just from the axioms of probability, it's immediate, right? Because I broke it up into disjoint pieces. So that's immediate, and then remember we have this long list of theorems last time that all just followed immediately from the definition of conditional probability. So another way to write this would be, remember P(B) intersect A1. I can either do P(B) times P(A1) given B or the other way round.
 
-<a id="lec01.block003"></a>
+**[00:06:44,485]** So let's do P(B) given P(A1). That's what we did last time so that's a quick review. If I want the probability of this and this I can take one thing, and then the other thing, given the first thing, and I can do it in either order. That's why I said we had n factorial theorems, because you could do it in any order, +, blah, blah, blah, do that for all the pieces, (B/An) P(An). And this equation here is called the law of total probability.
 
-## lec01.block003 · Course logistics and transition
+**[00:07:22,140]** That's the name for it, but I prefer to just think of it as breaking up a problem into simpler pieces. So the proof is already just written here. It's immediate, okay? It's not like we have to spend 20 minutes trying to prove this. It's just immediately true. So whether this is useful or not, depends on how well you chose this patrician, okay? So statistics is both a science and an art.
 
-**[00:04:43](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=283s)–00:06:30** · Course logistics
+**[00:07:53,050]** It takes a lot of practice. That if I had chosen this partition in certain ways, then I multiplied, here I have only one problem and I've multiplied into n problems And it could be that each of those n problems is just as hard or harder than when I started. And that would be a nightmare. But for a lot of examples that we'll see later on in the course, and you'll see in section on the homework and so on, this P(B) is complicated but each of these is really easy. So we split it up into easy problems.
 
-**Textbook.** Course-specific material.
+**[00:08:23,630]** So that's what we are looking for, you just need experience with that. The more problems you do, then the better you'll get at kind of guessing what would be a useful partition and what would be a useless partition, okay? So that's just the general idea of Y is conditional. Basically there's two main reasons conditional probability is very important. One is that it's important in its own right, right? Because like I was talking about last time, conditional probabilities just says we get some evidence, how do we update our probabilities based on the evidence?
+
+**[00:08:57,920]** So, that's just a very general, important problem. The second reason it's extremely important is that even if we wanted an unconditional probability like here P(B) is unconditional. Still a lot of times we need to use conditional probability to break it up into simpler pieces, all right. So let's do some examples. All right, I'll start with one that seems really simple, but actually is kind of surprising I think.
+
+**[00:09:31,835]** Suppose we have two random cards, just from a standard deck. Get random 2-card hand. So random two cards out of a 52 card deck, from standard deck. And then let's compute two different conditional probabilities, okay?
+
+**[00:10:06,830]** So suppose we're given that this hand has an ace, okay? And we want the probability that both cards are aces. So let's do two things, first of all let's find the probability. I'm just gonna write this in words, but we could also define some notation for the different events, but I'll just write this in words. We wanna find the probability that both cards are aces, given that we have an ace, that is, I'm just gonna write have ace. If you write it mathematically though, this would be a union, it'll be the union of the first card.
+
+**[00:10:43,010]** We don't necessarily have an ordering of a first card and a second card, but we could imagine we got dealt one card first and then got dealt a second card. This would be the union of the first card being an ace and the second card being an ace. That is we have at least one ace. All right so that's one problem. Seems like a pretty simple problem okay, but there's actually a lot going on here. And then a second problem is to find the probability that both cards are aces, given that we have the ace of spades. Okay, so that's what we wanna do.
+
+**[00:11:18,140]** So let's do the first thing first and then the second thing second. The probability of both aces, this one, given that we have an ace. This is just practice with the definition of conditional probability. So the probability of a given b, is the probability of a intersect b. Now in this case, I'll write it out but then I'll simplify it. Both aces and we have an, both cards are aces and we have an ace. But if you already told that both cards are aces, then it's redundant to say we have an ace.
+
+**[00:11:53,280]** So the the intersection of this event and this event is just this event. So that's redundant, so I just crossed it out, okay? Divide it by the probability that we have an ace. This is just a quick review with the naive definition, which needs the naive definition here, cuz we're assuming all two card hands are equally likely. The probability that both cards are aces, well you can chose to do this problem using order or with out order, but let's just do this with out order cuz I don't really care about the order of the hand.
+
+**[00:12:30,700]** If the card consists of two aces, there's two possibilities, right, chose two out of the four aces, and the denominator, we know, is 52 chose two, cuz we're just picking two cards out of 52, naive definition. The denominator, the probability we have a miss is two ways to do that either we could break it up into cases so there is two cases, either we have two aces and you can find that we just did that or we have one ace and one non-ace.
+
+**[00:13:01,370]** Those are two disjoint cases, we could add them up. I think it's a little bit easier to do the complement, but you'll get the same thing either way if you do it correctly. If we do the complement, that what we're saying is it's 1 minus the probability that neither card is an ace. The probability that neither card is an ace, well there are 48 non-aces in a deck, right, 52- 4. We can choose any two of them, divided by 52, choose 2. And if you simplify this you get 1 over 33.
+
+**[00:13:33,708]** So about a 3% chance of this happening after simplification. Okay, now let's do this problem. What the probability that both are aces, given that we have the ace of spades? So P of both aces, given that we have the ace of spades. Again, there's more than one way we can do this problem.
+
+**[00:14:02,940]** We could just plug into the definition. The numerator would be, what's the probability that we have both, this and this would say we have the ace of spades and we have some other ace, right? And then you could do the denominator, and you can work that out. I would prefer to think of this in a simpler way but for practice it's good to see that you get the same answer either way. I'd rather think of this more directly. Just what does this mean? We have two cards here, now I didn't say anything about order or unordered, what we're given, that is we learn this information, we learned that we have the ace of spades.
+
+**[00:14:40,550]** So here's my two card hand, and we have the ace of spades, I'll abbreviate it to AS, Ace of Spades. Of course if we want we can put the ace of spades on the left and the other card on right that's why holding these. I have the ace of spades here, and this one here, okay. And so this card is the mystery card, right? Now this second card could be any card other than the ace of spades, right? By symmetry, this card is equally likely to be any of the 51 cards in the deck other than the ace of spades.
+
+**[00:15:14,190]** There's no reason that this is more likely to be the jack of diamonds than the ace of clubs, right? Completely symmetric. Therefore, we can immediately just write down the answer, 3/51 because if this is any of the other three aces, then we have both aces and otherwise, we don't. So, it's immediately 3 over 51 by symmetry. You could write something more analogous to this and if you do it correctly, you'll get the same thing, but that's simpler. 3 over 51 simplifies to 1/17, right? 1/17 is, it's basically double this if this were 1/34 it would be exactly double.
+
+**[00:15:51,403]** It's about twice as likely. So let's think about that for a second. Does that make sense? Here we have an ace and we haven't specified what suit it is. Here, we specify though it's the Ace of Spades, and suddenly our probability almost doubled. Now, if I had said Ace of Hearts here, that's not gonna change, right? It's still gonna be one-seventeenth.
+
+**[00:16:22,930]** If I had said Ace of Clubs here that's not gonna change. If I said Ace of Diamonds here that's not gonna change. The problem is symmetric. It doesn't actually matter that it's the Ace of Spades. We don't care what suit it is, right? It could say hearts, clubs, diamonds, spades here, it's still gonna be one-seventeenth. And yet here, where we didn't specify it, it's 1 over 33. So I'm gonna let you think about this problem for a while. This is a problem that you could spend hours and hours trying to build intuition about.
+
+**[00:16:56,920]** I'm mainly doing it just for practice with the definition. And to show you that even something that sounds, this sounds like a very simple problem, okay? But already something very surprising is going on here. So conditional probability can be very, very subtle. One hint for thinking about it is, here we're saying we have an ace that means at least one, right? Now here, well we could say we have at least one Ace of Spades, but if we say there's at least one Ace of Spades, we're just saying we have the Ace of Spades cuz there's only one Ace of Spades.
+
+**[00:17:26,840]** So here I can specifically say, here I have the Ace of Spades, something else. Here, it's complicated. I can't draw the same picture here as there, because I'm just saying there's at least one ace. So there's a difference here in terms of talking about at least one or a specific one. All right, so that's just a fun problem to think about with conditional probability. Let's do another example.
+
+**[00:17:55,173]** This kind of thing actually is important in gambling, but let's do one that's important in daily life. So, suppose that we're testing for a disease. So this is a problem that comes up every day everywhere in the world in a medical context. So suppose that a patient comes in, and is getting tested for a certain disease.
+
+**[00:18:32,169]** Okay, this is a good problem and just illustrating. You have to think very carefully about what your conditioning on, what's your goal? And that's a hint for the homework as well to try to clearly specify what are you trying to find. Make up some clear notation and then say very, very explicitly, our goal is to find p of what given what, that kind of thing. Okay, so patient gets tested for disease.
+
+**[00:19:01,289]** And suppose that that particular disease afflicts 1% of the population or maybe wanna say, 1% of people who are similar in demographically, same age, and so on as this patient. 1% of similar patients have the disease, okay, that's the assumption. And suppose that the patient tests positive, that's the result.
+
+**[00:19:33,290]** And even though testing positive sounds good, that's actually bad. Tests positive means that the test is asserting that the patient has the disease. Now, the test could be wrong, right? But if the test is correct, then that means the patient has the disease, okay? So that's what a positive test means. Now, so far I haven't said anything about how reliable is the test, right? So some diseases are hard to detect, okay? And so some diseases are easy to detect, some are hard to detect.
+
+**[00:20:05,088]** And some tests work better than other tests, right? Okay, so we need some assumption there. And so suppose that the test is advertised, As being 95% accurate. You might see some marketing that the people who manufacture this particular test and they say it's 95% accurate. And what does that actually mean? I"m putting that in quotes because that's not yet precise enough to actually do anything with.
+
+**[00:20:35,280]** So we're gonna have to interpret what does it mean for it to be 95% accurate? There's more than one ways you can interpret that phrase. That's ambiguous right now. So to be able to solve the problem I'm gonna make a specific assumption. So suppose, that's an assumption, that this means, Now we start needing some notation for the different events. So let's define our events here.
+
+**[00:21:04,780]** Let's let D be the event that the patient has the disease. Patient has disease, D for disease. Okay, when you're defining events, try to write it out as carefully as possible. It will be tempting here to just write D for disease, okay? But that's confusing, right? Disease is not an event.
+
+**[00:21:31,379]** The event is that the patient has a disease. Now if it's very obvious in the context what you mean, then that's fine, but a lot of times, if you're just writing down, B is blood, and D is disease and so on, and they're not really events. It's gonna be very confusing for anyone to understand what you're doing, okay? So, D is the event that this patient, we're assuming we have a specific patient that we're talking about. That patient has the disease, that's event D. And let's let T be the event that the patient tests positive. I would normally wanna use P for positive, but it's very confusing to use P for probability and P for positive.
+
+**[00:22:05,095]** So don't call your events P, okay? So I'll just say patient tests positive. Okay, so those are our two events that we need. I don't think we need any more notation at this point. So let's suppose that 95% accurate means that the probability of T given D = 0.95 = the probability of T complement given D complement.
+
+**[00:22:37,226]** So that's an assumption. What this assumption is? So that's an interpretation of 95% accurate. And what this says, is if the patient has the disease, then 95% of the time that the test will correctly report test positive. If the patient does not have the disease, then 95% of the time the test will correctly report negative. So conditional on whether the patient has the disease or not, 95% of the time the test gives the correct answer. Does that make sense?
+
+**[00:23:04,026]** So that's the assumption, okay. But that's not actually what we want to know. What do you think the patient cares about? The patient doesn't care about that. The patient wants to know whether he or she has the disease, right? So what the patient cares about is not P of T given D, it's P of D given T, okay? So that's our goal. Our goal is to find P of D given T.
+
+**[00:23:35,289]** Now, so one of the most common mistakes in statistics as applied in real life is confusing P of T given D with P of D given T. Although they're completely different concepts. Luckily, we know how they're connected, right? We don't just ever say this is different from this, we actually know how they're related. They're related by Bayes rule, right? So a Bayes rule, what does that say? Bayes' rule says P(D given T) is P(T given D)P(D) over P(T).
+
+**[00:24:07,906]** That's just Bayes' rule, which we proved in one line Wednesday or Monday, that's Bayes' rule. And we already know P(D given T), we know P(D), that's just for the populations, that's 0.01. The ony thing left is P(T), we don't yet know P(T), so here's a little trick. And sometimes if you look in books they won't state Bayes' rule this way. They'll do something more complicated with the sum in the denominator.
+
+**[00:24:37,870]** But I don't consider that Bayes' rule, this is Bayes' rule. Okay, and now often the denominator is the tricky part, and for doing the denominator, that's when we do this law of total probability. Okay, so it's very common to use Bayes' rule and the law of total probability in tandem. So if we expand the denominator using the law of total probability, well, that's just gonna be P(T given D)P(D) + P(T given D complement)P(D complement).
+
+**[00:25:10,840]** So our partition is a very obvious one, the partition is just saying either the patient has the disease or does not have the disease, so breaking up into those two cases. Right, so it's hard to immediately see what P(T) is, but it's easy as soon as we break into two cases. So we have two cases, it's kind of neat also that this thing in the numerator, when we write it this way, it's the same thing here. And then plus the case where D complement, it kind of has a nice structure to it. All right, so at this point, we know all of these numbers, we can just plug them in.
+
+**[00:25:41,910]** I guess I didn't mention, let's see, what's P(T given D complement)? Well, we know P(T complement given D complement) is 0.95, so therefore P(T given D complement) is 0.05, right? Cuz given, it's just the complement, so if you plug all that in, you get approximately 0.16. So even though the test is supposedly 95% accurate in this sense, there's only a 16% chance that the patient has the disease.
+
+**[00:26:20,410]** And that seems surprising both to most patients and to most doctors at first. And in fact, there was a study Done at Harvard where they asked something like 60 Harvard doctors a question very similar to this. And something like 80% of the doctors, and they were basically asked to guess what should this number be. And 80% of the doctors said numbers like 95% or very, very high numbers, and didn't realize that it was so small.
+
+**[00:26:55,572]** So what's the moral of the story, one thing is, you should get a second opinion, right, do another test. And there's some subtleties that come up there too, because maybe the second test is not independent of the first test. In that if there was something that was causing the test to be wrong the first time, maybe the same thing would happen again. So it'd be a good idea to get a different kind of test. Secondly, what's really going on here, most people's intuition on this problem is completely wrong.
+
+**[00:27:26,660]** Maybe they guess 95%, or maybe they would conservatively lower it down to 70% or 80%. But hardly anyone, if you ask this problem, will say 16%. So why is people's intuition so completely wrong about this? Well, I think the reason is that they focus on this part of the problem. But an equally important part of the problem is this 1% here, and that's what gets ignored. So there's a tradeoff here, it's fairly rare that the test is wrong, but it's also fairly rare that someone has the disease.
+
+**[00:28:02,290]** So there's kind of a competition between how rare is the disease versus how rarely is the test wrong. And for some psychological reason, most people focus on the part about the test being wrong. And don't focus on the fact that the disease itself is rare. So most people's intuition is wrong because of that. Here's another, just if you want another quick intuition into this problem. Remember we talked about frequentists' world last time? Where we were repeating the same experiment over and over again, so suppose we didn't just do this with one patient.
+
+**[00:28:32,540]** Suppose we had 1000, I'm not going to write this, I'm just giving you a quick intuition. Suppose we repeated this 1000 times, as we have 1000 patients. And just speaking roughly, if we have 1000 patients, about 10 of them will have the disease, right, that's 1%. Maybe not exactly 10, but just roughly, intuitively speaking, we'd imagine, 1000 patients, 10 have the disease. And let's suppose that for those 10, the test is correct every time, so all 10 of them test positive.
+
+**[00:29:00,865]** Now what about the other 900 and whatever people? 10 people have the disease, so 990 people do not have the disease. They all get tested, but something like 5% of those people are gonna test positive. Just roughly speaking in that example, I'm not gonna compute exact numbers, I'm just giving you some intuition. Roughly speaking, 50, that's 5% of 1000, so about 50 people would test positive who don't have the disease, and about 10 people would test positive who do have the disease.
+
+**[00:29:33,560]** So that's in a ratio of 5 to 1, and 0.16 is about one-sixth, so that's what's going on. You have 50 people who tested positive who don't have the disease, and 10 who did, question? >> [INAUDIBLE] >> Yeah. >> [INAUDIBLE] >> Yeah, so that is an extremely important question. In case anyone couldn't hear, the question is, will they usually be higher? Because if the patient who's getting tested, maybe they came in because they are having symptoms and things like that.
+
+**[00:30:07,890]** So the calculation would completely change if that patient already has information, like certain symptoms that are consistent with the disease. The calculation would change, but the principle is the same. The principle is whatever evidence, you have some initial, so maybe it's initially 1% if don't have any evidence. As you start getting symptoms, then that's evidence, and you update your probabilities. And maybe this 1% would change to something higher, and that would change the numbers around.
+
+**[00:30:38,090]** But the principle is the same, you get evidence and you update your probabilities using Bayes' rule. And here's one really crucial and beautiful fact about Bayes' rule, it has a certain coherency property. And I kinda work out the math of this in one of the strategic practice problems, but let me just tell you the intuition right now. Suppose that you get two pieces of evidence, not just one, suppose you are investigating a crime and there's two possibilities.
+
+**[00:31:10,840]** Either you get two clues and you update using Bayes' rule using the intersection of those two events, okay? But another possibility would be, you get one clue, and then you go off and get lunch and take a break. You come back after lunch, you get another clue, okay? So suppose that you updated your probabilities using the first clue, and then you come back later and get the second clue, update again. You'll get the same thing, so as long as, so you can update it more than one step, you can update all at once.
+
+**[00:31:40,990]** You can update in either order, it's always gonna be completely consistent. So Bayes' rule is coherent in that sense, that whatever evidence you get, one piece at a time or all at once or some combination. The end result is gonna be what's the probability of the thing you're interested in given the evidence you have. So that's really nice. So just a couple quick warnings about common mistakes with conditional probability.
+
+**[00:32:13,580]** And then we can do another example, So I call these biohazards, basically just common mistakes. But they are hazardous to your health if you make them, so you have to be really careful. These are common mistakes with conditional probability. So 1 is the one we just talked about, confusing P(A|B) with P(B|A). And we know that Bayes' rule is how you can connect these two, but they're not the same thing.
+
+**[00:32:50,360]** Sometimes this is called the prosecutor's fallacy. And if you wanna find examples of this, you can just search online for prosecutor's fallacy. That's kind of unfair to prosecutors, because defense attorneys make the same mistake. Doctor's make the same mistake, people make that mistake all the time in everyday life, so it's unfair to just pick on prosecutors. The reason it's called the prosecutor's fallacy is that it's a common situation that.
+
+**[00:33:18,221]** And maybe sometimes the prosecutor does it deliberately, and maybe sometimes it's cuz they don't know this stuff. But it's the mistake of, if you're deciding a criminal case, what you care about is the probability that the defendant is guilty given all the evidence, right? And the mistake would be focusing entirely on the probability of the evidence, given innocence. And you want the probability of innocence given evidence, right, so those two things get confused.
+
+**[00:33:49,341]** Let me mention one legal example, which is a very sad true story called the Sally Clark case. This is an extreme example, but there are many other legal cases that are similar in flavor, in varying degrees, similar in spirit to this one. This is an especially sad, true story. So Sally Clark was a British woman who had, two of her babies both died for mysterious, unexplained reasons.
+
+**[00:34:22,390]** So they were calling it like SIDS, Sudden Infant Death Syndrome. That basically just meant the two babies died and they had no explanation. She was convicted of murdering her two children. And here's basically the total evidence that was put forward against her, okay? So the prosecution got some so-called expert to come up to testify. And that expert said, assuming that she's innocent, the probability of a baby just spontaneously dying for no apparent reason.
+
+**[00:35:00,940]** The so called expert, said that the probability is 1 in 8500, I don't know where he got that number from, but let's just accept that. Said there is only a 1 in 8500 chance that the baby is just going to die mysteriously, assuming it's not murdered. But she had two babies and they both died, which is obviously a terrible tragedy for her. So he said, okay, well, there was another one. So that's 1 over 8500 times 1 over 8500, which is about 1 in 73 million.
+
+**[00:35:32,357]** So the first thing that's wrong with this ties in with what were doing last time, about independence. That assumes independence, which is very questionable here. Because it's not really, maybe there's some genetic factor that caused the first baby to die, and then the second baby had similar genetic characteristics that led to that. So that assumes independence, which there's absolutely no justification for assuming independence here.
+
+**[00:35:59,867]** But even, let's just assume independence for the sake of argument, and let's assume that we agree with these numbers, so it's 1 in 73 million. Even then, since she was convicted based on this. They said, there is only 1, and basically they were saying there's a 1 in 73 million chance that she's innocent. So that's beyond a reasonable doubt, or whatever the British equivalent of that is, so she was convicted and went to jail. But that's the prosecutor's fallacy, right? Because the relevant information is not, the relevant thing we want to compute is P(innocence|evidence), not the other way around.
+
+**[00:36:41,240]** So even if you accept this number, that's evidence given innocence, right? How are those things related, well, they're related by Bayes' rule. So we could do P(evidence|innocence) times P(innocence) over P(evidence), and I'm not gonna try to do a calculation with that. But notice that if you write that down, you're gonna have a term that's P(innocence). That's the prior probability of innocence, that's the probability of innocence before we have any evidence, okay? Now there are billions of mothers in the world, a vast, vast majority of them do not murder their babies, okay?
+
+**[00:37:17,949]** So the prior probability of innocence is extremely close to 1, okay? So there's a trade-off between the prior probability, versus how extreme this number is, that completely got ignored, and she went to prison. And later it sort of got exposed that this was wrong and it sort of got overturned, but by then she'd spent years in prison. And basically, I think she died shortly after being released from prison, just because she was too miserable from that.
+
+**[00:37:49,920]** I mean, it's just an unimaginable trauma. So that was one extreme case, but there are other cases like that. In fact, I brought two books today. The first one is called Statistical Science in the Courtroom, this is a really, really good book. The other one is called Statistics for Lawyers, this is also a really, really good book. I'm not gonna talk much about them, but if any of you are interested, you can come look at them after class. So there are a lot of important connections between statistics and the law.
+
+**[00:38:17,720]** And in fact, we have a student in this class here, who's organizing a group at Harvard to focus on statistics and the law. So if anyone is interested, you can let me know and I'll put you In touch with him. Okay, so that's called the prosecutor's fallacy, although it's not restricted to prosecutors. Now, another one that I wanted to emphasize is one that I was just leading into when I mentioned this idea of priors. So I wanna tell you what the word prior and the word posterior mean.
+
+**[00:38:48,940]** So the second mistake is confusing P(A), that's called the prior. Prior means before we have evidence, posterior means after we have evidence. With P(A|B), which is called the posterior. So one instance of that is, sometimes students, if the problem says that A occurs, and then they would be very tempted to write P(A) = 1.
+
+**[00:39:28,743]** And I ask, why did you write P(A) = 1? And the student says, because it's given that A occurred, okay? But that's completely wrong and leads to completely wrong arguments. P(A|A) =1, that's the key thing to keep in mind. That's always gonna be true, given that A occurred, P(A) = 1. But if we just write the P(A), we're not assuming that. So the problem they say we observe that they occurred and that's saying we're interested in computing stuff given A but doesn't mean just write P(A)=1, P(A) given A is 1.
+
+**[00:40:05,750]** So when you're writing down conditional probability calculations you have to very, very careful about what should you put to the left of this bar and what do you put to the right of this bar, okay? And one more common mistake with probability is confusing independence with conditional independence. And I haven't yet defined the term conditional independence, so I'll do that now.
+
+**[00:40:38,230]** But I'm actually kind of assuming that you already understand what conditional independence means. That is, you should be able to guess what it means. I'll write it down. And you can see if that agrees with your guess. Confusing independence with conditional independence. This is a more subtle mistake than these first two, but also comes up a lot in practice and can lead you to completely wrong results. So I want to talk about this distinction.
+
+**[00:41:09,640]** Independence versus conditional independence. So, first let me write the definition of conditional independence. So we say that, this is the definition, but it should be kind of an intuitive definition. We say that a and b, this if we have events a and b, are conditionally independent. Now we can't just say conditionally independent unless it's clear what we're conditioning on.
+
+**[00:41:42,390]** So to say this precisely, we would say conditionally independent given some other event, we'll just call that C, so C is what we're conditioning on. We say they're conditionally independent given C, and then the definition should be obvious, just write down the definition of independence, it's just assume everything is conditional on C. So it's just completely analogous, everything's conditioned on C. So I can write that down immediately. P(A intersect B given C) = P(A given C)P(B given C).
+
+**[00:42:18,741]** Okay, so that's the definition, just looks like independence, except I put given C everywhere. And so a natural question then, is does independence imply conditional independence, and does conditional independence imply independence? So, let's talk about those two questions. So, first of all, does conditional independence, Let's say given C, but given whatever, imply unconditional independence?
+
+**[00:42:57,393]** And the answer is no, not in general. So if they're conditionally independent they may or may not be independent. And there's an example that I worked out in detail on the strategic practice, so I'll just talk about that example briefly but you can read that example if you haven't already. That was the chess player example. Chess opponent of unknown strength, this is a very common situation in real life, right.
+
+**[00:43:27,160]** You're going to, it doesn't have to be chess obviously, that's just an example. Chess opponent of unknown, so you can make up your own example. And that's one that I like since I like chess. Unknown strength. So you're playing chess with someone you've never met before. You assume you don't know that person's rating or any information at all, so you have no idea about how good that person is, right? Well, Suppose you play a series of chess games with that person, same person, and then you play multiple games.
+
+**[00:43:58,600]** Now it's possible that after you win the first few then that person gets demoralized and collapses and starts playing badly. Well it's possible they get mad and they think harder and they wanna take revenge and things like that. Ignore all that cuz I'm just coming up with an example. So let's assume that conditional on how strong of a player that person is, all the games are independent. That's reasonable. But that does not imply that the, That doesn't imply that the games are unconditionally independent if you don't condition on how strong that person is.
+
+**[00:44:34,720]** Because if you think about it, suppose that you win the first five games or something, okay. At that point you'd be pretty confident that you are a better chess player than that person, right. So therefore the earlier games give you evidence. So even though the games are seemingly independent, the earlier games give you evidence that helps you assess the strength of your opponent, right. So that gives you evidence that's relevant for predicting the later outcomes. Independence would mean that the earlier games that you played give you no information whatsoever that helps you predict the outcomes of the later games, okay?
+
+**[00:45:09,510]** But actually the earlier games give you a good sense of how strong that person is, so that's the distinction. So it may happen that the games are conditionally independent. I'll say game outcomes are conditionally independent, but not independent. And when I say conditionally independent, I mean conditionally independent given the strength of your opponent. So, that's one example, but it would be good for practice for you to try to come up with your own examples.
+
+**[00:45:44,210]** Given strength of opponent, but not independent. So that's an example in this direction. The last thing for today though, would be what about the converse questions. So let's talk about that. So they're conditionally independent given strength of opponent, but not independent unconditionally. This is a fairly common structure for this kind of thing where there's something that's unknown, okay?
+
+**[00:46:15,550]** And if we knew that thing, it may be reasonable to assume independence conditionally, but without that thing, then the earlier trials give us data that we can use, okay? So that's the distinction there. All right, last thing is what about the reverse question? So I wanna know does independence imply conditional independence? So if A and B are independent without any conditions, does independence imply conditional independence given C?
+
+**[00:46:56,249]** Okay, so that's a natural question. Given C in general, is this true? So this is unconditional independence, does that imply conditional independence? Okay, and if you have to guess how of you would guess the answer is yes? Okay, how many of you would guess no? Okay, well, the answer is no. So, let's talk about why.
+
+**[00:47:27,350]** It's not obvious, it sounds like unconditional independence, that's like a stronger condition. If it's unconditional, surely it should be conditional. It's more subtle than this case, try and come up with. But this is also a very, very common phenomenon in real life when you have some phenomenon with multiple causes. Okay, so if you have something that gonna occur and cause by multiple things then you can see this kind of thing. So just to give a counter example, supposed the fire alarm goes off, so let's say F is fire alarm goes off.
+
+**[00:48:08,630]** Hopefully it won't go off right now so we can finish doing this example. Okay, now suppose that there are two, just for simplicity, suppose there only two things that can cause the fire alarm to go off. So, that could be caused by two possibilities. Either, actually, let me call this A for alarm, and let's use F for fire. So, it's caused by one of two things, either F, that is actually is a fire, right.
+
+**[00:48:38,730]** Or, well let's say, I'll suppose the other possible cause is someone is making popcorn. Popcorn, and again, do not call your events P, so I'll call it C for corn. And supposed that making popcorn is completely independent of creating a fire. Okay, but suppose that either of these two things will cause the fire alarm to go off. So suppose, that's an assumption, but I'm just constructing an example so I can assume that. Suppose that F and C are independent, okay?
+
+**[00:49:08,870]** But the key observation, what's the probability that, what's the probability that someone, that there's a fire, given that the alarm goes off, and no one's making popcorn? Well according to what I just said, that's 1. Because if the alarm goes off, then there are two explanations, either this or this, just like Sherlock Holmes said, right. If you eliminate all the other explanations, so you eliminate the popcorn explanation, it must be that there's a fire.
+
+**[00:49:40,565]** So they are independent, they're not conditionally independent given that the alarm goes off. Initially these are independent. As soon as the alarm goes off, then you wanna try to explain that, and they become dependent, so given A. All right, so that's all for today.
+
+## Lecture 6 · Monty Hall, Simpson's Paradox · Bayesian examples, Monty Hall and Simpson’s paradox
+
+**Range:** `00:00:00,000`–`00:49:00,320`  
+**Source:** `006 - Lecture 6： Monty Hall, Simpson's Paradox ｜ Statistics 110.en.srt`
 
 ### Transcript
 
-**[00:04:43](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=283s) · Blitzstein.** So homework's due in a week. What else? The review? So the math review handout, I posted before, but I've made a few updates to it. So you can download a new copy of the math review. And hopefully most of that material is review. But you should definitely take a look at everything in there.
+**[00:00:00,000]** So we're talking about conditional probability, right? We're continuing to do conditional probability. And so today we're gonna talk about a couple of the most interesting famous problems related to conditional probability. First one, a lot of you have seen in some form or other. And that's called the Monty Hall problem, the three door problem. Very, very famous problem, it's been in movies, on TV, and New York Times articles about this.
 
-**[00:05:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=300s) · Blitzstein.** And then today at two review sessions are Fridays at two in Hall E. Usually these Friday review sections will just be reviewing the week's worth of material. But today's one, which [unclear in audio] is going to be a math review. So kind of dovetailing the math review handout.
+**[00:00:31,990]** There are entire books written just about this problem, popular books on just this problem, entire problem. So a lot of you have seen it before, but I'm not assuming you've seen it. Even if you have seen it though then I'm hoping I can give you some additional ways to think about it. And we'll approach it from more than one perspective because it's a very subtle problem. This is the sorta problem that almost everyone gets wrong the first time they see it.
 
-**[00:05:25](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=325s) · Blitzstein.** So again, that's completely optional, but some of you may be rusty on your math and may find that useful. It's supposed to be videotaped. I have no control over when the video is posted, things like that. Usually they're posted fairly soon, but that's not up to me.
+**[00:00:58,590]** And then if they think about it for a while they think they understand it. And then you ask the same question just in a slight disguise. And then everyone gets it wrong again. So, I'm gonna try to talk a lot about how do you really think about this so that you won't get fooled if I ask the same thing. And then just change a few things around. What's really going on here. But anyway I'm not assuming you've seen the problem before, so let's start from the beginning. So Monty Hall is a game show host.
 
-**[00:05:42](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=342s) · Blitzstein.** [unclear in audio] that will be available. Okay. Any questions, by the way, about anything about the course that we didn't get to yet before we actually start?
+**[00:01:32,687]** He's retired now, but for many years he hosted a game show on TV called Let's Make a Deal. And so the problem is named after him because it's not exactly what he did on his game show but he did kinda similar kinds of games on his show. So the game is like this, there are three doors. Let's just call them door 1, 2 and 3.
 
-**[00:05:55](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=355s) · Blitzstein.** [unclear in audio] any other announcements, math reviews, strategic practice? OK, oh, and I also want to mention that, so the homework's due at the beginning of class. And there's really no leeway with late homework, because, first of all, it's such a large course. Secondly, I'm going to post the solutions to the homework very soon after you turn them in. But I do drop the two lowest homework scores. So if it's late, it would just become one of your dropped two.
+**[00:02:01,756]** [COUGH]. And suppose that you're the contestant on the game show. Monty Hall asks you to choose. And right now you don't know what's behind each door. Monty Hall asks you to choose a door. So say you pick that one. So, there are all assumptions in this problem. We are supposed to assume that one door has a car behind it. The other two doors have goats.
 
-**[00:06:27](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=387s) · Blitzstein.** Okay. All right. So
+**[00:02:38,550]** So you don't know which one. One of these has a car behind it. The other two have goats. And we're assuming that you, the contestant, have no idea which one has the car. They're all equally likely, but we assume that Monty Hall knows which is which. So Monty knows which one has the car. Okay, that's a key assumption of this problem. Sometimes it's kinda left implicit, and I think it's important to state that explicitly.
 
-### Chalkboard and formulas
+**[00:03:11,170]** It's a different problem if Monty Hall doesn't know. So one door has a car, two doors have goats. You pick one. Another assumption is that you want the car, you do not want the goats. So you pick a door. Suppose you pick this one. So let's say you pick this one. Pick this one. Just by symmetry, we can simplify things, if we assume that we, being the contestants, we choose door one.
 
-The board gives the course website and details of the Friday review.
+**[00:03:41,670]** If you want door 3 instead, that's fine with me, we could just renumber the doors. So let's assume that we pick this one initially, door 1, just to simplify the notation. Then what happens is that Monty opens up either door 2 or door 3 revealing a goat. So for example, he could possibly opens door 2 and there's a goat there. So then you know the car's either the one you initially chose or door 3.
 
-<a id="lec01.block004"></a>
+**[00:04:11,135]** Question is should you switch? Monty Hall gives you the option of do you wanna switch to the other door that's unopened or keep your original choice? The question is, is it beneficial to switch? So that's the problem and there's one more assumption. Which is that Monty always opens, he's always gonna offer you that choice, so he's always gonna open a goat door. I'm just saying goat door is a door with a goat.
 
-## lec01.block004 · What probability is for
+**[00:04:41,280]** That's an assumption. But if Monty opened the door that had the car then it's a stupid game, right? Like, it's okay. >> [LAUGH] >> So he's always gonna open the door with the goat. That's why he needs to know otherwise by chance he might spoil the game. There's one more assumption that usually doesn't usually get stated but it's actually pretty important. If he has a choice of which door to open. He picks with equal probabilities.
 
-**[00:06:30](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=390s)–00:15:00** · Motivation and applications
+**[00:05:12,430]** And the case where that happens is if initially you guessed right, so the car is here. These ones both have goats. So Monty could open either door 2 or door 3, assume those are equally likely. On the strategic problems, I posted the new homework and the new strategic practice. On the strategic practice you'll find a problem there which is kind of an extension to the case where, what you might call Lazy Monty Hall. Where he's standing here and he prefers opening door 2 to door 3, cuz he doesn't wanna walk all the way from here to here.
 
-**Textbook.** 1.1 Why study probability? (approximate).
+**[00:05:45,260]** So suppose he opens this one, probability P this one probability one minus P. Where maybe P is greater than one half, or less than one half, or whatever. If he has a choice, sometimes he has no choice right? Because he's not going to spoil the game, but sometimes he has a choice. But for the basic problem we assumed he picks with equal probabilities. Okay, and the question is, should you switch? And most people when they first hear this problem they say, okay, well suppose you open door 2.
+
+**[00:06:16,470]** And you're picking between door 1 and door 3. There's two doors. You don't seemingly have any information about whether door 1 or door 3 is more likely. It looks kind of symmetrical, so it's 50/50. And controversy has raged about this problem for years and years and years. Part of the controversy is because people don't understand probability and they haven't taken Stat 110. Part of the reason for the controversy is that sometimes some of these key assumptions are left implicit.
+
+**[00:06:47,690]** And so then you know different people might interpret it differently. So it's important to have these assumptions clear. Under these assumptions, the answer is that you should switch. And if you switch, your probability of success is two-thirds, and if you stick with your original choice, your probability of success is one-third. So, it's better to switch. It's not 50/50. We can't, it's sorta like an abuse of the naive definition of probably. If you just immediately say well it's 50/50 cuz there's two doors and we don't know which is which.
+
+**[00:07:19,210]** Well, it's the naive definition, right? Assuming they're equal to likely but why they're equal likely? We don't know that they're equal likely given the evidence. We are assuming that initially I didn't write this but I said it. Initially it's one-third, one-third, one-third as the probabilities. But that doesn't mean that conditionally after we observe what happens. It doesn't mean that it's still equally likely. Cuz we have the information.
+
+**[00:07:49,780]** One key intuitive point. Suppose that Monty opens door 2. Just for concreteness. Well, obviously, we know that Door 2 has a goat. So the kind of naive approach would be, well, let's just condition on the fact that Door 2 has a goat. And originally, it was one-third, one-third, one-third.
+
+**[00:08:19,308]** And we're getting rid of this, so then it's still one-half, one-half for these. There's a subtle flaw in that reasoning. So we know Door 2 has a goat, but a key thing with conditioning is we wanna condition on all the evidence, okay? The evidence is not just that Door 2 has a goat. We need to condition on all the evidence. There's one more key piece of information there.
+
+**[00:08:47,060]** That's the fact that Monty Hall opened Door 2. So now we're gonna start thinking about, why does that matter that he opened that door? So we're not just conditioning on there being a goat there. We're conditioning on the fact that Monty Hall opened Door 2. So we have to kind of see, why is that relevant, why does it become two-thirds? Okay, Door 2, all right, so I wanna approach this problem in a couple different ways.
+
+**[00:09:22,365]** Maybe three different ways, one intuitive, one with a tree, and one with a probability calculation, okay? Actually, two intuitive ways. There are a lot of ways to think about this problem, but some of them are wrong. So I'm gonna show you some correct ways to think about this. So first of all, a tree diagram, I think, is a very good way to picture this problem. So let's draw a tree. So you choose the door, and just to simplify not having to draw as many branches, I'm gonna assume that the contestant chooses Door 1.
+
+**[00:09:59,270]** So choose Door 1, Door 1, okay? Now it branches depending on which door Monty Hall opens, right? Monty Hall, well, there's two things. One is, what's the door that has the car? And the other branching is, what door does Monty Hall open, okay? So let's actually do the door that has the car first. So it branches three ways, and these branches each have probability of one-third, one-third, one-third, Door 1, Door 2, Door 3.
+
+**[00:10:34,580]** So this is just the car door. By car door, I don't mean that the door of the car, but the door that has a car behind it. That's either Door 1, 2, or 3, right? And they're equally likely by assumption, that's the first branch. Secondly, we have Monty door, that's whatever door that Monty Hall opens. And let's just consider the cases. We choose Door 1, the car is behind Door 1.
+
+**[00:11:06,354]** Then Monty Hall can open either Door 2 or Door 3. So that's where he has two choices, so it branches two ways. Then he opens Door 2 or Door 3. And we're assuming those are equally likely, so I'm putting one-half, one-half on those branches. Now if we picked Door 1, and the car is behind 2, then Monty Hall has no choice but to open Door 3, right? And then he'll offer you, do you wanna switch to Door 2 or not?
+
+**[00:11:37,310]** So in this case, he has no choice, so this has a probability of 1. And then lastly, we picked Door 1, car is behind Door 3. Monty Hall has no choice but to open Door 2 to reveal a goat, right? So that is probability 1, Door 2. Okay, so now how do we actually use this tree diagram to get the answer? Well, we just have to consider cases.
+
+**[00:12:07,330]** So suppose that Monty Hall opens, just for example, suppose he opens Door 2, okay? That means I'm just, basically, I'm gonna show you how do you do conditional probability in terms of a tree, okay? So what does it mean? Suppose we condition on the fact that Monty opened Door 2. That means that it must be that we took this path here, I'll circled that one. Or we took this path here, right? These two are now irrelevant, just like when I was drawing the pebble diagram.
+
+**[00:12:39,910]** And when you condition on something, you delete from your space everything that you can now rule out, right? You rule out everything that's inconsistent with what you observe. And whatever's left would be these two cases. And now let's just see what happens. The probability of this path from here to here, I'm just multiplying cuz I'm assuming independent. Well, I'm assuming that one-half is the probability of going from here to here if you're at here.
+
+**[00:13:06,047]** So one-third times one-half is one-sixth. And for this branch, one-third times 1 is one-third. And remember what I said when we were doing conditional probabilities using the pebble world perspective. We deleted all the pebbles that are irrelevant, and then we renormalized, right, to make the total mass equal to 1. So if we wanna renormalize one-sixth and one-third, what we should do is just multiply by 2. Because then I'm making it two-thirds, one-third.
+
+**[00:13:37,850]** Now I've renormalized so that they add up to 1. So what that says is that, conditional on Monty Hall opening Door 2, there is a two-thirds chance now that the car is behind Door 3. And there's a one-third chance that it's behind Door 1. So therefore, if we switch, we have a two-thirds chance of success. So what this thing, the circling, just showed was that the probability of success, if switching, Given that Monty opens Door 2, cuz I was assuming he opened Door 2.
+
+**[00:14:16,330]** And we just showed just by this tree diagram that this is = two-thirds. Of course, you could do the same thing if he opens Door 3. Just circle the other two, same thing again, and it's still two-thirds, okay? So that's one way to think of it, just looking at what are the different possibilities. And let me just say, and what does this say intuitively? What this says intuitively is one-third of the time, your initial guess is correct.
+
+**[00:14:49,810]** And then you would fail if you switched, right? No matter what happened, you would fail cuz you got it right. But that's only one-third of the time. The other two-thirds of the time your initial guess is wrong. Monty opens up a goat door, and then he should switch. So two-thirds of the time you should switch, I mean, you should always switch. Cuz two-thirds of the time you'll get it right. And the one-third where you're getting right is where you were initially correct, but that's only one-third of the time, okay? So that's a tree diagram, which I think is useful.
+
+**[00:15:20,300]** But it's also useful to just see how can we do this as a conditional probability argument. You can do this problem using Bayes' rule. But actually, I would prefer to just use the law of total probability here. So let's do this by using the law of total probability, LOTP. When we're using the law of total probability, the key step is deciding what to condition on, okay?
+
+**[00:15:49,473]** And one of the really nice things about statistics and probability that's basically unique to this subject is, with most mathematical subjects, if you have a problem And you're stuck, right? You can't just say well I wish that I knew this and I wish that I knew that. Well, you can say that, but it doesn't help you, right? In probability you think I wish I knew this, I wish I knew that. That's giving you a hint as to what you should condition on, and then you just condition on it.
+
+**[00:16:19,590]** And you act as if you did know that. Okay? So I didn't name the law of total probability, but if I had I would have just called it wishful thinking, all right? It's like what do we wish that we knew? Well, I don't know about you, but for me the first thing I think of if someone asks me, what do I wish that I knew I wish I knew where the car was, right? So it's a pretty obvious thing to think about. That's what we wish we knew, so we wish we know car door.
+
+**[00:16:54,630]** So that's all we wish. We wish we knew where the car is, so we're gonna condition on that. That's all, okay? So So we need to define some events. I'll just say, let S be the event that we succeed. Succeed, assuming that we're using the switching strategy. So I'm gonna assume that we're gonna switch.
+
+**[00:17:22,550]** And I'm gonna see what the probability that we succeed by that strategy. So assuming our strategy is always switch. You know Monty Hall's gonna give us the chance to switch, and we'll say yes. That's our strategy, and we wanna see what's the probability of success of that strategy. Okay, and then let's just let, Dj be the event that Door j has the car. So I'm using D for Door, Door j has car.
+
+**[00:17:52,804]** Where j is just 1, 2, or 3. Okay so that's just some simple notation. Now let's do a calculation of the probability of success. Law of total probabilities just says well condition on which door has the car that's the only wish we knew. So to do that that's just P(S)=P(S|D1) which is 1/3 + P(S|D2) which is 1/3 + P(S|D3) times 1/3.
+
+**[00:18:33,630]** So it's P(S|D1), right? But P of D1 is the prior probability. That door one has the car and we're assuming that there are equally likely to start with so it's just 1/3, 1/3, 1/3 for these waits. Okay now what's this? D1, I'm just assuming, remember we're assuming well we pick door one so that means we got it right initially. But we switch, so that's bad. This is a bad case.
+
+**[00:19:00,740]** So this is gonna be 0. It's never gonna work in that case. Now in this case, we picked door 1. The car is behind door 2. Monty Hall will open door 3, and we should switch, right? So, we have probability of success 1 here, 1 times 1/3. Similarly in this case, it's gonna work. So, that's also 1 = 2/3. So, it's actually a very easy calculation, right? Because these problems are very, very easy to compute once we know where the car is. So, it's 2/3.
+
+**[00:19:33,350]** There's one slightly subtle point here which is that this is the unconditional probability that our strategy will be successful. And you could say well what if we wanted the conditional probability, given that Monty Hall opened door 2, is that gonna be different? But in this case, I defined it symmetrically so by symmetry we also have. We can make up a notation for which which door Monty Hall opens.
+
+**[00:20:04,590]** P(S| Monte opens 2)= 2/3. You could write out another law of total probability calculation if you want, but all it's a condition on whether Monty Hall opens door 2 or door 3. But by symmetry it couldn't be because from door 2 and door 3 are completely symmetrical until Monty opens one of them.
+
+**[00:20:36,745]** So that means both the conditional and the unconditional probabilities of success are 2/3. Now in the extension on the strategic practice that I mentioned, the unconditional probability is still 2/3. But the conditional probability changes because in that problem I said that Monty Hall is too lazy to walk over and open door 3 unless he has to or that kind of thing. Then there's an asymmetry but in this version It's symmetrical, so conditional and unconditional works the same way.
+
+**[00:21:05,525]** So okay so we got 2/3. And they're nice, you can easily find applets online, I put a link on the webpage for a nice one that the New York Times had, if you wanted to try it out. There's one thing that, so just to tell you a little bit about the controversy over this problem. That controversy started raging when Marilyn vos Savant, who writes a column in Parade Magazine. Someone wrote in and asked this question. It was not 100% explicitly specified, all of the assumptions.
+
+**[00:21:36,400]** But it was fairly clear that this was what was intended. And she basically gave the correct answer. And then thousands of people started writing in telling her that she was wrong. Telling her that she was stupid, including people with PhD's in math and just writing all these scathing, nasty letters to her and that controversy was raging for a long time. And one thing that I find ridiculous about that is well okay so most people's intuition about this problem are wrong.
+
+**[00:22:08,580]** But if you think about it carefully you'll get the right answer if you have some familiarity with conditional probability. But even for people who had no understanding of any of the stuff I was doing here. This is a problem that and this is true in statistics in general, you could just simulate it, right? It's very, very easy to try it out with a friend, 3 doors. You can just do it with cups and props and whatever. You can also do it on a computer, very very easily, write a little simulation.
+
+**[00:22:40,840]** Try it out 1,000 times, just via computer simulation, and you'll see that if you switch, you'll win 2/3 of the. So I don't understand how people still continue to argue with that, when you just try it out, simulate it, you'll see 2/3 of the time you succeed by switching. I mean it's just It's just kind of mind boggling but maybe some of the math PhD's didn't want to actually try it out cuz they thought they proved that it 1/2 or something. Anyway, so that's the Monty Hall problem.
+
+**[00:23:12,340]** I wanted to mention one other intuition for this, that's kind of unusual. Usually when we have a complicated problem, the suggestion would be, look at a simpler case. But I did emphasize the fact that it's useful to consider simple and extreme cases. So an extreme case here would be what if instead of 3 doors, what if we considered the Monty Hall problem with a million doors? So you pick one of those one million doors and then Monty Hall proceeds to open 999,998 doors leaving just one door should you switch.
+
+**[00:23:53,380]** In that case, I've never met anyone who would not switch, right. I've never met anyone like that. That because with a million doors you're extremely confident that your initial guess is wrong and you're extremely confident that that one remaining door has the car. Conceptually though, there's no difference between that and this. It's like three doors or a million doors, it's the argument for one-half, one-half here would apply in the same way with a million doors.
+
+**[00:24:25,110]** It's just in that case everyone sees intuitively that it's ridiculous and here people don't have that intuition. So anyways, that's another intuition from the problem. All right, so that's the Monty Hall problem. You should look at the strategic practice problem, and on the homework three, there's an extension with more than three doors that you can think about. I'm talking on that problem about the case where Monty Hall Possibly leaves more than one door still unopened.
+
+**[00:24:58,720]** But anyway, you can work on that later. But this is just an introduction to the Monty Hall. So, that's a very famous fun problem, but I think it also illustrate a lot about how to think conditionally, right? Like the tree is useful this perspective, it's just the problem is really easy when you set it up this way, but if you just try to just apply naive intuition then most people get this completely wrong. Okay. So let's do another example. So this example.
+
+**[00:25:31,020]** Is called Simpson's paradox. It's another kind of notorious, Problem or paradox that comes up. It comes up a lot in everyday life. And it's another problem where most people see it the first time, it seems impossible and then they think they understand it, then change a few things around and then they fall for it again. So, I love paradoxes in general so we'll be seeing a lot of paradoxes in this course.
+
+**[00:26:04,980]** So the best way, I mean I could start making up some abstract notation and stuff, but the best way to start understanding Simpson's paradox is to see an examples. So I'll write down an example, and then we can discuss that and then we can try to write out with the more general thing that's going on. By the way, there is no such thing as a true paradox, a real paradox. If there were a real paradox, we'd have a contradiction, and the universe would explode, and we would not be here.
+
+**[00:26:36,540]** So there are no paradoxes in the literal sense. What it is though, is something that's deeply counter-intuitive to most people. Which means it forces you to think harder. And if you think hard enough, then eventually, you understand that actually, it does make sense. But you have to think hard, okay? So here's the problem, one example. Is it possible to have two doctors where the first doctor has a higher success rate at every single possible type of surgery imaginable than the second one?
+
+**[00:27:16,946]** Name any surgery, first doctor is more successful than the second doctor, measured in terms of percentage of successful outcome. Yet the second doctor, overall, has a higher success rate. That's the basic question. Okay, well Simpson's paradox says that that's possible. And at first that sounds wrong to most people. Because it sounds like if person a is better than person b in every single category then when you aggregate those categories together it's not gonna somehow flip, right?
+
+**[00:27:50,140]** Except that's wrong since this paradox says it can flip. The signs of inequalities can flip when you aggregate data together. So one thing seems better than another in every individual case. You add up all those cases to get the total, and then it flips which way it is? So that sounds really weird at first, but I'm just gonna illustrate through a very simple example. And if you think carefully about this simple example, then you can see what's really going on there, why is that possible. Okay, so I like to illustrate Simpson's paradox through examples that I make up based on the Simpsons.
+
+**[00:28:26,570]** As I've been watching the Simpsons since I was a kid and I like the show. And it helps me remember the example that the Simpsons paradox. So I don't know how many of you watch the Simpsons, but it doesn't matter if you do. On the Simpsons there are two doctors Dr. Hibbert and Dr. Nick, okay? The data that I'm gonna give you are made up. They don't actually tell you the percentage of success on the show, okay? But anyway, Dr. Hibbert is kind of the reasonably well respected town doctor that everyone who can afford to goes to, but he's gonna charge a lot.
+
+**[00:29:06,610]** Doctor Nick is like the guy with the infomercials on TV who advertises that he'll perform any surgery for 129.99, okay? So probably most people would consider Dr. Hibbert to be the better doctor and Dr. Nick is kind of like a a cheap, quack doctor, okay? Now, I made up some numbers. So, suppose for simplicity, to understand the paradox, we only need to consider two types of surgeries.
+
+**[00:29:38,040]** Once you understand what happens with two surgeries you can easily see what would happen if you had like 50 different types of surgery. But to understand that the crucial phenomenon, remains what is assumed that there's two doctors, two different types of surgeries, okay? So I made up some numbers, and we can summarize everything in terms of two, two by two tables. Okay? One table for Dr. Hibbert.
+
+**[00:30:08,701]** And one table for Dr. Nick. And I'm gonna fill in some numbers. So these tables represent two types of surgeries and success or failure. So let's just write success here. First row is for success. Second row is for failure. So each doctor performs a certain number of surgeries. And to simplify things, I think I assumed that each doctor performs 100 surgeries total. So there's nothing going on where you'd say one doctor is doing a lot more surgeries total.
+
+**[00:30:42,900]** This is success failure for Dr. Nick. And let's assume that there are only two types of surgeries, one is heart surgery and the other one is, I just made up and example, a bandage removal. I just tried to make up something that seems hard. I'm not a doctor obviously, well doctor of philosophy but that doesn't count. One's an easy surgery and one's a difficult surgery, okay?
+
+**[00:31:15,300]** Like bandage removal I can do. Now I can't do heart surgery. So, all right, I made up some numbers. So suppose that Dr. Hibbert performed 90 heart surgeries and succeeded 70 times, failed 20 times. And suppose that he performed 10 bandage removals and succeeded all 10 times. Now, Dr. Nick performed 10 heart surgeries. Succeeded 2, failed 8 times, that's kind of sad.
+
+**[00:31:52,618]** He performed 90 bandage removals, he succeeded 81 times, he failed 9 times. Some how, he failed 9 times at bandage removal. Now, how many of you would rather go to Dr. Hibbert than Dr. Nick? Would anyone here prefer to go to Dr. Nick, based on this data? No? [COUGH] Okay, well, I would definitely prefer to go to Dr. Hibbert.
+
+**[00:32:23,533]** But on the other hand, you could argue from this that Dr. Hibbert is successful 80% of the time. And Dr. Nick had 83 successes. So on his infomercial, he can say he succeeded 83% of the time and that 3% better than Dr. Hibbert. And yet you're paying so much less for a 3% higher success rate.
+
+**[00:32:53,695]** So what did we do to get 80 and 83? We were just aggregating, right? Here I listed out separately by surgery. Here we aggregated. Notice that the direction flipped, okay? So for each individual surgery, Dr. Hibbert is better. So that's conditional, right? So it's the difference between conditional and unconditional. Conditional on which type of surgery. If you condition on performing heart surgery, you'd rather have Dr. Hibbert. If you condition on having band-aid removal, you'd rather have Dr.
+
+**[00:33:26,948]** Hibbert, right? But unconditionally, Dr. Nick has a higher percentage rate. And the reason, you can see it here. I just made this up as kind of an extreme example so that you get some intuition. You see what's going on is that 90% of Dr. Nick's surgeries are band-aid removals. Well, band-aid removal is so much easier than heart surgery that it would be very easy for him to get a higher success rate because he's doing easier surgeries. And you can see, of course, this is just made up.
+
+**[00:33:54,979]** But in real examples you can imagine that maybe the most famous and most renowned best neurosurgeons in the world, could be the that their success rate isn't as great because they're getting the hardest cases right? They're getting the cases that no one else knows how to deal with. So you refer to the world's leading expert, and that's gonna hurt their success rate, right? So that's what's going on. That's an example of Simpson's paradox.
+
+**[00:34:23,600]** I think when you see this example it's clear how that can happen. And yet, in problems that are completely the same, just in a different language different setting, then it sounds like it's impossible. How can it flip like that? Okay? So let me explain it a couple other ways and mention a couple other examples. Another way to think of Simpson's paradox, well here's another example. [COUGH] In baseball, it's possible to have two players where the first player has a higher batting average.
+
+**[00:35:02,250]** A batting average is just what percentage of times they were at bat that they got a hit. One player has a higher batting average for the first half of the season and for the second half of the season. Yet, if you look at the whole season, the second player has a higher batting average. And again, that sounds impossible at first. If you are better for the first half of the season and better for the second half of the season how could you be worst for the whole season? But you can see that it's basically the same problem is that you can easily make up some numbers to illustrate that.
+
+**[00:35:30,400]** So it can flip. What's really going on here, another way to look at it, is just in terms of adding fractions, okay? So if you had one-third plus two-fifths. Well, let's see, I haven't added any fractions in a while. But I think you're not supposed to just add the numerators and add the denominators, right? This is not equal to three-eighths, right?
+
+**[00:36:00,390]** That's our inequality for the day. If you haven't studied adding fractions before, when you're learning for the first time, that's kinda the obvious thing to do. Add the numerators. Add the denominator. Well, that doesn't actually work, right? However, if you add fractions this way, that is closer to how you aggregate, right? Because we're just adding up successes and adding up trials, right? So that is sort of how we do the aggregation here, right?
+
+**[00:36:30,460]** Add up the successes. Add up the total number of trials, that kind of thing. So if fractions were added this way, then Simpson's paradox would not occur. But since that's not how we add fractions, it doesn't happen. Okay, they're a lot of other examples of Simpson's paradox if you just look at the Wikipedia entry, and you can find as many as you want. Examples that happen in real life and actually have policy implications and legal. There are some interesting legal cases involving Simpson's paradox.
+
+**[00:37:04,930]** Let me talk about how do we express Simpson's Paradox in terms of conditional probability? So, just to kind of map this example into some events. Let's let A be the event that surgery, suppose someone's going to have surgery, and let A be the event that the surgery is successful. And then we'll try to write out in probability notation what is this example saying?
+
+**[00:37:38,440]** Okay? So let A be the event that the surgery is successful. Let B be the event that we're treated by Dr. Nick. So, B complement would correspond to Dr. Hibbert. So we don't need separate notation for that. And then we need one more event, which is what type of surgery? So let's call that C. C be the event that we have heart surgery.
+
+**[00:38:09,700]** So C complement is band-aid removal, okay? So those are the events that we need. And let's just write out, in probability notation, what are these tables telling us? Okay? Well, what's it saying? It's says the probability of success given that we're treated by Dr. Nick, and we're having heart surgery, is less than the probability that the surgery is successful given that we have Dr. Herbert for heart surgery.
+
+**[00:38:44,090]** Right, that's just comparing the two heart surgeries. Now, what about for band-aid removal? The probability of success for band-aid removal, again, it's less likely to have success with Dr. Nick, than Dr. Hibbert. So this is just gonna be A given B complement, C complement. Okay? So those are the two statements we have. But overall, when you aggregate, and aggregating means don't condition on the type of surgery, then we're just looking at the overall.
+
+**[00:39:19,130]** So overall, the probability of A given B, that is success, given that you're being treated by Dr. Nick, is greater than the probability of success, given that you're treated by Dr. Hibbert. So notice, it looks like these expressions look similar. And it looks like if you combine these two cases, all these are A given B on the left, and we have the two cases. Given C, given C complement.
+
+**[00:39:47,930]** Looks like you combine those cases you get this. But if you add up or combine these inequalities somehow, then you would guess that it would remain less than but then the inequality flipped. So, Simpson's Paradox says that this is possible. This is an explicit example showing that that's possible. C is called a confounder. I chose the letter C cuz it can stand for confounder or control.
+
+**[00:40:21,586]** It's something you wanna control for. In this problem, it seems a lot more relevant to condition on what type of surgery you have, right? So the more relevant comparison would be the more conditional one in this case. And everyone here agrees that Dr. Hibbert is better, that means we should condition on more things. If we fail to condition on C, though, we can get a very misleading answer here, right? Because of the fact that if we don't condition on the type of heart surgery, what happens is knowing that we got treated by Dr.
+
+**[00:40:57,796]** Nick gives us information about what type of surgery we had. Which then in turn affects the probability of success. So that's Simpson's Paradox, and this is just kinda like the general setting of Simpson's Paradox. So basically any example of Simpson's Paradox can be written in this form. So I would take the definition of Simpson's Paradox is whenever you have these inequalities but it flips when you aggregate in this way. That's a concrete example.
+
+**[00:41:26,702]** That's just the generic setting. Okay, so you should try to think intuitively about why is this possible, by thinking about examples. Think about why this is possible. And think about you know should you be conditioning on C. And then there's one other thing that I wanted to mention about this, just to go into a little bit more of the math of those equations, why is that actually possible?
+
+**[00:41:54,944]** In the sense that the first time that I saw this, I thought that from here and here, I thought I could probably prove this. Because it looks like it's gonna be the law of total probabilities. So I'm gonna show you what goes wrong. Obviously it's not gonna work to prove less than here, because we just saw an example that it could go this way. But what if you were trying to prove that this and this implies this with a less than, will it go wrong? I just wanted to show you quickly what would be wrong with that argument.
+
+**[00:42:24,978]** So the obvious argument to make is I wanna A\⁠B to A\⁠B,C that means we need to use the law of total probability. So by the law of total probability, I would be conditioning on C. This is just the conditional form of the law of total probability. Conditional probabilities are probabilities, so I can do Bayes' rule, law of total probability, anything I want, it's gonna work the same way, just everything's given B.
+
+**[00:42:53,183]** So I'm conditioning on C, whether C happened or not. But everything is still given B is the conditional form, + A given B, C complement, P(C) complement given B, okay? So if you deleted the given Bs everywhere, this would just be exactly the law of total probability, right? And so therefore this is true, cuz conditional probabilities are probabilities, so it's still true with given Bs.
+
+**[00:43:25,105]** Now if we compare this with what we had, we know that A given BC, this thing is less than P(A given B complement in C). And this thing is less than P(A given B complement and C complement. So you would then you would wanna plug those in. But at that point in the calculation, you're not gonna be able to reduce it down to this.
+
+**[00:43:56,040]** It's because of this term and this term, we might call those weights. Those are conditional on B, right? And if we tried to write the same thing for P(A given B complement), then we would have B complement here, and B complement there. But we don't have any way to relate those weights for one case or the other, so it's not gonna follow. [COUGH] So it's important to contrast this with the law of total probability, basically.
+
+**[00:44:31,342]** Intuitively, what this term is in that Dr. Nick case, this is the probability of performing heart surgery for Dr. Nick, which is very different from the probability of heart surgery for Dr Hibbert. So the weights change, and that's what enables Simpson's Paradox to happen. Okay, so let me mention one or two more examples of Simpson's Paradox. So here's another one that's a pretty famous one that involved it.
+
+**[00:45:07,257]** A court case, so what happened was that [COUGH] there was a lawsuit against UC Berkeley claiming a sex discrimination in admissions to their graduate programs. That is claiming that UC Berkeley was discriminating against women for admissions to graduate programs. And something interesting happened, in the sense that when you kind of looked at kind of the overall admissions rates, it looked like UC Berkeley was making it easier for men to get in than women for grad school.
+
+**[00:45:49,360]** So then it seems to be a clear-cut case of discrimination. When you look at the data more closely than that, then something different turned up, which was the fact that if you look at each individual department. Cuz when you were apply to grad school, you apply to a specific department, right? For each individual department, there was not clear evidence, right? So each individual departmency, I'm not saying they were all exactly fair. But each individual department generally did not seem to be discriminating.
+
+**[00:46:20,600]** But when you aggregated all of the departments together, then it seemed like it was very unfair to women. And the reason is that certain departments are more popular for women to apply to relative to men. And certain departments are harder to get into than others and somehow those things are what led to Simpson's Paradox occurring. All right, one more example of Simpson's Paradox. This is actually the first one.
+
+**[00:46:48,980]** I love paradoxes for a long time. And this was the first one I ever saw, and I still find it helpful to think about it. Let's see how does it work? We have two jars like that with jelly beans. So though, if I were phrasing it now, I would use gummy bears. But I first learned this problem with jelly beans. There's two types of jelly beans. Let's say open circles and closed circles, and two flavors of jelly beans, okay?
+
+**[00:47:23,460]** In these two jars, and there's two more jars here, okay? And there's more jelly beans. I'm not gonna make up numbers. All I'm saying is that there are two types of jelly beans in each of these four jars. Okay, now suppose that this, suppose that you like one flavor better than another. So you get to choose a random jelly bean from this jar or this jar, right? But you just have to reach in, and you can't actually pick which color you're getting.
+
+**[00:47:51,025]** So you just pick a random jelly bean from this jar or this jar. And suppose this jar is better than this jar. By greater than, I mean that this jar has a higher percentage of the one you like, right? And suppose this jar you can make up your own numbers. It's actually good practice to make up your own specific numbers for this. Suppose that this jar is better than this jar, okay? That is, a higher percentage of the jelly mean you like. Now suppose that someone then created a bigger jar and then created a bigger.
+
+**[00:48:23,497]** I should've used a board where I could write this below. These two jars, just dumped everything into one big jar. So this one and this one all got dumped into here. And this one and this one all got dumped into here, okay? So I combined the two better jars and I combined the two worse jars. Well, naively you'd think, well, I combine the better ones, that's gonna be better, okay? But then it could flip, and after you aggregate the jars, suddenly this one has a higher percentage of your favorite jelly beans. You should make up your own example, your own numbers showing all that I can have.
+
+**[00:48:55,050]** And I'll give you a lot of intuition for Simpson's Paradox. Okay, so that's all for today, have a good weekend
+
+## Lecture 7 · Gambler's Ruin and Random Variables · Gambler’s ruin by conditioning on the first step
+
+**Range:** `00:00:00,000`–`00:33:05,375`  
+**Source:** `007 - Lecture 7： Gambler's Ruin and Random Variables ｜ Statistics 110.en-j3PyPqV-e1s.srt`
 
 ### Transcript
 
-**[00:06:29](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=389s) · Blitzstein.** last time I was kind of quickly mentioning some of the areas where probability is used. I want to very briefly continue my little list and then we'll start with the naive definition of probability which was kind of the historical roots of the subject but we'll quickly want to the naive stage.
+**[00:00:00,000]** SPEAKER: So we've been talking a lot about conditional probability, right? And we'll keep talking about conditional stuff for the entire semester. So the plan for today is do one more famous important example of thinking conditionally, and then we'll start on random variables. And if I had to name the two most important ideas for the entire semester, I think it would be conditioning and random variables and their distributions.
 
-**[00:06:53](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=413s) · Blitzstein.** [unclear in audio] to continue my list a little bit. Last time I just mentioned
+**[00:00:32,270]** So I said before, conditioning is the soul of statistics. And I like to watch The Colbert Report. And my favorite thing on that show-- he hasn't done it as much as I'd like-- but my favorite thing on The Colbert Report is when he asked the guest, explain quantum mechanics in five words or less? He asked Steven Pinker, how does the mind work, five words or less? So sometimes I try to think, what's stat 110 about in five words or less?
 
-**[00:07:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=420s) · Blitzstein.** very briefly, in physics, quantum mechanics, it's all probability, genetics. You can't do genetics without probability. And some of the sciences, econ, econometrics, and game theory, and so on. But I want to mention a few of the less obvious applications like history. Well, you might think what is history and probability have to do with each other.
+**[00:01:01,100]** That should be five words or fewer. Unfortunately, conditioning is the soul of statistics I think has one too many words. Conditioning-- but I thought of a clever way around that. I just put a colon. Conditioning, the soul of statistics. That would be one answer. What is this course about?
 
-**[00:07:26](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=446s) · Blitzstein.** I just want to mention very quickly one example, kind of a really famous beautiful example at Maastel, you can look up details if you want online. Maastel and Wallace did some beautiful work studying the Federalist Papers. They were trying to resolve an off, so the Federalist Papers were or crucial documents in the history of the US, how many to do with the ratification
+**[00:01:31,550]** We're going to be conditioning the entire time on different things. The second thing, these are my two answers to that question. So that's actually 10 words, but I can't decide between them. But it's OK because I'm not actually on the show. The other one is random variables and their distributions. So that's what we're going to start on in the second half today, and then we'll be continuing doing random variables for the next few lectures, but also we'll be using them for the entire semester.
 
-**[00:07:56](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=476s) · Blitzstein.** of the US Constitution. And there's a lot of
+**[00:02:05,190]** And OK, I have had one stat 110 alumni has been on The Colbert Report. I think only one so far. So hopefully, some of you or me can be on the show someday too. But at least I've had one. All right, so that's five words. OK, good. All right. So we'll get to random variables a little bit later. I'll tell you what all that means. Right now we're still thinking about conditioning. And I wanted to illustrate another more about how to think about what should you condition on, how can you use it to solve problems.
 
-**[00:07:59](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=479s) · Blitzstein.** disagreement over the authorship, who wrote some of them, so that's an important historical question. So they were using probability, [unclear in audio] things we're going to be doing to address that. And Mosteller was actually the founder of the [unclear in audio] department here. And he was actually my grand advisor, so my advisor's advisor. So I like to talk about Mosteller. I didn't get to meet him. Actually, he died in 2006 and I came here in 2006, so I just missed him. But anyway. It is used in history.
+**[00:02:38,320]** So here's another very, very famous useful probability problem that's known as the gambler's ruin problem. So here's the problem. There are two gamblers. Let's just call them gambler A and gambler B. And they're just basically betting dollars back and forth. So they're playing a sequence of the same game over and over and over again.
 
-**[00:08:28](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=508s) · Blitzstein.** And I wanted to mention, when I mentioned history, it reminds me that I was also going to say something about pass fail. So if anyone wants to take the course pass fail, I do allow it. The reason is for flexibility is because I trust you to decide what's best for you. Obviously, if you're counting this for concentration credit, you'll have to check with your concentration advisor about whether that would be OK. It's OK with me.
+**[00:03:07,130]** So two gamblers and then they keep successively betting $1 each time. So one of them wins $1, one of them loses $1, wins $1, keep trading dollars back and forth. The game ends if one of the two gamblers is ever bankrupt. And then that's the end. But how do we know whether the game will ever end? Maybe it'll just oscillate forever. We don't yet that. OK, but if one player goes bankrupt, which ruin means bankruptcy in this problem.
 
-**[00:08:54](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=534s) · Blitzstein.** I don't usually recommend it, but I have had some cases before of students who were really afraid to take the course because they didn't know if they had enough math and they did pass fail. And the story that this reminds me of here is one, I had a history concentrator a few years ago. He had almost no math background, just basic calculus like 1B, so he was scared to take this, but he was interested in learning it.
+**[00:03:38,540]** So if one of the two gamblers goes bankrupt, then the game is over, and the other player has all the money and has won the game. So there's only two players exchanging dollars back and forth. OK, so that's the setup. So two gamblers, A and B with this sequence. I'll call them "round" to distinguish-- I'm thinking of the word game as the entire process, and each round is one individual bet.
 
-**[00:09:21](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=561s) · Blitzstein.** So I let him take it past fail and he really loved it. And after that, every single elective he took for the rest of his time here was a stat course. He stayed a history concentrator but did lots of statistics electives. And now he's doing a PhD at Stanford applying statistics to political science and history. So there are examples like that. So there are more and more applications in history and government also. You can check out IQSS at Harvard, Institute for Quantitative
+**[00:04:06,240]** Sequence of rounds where they bet $1 each time. Each round is independent. They're just a sequence of independent bets, $1 each time. And let's assume that p equals the probability that A wins a certain round. So for any particular round, the probability is p that A wins, and it's 1 minus p that B wins.
 
-**[00:09:51](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=591s) · Blitzstein.** of social science, just take a look at their web page. If you have any interest in social science and government, look at the IQSS stuff. There's a huge amount of activity there that's at the intersection of statistics, political science, history, government, all come together. Okay, so there are a lot of applications and increasing number of applications in social sciences and even the humanities.
+**[00:04:38,110]** And often in this class, we'll abbreviate 1 minus p to q. So q is the probability that B wins a round. p is the probability that A wins a round. And they keep repeating that, repeating that, repeating that, either forever or until one of them goes broke. OK, so that's the setup. And the problem is to find what's the probability that A wins the entire game. That is, that A wins all the money, and B goes bankrupt. So that's the problem.
 
-**[00:10:15](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=615s) · Blitzstein.** Last time I mentioned finance very quickly and I wanted to especially recommend STAT 123, which is not offered this year, but it will be offered next year, And probably the following year, the prerequisite is that 110. And it's a very interesting course for many reasons. But I won't talk about it more now. But if you're interested in finance, then you should definitely be interested in this.
+**[00:05:09,800]** So find the probability that A wins the entire game. So B is ruined, we would say. Or we could ask the other question, what's the probability that A gets ruined? But, of course, if we can do one of those problems, we can do the other one in the same way. OK, I'll put "ruined" in quotes. Ruined means bankruptcy.
 
-**[00:10:42](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=642s) · Blitzstein.** If you're not interested in finance, then don't worry about it. All right. And then one more is gambling. And depending on how cynical you are, you could say that I've I've just repeated myself, but gambling is fun to talk about. Gambling is sort of, well, I mean, it's illegal in a lot of
+**[00:05:39,360]** Now, we need to assume what's the initial conditions. Assuming that A starts with $i dollars and B starts with N minus $I dollars. I chose the notation this way just so that-- I mean i just makes me think of an integer, because I'm assuming integer dollars going back and forth.
 
-**[00:11:06](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=666s) · Blitzstein.** [unclear in audio] Most forms of gambling are illegal in most parts of the US and has kind of an unsavory reputation. So I never know if anyone has some strong moral objections to gambling is going to be offended if I talk about gambling. It hasn't happened yet, but let me know if you're offended and I'll try to be more careful about it. But anyway, gambling, I feel justified in talking about
+**[00:06:19,060]** And I called B's initial wealth N minus i, because then the total is capital $N. So this is a closed system. No money is coming in or going out. So there's basically $N on the table that are just going back and forth, back and forth until one player has all of the capital $N. That's the total amount of wealth sitting on the table right that's being redistributed back and forth. So that's the setup of the problem.
 
-**[00:11:32](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=692s) · Blitzstein.** gambling in stat 110 because gambling is where probability came from. That the historical roots of the subject are exactly in games of chance, gambling. And so it gives me a chance to talk about a little bit of the history. It's also some familiar concrete examples like dice and cards and coins and things like that that people gamble with. So I mentioned the
+**[00:06:47,980]** And so this problem is important for several reasons. One is just something that it's a pretty natural problem that comes up not only in gambling but in other cases where you have repeated trials where independently you have some probability of success or failure, that kind of thing. Another way to think of this problem is as a random walk, which is another thing that comes up all over the place in finance, in physics, and elsewhere.
 
-**[00:12:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=720s) · Blitzstein.** math prerequisite before. I didn't mention the cards prerequisite. You should know what a 52 card deck of cards, you know, like, you know, you should know basically what a standard deck of cards looks like. So if you never, you don't actually have to know how to play poker in this class, but you should be familiar with the deck of cards. If you're, but you can easily learn that if you haven't played any card games before. So this is historically, well motivated.
+**[00:07:21,080]** So one of the most important things in this course is just being able to recognize pattern. So we may see problems later that, oh, it's really a gambler's ruin. It's not phrased in terms of two gambler's A and B, but the problem has the same structure. So an example of a problem that's exactly the same as this would be if we had a random walk that we can picture like this. Here just draw a number line. And here's 0, and here's capital N, and here's i. i is somewhere in between.
 
-**[00:12:28](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=748s) · Blitzstein.** And it's also just a source of interesting examples that we can easily explain without getting into a lot of technicalities. And then we can learn things. So there are some early examples. I'm just going to mention Fermat and Pascal in the mid-1650s. And there are other examples as well. But this is arguably the most important historical root of probability.
+**[00:07:53,720]** We didn't specify whether i is close to 0 or close to N or near the middle. But anyway, this is the initial starting point. And what you should imagine that the random walks that suggest that suppose you had a bug or a particle that's here at position i initially, and then it moves either to the left one step or to the right one step. And it could be 50/50. But more generally, if there's probability p of going to the right and q of going to the left.
 
-**[00:12:55](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=775s) · Blitzstein.** So, Fermat, you've probably heard of Fermat's last theorem. He was a
+**[00:08:24,230]** So it starts here, and then it either goes here or here. And then if it's there, well it either goes there back to i or it goes to i plus 2 and keeps wandering around like that. So this would be a random walk where p equals the probability of moving right. So these kinds of processes come up a lot in a lot of different applications. And then it's not just any random walk, though. If I want it to be exactly the same problem as this, what we're really assuming is that if this particle ever lands at state 0 or state N, the game is over.
 
-**[00:12:59](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=779s) · Blitzstein.** famous mathematician and also a lawyer, actually he was a lawyer and a mathematician on the side, not the other way around. Pascal was another very, very famous guy, Pascal's wager, Pascal's triangle, Pascal, there was a programming language before C and so on, very, very famous person. Anyway, they didn't have email back then obviously, so they were writing very long letters back and forth to each other. And most of the letters have survived.
+**[00:09:03,350]** So we would call that an absorbing state. So we have absorbing states at 0 and n. Just think of that as a black hole, or some very sticky place where it just gets stuck there, and then the game is over. It just stays there forever. So it gets trapped. So that's called an absorbing state at 0 and at N. Then the game is over. That's the same thing as here. Here if the random walk-- so think of this random walk as just tracking how much money A has.
 
-**[00:13:28](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=808s) · Blitzstein.** You can actually find them online if you just look up, you know, Fermat–Pascal correspondence. It's pretty interesting to read their letters back and forth. And they were just writing letters back and forth to each other, analyzing different gambling games. And it's like if you have this gambling game, what's the probability that this will happen? What's the probability that that will happen? And that's all completely new at the time. You know, no one had mathematically derived these rules and how to work with probability. So they were just developing it just by writing letters back and forth discussing gambling.
+**[00:09:35,000]** Of course, you could draw an analogous random walk for B, but we may as well just track A and then B is determined. So if A ever ends up here, it means has all the money, and B is bankrupt. And if A ends up here, then A is bankrupt and B has all the money. OK, so it's the exact same problem just in a different way to picture it, different interpretation. So that's the problem. Now, let's try to solve the problem. Well, at first, this may seem it's not so easy. I mean, you don't know how many rounds the game will last.
 
-**[00:13:59](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=839s) · Blitzstein.** So we will discuss some of those games that they talked about when we get to it. And then I mentioned life at the end last time. I'll come back to that. Life, I like to say statistics is the logic of uncertainty. Math is the logic of certainty. Statistics is the logic of uncertainty.
+**[00:10:11,160]** You don't really know is it possible that this would wander forever. Mathematically, it's possible that it could just go like here, to here, to here, to here, to here, to here forever. That has probability 0. So it won't actually happen. But there are other ways where it could just wander forever and never get trapped here or trapped here. So do we know whether there's some non-zero probability that it's just going to wander forever?
 
-**[00:14:25](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=865s) · Blitzstein.** [unclear in audio] Everyone has uncertainty. If you're 100% certain of everything that there's something wrong with you. Everyone has a lot of uncertainties and probability and statistics are how we quantify and update our beliefs and deal with uncertainty. Okay. So that's what this course is going to be about. It's going to be about quantifying uncertainty. All right. So now we can get
+**[00:10:40,590]** We don't how many rounds there are going to be. So it doesn't seem like an easy problem at first. But it does have a very nice recursive structure, which is there's two cases, either A wins the first round, or A loses the first round. If A wins the first round, then the current state is here. But notice it's the same problem again. It's just the same problem just starting at i plus 1 instead of i.
 
-**[00:14:55](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=895s) · Blitzstein.** to the naive definition of probability, which was the
+**[00:11:09,130]** And if A loses the first round, then the process is here. The same problem again. It's just that i minus 1 rather than i. So it has a nice structure that after one step it's the same problem with a different initial condition. So that gives us a hint as to what to condition on. So that's the strategy is-- well, the general strategy is we have a complicated problem. We find something to condition on to make it simpler. A more specific strategy here is condition on the first step.
 
-### Chalkboard and formulas
+**[00:11:41,790]** So sometimes this is called first step analysis. There are a lot of problems where that's something that's useful to condition to. Remember, we were talking about wishful thinking like what do we wish we knew? Well, I mean, in principle, I wish that I knew everything that's ever going to happen I knew. But you can't condition on everything. You have to pick something to condition on that will break it up into simpler, manageable pieces. So one thing that would be useful is knowing who won the first round.
 
-[10:30](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=630s), [13:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=780s), [15:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=900s). The board collects examples from history (Mosteller and Wallace / Federalist Papers), government, finance, and gambling (Fermat and Pascal in the 1650s). A separate line describes statistics as the logic of uncertainty.
+**[00:12:11,370]** Don't get too greedy. For other problems, maybe you condition on the first two rounds or the first three rounds, but you don't want to condition on the entire future of the universe. So let's try conditioning on the first step. So that's called first step analysis. And then let's write down what's the equation. So we need some notation. So let p sub i equal the probability that a wins the entire game not just a round given that A starts with $i.
 
-<a id="lec01.block005"></a>
+**[00:12:50,650]** One interesting thing about this problem is that it's actually easier to solve the more general problem than the less general problem. Like, if I had given you this problem and I said A starts with $100, and capital N is $212 or something like that, it sounds like it's easier because I gave you specific numbers. But it's actually harder because the key insight is that we're going to try to relate Pi to Pi plus 1 and Pi minus 1. So if you're thinking, i has to be $100 and only thinking of that one probability, then you're not thinking of it with the right generality.
 
-## lec01.block005 · Sample spaces and events
+**[00:13:23,740]** OK, so now with this idea, we can immediately just write down an equation for pi. This is just immediate from the law of total probability. pi equals-- well, it's the probability that-- so this is just from the law of total probability, LOTP. We're conditioning on the first round. So if A wins the first time, then the process is here. So then the probability that A wins the game is pi plus 1.
 
-**[00:15:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=900s)–00:21:22** · Modeling an experiment, outcomes and events
+**[00:13:55,660]** And that happens with probability p. And on the other hand, with probability q, A loses the first round. And if A loses the first round, then the process is here at i minus 1. It's the same problem again starting at i minus 1. So it's pi plus 1 plus q. pi minus 1. And this is for 1 less than or equal to i, less than or equal to N minus 1. And, of course, we have two obvious extreme cases, p0 equals 0.
 
-**Textbook.** 1.2 Sample spaces and Pebble World.
+**[00:14:28,740]** And that's a pretty sad case where A starts out bankrupt and nothing happens. Similarly, PN equals 1. That's the case where B starts out bankrupt So we have these extreme cases. These are called boundary conditions. And then for everything that's not in the boundary, we have related pi to pi plus 1 and pi minus 1. So as far as we're concerned in this course, this is the most important thing about this problem is-- well, the two most important things are one is just recognizing the problem.
+
+**[00:15:04,433]** If we had another problem that was the same as the gambler's ruin recognizing the structure. And the other is thinking conditionally write this thing down. Notice this is a recursive equation. So at this point, if you wanted to solve it either tediously by hand or on a computer-- computers are very good at recursion-- this would be very easy, because we could rewrite this for-- well, we can rearrange-- at least once we have-- actually, it's a little bit more complicated because usually with a recursion, we get the first initial conditions, and then we can solve from there.
+
+**[00:15:38,190]** Here, let's see. We can rearrange this for pi plus 1 in terms of pi and pi minus 1. So it has this recursive flavor where terms are defined in terms of other terms. So this is called a difference equation, not to be confused with differential equation. A difference equation is the discrete analog of a differential equation.
+
+**[00:16:07,630]** And one thing that annoys me is that difference equations never get taught, as far as I know anywhere. That's pretty sad. My opinion is that difference equations are at least as important as differential equations. Differential equations get taught all over the place. It's the continuous version. And difference equations just get really neglected. And the saddest thing was I was trying to-- I looked up difference equation on Google yesterday.
+
+**[00:16:41,040]** The number one link is Wikipedia's entry on differential equations. So that was really annoying. Does anyone of any math class here teaches how to solve differential equations? OK, so anyway, I mean, these equations come up everywhere. In fact, they're more realistic generally, if you have observations over time, you can only observe things in discrete time.
+
+**[00:17:11,670]** You can never observe things in continuous time. So you get difference equations. And maybe you might approximate the difference equation using a differential equation, but it's better if you can just solve this thing. So well, I think therefore we should solve it. Now, if you look in either book, they both solve this equation-- both of the recommended books, Ross and Degroot-- they both solve this through several pages of somewhat clever and somewhat tedious algebra.
+
+**[00:17:42,050]** And I don't like tedious algebra, and I don't like clever algebra either, because then it's like, how would you come up with that? So I'm going to do it a different way. And this is actually-- I mean, I could just state the general theory of difference equations, but I think it's easier to just see what happens for this example. How would we solve it? And then actually what I will have shown you will help you to solve any difference equation that you encounter.
+
+**[00:18:13,480]** Anyway, at least if it's of this form where the coefficients are constants, and it's what we call linear. So let's try to solve this equation. And let me see. I'll just rewrite the equation. I just want more room to do it. pi equals p pi plus 1 plus q pi minus 1. Let's try to solve this. We're assuming p and q are known, and we're solving for the pi's.
+
+**[00:18:41,010]** Well, there are a lot of deep connections between difference equations and differential equations. One of the most famous methods for solving a differential equation, as you may have seen before, is to guess. So we're going to try something here. Let's guess. pi equals x to the i. We'll try to find a solution of this form. Actually, this won't work.
+
+**[00:19:10,260]** But it will give us a hint. And actually, for any-- it's not just for this one. This is a very general good guess for whenever you have a difference equation that could involve higher order terms as well start by guessing a power, and that will tell you a lot. So let's try that. Well, we'll plug it in. x to the i equals px to the i plus 1 plus qx to the I minus 1. And well, one way to solve this is if x equals 0.
+
+**[00:19:44,300]** But that's not an interesting solution, and that's not going to work for our boundary conditions. So let's assume x is not 0. Cancel out the x. And this says that px squared minus x plus q equals 0. Assuming that this guess is true, it must be this quadratic equation holds. OK.
+
+**[00:20:11,330]** Well, now that's just a quadratic, so we can easily solve for x. x-- let's see if I remember my quadratic formula-- minus b 1 plus or minus square root minus b squared minus 4ac. 1 minus 4pq. OK, I haven't done that in a while. 2p. That looks right. Now, this looks pretty horrible. First of all, it looks horrible. Secondly, our implications only went in this direction, so you'd have to plug that back in and see does that actually work.
+
+**[00:20:43,990]** And I just said it doesn't work. So looks like we reached a dead end, but let's try to push this a little bit further. First of all, this is not as ugly as it looks, because remember q is 1 minus p. So 1 minus 4pq equals 1 minus 4p 1 minus p equals 4p squared minus 4p plus 1.
+
+**[00:21:12,270]** Well, we're lucky here. This is a beautiful problem. It happens to be. I wouldn't have chosen an ugly one. It looks ugly at first, but actually, it's a beautiful problem. That's just 2p minus 1 squared. So that's actually really nice because we're taking the square root of 2p minus 1 squared. So actually, this is very simple. So actually, this is just equal to one of two things. Take away the square.
+
+**[00:21:40,800]** Technically, there's an absolute value, but it's plus or minus anyway, so we can ignore that. If I take 1 plus 2p minus 1, the 1's cancel. 2p over 2p is 1. So this is equal to 1 in that case. The other case is where we would have 2 minus 2p. Just simplifying this, 2 minus 2p divided by 2p. Well, of course, the 2's cancel, so that's 1 minus over p which is q over p.
+
+**[00:22:10,940]** So actually, the possibilities are just 1 and q over p. OK. Now if you plug that back in, it doesn't actually work. Well, actually it does. I should clarify here I didn't rewrite the boundary conditions. So either of these will work, but it will not immediately satisfy those. So for those of you who have studied differential equations, first you try to solve the general equation, and then you have some initial or boundary conditions, and you get a specific solution.
+
+**[00:22:45,120]** So the general solution that we should look at is going to be A times 1 to the pi equals A times 1 to the i plus B times q over p to the i if p not equal q. I don't want to spend a whole lecture on difference equations, but it's not just for this example.
+
+**[00:23:13,690]** In general, when you have difference equations like this, what would happen is you'll get a polynomial. You'll find the roots. Now, if all the roots are distinct, that is you don't have repeated roots, then the general solution you should try is just a linear combination of-- so here we used x to the i. So one solution would then to try is 1 to the i, which of course, is just 1. And the other one is the other root to the i. So if I had N roots, I would just add up a linear combination of those roots to powers.
+
+**[00:23:43,920]** It gets more complicated if you have multiplicity, repeated roots. But we don't have to worry about that yet. So right now I'm assuming p is not equal to q, so then we don't have a repeated root here. Now, we're almost done with this calculation. So actually, we'll just write the answer here. So what that gives us if we now plug in p0 equals 0 and pn equals 1, well, p0 equals 0 you can just do in your head, because then it's just-- I'm going to get rid of this ith power here.
+
+**[00:24:19,350]** 1 to the i is 1. Plug in p0 equals 0. That's just A plus B. So in other words, B equals minus A. So p0 equals 0 implies B equals minus A. And if we plug in the other condition we know, pn equals 1. Plug in pn equals 1. Then that says 1 equals-- factor out the A. 1 minus q over p to the n.
+
+**[00:24:57,460]** So A is 1 over 1 minus q or p to the n. So then we have the answer. The answer is that pi equals 1 minus q over p to the i over 1 minus q over p to the N as long p is not equal to q. So that's the explicit solution, whereas this is a recursive solution.
+
+**[00:25:31,480]** So that's the case where we say it's an unfair game, because one player is more likely to win. So we should also consider what happens if p equals q. If p equals q, that means that the game is just one half each time. In that case, there's only one root here, which is 1, and it has multiplicity 2.
+
+**[00:26:01,160]** And the theory of difference equations gets a little bit more complicated that we have to account for that somehow. So I think an easier way to think of it would just be take a limit. Because it should be let's let x equal q over p. And let's look at what happens as x goes to 1 in this solution. So we have 1 minus x to the i over 1 minus x to the N. That's of the form 0 over 0.
+
+**[00:26:32,720]** So we can use L'Hopital's rule to do this limit. So that's the limit x goes to 1. So I'm going to take the derivative of the numerator, derivative of the denominator ix to the i minus 1 over Nx to the N minus 1. The minus is cancelled. Now, the x stuff is just going to 1, so we just have i over n. So I claim that the answer here is i over N. Now, it could be that something very shocking happens, and the limit of this solution isn't this solution.
+
+**[00:27:09,490]** It intuitively it should be true that if you let the game get more and more fair-- this is the unfair game solution-- the unfair game solution should converge to the fair solution if the game converges to fair. So I would find it very, very surprising if this were not true, but that's not a proof. But to prove it, all you have to do is just plug this back in and check that it works. And if you plug it in, you'll see that it does work. So in fact, it is that way. It's not some amazing thing where it suddenly become discontinuity.
+
+**[00:27:40,210]** That's a much easier solution, by the way. This thing looks complicated. And this is very simple just i over N. So I don't expect you to memorize the result of the gambler's ruin. The important thing is the thinking conditionally and recognizing the structure of the problem. But I did want to mention a few-- just to have what's the moral of the story. Well, aside from the fact that they should condition, I computed a few numbers for specific cases, what happens.
+
+**[00:28:13,630]** So, first of all, the i over N is fairly easy to remember intuitively, because it's saying that in the fair case, the probability that A wins is actually just is equal to what fraction of the wealth that A has. So if A starts out with 2/3 of the money, A has a 2/3 chance of winning. So that's easy to remember, and that's pretty neat.
+
+**[00:28:42,350]** And let's see. I did just numerically a few calculations for what happens in the unfair case. So this is the fair case I think is then pretty intuitive if you think of it the way I just said. But what about the unfair case? So I just plugged in some numbers and did it on a calculator. So let's let just, for example, i equals N minus i, because that's the case where they start out with equal amounts of money. And let's let p equal 0.49.
+
+**[00:29:10,890]** So the game is just very slightly unfair towards gambler A. Just only by 0.01 away from being fair. Slightly unfair each round. And then see what happens. Well, if N equals 20, then the chance that A wins is 40%. So that doesn't sound too bad. If N is 100, so that's the case where each player starts out with $50, and the game is just a tiny bit unfavorable to player A, then it's only a 12% chance that A wins.
+
+**[00:29:50,240]** And if N equals 200, then 2% chance. So if they each start out with $100, then there's a 98% chance that B will end up with all the money, even when it's just unfavorable just by this tiny 0.01 amount. That's in the case where the two players start out with equal amounts of money. Now, if you think of what's the interpretation of this in Las Vegas, well, it's almost always true that the casino or the house has more money than you.
+
+**[00:30:23,190]** That's true for almost everyone. So on the one hand, it's very unfair in this direction in terms of fraction of the initial wealth, whereas this is the case where it's completely you start out with the same amount of money as the casino. And secondly, the games range from slightly unfair to very unfair to the gambler. So we're also in this case. So that's really why it's called the gambler's ruin, because that says basically, if you go and keep gambling over and over again, you'll lose all your money with high probability.
+
+**[00:30:55,800]** So that's what it's saying. Oh, and there's one other subtle issue that I wanted to mention with this, which is have we ruled out the case that the game oscillates forever? And it doesn't seem like we have, but actually we have. So consider-- what if I asked the same question, except I asked for player B instead?
+
+**[00:31:26,920]** That is what if I said what's the probability that B wins and A is ruined? Well, we're not really going to go through this entire thing again. It's just like all we did was change the name of player A to B and change the name of B to A. We can immediately write down the answer. So from this, we can immediately write down the probability that B wins and A is ruined. Now, if you do that and if you add those two numbers-- now, let's just do it quickly for this case.
+
+**[00:31:59,800]** If we did the same thing for B, we would get N minus i over N because N minus i was how much B started with. So I'm just going to mention this for the fair case, but the same thing happens in the unfair case. If we add i over N plus N minus i over N, we get 1. So for the fair case, this is the probability that A wins and B is bankrupt, and this is the probability the other way around. Those add up to 1. That means there's no probability left over for oscillation.
+
+**[00:32:28,810]** So this tells us that the probability is 0 that the game goes on forever. Mathematically, there's nothing in the equations that says the game can't go on forever. But probabilistically and statistically, it has probability 0, so it would never actually happen. Probability 0 of game going on forever. So we didn't have to do a separate calculation of what's the probability that the game ends, because the probability that A wins plus the probability that B wins is 1.
+
+**[00:33:01,030]** There's nothing left over. All right. So that's the gambler's ruin problem.
+
+## Recording 35 · The Soul of Statistics · Supplementary talk · selection bias and conditioning
+
+**Range:** `00:03:27,110`–`00:05:02,530`  
+**Source:** `035 - Joseph Blitzstein： ＂The Soul of Statistics＂ ｜ Harvard Thinks Big 4.en-j3PyPqV-e1s.srt`
 
 ### Transcript
 
-**[00:15:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=900s) · Blitzstein.** origins of the subject. So let me tell you what a sample space is first. Then I'll give you the naive definition. So a sample space just means the set of all possible outcomes of some experiment. And we're going to talk about experiments.
+**[00:03:27,110]** So that's an example of what's called selection bias in statistics. What we know about is what we get to see, which is where the bullet holes are distributed for the planes that actually return. But that's not what we're interested in. We want to about the planes that didn't make it back. So how do we link those two things? That's a statistical problem. Now, we're ready to say, what's the soul of statistics. I won't keep you in suspense. Conditioning is the soul of statistics. That means conditional probability, for those of you who what that is.
 
-**[00:15:26](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=926s) · Blitzstein.** [unclear in audio] lot in this class. But you should interpret the word experiment in an extremely broad manner. Experiment can be just anything. Do anything as long as there are certain possible outcomes. So before the experiment, you don't know what's going to happen because there are different possible outcomes, and you don't know which one's going to happen. You do the experiment, and then something happens. So what I just said was very, very general. I mean, that could describe any number of situations.
+**[00:03:57,980]** If you don't know conditional probability, all it means is that we're given information. We always have information wherever we're doing. It's all conditional on the information we have. And conditional probability tells us how to update our beliefs based on information that we're able to observe. Every probability is conditional. And so that's the point of view here. Whenever you have a data set, you want to think about how it was sampled.
 
-**[00:15:56](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=956s) · Blitzstein.** So, sample space is the set of all possible outcomes
+**[00:04:24,885]** So this is just a picture that I'm not really going to talk about of a network, which is something I work on, where a lot-- there's a huge amount of interest in networks these days, but a lot of that work ignores where did the network come from, how is it sampled. And that can lead to very misleading answers, if you ignore the sampling, if you're not careful about what you're conditioning on. And you know, this is supposed to be Harvard thinks big. So I'm going to try to think really big that this is not just the soul of statistics.
 
-**[00:15:59](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=959s) · Blitzstein.** of an experiment. And we can interpret experiment however we want. So this is a very general concept. All possible outcomes of an experiment. And we might say that it's a random experiment, but I'm not going to use the word random right now because we haven't defined it. I'm just interpreting this very, very generally. [unclear in audio]
-
-**[00:16:26](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=986s) · Blitzstein.** And then we need one more concept, which is that of an event. And we'll come back to this. But the earlier you start thinking about events, the better. An event is a subset of the sample space.
-
-**[00:16:48](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1008s) · Blitzstein.** And by the way, there's also a one page handout that's on the course webpage called probability and sets or something like that. One of the big breakthroughs in probability that made it possible to actually treat this as a mathematical subject instead of just something more like astrology was the idea of using sets.
-
-**[00:17:11](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1031s) · Blitzstein.** [unclear in audio] so most of you have seen like unions and intersections and things like that, but if you don't know much, you know, like basic facts about set theory like that, I put a short introduction into the review handout, but you know, you definitely need to be comfortable with unions, intersections, and complements in this course. That was a huge breakthrough because before people just kind of tried to like solve probability probability problems by just kind of writing down some stuff that sounded intuitive or reasoning
-
-**[00:17:41](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1061s) · Blitzstein.** by analogy and various heuristics. Most of those heuristics unfortunately turned out to be completely wrong. And we'll talk about some of those famously wrong heuristics later. But even I should mention Isaac Newton. Also slightly later than this roughly
-
-**[00:17:59](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1079s) · Blitzstein.** roughly around the same time, Isaac Newton is one of the most famous, probably top three most famous mathematician physicists of all time. And there were gamblers who were asking Newton gambling questions as well, because at the time, no one knew how to do probability, so if you were a degenerate gambler and you really needed to know the odds,
-
-**[00:18:25](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1105s) · Blitzstein.** Then you had to go to someone of the stature of Isaac Newton, Fermat or Pascal to get an answer. That was 300 years ago.
-
-**[00:18:35](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1115s) · Blitzstein.** [unclear in audio] of the cool things is that after a few weeks of stat 110, you will be able to easily do calculations that 300 years ago you would have to consult Isaac Newton with. We will talk about some of Newton's stuff in the next lecture. Newton did the calculation correctly. But even Newton's intuition turned out to be wrong for one of these. It was just a gambling problem about DICE. His intuition was wrong.
-
-**[00:19:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1140s) · Blitzstein.** And so one thing that makes this subject difficult is that we're going to do a lot of things that are deeply, deeply counterintuitive to almost everyone. And I think that makes this a fun subject. It's a lot of fun teaching that [unclear in audio] are a lot of paradoxes we'll talk about [unclear in audio] lot of very surprising results. So to me that makes this more fun than calculus. You know, when you take a calculus class, I've never seen anyone shocked.
-
-**[00:19:26](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1166s) · Blitzstein.** [unclear in audio] anything. I mean, the fundamental theorem of calculus, which we will need occasionally, is a very cool result. It links differential calculus, the derivatives and integrals are inverse to each other. I mean, that's pretty cool. But it doesn't amaze anyone. It's not that counterintuitive. Statistics is full of counterintuitive stuff, which just means you have to work hard. You have to think hard. And it will become more intuitive. The more you think about it, the more problems you solve.
-
-**[00:19:56](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1196s) · Blitzstein.** [unclear in audio] at first, a lot of this might seem counterintuitive, even Isaac Newton. OK. So that's why we need to be more mathematically precise about it, because our intuitions can easily be completely wrong in probability. So that's why we need to make it more mathematical. And then, as I said, the breakthrough, mathematically speaking, was to start thinking of events as subsets. OK, so I'm going to draw a lot of like, Venn diagrams in this class.
-
-**[00:20:25](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1225s) · Blitzstein.** [unclear in audio] I'll call the sample space capital S. And that is just a set. The elements of the set are possible outcomes of the experiment. So if our experiment is to roll two dice, six-sided dice, then there are 36 possible outcomes. We'll actually get to where the 36 comes from in a bit. There's 36 possible outcomes. And then this set would consist of all those outcomes.
-
-**[00:20:52](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1252s) · Blitzstein.** And then an event, let's call it A, is just some subset.
-
-**[00:20:57](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1257s) · Blitzstein.** [unclear in audio] and so there are a lot of, we'll we'll get into this more later, but you should also look at the handout later about probability and sets where we, what the purpose is to connect intuitive ideas about events and make that mathematically precise using unions and intersections and things like that. Okay, so we'll get into that more later. But I just wanted to get this word out there to help us now with
-
-### Chalkboard and formulas
-
-[16:30](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=990s)–[17:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1020s). A sample space is the set of all possible outcomes of an experiment. An event $A$ is a subset of the sample space $S$, written $A\subseteq S$. [21:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1260s). The board represents $S$ by a rectangle and $A$ by a closed region inside it.
-
-<a id="lec01.block006"></a>
-
-## lec01.block006 · Naive definition of probability
-
-**[00:21:22](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1282s)–00:28:27** · Finite equiprobable outcomes and two coin flips
-
-**Textbook.** 1.3 Naive definition of probability.
-
-### Transcript
-
-**[00:21:22](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1282s) · Blitzstein.** the naive definition of probability. probability. You could also call it the very naive definition of probability. So you can only use this definition when you have strong justification for doing so.
-
-**[00:21:43](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1303s) · Blitzstein.** The definition just says that the probability of an event, of the letter capital P. Throughout this course capital P means probability. So we write $P(A)$, where A is an
-
-**[00:21:59](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1319s) · Blitzstein.** event. So I'm imagining we have some experiment that we're considering. We have this sample space. We have a subset we're interested in. A, because we want to know, right, we want to know what's the chance? What are the odds that some particular event will occur? That's the question we're going to be considering throughout this course. [unclear in audio] so we want $P(A)$. How do we get that? Well, that's a hard question. That's what this entire course is about.
-
-**[00:22:26](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1346s) · Blitzstein.** But the naive definition would be to just say, that's just number of possible outcomes in the denominator. And then the number of, I'll say number of favorable outcomes. And by favorable, I mean favorable to A divided by number of possible outcomes. So the denominator is just the size of the sample space. It's the number of possible outcomes.
-
-**[00:22:56](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1376s) · Blitzstein.** And the numerator is just in how many of those outcomes did occur. So for example, if we flip a coin twice,
-
-**[00:23:15](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1395s) · Blitzstein.** there are four possible outcomes. Either the coin lands heads on the first toss and heads on the second toss, or heads and then tails, or tails and then heads or tails and then tails. So we have these four different outcomes, okay? Now suppose we wanna know what's the probability that both tosses [unclear in audio] tails. Then according to this, it would be one quarter, right? Because we have one, this would be the favorable outcome.
-
-**[00:23:44](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1424s) · Blitzstein.** There are four of them, one fourth, that's it. Okay, so that's sort of like the high school definition of probability as well. Just count how many possibilities there are. How many of them did the thing you want happen? And that's it. But notice though, I didn't say anything about, is it a fair coin? And well, that's a question is, what does it actually mean for a coin to be fair? We have to be careful of some circularity here. So if we say a coin is fair, we mean heads and tails are equally likely.
-
-**[00:24:15](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1455s) · Blitzstein.** But even then, that's just talking about one toss. And if we have two tosses, what if the coin has some kind of sticky property that lands tails, and it's likely to land tails again the next time? There are all kinds of different possibilities that we'll consider. But the most naive way to write this down will be, [unclear in audio] we have these four cases. If we treat them all as equally likely, then if we want the probability of some event, we just count how many of those happen to divide by a number of things. That's the naive definition.
-
-**[00:24:43](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1483s) · Blitzstein.** So it has a huge assumption. It assumes that all outcomes are And it also assumes that there are finitely many outcomes. I'll just say finite sample space. So if the outcome of your experiment
-
-**[00:25:10](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1510s) · Blitzstein.** could be like any real number or any integer, then the denominator would be infinity, and then this is meaningless. So in order to apply this, it has to be that we have a finite denominator. And the assumption is that everything is equally likely. Well, that's a very, very strong assumption, okay? Now that's a reasonable assumption in some problems where we have some kind of symmetry, right?
-
-**[00:25:36](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1536s) · Blitzstein.** Like if we roll a die and six-sided die and we think if all six sides are equally likely just because it's a symmetrical cube, then maybe it's reasonable to say each one is $\frac{1}{6}$, right? But it could be just as easily, it could be a loaded die that's weighted towards one side more than another, and then, okay. So taken to an extreme, this kind of
-
-**[00:25:59](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1559s) · Blitzstein.** led to a dead end at some point and got kind of ridiculed, like if you take this to an extreme, you could say, well, what if I want to know, what's the probability that there is life on Neptune?
-
-**[00:26:13](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1573s) · Blitzstein.** [unclear in audio] Well, I've never been there. I don't know if there's life on Neptune or not. So either there is or there isn't. That's two possibilities. One of them has life. The other one doesn't. So it would be one half. So most people would agree that's a ridiculous argument. Despite that, you can find many examples in the media, in the news. There's a daily show clip. I really like making fun of this. I'll post the link at some point.
-
-**[00:26:42](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1602s) · Blitzstein.** And I've seen various examples where people are taking seriously arguments of that form, or they're using the naive definition with no justification. There's no justification for using the naive definition in that case, right? And the situation gets even worse. I just said, well, according to this, the probability of life on Neptune is
-
-**[00:26:59](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1619s) · Blitzstein.** one-half. And what if I asked you instead, what's the probability that there's intelligent life on Neptune? Well, again, either there is or there isn't. So that would also be one-half. But there's something that seems [unclear in audio] severely wrong, but shouldn't it be strictly less likely that there's intelligent life than that there's any kind of life? There should be a strict inequality there. [unclear in audio]
-
-**[00:27:26](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1646s) · Blitzstein.** then that's not reflected. So we will quickly need to go beyond this. However, as I said, this is where the subject got to start and for gambling. So it's still important. It's important, I mean both to understand how the subject evolved, but it's also important for a lot of problems where we are able to assume equally likely. I'm just emphasizing the fact that you need some justification or be very clear about what you're able to to assume.
-
-**[00:27:55](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1675s) · Blitzstein.** And if you are able to assume that all the outcomes are equally likely, and there's finitely many,
-
-**[00:28:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1680s) · Blitzstein.** then this is the definition of probability is perfectly good, otherwise you can't. [unclear in audio] So in order to be able to actually, I mean, I did a very, very simple example here, I just wrote down the four outcomes and we did it, but for anything that's more difficult than that, it would become too tedious to list everything out. So therefore the first major topic in this class is how do we count?
-
-### Chalkboard and formulas
-
-[23:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1380s) and [25:30](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1530s). The count ratio on the board reads
-$$
-P(A)=\frac{\#\text{ favorable outcomes}}{\#\text{ possible outcomes}}=\frac{|A|}{|S|}.
-$$
-The equality holds for a finite nonempty $S$ with equally likely outcomes. The board lists $HH,HT,TH,TT$ for two flips. The example asks for two tails, $A=\{TT\}$, giving $1/4$ if all four ordered outcomes are equally likely. The lecturer then raises the possibility of a sticky coin to question that assumption. In the life-on-Neptune thought experiment around [26:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1560s), the division into two possibilities supplies no reason to assign them both probability $1/2$. The set of outcomes with intelligent life is contained in the set with any life. Editorial clarification: the probability inequality is strict if the difference has positive probability.
-
-<a id="lec01.block007"></a>
-
-## lec01.block007 · The multiplication rule
-
-**[00:28:27](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1707s)–00:34:54** · Successive choices and branching
-
-**Textbook.** 1.4.1 Multiplication rule.
-
-### Transcript
-
-**[00:28:27](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1707s) · Blitzstein.** So I said that calculus is a prerequisite. Counting is not really a prerequisite. So I'm trying to make this as self-contained as possible. We start with counting.
-
-**[00:28:40](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1720s) · Blitzstein.** [unclear in audio] basic principles of counting.
-
-**[00:28:51](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1731s) · Blitzstein.** Because if we don't know how to count, then we would never be able to compute the numerator and the denominator there. So there are a couple of principles that we need.
-
-**[00:29:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1740s) · Blitzstein.** The first one, I don't really know if it has a standard name, but I just call it the multiplication rule. And it says it's a pretty simple principle, but it underlies most of what we'll need for counting, except for one other counting method that we'll get to next time.
-
-**[00:29:31](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1771s) · Blitzstein.** [unclear in audio] then we'll see examples of how to use this. So if we have an experiment, [unclear in audio] I'm going to say this kind of abstractly, because this is a general principle, and then we'll see examples of how to use this. So if we have an experiment with, let's say, n1 possible outcomes. comes. So we do some experiment and there are n sub 1 possible outcomes.
-
-**[00:30:01](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1801s) · Blitzstein.** And then we do a second experiment, such that for each outcome of the first experiment, then there are n2 possible outcomes for the second experiment.
-
-**[00:30:16](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1816s) · Blitzstein.** [unclear in audio] I'll just abbreviate experiment to expt. There are n2 possible outcomes for the second experiment. That should be n2 here for second experiment, et cetera. Do as many experiments as you want. So I'll just put dot dot dot. Let's say we're going to do r experiments and there are n sub
-
-**[00:30:42](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1842s) · Blitzstein.** r. And so for each, no matter what happened with the previous r minus 1 experiments, there are n sub r possible outcomes for the r th experiment.
-
-**[00:30:57](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1857s) · Blitzstein.** OK, I'm almost done stating this. There are n sub r outcomes possible for the arthic experiment. Then the conclusion, so we sort of have all these separate experiments that we're doing sequentially, one after the other. [unclear in audio] Then overall, there are n1 times n2 times nr over all possible outcomes.
-
-**[00:31:26](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1886s) · Blitzstein.** [unclear in audio] the combined experiment. The combined experiment consists of doing all these smaller experiments, one after the other. Overall possible experiment outcomes. Formally you can prove this using induction, but I would prefer that you understand why this is true just by thinking about it, thinking about examples. Okay?
-
-**[00:31:55](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1915s) · Blitzstein.** And the way I like to visualize it is just by drawing a simple tree diagram. So I promised someone while we were waiting outside that I'd mention ice cream today. I like to talk about ice cream examples with counting for reasons that I might mention. Ice cream example, this is a very, very simple example. But once you understand this example completely, then all this stuff I wrote here becomes obvious.
-
-**[00:32:25](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1945s) · Blitzstein.** Simple experiment. You go and get ice cream. And suppose you have different options. You suppose just for simplicity that there are only three flavors, chocolate, vanilla, and strawberry. And suppose that there are two different types of cone. And so you go in, you choose which type of cone you want, and which type of which flavor you want. That's it. OK, that's the experiment. So that experiment consists of two parts, right?
-
-**[00:32:52](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1972s) · Blitzstein.** The first experiment is you choose which type of cone you want, and the second experiment is you choose which flavor you want, right? Very, very simple. So I would just depict it like this, where let's say at the first branch, you choose either C for cake cone or W for waffle cone.
-
-**[00:33:11](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1991s) · Blitzstein.** And then once you've chosen which type of cone you want, then you can either choose chocolate, vanilla, or strawberry, CVS. That was not a sponsor today, but maybe I'll get sponsorship later. Chocolate, vanilla, strawberry, there we go. That's the tree diagram. Once you understand this tree, all this abstract stuff should become obvious. How many possibilities are there? Well, obviously, there's six. One, two, three, four, five, six. Why is it six? Six equals two times three.
-
-**[00:33:43](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2023s) · Blitzstein.** Now notice also that six equals three times two. We could have, you know, they're not going to force you to first choose a cone and then choose the flavor. You could choose a flavor first and then choose the cone and they should be able to handle that, right? So you can draw that tree for yourself. It could have split
-
-**[00:34:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2040s) · Blitzstein.** ways, and then two ways. There's still six outcomes. That is all this is saying, right? So you can imagine a massive tree where it branches, right, many times, millions of branches. But if you understand the simple little tree, then you'll see where that's coming from. Okay? So, you know, you all know about exponential growth. Six is still a pretty small number. But if you imagine that there are many branches that [unclear in audio] can [unclear in audio] know, [unclear in audio] can see that there's a [unclear in audio] of [unclear in audio] And each time it keeps branching different ways.
-
-**[00:34:29](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2069s) · Blitzstein.** And you multiply like two times two times two many times, it's going to grow exponentially fast. Like $2^{10}=1024$. So if we had 10 choices, and each choice we'd only choose between two things, there's still over 1,000 possibilities. So these grow very, very, very fast. And that's why it's hopeless to try to just list them out, except for the very simplest problems. OK. So that's the
-
-### Chalkboard and formulas
-
-[32:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=1920s). There are $n_1$ possible outcomes for the first stage and $n_j$ continuations at stage $j$ for each permissible earlier history. This gives
-$$
-n_1n_2\cdots n_r
-$$
-overall outcomes. [33:30](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2010s)–[34:30](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2070s). The ice-cream tree has two initial branches for cake cone and waffle cone, each with three terminal choices for chocolate, vanilla or strawberry. The two orders of organizing the choices give $2\cdot3=3\cdot2=6$.
-
-<a id="lec01.block008"></a>
-
-## lec01.block008 · Set up the full-house problem
-
-**[00:34:54](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2094s)–00:36:00** · Equiprobable five-card hands
-
-**Textbook.** 1.4.2 Adjusting for overcounting; 1.4.20 Full house in poker.
-
-### Transcript
-
-**[00:34:53](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2093s) · Blitzstein.** multiplication rule. Let's do one quick example. Find the probability
-
-**[00:34:59](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2099s) · Blitzstein.** probability of a full house in poker. I'll tell you what that is. I'm assuming you know what a deck of cards is, but not assuming you know the term full house with a five card hand. So standard deck of cards has 52 cards. And you get five cards. And by assuming that the cards are completely shuffled so that all sets of five cards are equally [unclear in audio] That's the assumption.
-
-**[00:35:30](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2130s) · Blitzstein.** Then I have to tell you what full house is. I'm going to use the naive definition of probability. I want to know what's the number of possible hands. That's $\binom{52}{5}$. I think most of you have seen this. Sometimes people write this as 52 c5 combinations and things. This is a preferable notation. I'll remind you what it is in case you haven't seen it, but hopefully most of you have seen that before.
-
-### Chalkboard and formulas
-
-[35:30](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2130s)–[36:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2160s). The problem on the board is the probability of a full house in a five-card hand. The denominator is $\binom{52}{5}$. The count of favorable hands is completed after the explanation of binomial coefficients.
-
-<a id="lec01.block009"></a>
-
-## lec01.block009 · Binomial coefficients and uniform overcounting
-
-**[00:36:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2160s)–00:38:50** · Unordered selections without replacement
-
-**Textbook.** 1.4.2 Adjusting for overcounting.
-
-### Transcript
-
-**[00:36:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2160s) · Blitzstein.** So that's what we'll be seeing a lot of these in this course. This is called a binomial coefficient. And it's pronounced $\binom{n}{k}$ and written like that. And it's defined as $\frac{n!}{(n-k)!\,k!}$. And I'm assuming you've seen factorials before, but if not, definitely [unclear in audio] should make it [unclear in audio] make sure you know what factorials are.
-
-**[00:36:30](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2190s) · Blitzstein.** This is, we'll also define this as 0 if k is greater than n. What this quantity is supposed to represent is the number of way, if you have n people, how many ways can you choose k out of the n people? So choose a subset of size k where order doesn't matter. So I'll say number of subsets of size k where order doesn't matter of a
-
-**[00:37:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2220s) · Blitzstein.** group of n people or n objects. So if k is greater than n, it has to be defined as zero because you can't choose, if you have 10 people, you can't choose 11 of them. It's impossible. [unclear in audio] So if k is less than or equal to n, it's equal to this. And let me just quickly tell you the reason why.
-
-**[00:37:27](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2247s) · Blitzstein.** [unclear in audio] we choose, we need to make some choices, right? This follows almost immediately from the multiplication rule. So I want to just quickly justify this. Let's choose the first person. So we have n people, and we want to select k of them. Pick the first person. They're n choices, right? Because you can pick anyone. Now, and then the next person could be anyone except the one you already chose. So it's going to be n minus 1.
-
-**[00:37:56](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2276s) · Blitzstein.** And then the next one, there's n minus 2. And it goes all the way like that until it goes down to $n-k+1$, because if k is 1, I want to stop at n. If k is 2, I want to stop at n minus 1. So that would be the answer if we were picking people in a specific order. But these k people I just selected, I could have chosen them in any order. So I have to divide this by $k!$ because I've over [unclear in audio] by that factor.
-
-**[00:38:26](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2306s) · Blitzstein.** factor. And that's actually the same thing as $n!$ over n minus $k!$. $k!$, because if you write out these factorials, all the stuff is going to cancel, and this is what's left, right? If you imagine, this is n times n minus 1, n minus 2, all the way down to 1. This one, you know, the same thing starting at n minus k. Cancel stuff, this is what's left. Okay, so that's where this thing comes
-
-### Chalkboard and formulas
-
-[37:30](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2250s) and [38:30](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2310s). A size-$k$ subset is counted once for each of its $k!$ orders. For $0\le k\le n$,
-$$
-\binom nk
-=\frac{n(n-1)\cdots(n-k+1)}{k!}
-=\frac{n!}{(n-k)!\,k!}.
-$$
-The board also specifies $\binom nk=0$ for $k>n$. The intermediate product is empty and equals $1$ when $k=0$.
-
-<a id="lec01.block010"></a>
-
-## lec01.block010 · Finish the full-house count
-
-**[00:38:50](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2330s)–00:41:34** · Decomposition by ranks and suits
-
-**Textbook.** 1.4.2 Adjusting for overcounting; 1.4.20 Full house in poker.
-
-### Transcript
-
-**[00:38:50](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2330s) · Blitzstein.** from. All right, now coming back to this full house problem. Now full house is defined as having three three cards of one rank and two of another. For example, three sevens and two tens. That's called a full house. So if we use the naive definition, which is justified if we assume that the cards are completely shuffled, the denominator is $\binom{52}{5}$ because I'm just
-
-**[00:39:17](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2357s) · Blitzstein.** choosing 5 cards out of 52 with all possibilities equally likely. Now let's get the numerator.
-
-**[00:39:24](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2364s) · Blitzstein.** [unclear in audio] the numerator, so I'll just say for full house then I'm just going to write as an example three sevens and two tens. It really helps to just have some concrete example in mind, some numbers to think about. Okay? So we want, you know, what's the probability? Well, first of all, I need to choose what do I have three of? I wrote down sevens here, but that could have been anything, right? So there are 13 possibilities.
-
-**[00:39:54](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2394s) · Blitzstein.** Or you could say $\binom{13}{1}$. Now I'm multiplying because I'm using the multiplication rule. So in my mind, I'm imagining I'm not going to draw the whole tree because I'd have to draw 13 branches. But I'm imagining that at the first branching, I'm choosing any rank, H2, 3, 4, whatever. Now in my mind, I'm imagining I chose 7. So I'm focusing on the 7 branch, and then it's branching further. I have 13 choices, and I have 7s. And I need 3 7s.
-
-**[00:40:22](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2422s) · Blitzstein.** Well, there are 4 7s in a deck of cards, And I need to choose three out of the four, so I'm going to multiply by four, choose three. Then I need to choose what the other one is, so I wrote tens here, but could have been anything. There's 12 possibilities, cuz it could be anything except sevens in that case. And then we need two of those, so four, choose two, and that's it. Now there are other ways to write the answer, okay? But I recommend thinking about it this way, thinking in terms of the tree.
-
-**[00:40:52](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2452s) · Blitzstein.** it's a more structured way to do it, you're less likely to make a mistake. If you have some other method you like for doing these problems, you can try to do it and then compute and see if it's the same. But it helps to think in terms of the tree, think in terms of the multiplication rule.
-
-**[00:41:08](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2468s) · Blitzstein.** Okay, that's the probability of a full house. And so, and choose K is what's called a binomial coefficient, but it's also an example of choice, right? out of n where order doesn't matter. So I wanted to quickly talk about what happens if order matters,
-
-### Chalkboard and formulas
-
-[40:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2400s)–[41:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2460s). The board illustrates the hand with three sevens and two tens, then fills in the numerator one factor at a time:
-$$
-P(\text{full house})=\frac{13\binom43\,12\binom42}{\binom{52}{5}}.
-$$
-The factors choose the triple's rank and suits, then a different rank and two suits for the pair. Every full house specifies these two ranks in their distinct roles.
-
-<a id="lec01.block011"></a>
-
-## lec01.block011 · The sampling table
-
-**[00:41:34](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2494s)–00:46:28** · Order and replacement as modeling choices
-
-**Textbook.** 1.4.1 Multiplication rule; 1.4.2 Adjusting for overcounting.
-
-### Transcript
-
-**[00:41:34](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2494s) · Blitzstein.** that kind of thing. So what we're doing is sampling. So I call this the sampling table.
-
-**[00:41:44](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2504s) · Blitzstein.** And so it's going to be a 2 by 2 table, and we'll try to fill it in.
-
-**[00:41:56](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2516s) · Blitzstein.** So sampling means we have some population of items or people or anything, and we're drawing a sample. So we're choosing k objects out of n, and we want to know how many ways are there
-
-**[00:42:11](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2531s) · Blitzstein.** to do it. And there are two possibilities. Either we do it, I'm going to draw a 2 by 2 table. Either
-
-**[00:42:26](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2546s) · Blitzstein.** [unclear in audio] we sample with replacement. Replacement means, for example, imagine we were conducting a survey and we pick a person and ask them a bunch of questions and then we kind of put them back. With replacement we mean we're allowed to pick the same person again. Without replacement would mean then the next person we make has to be someone different. So there's two different applications. Sometimes a replacement is relevant and sometimes not replacement.
-
-**[00:42:54](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2574s) · Blitzstein.** So sampling with or without replacement. Okay. And then the other
-
-**[00:42:59](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2579s) · Blitzstein.** possibility, do we care about order or not? So I'll say order matters or order doesn't matter. And I want to fill in this table. [unclear in audio] Does everyone understand the setup of the problem? We have n objects or n people [unclear in audio] are going to pick k of them. In this case, this is with replacement. So we pick one, put it back. Pick one, put it back.
-
-**[00:43:26](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2606s) · Blitzstein.** [unclear in audio] until we have k of them. And order matters, meaning if I pick Fred and then I pick John, that would count differently as a different possibility of picking John and then Fred. So in this case, it's immediate. How many possibilities there are is just $n^k$. I don't need to do any calculation for that. That's just immediate from the multiplication rule, because n choices each time. So that's it.
-
-**[00:43:54](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2634s) · Blitzstein.** Now this corner here, that's what we just did. Pick, pick,
-
-**[00:44:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2640s) · Blitzstein.** people without replacement. Order doesn't matter. That's $\binom{n}{k}$. Is the number of ways to do that. Now, let's think about this one. Order matters, and we pick without replacement. Again, it's immediate from the multiplication rule. So you don't have to memorize. I don't want you to memorize this table. I want you to understand why this is immediate. This is immediate. This is immediate.
-
-**[00:44:26](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2666s) · Blitzstein.** I didn't write it yet, but it's n times n minus 1, blah, blah, blah, all the way down to $n-k+1$.
-
-**[00:44:40](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2680s) · Blitzstein.** Because there's n choices for the first person. And then since I'm not replacing that person, then there's n minus 1 choices and so on till we get to $n-k+1$. Now this is closely connected to this as we just showed on that board. Or if you take this thing and divide by $k!$, you'll get this. OK, and you should think about why that makes sense. OK, so these three boxes were all very easy to fill in. Right? So hopefully this one will be easy. Actually, it's not.
-
-**[00:45:11](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2711s) · Blitzstein.** You can try to figure this one out for yourself. And I think it's good practice to try to think about it. But it's very, very difficult, at least compared to these three. Order of magnitude more difficult. It turns out that the answer is $\binom{n+k-1}{k}$. And for practice, you may want to try to choose some very small values of n and k and verify that this is correct in a small example.
-
-**[00:45:41](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2741s) · Blitzstein.** And if you enjoy solving these kinds of things, you can think about why this is true. We will prove this next time. So these three should be obvious to you once you understand the multiplication rule. This one is much more subtle but useful. So for now, you know, you should know this result, but we'll
-
-**[00:46:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2760s) · Blitzstein.** prove it next time. So this basically summarizes most of what we need for counting. This is all you need for counting almost everything for the homework. At this point, you can do most of the homework. There are a couple of little things we'll get to on Wednesday. Normally, I'll cover everything you need by Monday. In case you have a holiday, there's a couple of loose ends. Most of the homework you can do already. So you should start already. Okay, so have a good weekend.
-
-### Chalkboard and formulas
-
-[44:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2640s)–[46:00](https://www.youtube.com/watch?v=KbB0FjPg0mw&t=2760s). The board distinguishes order and replacement. The upper-right entry is written down and left for the next lecture to justify.
-
-| Choose $k$ from $n$ types | Order matters | Order doesn't matter |
-|---|---:|---:|
-| With replacement | $n^k$ | $\binom{n+k-1}{k}$ |
-| Without replacement | $n(n-1)\cdots(n-k+1)$ | $\binom nk$ |
-
-Without replacement the displayed counts apply for $k\le n$ and the count is zero for $k>n$.
-
-## Quality and coverage
-
-**Source and verification.** The local recording was `Lecture 1_ Probability and Counting _ Statistics 110[480x360]_[get-from.net].mp4` (2788.93 seconds). The English audio was processed locally with faster-whisper `base.en` in 47 windows. Selected windows were checked with `small.en` and the board was checked using 30-second contact sheets and selected close checks. The timecodes refer to the local recording. The checked audio windows start at 01:00, 23:00, 25:00, 33:00, 40:00.
-
-47 source windows decoded across 00:46:28. The recognition output contained about 7,244 words before editorial cleanup.
-
-- Machine-assisted transcription with selective verification. Individual words and overlapping speech can remain inaccurate.
-- Board reviewed through sampled frames. Occlusion, off-camera writing and faint handwriting limit recovery.
-- Speaker attribution is selective. Not all audience utterances can be isolated.
-- Book references identify the nearest topic in the second edition. Video and book can use different examples or order.
-
-# Harvard STAT 110 · Lecture 02 · Story Proofs, Axioms of Probability
-
-Joseph K. Blitzstein · [Harvard recording](https://www.youtube.com/watch?v=FJd_1H3rZGg) · Local duration 00:45:39
-
-[Course profile](pedagogical_profile.md)
-
-English transcription from the local audio. Chalkboard reconstructions follow each speech block. The board text and mathematical clarifications are editorial annotations. The chapter references are to Blitzstein and Hwang, *Introduction to Probability*, [2nd edition](https://probabilitybook.net/).
-
-Speech labels are based on recognizable conversational turns. “Speaker uncertain” marks audience-area speech or a turn whose speaker could not be established. “Unclear in audio” marks apparent recognition problems. Timecodes locate the original audio approximately to the displayed second.
-
-<a id="lec02.block001"></a>
-
-## lec02.block001 · Common sense and self-annotating answers
-
-**[00:00:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=0s)–00:02:36** · Reading combinatorial expressions as counts
-
-**Textbook.** 1.4.2 Adjusting for overcounting; 1.4.20 Full house in poker.
-
-### Transcript
-
-**[00:00:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=0s) · Blitzstein.** So as far as clarifications and hints and comments and so on [unclear in audio] the homework, these are kind of general comments. One is don't lose your common sense. That doesn't mean you can rely only on common sense because we're going to see over and over again in this course a lot of counterintuitive results that may seem to defy common sense. But that doesn't mean just because we're doing something
-
-**[00:00:29](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=29s) · Blitzstein.** some counterintuitive stuff sometimes doesn't mean you should abandon common sense. And I also mean, I mean this not only in terms of like, do your answers make sense, but also just like in terms of being reasonable, like a couple of you asked about calculators and things like that. On the homework you can use calculators if you want, but it shouldn't be necessary for the most part. Once in a while it will be obvious that you should use a calculator for that part. On the exams there's no calculators allowed, but also no calculators
-
-**[00:01:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=60s) · Blitzstein.** So either on the homework or on the exam, you know, you should use some common sense. And for example, if you have $\binom{52}{5}$, it's perfectly fine to leave it as $\binom{52}{5}$. Certainly on the exam, you know, common sense, I don't expect you to compute $\binom{52}{5}$ by hand. On the homework, if you're curious what the number is, you can do this very easily using a calculator or computer. But you can also leave it as $\binom{52}{5}$, which has the virtue of being what, what, What I call this self-annotating.
-
-**[00:01:30](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=90s) · Blitzstein.** $\binom{52}{5}$, it's some big number, right? If I just gave you that big number, it would be hard to know what it was. But $\binom{52}{5}$ is already making you think, oh, this has something to do with choosing 5 out of 52. So this is self-annotating, which is good. You could leave it that way. On the other hand, so this you would leave. But common sense would be, well, if you have 4 divided by two times one. I would prefer either on the homework on the exam. I would prefer
-
-**[00:02:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=120s) · Blitzstein.** that you simplify it to two. Occasionally, you may need to add fractions. So, you know, one-half plus one-third, I'm assuming you can do without a calculator. But you're never going to have ugly, tedious stuff on the exam, certainly. And if it's tedious on the homework, then you can use a calculator for that. And that's also a hint. If on the midterm or finally, you find yourself doing all these massive calculations, with huge fractions and things like that, then there's probably something wrong.
-
-**[00:02:31](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=151s) · Blitzstein.** Okay. So that's just a clarification about that.
-
-### Chalkboard and formulas
-
-[01:30](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=90s)–[02:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=120s). The board marks $\binom{52}{5}$ as self-annotating and suggests leaving it in that form when the expression conveys the model. The tiny contrasting numerical example is $4/(2\cdot1)=2$.
-
-<a id="lec02.block002"></a>
-
-## lec02.block002 · Check simple and extreme cases
-
-**[00:02:36](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=156s)–00:03:57** · Sanity checks for conjectures and answers
-
-**Textbook.** 1.1 Why study probability? (approximate).
-
-### Transcript
-
-**[00:02:36](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=156s) · Blitzstein.** Second, useful throughout the course, do check answers. And I'll talk more about checking answers at different points. But just briefly, checking answers does not mean go through and look what you did and say that looks okay.
-
-**[00:02:54](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=174s) · Blitzstein.** [unclear in audio] do the same thing twice, right? Because if you made a mistake the first time, you're probably not going to detect it when you look through it again. Checking answer means like trying special cases, things like that, thinking of another approach. A lot of problems can be solved in more than one method. And if you get the same answer, you're happy. If you get a different answer, then you have to think harder, and you'll learn something from that. So the best advice for this is especially by doing simple and extreme cases.
-
-**[00:03:26](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=206s) · Blitzstein.** If you're like, you know, you might have a problem that, you know, you have some answer in terms of n and k and q and w. And if you plug in n equals 1, and it's completely obviously wrong, then that's useful information, right? But most students don't bother to just plug log in n equals 1 and see if it makes sense. So simple and extreme cases.
-
-**[00:03:55](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=235s) · Blitzstein.** The third thing, I've
-
-### Chalkboard and formulas
-
-[04:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=240s). The second practical instruction on the board is to check answers by doing simple and extreme cases.
-
-<a id="lec02.block003"></a>
-
-## lec02.block003 · Label people and objects
-
-**[00:03:57](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=237s)–00:07:54** · Distinguishability and encoding of outcomes
-
-**Textbook.** 1.4.1 Multiplication rule; 1.4.11 Labeling objects.
-
-### Transcript
-
-**[00:03:56](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=236s) · Blitzstein.** never seen it given a name
-
-**[00:04:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=240s) · Blitzstein.** or any emphasis at all, but it's very, very useful to label. And let me tell you what I mean by label, people, objects, whatever. Let me tell you what I mean by that. So on a lot of the homework problems, and a lot of problems in this course would say, well, you have a group of NPs.
-
-**[00:04:26](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=266s) · Blitzstein.** or a group of N-elk or gummy bears or something, right? And it's asking about this collection of objects or people or animals. And all I mean by this is just if you have N people, so the problem would just say we have N people, blah, blah, blah. Then assume that they're labeled [unclear in audio] the numbers 1 up to N.
-
-**[00:04:56](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=296s) · Blitzstein.** very, very simple, okay, but that's extremely useful. So basically, you have this collection of people. Now, in the problem, I'm not going to give names to all of these N people, and N could be a billion or anything, right? But assume that they each have, just think of this as an ID number or social security number or whatever. So you definitely want to do that with the people. That's going to be helpful with the elk. And you have a homework problem about
-
-**[00:05:22](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=322s) · Blitzstein.** [unclear in audio] balls in a jar, right? There's a certain number of red balls and a certain number of green balls. It's very useful if you, for example, you can choose your own notation. It's very useful, for example, though, you could say, let's number or label the red balls one through R and the green balls, you know, R plus one through R plus G, for example. You do something like that. And you're referring to specific balls. Now, this might seem very obvious,
-
-**[00:05:51](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=351s) · Blitzstein.** but I'm stressing it just because I've seen students very often get confused because they're not thinking of this laboy. And for
-
-**[00:05:59](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=359s) · Blitzstein.** for people, it's pretty clear, right? Like even if you have identical twins, you know, you can still tell them apart in some way, right? Okay? So perfect sense with people. People start to get more confused when we talk about this for like balls that are, and the question is like are they indistinguishable or distinguishable and whatever? So suppose you had like, you know, 10 green balls in a jar and [unclear in audio] of them. And they all look completely identical to you.
-
-**[00:06:30](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=390s) · Blitzstein.** I'm not actually saying that the numbers are actually written on them. They may look completely identical to you. But the point is that as far as probability is concerned, as far as nature is concerned, it behaves as if they are distinguishable and labeled. And that's going to give you the correct answers. Whereas if you just say, well, they're completely identical, so they're indistinguishable, you'll run into trouble. So it helps to think about the labeling. Okay.
-
-**[00:06:59](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=419s) · Blitzstein.** And I think that is also relevant for the robberies and districts. There's six districts, six robberies. I think the best way to think about it is to imagine numbering the districts one to six, number the robberies one to six, and think about it that way. Someone asked me whether robberies are distinguishable or indistinguishable. Well, the problem doesn't designate this robbery was
-
-**[00:07:26](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=446s) · Blitzstein.** [unclear in audio] this type and this was this type, they may look very similar, but they're different robberies, right? They didn't occur at exactly the same time, exactly the same circumstances. There's something that distinguishes them. You may as well give each one an ID number, as if you're like, you file or report on each one, you have robbery one through six, and think about that will work better. We'll come back to this issue of indistinguishable later [unclear in audio] it's actually quite
-
-### Chalkboard and formulas
-
-[05:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=300s). Give $n$ people or objects labels $1,2,\ldots,n$ so that a result can be specified without ambiguity.
-At [05:35](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=335s), the spoken example labels $R$ red balls $1,\ldots,R$ and $G$ green balls $R+1,\ldots,R+G$. The labels can be conceptual even when the balls look identical.
-
-<a id="lec02.block004"></a>
-
-## lec02.block004 · Two teams and the hidden factor of two
-
-**[00:07:54](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=474s)–00:11:28** · Unlabeled partitions and overcounting
-
-**Textbook.** 1.4.2 Adjusting for overcounting; 1.5 Story proofs.
-
-### Transcript
-
-**[00:07:54](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=474s) · Blitzstein.** subtle.
-
-**[00:07:54](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=474s) · Blitzstein.** [unclear in audio] And just a quick clarification about the problem about the teams, you know, you're up. I think it's clearly worded, but just to make sure everyone understands, if I say you have 10 people and you want to split them into a team of four and a team of six, let me just do that as a quick example,
-
-**[00:08:16](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=496s) · Blitzstein.** because there's actually some interesting things here. It's a bit of a hint, but it's want to split into a team of 6 and a team of 4.
-
-**[00:08:37](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=517s) · Blitzstein.** I want to know how many ways are there to do that. Well, then it's just $\binom{10}{4}$.
-
-**[00:08:47](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=527s) · Blitzstein.** Because I picked the team of 4, whoever's left is the team of 6. That's it, right? All right. Of course, I could have said pick the team of six, and whoever's left is the team of four. So I could have said $\binom{10}{6}$.
-
-**[00:09:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=540s) · Blitzstein.** We actually just proved that $\binom{10}{4}$ equals $\binom{10}{6}$, right? Because I just counted the same thing in two different ways. Must be the same. You can check this. You know, this is 10 factorial over 6 factorial 4 factorial, and so is this, so it's true. But we proved it just by thinking about it. On the other hand, if we wanted two teams of 5, now we have [unclear in audio] If we just do $\binom{10}{5}$, we're going to be off.
-
-**[00:09:30](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=570s) · Blitzstein.** Because I say pick 5 for one team and the remaining 5 are the other team. But if I had picked the remaining 5 first, that would have been the same. Because it's not like I said that there's a team A and a team B that have some difference between them. It's just two teams. So picking play, again, it helps to label them. So assume the people are numbered 1 through 5. If the teams are 1 through 5 and 6 through 10, there's only one way to do that. I'm not designating some distinction between the two teams. Therefore, in this case,
-
-**[00:10:27](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=627s) · Blitzstein.** [unclear in audio] a subtle distinction that sometimes gets missed, so I want to emphasize that a little bit. All right, so there's a difference there. So you should think carefully about issues like that. It's a little too simplistic to say order matters or order doesn't matter. Well, what matters is thinking in a way that makes sense, okay? And for this homework, the naive definition of probability is enough for all the probability questions, cuz that's the power of probability we've done so far. But that doesn't mean you can just naively apply the naive definition of
-
-**[00:10:56](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=656s) · Blitzstein.** probability, right? It's the naive assumes you've broken up your problem into equally likely outcomes. So if you break up the problem in a way where they're clearly not equally likely, then a naive definition will not work. So what I'm saying is for every [unclear in audio] question on the homework, if you frame it in the right way, you can apply the naive definition. But, you know, you have to think hard about making sure that it makes sense that does [unclear in audio] equally likely outcomes. Does that make sense? Okay.
-
-**[00:11:26](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=686s) · Blitzstein.** [unclear in audio]
-
-### Chalkboard and formulas
-
-[09:30](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=570s). A split into teams of sizes $4$ and $6$ can be specified by either team:
-$$
-\binom{10}{4}=\binom{10}{6}.
-$$
-[11:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=660s). With two unlabeled teams of five, each split is specified twice by naming a five-person subset. Thus the number of splits is $\binom{10}{5}/2$. If the teams have different assignments or names, those assignments distinguish the two choices.
-
-<a id="lec02.block005"></a>
-
-## lec02.block005 · Unordered draws with replacement
-
-**[00:11:28](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=688s)–00:19:20** · Bose–Einstein count and boundary cases
-
-**Textbook.** 1.4.22 Bose-Einstein.
-
-### Transcript
-
-**[00:11:28](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=688s) · Blitzstein.** So coming back to this sampling table, so I drew this 2 by 2 table last time. I won't draw the whole table again, but you can look it up in your notes to refresh you. Three of the four entries, so the table had sampling with and without replacement, and order matters or it doesn't matter. And last time, we talked about the fact
-
-**[00:11:53](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=713s) · Blitzstein.** that three of the four entries of the table are obvious just from the multiplication rule. So
-
-**[00:11:59](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=719s) · Blitzstein.** three of the four entries you could just fill in right away once you've mastered the multiplication rule. The fourth entry is the tricky one. So that's the one I want to talk about now. So for the fourth one, I stated the result. I wrote it down, but it's mysterious where it comes from. So I want to show you where does that come from. So the problem is we want to pick k times.
-
-**[00:12:24](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=744s) · Blitzstein.** [unclear in audio] from a set of n objects, could be objects, people, whatever. And we're looking at the case where order doesn't matter, and it's with replacement. That's the case we're interested in.
-
-**[00:12:53](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=773s) · Blitzstein.** So we pick one of the n objects, pick another one, put it back, do that k times, but we also don't
-
-**[00:13:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=780s) · Blitzstein.** care whether we, if we got that same list in a different order, that counts as the same. So we want to count how many ways are there to do this. And I stated last time that the answer is $\binom{n+k-1}{k}$ ways. So I want to prove this result and also give you a little more intuition for it. The other three results should be easy. But this one, [unclear in audio] is, [unclear in audio] one, is [unclear in audio] one is tricky.
-
-**[00:13:29](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=809s) · Blitzstein.** But first, I should follow my own advice. Let's see. Is that plausible? Let's check a couple simple and extreme cases. Well, the most extreme cases, the most extreme example I can think of is k equals 0. k equals 0 says you don't do anything. OK? So k equals 0, but let's just see if it makes sense.
-
-**[00:13:59](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=839s) · Blitzstein.** Assuming that this this is correct, k equals zero, this is $\binom{n-1}{0}$. $\binom{n-1}{0}$ is one. For the same reasoning, why zero factorial one? Well, I always think of factorial in terms of, you know, if you have n people and they're lined up for ice cream, how many ways can you order them? Well, if there's no one there, there's one way. You know, it's the way when there's no one there. There's one way. $0!=1$.
-
-**[00:14:29](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=869s) · Blitzstein.** N choose 0 is 1 for any n, because if you have a group of n people and you choose none of them, there's one way to do that. You just don't choose anyone. So it's 1, not 0, is the key point. So if you had memorized this and memorized it, and then got confused whether this was k or n, if you put n here, then it would be, I'm changing k to n in my mind, and let that k be 0. n minus 1, choose n is 0. Because you can't pick n people out of n minus 1. There's not enough people.
-
-**[00:14:58](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=898s) · Blitzstein.** The answer should be one, not zero, so that makes sense. Now let's do a slightly less extreme case than that. Well, what if k equals one? If k equals one, then this would just be $\binom n1$, which equals n. Well that makes sense. You're just picking once. If you're only picking, notice if you only pick once,
-
-**[00:15:28](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=928s) · Blitzstein.** it makes no difference if it's with replacement or without replacement. It makes no difference if it's ordered or unordered. It has to be n. So there would be something really wrong if we didn't get that. All right. And let's do one other case that is pretty simple. Let's do n equals 2. That's an interesting case for us.
-
-**[00:15:57](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=957s) · Blitzstein.** You can try n equals 1 is another easy case. But let's do N equals two. N equals two is what I would call the simplest non-trivial example. And that's one of the best general pieces of research advice in general is to look at the simplest non-trivial example. So this one is special in some sense. Simplest non-trivial. These ones are pretty trivial, but they're still worth checking, because if they're wrong, then we know there's something wrong.
-
-**[00:16:22](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=982s) · Blitzstein.** This is the simplest non-trivial example. If n equals 2, according to this formula, this is going to be k plus 1 choose k. Notice k plus 1 choose k is the same thing as $\binom{k+1}{1}$. Same argument in y is $\binom{10}{4}$, the same as $\binom{10}{6}$.
-
-**[00:16:51](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1011s) · Blitzstein.** you could choose the four or you could choose the six, the same thing. This is exactly the same reason, so that's the same as that. $\binom{k+1}{1}$ is obviously k plus one,
-
-**[00:17:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1020s) · Blitzstein.** because you're choosing one thing out of K plus 1. All right, now let's see if that's correct. We have two objects, and we are picking K times. So let's just draw two buckets to represent the two objects. And we're picking K times. So let's just put a check mark.
-
-**[00:17:30](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1050s) · Blitzstein.** But for simplicity, I'll put a dot every time I put this object 1, this is object 2.
-
-**[00:17:35](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1055s) · Blitzstein.** [unclear in audio] Every time I select object 1, I'm going to put a dot here. Every time I select object 2, I'm going to put a dot here. Okay? So, well, you know, I didn't, you know, you can make up some numbers if you want. Well, maybe it looks like that. I chose object 1 three times, object 2 four times. Since it's, you know, since it's with replacement, you know, [unclear in audio] know, There's no restriction on how many as long as the total
-
-**[00:17:59](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1079s) · Blitzstein.** equals whatever the total is supposed to be. And since order doesn't matter, I don't actually care which dot came before which dot. It's just all I care is there's three dots here and four dots here. Okay? Now, it follows from that that in order to specify this result, all we need to do is say, how many dots are there in this box, right? Okay? Because if I know how many dots are in this box, Then however many are left here in this one.
-
-**[00:18:28](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1108s) · Blitzstein.** So the number of dots here, number of dots, is in the set 0, 1 up to k, right? Because I have k dots. In my example, k is 7, but k could be whatever, k dots. So however many are in here, it could be that they're all in here or none of them or anything in between. So there are k plus 1 possibilities.
-
-**[00:18:55](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1135s) · Blitzstein.** So this is just by thinking of this, two boxes. That gives a a direct proof that this is correct in this case. Okay, so that gives us some comfort. And I'll come back a little bit to this case, n equals 2. But now let's prove that this formula is correct in general. All right, well, this dot picture
-
-### Chalkboard and formulas
-
-[13:30](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=810s)–[17:30](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1050s). For $n\ge1$ and $k\ge0$, the proposed count is $\binom{n+k-1}{k}$. The board checks
-$$
-k=0:\quad\binom{n-1}{0}=1,\qquad
-k=1:\quad\binom n1=n,\qquad
-n=2:\quad\binom{k+1}{k}=\binom{k+1}{1}=k+1.
-$$
-[19:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1140s). With two labeled boxes, the number of dots in the first box ranges through $0,1,\ldots,k$ and determines the other occupancy. Exactly one unordered sample has zero draws because the empty sample is a valid outcome. In speech, Blitzstein makes the same point about $0!=1$ using the empty ice-cream line.
-
-<a id="lec02.block006"></a>
-
-## lec02.block006 · Dots and dividers
-
-**[00:19:20](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1160s)–00:26:52** · Bijection between occupancies and symbol sequences
-
-**Textbook.** 1.4.22 Bose-Einstein.
-
-### Transcript
-
-**[00:19:20](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1160s) · Blitzstein.** is already giving us a hint at the problem. One of the most difficult and most important things in this course is to try to get in the habit of trying to recognize pattern and structure. That is recognizing when two problems are equivalent, even if they sound different. Okay, so that's not a calculus thing, that's a thinking thing. You have to think hard. So the way to think about this problem, the best way to think about this problem is not actually to think of it this way.
-
-**[00:19:49](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1189s) · Blitzstein.** is to notice that this is equivalent to having indistinguishable particles, indistinguishable boxes. So I'll just say this is equivalent, and you can think through for yourself why is this the same thing? This is already giving you a hint as to why this is equivalent, but you should think about why this is
-
-**[00:20:06](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1206s) · Blitzstein.** true in general. So equivalently, how many ways are there to put k indistinguishable particles into n distinguishable boxes. So I'm thinking of these dots as indistinguishable particles. The boxes are distinguishable because this is box one and this is box two.
-
-**[00:20:35](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1235s) · Blitzstein.** Okay, indistinguishable particles into n distinguishable boxes.
-
-**[00:20:52](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1252s) · Blitzstein.** Okay, and the answer is $\binom{n+k-1}{k}$, but let's see why. So another piece of advice that I could have added there is draw a diagram and try some simple examples. I mentioned the simple examples, but I didn't mention draw a diagram. I'm just going to draw a picture that should make everything nice. So, suppose we had, that
-
-**[00:21:16](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1276s) · Blitzstein.** was a really easy case where we only had two boxes, okay? Let's boldly do four boxes. I Well, once you see the idea, it could be any number of boxes. OK, I'll draw a picture with four boxes. Suppose that this box has three particles. This box is empty. This box has two particles, and this box has one particle.
-
-**[00:21:44](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1304s) · Blitzstein.** So just for this picture, we had n equals 4, and we had k equals 6, just the number of particles, number of boxes. Okay, and you know, you could try to draw out, I wouldn't suggest doing it for
-
-**[00:22:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1320s) · Blitzstein.** this case, that there's already too many possibilities. It'll be very tedious to list them all out. But you could do one that's somewhere in between this one and this one, and just try listing out the cases. Doing an example that's simple enough that's not too tedious, just as a check. But here, it's already getting complicated because I can have empty boxes, I can have all four over here, anything. Now this idea of indistinguishable-ishability, this is in contrast to the [unclear in audio] that I'm [unclear in audio] to [unclear in audio]
-
-**[00:22:26](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1346s) · Blitzstein.** the labeling problem. So for most real life marbles and things like that, it behaves more like that where you can label them. For certain counting problems and for certain problems in physics, they are so completely indistinguishable that you can't even think of them as labeled. In other words, if I swapped this one and this one, when you weren't looking, you would never know the difference. But not only would you never know the difference,
-
-**[00:22:56](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1376s) · Blitzstein.** [unclear in audio] God could not tell the difference. That's this problem here.
-
-**[00:23:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1380s) · Blitzstein.** Usually, that's not the case, right? So usually, we can think of labeling, where even if you can't tell a difference, God can tell a difference. That's the most common scenario. For some physics problems, it behaves more like this, and also for some counting problems. I just wanted to emphasize that this is important in physics, but most of you are not physicists. I'm not a physicist. The reason I'm talking about is not because the physics applications, but because it is important for counting. Okay?
-
-**[00:23:26](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1406s) · Blitzstein.** But for probability, usually with the naive definition, you're not going to be able to apply this because it's going to function more like the labeled case, not like this case. All right, so now it doesn't look like we've done anything except draw a picture. But actually, we're basically done deriving the result. Almost done. All we need to do is convert this. This picture will be kind of hard to type up. You need to draw this. Let's convert this into something simpler that you could actually write down easier.
-
-**[00:23:56](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1436s) · Blitzstein.** So I'm just going to make up a little code. This is a very simple code. I'm going to represent these dots by dots. So dot, dot, dot. And then I'm not going to draw these rectangles. I'm just going to draw separators. So I'm going to draw a vertical line segment to denote the separators between boxes like that.
-
-**[00:24:25](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1465s) · Blitzstein.** [unclear in audio] So the second box was empty. So therefore I'm drawing two vertical lines without any dots in between. The third box had two dots, and then there's a separator, and then there's another dot. Okay? So does everyone see what I did? So it's a very simple encoding. So notice, I mean, I just did this as an example, but obviously no matter what configuration we had drawn here, that can be encoded in this way.
-
-**[00:24:53](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1493s) · Blitzstein.** And you can go from here to here, you can go from here to here. It's just a different way to represent the same situation. Once we have
-
-**[00:25:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1500s) · Blitzstein.** this, we actually are done because in this picture, there must be K dots, because there were K dots here. There must be K dots here. And there must be N minus 1 separators. That looks like a 1, but that's a separator symbol. [unclear in audio] Because if I have N boxes, then there's N minus 1 separators.
-
-**[00:25:26](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1526s) · Blitzstein.** [unclear in audio] between. Now to specify this, how many ways are there to do this? Well, you could think of it as like the factorial of all these things except that that's over counting. It's similar to the problem like on the strategic practice there's a problem like how many ways are there to rearrange the letters of the word pepper, right? So it's not just the factorial of the number of letters in pepper because there's multiple P's and multiple E's and you have to adjust for that over counting. Same as that.
-
-**[00:25:56](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1556s) · Blitzstein.** But an even easier way to think of it is to specify this, we have n plus k minus 1 positions here. And in order to specify our code, all we need to do is specify where are the dots, right? Choose the positions for the dots. The remaining positions are the positions for the separators. So $\binom{n+k-1}{k}$.
-
-**[00:26:23](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1583s) · Blitzstein.** [unclear in audio] There isn't even anything else I can write on. This is self annotating again. I have n plus k minus 1 positions here, and I'm going to pick k of them to put the dots. If you want, you could also say this is n plus k minus 1, choose n minus 1. Choose where the dots are, and then the separators are determined, or choose where the separators are, and then the dots are determined. Same thing. Okay, so that completes the proof of that result.
-
-### Chalkboard and formulas
-
-[22:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1320s) and [25:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1500s). Four labeled boxes contain $(3,0,2,1)$ dots in order. The board turns that configuration into
-$$
-\bullet\bullet\bullet\mid\mid\bullet\bullet\mid\bullet.
-$$
-Adjacent dividers represent an empty box. The two outside walls are implicit. At [26:30](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1590s), $k$ dots and $n-1$ internal dividers give $n+k-1$ positions. Choosing dot positions or divider positions gives the same count:
-$$
-\binom{n+k-1}{k}=\binom{n+k-1}{n-1}.
-$$
-
-<a id="lec02.block007"></a>
-
-## lec02.block007 · Unordered outcomes can have unequal weights
-
-**[00:26:52](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1612s)–00:29:44** · Equally likely elementary outcomes and a warning about Bose–Einstein counts
-
-**Textbook.** 1.3 Naive definition of probability; 1.4.23 When the Bose-Einstein count is inappropriate for probability (approximate).
-
-### Transcript
-
-**[00:26:53](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1613s) · Blitzstein.** So just coming back very briefly to this n equals 2 case, a case where you could think of that would be,
-
-**[00:26:59](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1619s) · Blitzstein.** if you imagine flipping two coins, okay? Usually, we think of that as having four, assume they're fair coins, so heads and tails are equally likely. Usually, we think of four equally likely outcomes, right? Heads, heads, tails, tails, [unclear in audio] tails. So there's four of them, right? Now suppose the coins look completely
-
-**[00:27:26](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1646s) · Blitzstein.** [unclear in audio] to you. Still, we could imagine that there's coin number one and coin number two. Or rather than flipping two coins, we could think of flipping the same coin twice. So we have the first toss and the second toss. So even if the coins look the same to you, we would think of four outcomes, right? Does that make sense? Heads, heads, heads, tails, tails, heads, tails, tails. OK. Okay.
-
-**[00:27:52](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1672s) · Blitzstein.** A massive controversy in physics arose in the 1920s when a young
-
-**[00:27:59](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1679s) · Blitzstein.** Indian physicist named Bose proposed not for coins, he was doing a particle physics problem, but what he was saying was equivalent for coins as saying that there are only three outcomes, not four, and all are equally likely. In terms of coins, he would be saying, well, either it's heads, tails, tails, or one head and one tail. [unclear in audio] And if the coins are completely [unclear in audio] then they're not [unclear in audio]
-
-**[00:28:26](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1706s) · Blitzstein.** distinguishable so you can't distinguish between heads, tails, and tails, heads. So he was proposing a model in physics, not for coins, where there were three equally likely outcomes, not four. And he basically got laughed at for that. But he wrote a letter to a guy called Einstein. And Einstein really liked the idea. And then they were able to get it at, you know, finally start convincing. Well, that was in the 1920s.
-
-**[00:28:53](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1733s) · Blitzstein.** So they actually use something, and this just looks like a simple little counting thing. But ideas along these lines in physics, they use these to
-
-**[00:28:59](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1739s) · Blitzstein.** predict a new state of matter called the Bose-Einstein condensate, which was only, they predicted that theoretically. It was only empirically observed 70 years later. So they predicted it 70 years in advance. And this is not a physics class. But you can look that up if you're curious. It has all kinds of bizarre properties. The point of this though is that for coins, you know, it's not a physics class. But you can look that up if you're curious. It has all kinds of bizarre properties. The point of this though is that for coins, you know, it's not a physics class.
-
-**[00:29:26](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1766s) · Blitzstein.** But the thinking of it as labeled, whether you can tell them a part or not, is normally the right way to go. So this is useful for counting and for physics, but you have to be careful about using this with the naive definition of probability.
-
-**[00:29:43](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1783s) · Blitzstein.** [unclear in audio]
-
-### Chalkboard and formulas
-
-At [27:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1620s)–[27:50](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1670s), Blitzstein discusses ordered outcomes $HH,HT,TH,TT$ for two distinguishable fair flips. In the brief physics analogy, the unordered categories are $HH$, one of each, and $TT$. He recounts the origins of the Bose–Einstein name, which appears on the board at [29:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1740s), and warns against applying the naive definition to ordinary coin-flip categories.
-
-For ordinary independent fair flips, the unordered categories have respective probabilities $1/4,1/2,1/4$. The group with one head and one tail contains both $HT$ and $TH$.
-
-<a id="lec02.block008"></a>
-
-## lec02.block008 · Story proof and the complement of a subset
-
-**[00:29:44](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1784s)–00:31:48** · Proof by interpretation and a complement bijection
-
-**Textbook.** 1.5 Story proofs.
-
-### Transcript
-
-**[00:29:44](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1784s) · Blitzstein.** So let's talk a little more about counting and what I call story proofs. So, let's start with a simple example.
-
-**[00:30:04](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1804s) · Blitzstein.** So a story proof is still a proof. Otherwise, I wouldn't call it a proof. Someone asked whether that means an example. What it means is an application or an interpretation, so proof by interpretation, I would say, rather than proof by algebra or calculus. So there are some examples on the strategic practice, and I just wanted to do a couple more quick examples.
-
-**[00:30:34](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1834s) · Blitzstein.** [unclear in audio] And then we're ready to go beyond the naive definition of probability. So, proof by interpretation. What do I mean by that? Well, we already saw an example today. We proved the $\binom{10}{4}$ equals $\binom{10}{6}$. So in general, $\binom{n}{k}$ equals n choose n minus
-
-**[00:31:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1860s) · Blitzstein.** k. That's a very useful fact. And I'm not going to write the proof again. This one is, so this is example one. This one is easy to do using algebra as well. But it's even easier to just say, well, if I pick k out of n, or I could pick the other n minus k, and you could write one sentence explaining that. But I already talked about that, so I'm not going to write that again. It's the same idea, right? OK, so this is obvious by the story.
-
-**[00:31:30](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1890s) · Blitzstein.** The story is just the interpretation that we are picking k people out of n, right, rather than just thinking of this as a formal symbol involving factorials that you manipulate. That's actually thinking about what this means, rather than manipulating factorials. That's what I mean by that. Let's do a slightly harder one, and
-
-### Chalkboard and formulas
-
-[30:30](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1830s)–[31:30](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1890s). The board defines “Story Proof” as “proof by interpretation” and records
-$$
-\binom nk=\binom n{n-k}.
-$$
-A subset of size $k$ uniquely specifies its complement of size $n-k$ and vice versa.
-
-<a id="lec02.block009"></a>
-
-## lec02.block009 · Pick a committee and its president
-
-**[00:31:48](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1908s)–00:35:03** · Double counting a subset with a distinguished member
-
-**Textbook.** 1.5 Story proofs.
-
-### Transcript
-
-**[00:31:47](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1907s) · Blitzstein.** then one that would be a nightmare using algebra. So here's kind of an intermediate example. This is a very handy identity.
-
-**[00:32:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1920s) · Blitzstein.** that N choose, $\binom{n-1}{k-1}$ equals K times $\binom{n}{k}$. So, I didn't memorize. I've used this.
-
-**[00:32:26](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1946s) · Blitzstein.** [unclear in audio] this identity many, many times in my life. But I don't like memorizing things. So I wrote this kind of slowly because I didn't remember it. I just derived it. Again, you can check this by algebra pretty easily. But that's not going to help you remember it or understand it. That's just like you could write out the algebra
-
-**[00:32:55](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1975s) · Blitzstein.** [unclear in audio] brain will just look like a curiosity. Oh, it cancels out and it doesn't give you any intuition for why that's true. So the story proof for this would be to imagine that we're going to pick K people out of N. Of course, it doesn't have to be people. It can be whatever example you want. But the point is you're not losing any generality. I'm not saying three people or something. It's still a general interpretation. Doesn't matter that I've said it's people.
-
-**[00:33:22](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2002s) · Blitzstein.** pick K people out of N with one of them designated as, you know, as the president, say, or whatever you want to call the title. That is, you have a committee and there's a chair of a committee or a president or whatever, okay? President of the club. So I want to know how many ways are there to do that? Well, there's two different approaches is I could take.
-
-**[00:33:50](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2030s) · Blitzstein.** Either I could first select who's in the club, right? There are K people in my club. There are N people in the population. There are K people in my club. So I could pick who's in the club,
-
-**[00:34:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2040s) · Blitzstein.** [unclear in audio] is that [unclear in audio] of [unclear in audio] president [unclear in audio] elected [unclear in audio] the president is
-
-**[00:34:06](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2046s) · Blitzstein.** [unclear in audio] same. [unclear in audio] probability of the president being elected by the president is not the same. The probability of the president being elected by the president is not the same. The probability of the president being elected by the president is not the same. The probability of the president being elected by the president is not the same. That's a proof, that's a completely rigorous mathematical proof, but it also gives you some interpretation, okay?
-
-**[00:34:34](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2074s) · Blitzstein.** So that's the kind of thing that I mean, that we're counting the same thing in two different ways. So if both ways are correct, they must agree, right? So that's the idea. So count the same thing in two ways. Okay, and one more example. that
-
-### Chalkboard and formulas
-
-[32:30](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=1950s)–[35:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2100s). For $1\le k\le n$, the board compares
-$$
-n\binom{n-1}{k-1}=k\binom nk.
-$$
-One procedure chooses the president first and then the $k-1$ other members. The other chooses the committee first and then one of its $k$ members. Both count the same committee-president pairs.
-
-<a id="lec02.block010"></a>
-
-## lec02.block010 · Vandermonde’s identity
-
-**[00:35:03](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2103s)–00:39:06** · Partition a selection by its count in the first group
-
-**Textbook.** 1.5 Story proofs; 1.5.3 Vandermonde’s identity.
-
-### Transcript
-
-**[00:35:04](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2104s) · Blitzstein.** will be useful several times in this course. It's a handy identity. Suppose we had $\binom{m+n}{k}$. [unclear in audio] And I want to write this as a sum. Usually it goes the other way around. We're going to see a sum that looks like this. And we want to, so we're going to sum j equals zero to k. of $\binom{m}{j}$ and choose k minus j.
-
-**[00:35:35](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2135s) · Blitzstein.** So suppose we have this sum. And we want to prove that this sum just collapses just to this one binomial coefficient. This is a famous identity in math called Vandermonde's identity. It comes up actually a lot in different areas of math, and especially in probability. but it also comes up outside of probability. So if you try to derive this one using algebra, it's pretty horrible, right? I mean, write all this in terms
-
-**[00:36:01](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2161s) · Blitzstein.** of factorials. You can try to cancel stuff. But you still have to deal with this. You can try to apply the binomial theorem. You can do a lot of stuff. But it's not easy at all. So let's prove this using a story. Well, again, it's very helpful that this is self-annotating.
-
-**[00:36:23](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2183s) · Blitzstein.** [unclear in audio] don't have to be that smart to think of, well, this says $\binom{m+n}{k}$. So I'm going to think about picking k people out of m plus n. That's what it says to do, right? So that's what I'm going to do. I'm going to pick m k out of m plus n. That's the story, OK? Now I have to say, well, of course, clearly that's this. But how does that relate to the sum here? How does that relate to picking k out of m plus n? Well, m plus n is kind of self-annotating also.
-
-**[00:36:50](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2210s) · Blitzstein.** So it means I have an m and I have an n and I added them together. So I'm imagining two groups, a group of size m and a group of size n and together it's m plus n. So that seems
-
-**[00:36:59](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2219s) · Blitzstein.** like a pretty natural thing to do, right? I mean, that's what M plus N means. So we have a group of M. Here's M people. I'm not going to try to draw stick figures or anything. But these dots represent people, not indistinguishable particles. So you should think of these people as labeled. If you want, you can call this person 1, 2, 3. So 1 through M are in this group. And then N, maybe M is 3 and N is 5. five, here's n people.
-
-**[00:37:29](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2249s) · Blitzstein.** So maybe I'll number these one through three, and these ones are four, five, six, seven, eight. Or however you want to label them. Now I need to select k people from total, from these two groups. So maybe I picked, I'll just circle the ones I picked. Maybe I picked this one, this one, this one. I picked four of them, for example. Well, let's pick five of them. There. Okay. So, how many ways are there to do that? Well,
-
-**[00:38:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2280s) · Blitzstein.** obviously I need to pick some number of people from this group and some number from this group such that the total is K. [unclear in audio] So suppose that I picked J from here, pick J. And suppose I picked, well, so in this case J is 2, I picked 2 from this group. And I don't know why the projector is going on. I picked J from this group, J is 2 in this example.
-
-**[00:38:27](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2307s) · Blitzstein.** [unclear in audio] if I need five total and I pick two from here, there must be three from here, obviously, right? So this is just k minus j from over here. If there's j here, there must be k minus j here. How many ways are there to pick j here, k minus j here? Well, it's just this, right? That's the multiplication rule. Then we add those up. We're not double counting anything. We're just adding up disjoint cases. So we just add them up, and that's that. And that's the proof. That's it.
-
-**[00:38:55](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2335s) · Blitzstein.** So just writing up a few sentences about that in words, That's a proof, and it's a lot better to do it that way than to try to do that using algebra. Okay?
-
-### Chalkboard and formulas
-
-[36:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2160s)–[38:30](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2310s). Two boxes represent disjoint groups of sizes $m$ and $n$. Select $k$ people directly from their union, or assign each selection to the case with exactly $j$ people from the first group:
-$$
-\binom{m+n}{k}=\sum_{j=0}^{k}\binom mj\binom n{k-j}.
-$$
-The pictured example has $m=3$, $n=5$, $k=5$ and $j=2$, so three selections must come from the second group.
-Binomial coefficients for impossible selections are zero. The effective range is $\max(0,k-n)\le j\le\min(k,m)$.
-
-<a id="lec02.block011"></a>
-
-## lec02.block011 · The non-naive definition
-
-**[00:39:06](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2346s)–00:45:39** · Probability as a function, normalization and countable additivity
-
-**Textbook.** 1.6 Non-naive definition of probability.
-
-### Transcript
-
-**[00:39:07](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2347s) · Blitzstein.** All right. So, last thing for today is to start, just very briefly start on the non-naive definition of probability, and then we'll, you know, obviously we'll be continuing that for the rest of the semester, but I just want to get the basic structure in place. So, here's the general definition of probability.
-
-**[00:39:26](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2366s) · Blitzstein.** [unclear in audio] until now we were assuming equally likely outcomes. And we want to go beyond that. We don't want to assume everything's equally likely. And we don't want to have to assume that there are only finitely many possible outcomes. We want to go beyond that. So this is the non-naive definition. For the non-naive definition, we need the notion of a probability space.
-
-**[00:39:51](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2391s) · Blitzstein.** And I already introduced the concept of a sample space. So a probability space consists of two ingredients, which I'll call S and P. And I just have to tell you what S and P are and what rules they obey.
-
-**[00:40:18](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2418s) · Blitzstein.** So S, same notation we used before, S is a sample space. Remember that's just the set of all possible outcomes of some experiment and we're interpret the word experiment very broadly. So S is a sample space, I already talked about what that means. Up until now, we had to assume that this was finite and that all of the outcomes were equally likely. And now we're gonna go way, way beyond that and not have to assume that anymore.
-
-**[00:40:48](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2448s) · Blitzstein.** So P is a function, okay? But it's not the kind of function that you usually see like f of x equals x squared. The domain of P
-
-**[00:40:59](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2459s) · Blitzstein.** is all subsets of S. So P is a function. It's a mapping that takes as an input. It takes an event. Remember we talked before, and there's also a handout that you should look at if you haven't already. An event is a subset of S.
-
-**[00:41:25](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2485s) · Blitzstein.** So it's a function which takes an event, any event, [unclear in audio] I'll just call it a, an event a, which is a subset of s as input. So an event is a subset of s at the subset symbol input and gives $P(a)$, which is a number between
-
-**[00:41:55](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2515s) · Blitzstein.** zero and one because we want probabilities just by convention.
-
-**[00:41:59](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2519s) · Blitzstein.** standard convention is that we want probabilities to be numbers between 0 and 1. So the input is an event, the output is a number between 0 and 1. So that's the output. Now, the only thing left is I have to tell you what axioms does this have to satisfy. In other words, what properties do we need P to satisfy? Aside from the fact that it's between 0 and 1. [unclear in audio] So you might think that, you know, Probability is a very complicated thing.
-
-**[00:42:29](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2549s) · Blitzstein.** All this understanding uncertainty is a very complicated thing, but actually we only need two axioms, two rules. So such that rule number one, the probability of the empty set equals zero and the probability of the full space equals one. And you might say I cheated by including two things in one.
-
-**[00:42:57](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2577s) · Blitzstein.** Actually, you can try to simplify the axioms and derive, you know, and you could try to derive this, but I'm not trying to make this completely minimal. I like to write it this way because these are the two extremes. The probability of the empty set equals zero, that makes sense intuitively. What would it mean for the empty set to occur? We say that an event occurs, so our setup is, you know, we have this, you know,
-
-**[00:43:25](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2605s) · Blitzstein.** [unclear in audio] Venn diagrams are useful here. S is like the universe of all possible outcomes. And we get one specific, let's say this is A, is this oval. And suppose that S is [unclear in audio] lowercase S, but I did it big, so that's visible. That's lowercase $s_0$ is an example of an outcome. So our picture is before we do the experiment, we just have this general sample space. After we do the experiment, then we get to observe the outcome. And so suppose that the actual outcome of the experiment
-
-**[00:43:54](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2634s) · Blitzstein.** [unclear in audio] $s_0$. Now, if that actual outcome is an element of A, then we say that
-
-**[00:44:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2640s) · Blitzstein.** A occurred. And if this $s_0$ is outside of A, we say it doesn't occur. All right. Now what would it mean for the empty set to occur? It would mean that this $s_0$ is in the empty set, but nothing is in the empty set. It's empty. So that's why I want this to be zero. [unclear in audio] What that's saying is we want impossible events to have probability zero. This is impossible. This, on the other hand, S itself is happens with certainty.
-
-**[00:44:25](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2665s) · Blitzstein.** [unclear in audio] If somehow $s_0$ fell outside of that rectangle, that would mean you had the wrong rectangle.
-
-**[00:44:33](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2673s) · Blitzstein.** [unclear in audio] This is the whole universe here. It can't be outside. So that's one. That's basically a convention. The most important axiom is the second one. And luckily there's only two. Okay? So you're not going to memorize ten axioms. It's just two simple rules. So just very quickly, the second one says that the probability of the union, so I'm assuming that you know unions now, this is called a countable union, I'm taking a union of infinitely many, but it's called
-
-**[00:45:03](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2703s) · Blitzstein.** countably infinitely many. So the probability of the union equals the sum of the probabilities, and there's an important condition there. That's true if the A1, A2, et cetera are disjoint, which just means that no two of them overlap. So I'll just say non-overlapping. So those are the two axioms of probability. And I find it pretty amazing that from these two simple
-
-**[00:45:32](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2732s) · Blitzstein.** rules, you can derive every single theorem and result in probability eventually follows from these two rules. Okay.
-
-**[00:45:39](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2739s) · Blitzstein.** [unclear in audio]
-
-### Chalkboard and formulas
-
-[42:30](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2550s). The board writes $S$ for the sample space and $P$ for the function taking an event $A\subseteq S$ to $P(A)\in[0,1]$. [43:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2580s). It states
-$$
-P(\varnothing)=0,\qquad P(S)=1.
-$$
-[44:00](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2640s). A rectangle $S$ contains the oval $A$ and the marked outcome $s_0$. An event occurs exactly when the realized outcome belongs to it. This makes the empty set and the full space the two extreme cases. [45:30](https://www.youtube.com/watch?v=FJd_1H3rZGg&t=2730s). For pairwise disjoint $A_1,A_2,\ldots$, the board states
-$$
-P\!\left(\bigcup_{n=1}^{\infty} A_n\right)=\sum_{n=1}^{\infty}P(A_n).
-$$
-
-## Quality and coverage
-
-**Source and verification.** The local recording was `Lecture 2_ Story Proofs, Axioms of Probability _ Statistics 110[640x480]_[get-from.net].mp4` (2739.61 seconds). The English audio was processed locally with faster-whisper `base.en` in 46 windows. Selected windows were checked with `small.en` and the board was checked using 30-second contact sheets and selected close checks. The timecodes refer to the local recording. The checked audio windows start at 10:00, 19:00, 20:00, 34:00, 40:00.
-
-46 source windows decoded across 00:45:39. The recognition output contained about 7,125 words before editorial cleanup.
-
-- Machine-assisted transcription with selective verification. Individual words and overlapping speech can remain inaccurate.
-- Board reviewed through sampled frames. Occlusion, off-camera writing and faint handwriting limit recovery.
-- Speaker attribution is selective. Not all audience utterances can be isolated.
-- Book references identify the nearest topic in the second edition. Video and book can use different examples or order.
-
-# Harvard STAT 110 · Lecture 03 · Birthday Problem, Properties of Probability
-
-Joseph K. Blitzstein · [Harvard recording](https://www.youtube.com/watch?v=LZ5Wergp_PA) · Local duration 00:48:54
-
-[Course profile](pedagogical_profile.md)
-
-English transcription from the local audio. Chalkboard reconstructions follow each speech block. The board text and mathematical clarifications are editorial annotations. The chapter references are to Blitzstein and Hwang, *Introduction to Probability*, [2nd edition](https://probabilitybook.net/).
-
-Speech labels are based on recognizable conversational turns. “Speaker uncertain” marks audience-area speech or a turn whose speaker could not be established. “Unclear in audio” marks apparent recognition problems. Timecodes locate the original audio approximately to the displayed second.
-
-<a id="lec03.block001"></a>
-
-## lec03.block001 · The birthday problem and its assumptions
-
-**[00:00:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=0s)–00:05:09** · Set up a collision event and a probability model
-
-**Textbook.** 1.4.10 Birthday problem.
-
-### Transcript
-
-**[00:00:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=0s) · Blitzstein.** So I wanted to do one of the most famous problems and probability to start with, and then we'll go back into the non-neive definition. At the very end of last time, we started the non-neive definition, so we'll get back to that in a little bit. But first, this is a problem that everyone who studies probability should be familiar with. That's called the birthday problem. It's a very natural problem.
-
-**[00:00:25](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=25s) · Blitzstein.** Some of you have seen it, I'm sure, but it's very, very surprising to most people the first time that they see this result. And I wanted to talk about how to think about, even if you've seen it before, I wanted to talk more about how to think about the problem. So the birthday problem is very simple to state. The problem is just you have a group of people at a party or something and you want to know how likely is it that two people have the same birthday? Maybe three people have the same birthday,
-
-**[00:00:56](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=56s) · Blitzstein.** maybe there are several pairs that have the same birthday. But how likely is it that you can find at least one pair of people who share the same birthday? Because if it's a large party, then no one would be surprised. But if there's a small number of people, most of you will think that that's a pretty big coincidence. So we want to know, for example, we might want to ask, how many people do you need in order to have at least a 50-50 chance that two people have the same birthday? We want to answer questions like that.
-
-**[00:01:26](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=86s) · Blitzstein.** So that's called the birthday problem. So just to state it in general, let's say we have k people, and we want to find the probability that two have the same birthday. Not a specific two, of course, but that in that group that you can find two with the same birthday. Well, we need to make a few assumptions about birthdays before we can actually solve this.
-
-**[00:01:56](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=116s) · Blitzstein.** Was anyone here in this room born on a February 29th?
-
-**[00:02:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=120s) · Audience.** [A response is indicated by the lecturer’s follow-up. Words could not be established.]
-
-**[00:02:01](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=121s) · Blitzstein.** [unclear in audio] You were? Yeah. Okay. Well, will you be offended if I exclude February 29th? Okay. So we have permission to exclude February 29th. You know, it's a hassle. We can do this problem dealing with leap years if we really want, but it's a hassle. February 29th is less likely than any other day, so I don't want to treat it as 366 days in a year. But we want to use 365. It's not going to make that much of a difference. It's pretty rare.
-
-**[00:02:29](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=149s) · Blitzstein.** We have a large enough class, you know, at this point, but you know how to compute the probability that at least one person in this room has February 29th. Well, now we know the probability is one. Before that, we didn't know. You can compute that probability if you know how many people are here as a large class. Okay, well anyway, but I got permission
-
-**[00:02:54](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=174s) · Blitzstein.** just for simplicity. And we're going to assume that the other 365
-
-**[00:03:01](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=181s) · Blitzstein.** days are equally likely. So, I mean, that seems like a plausible assumption. It sounds plausible to assume the other 365 days are equally likely. That's an empirical question. not a mathematical question, is that true or not?
-
-**[00:03:29](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=209s) · Blitzstein.** If you look at data on this, it's actually not exactly true. There are seasonal effects, which kind of strangely differ in different countries of different seasonal effects. There are more babies born nine months after a holiday. And you can try to figure out why. Not a huge difference, but there are some small differences. But anyway, we're going to assume they're equally likely. Okay, and we're also going to assume independence.
-
-**[00:03:58](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=238s) · Blitzstein.** Later we're going to talk more about the formal definition of independence. I'm going to say independence of births. Later we'll talk more about the formal definition of independence. But right now I just mean that in the intuitive sense, like for example, if we knew that in this group of K people, if we knew that we had twins, then that's going to change things, right? But I assume that everyone, one person's birthday has no effect on anyone else's birthday. So using the word independent kind of in an intuitive way here. Okay, those are our assumptions.
-
-**[00:04:29](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=269s) · Blitzstein.** And now we want to find the probability. Well, a lot of the, you know, challenge of this course is just recognizing pattern and structure, right? And this problem, you know, sounds like something we haven't done, but it should start reminding you of some of the homework stuff, right? The courses, the robberies, this is pretty similar to the robberies problem. Just a different, you know, different application, different setting, but it has a similar structure.
-
-**[00:04:56](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=296s) · Blitzstein.** So therefore, you're all kind of experts at this kind of problem now, and I can do it pretty quickly. [unclear in audio] So first of all, if K is greater
-
-### Chalkboard and formulas
-
-[02:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=120s)–[05:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=300s). The board asks for the probability of a shared birthday among $k$ people, excludes February 29, assumes 365 equally likely days, and assumes independence of birthdays. A match means there is at least one pair with the same day. Individuals can be labeled so that an outcome specifies one day for each person.
-
-<a id="lec03.block002"></a>
-
-## lec03.block002 · The pigeonhole threshold
-
-**[00:05:09](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=309s)–00:09:00** · Guaranteed collision by counting days and people
-
-**Textbook.** 1.4.10 Birthday problem.
-
-### Transcript
-
-**[00:05:09](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=309s) · Blitzstein.** than 365, then the probability is 1.
-
-**[00:05:13](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=313s) · Blitzstein.** [unclear in audio] you [unclear in audio] to [unclear in audio] that, you can [unclear in audio] of this as like a balls and boxes kind of thing. But like, remember I was talking last time about, you know, labeling? We should think of these people as labeled from one to K. We're not going to treat people as indistinguishable particles, right? They're people, they have individuality, okay? So if I want to draw a picture, I'm going to draw 365 boxes, but I'll put a dot, dot, dot, so I don't actually have to draw 365 boxes.
-
-**[00:05:43](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=343s) · Blitzstein.** This is the January 1st box, or bucket, or whatever you want to call it. This is the January 2nd one. This is December 31st. So imagine I had these 365 boxes. And then each person, I'm assuming that the people are labeled. So, but
-
-**[00:06:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=360s) · Blitzstein.** just going to put dots for now. So, you know, this would be the case where three people are born on January 1st, one on January 2nd, two on December 30th, and however many are in between there. So, we'd imagine a situation like this. Okay. Now, if you have more than 365 people, but you only have 365 boxes, then clearly there must be a box with more than one dot in it. Right? Does that seem like intuitively obvious?
-
-**[00:06:29](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=389s) · Blitzstein.** There's more people than boxes in that case. That's called the pigeonhole principle in math. It's a useful, it's a very simple fact, right? If you have more dots than boxes, then you have to have a box with multiple dots. But it's a useful principle, simple but useful. And, [unclear in audio] so that's the answer when K is greater than 365. And I also want to mention, by the way, that this kind of problem is extremely important
-
-**[00:06:58](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=418s) · Blitzstein.** in computer science, Often you have problems where you have clever ways of storing information in different data structures. And problems happen when two things try to store them in the same way. That's called a collision, and you want to know what's a problem that you're going to have collisions like that. So it's a fun problem to talk about, but it also has a lot of applications in CS and engineering and elsewhere.
-
-**[00:07:24](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=444s) · Blitzstein.** [unclear in audio] OK, well, that was an easy problem of K is greater than And now let's do K less than or equal 365.
-
-**[00:07:39](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=459s) · Blitzstein.** Now, I've asked a lot of people over the years, I've asked a lot of people who have never seen this problem to just guess, just guess intuitively, how many people would you need in order to have a 50-50 chance that there is a birthday match?
-
-**[00:07:53](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=473s) · Blitzstein.** [unclear in audio] a typical guess is like 150 or 180. Maybe take 365 divided by 2. or something. Some are definitely well over 100. Everyone I've ever asked this question to, if they hadn't seen it before, says something over 100. Okay, so that's the intuition of almost everyone on this, before they've studied it. The answer is 23. So that says if you have 23 people, so that's not,
-
-**[00:08:23](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=503s) · Blitzstein.** I mean, here we have hundreds in this room. We just take a couple rows here. I'm not gonna spend 20 minutes surveying all your birthdays, but if we just took a few rows here, it's extremely likely that there's gonna be a birthday match. So we wanna just see mathematically, first of all, we wanna see mathematically how do you compute that. And then secondly, what's the intuition? How could it be 23, when there are 365 days in a year. But if you have 23 people, which is a small fraction of 365, why is it already 50-50?
-
-**[00:08:53](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=533s) · Blitzstein.** It's slightly over 50-50, I think it's like 50.7% chance if you have 23 people.
-
-### Chalkboard and formulas
-
-[06:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=360s)–[07:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=420s). Labeled boxes run from January 1, January 2, and so on to December 31. Each dot represents a person placed in the box corresponding to their birthday. If $k>365$, at least one box contains two or more dots, so $P(\text{match})=1$. The guarantee follows solely from the assignment to 365 boxes. At [07:39](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=459s), Blitzstein asks for a prediction for about even odds and says that guesses of 150 or 180 are typical. At [08:55](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=535s), he gives 23 people and about $50.7\%$ before deriving it.
-
-<a id="lec03.block003"></a>
-
-## lec03.block003 · Count the complement
-
-**[00:09:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=540s)–00:11:17** · Ordered lists and sampling without replacement inside the no-match event
-
-**Textbook.** 1.4.10 Birthday problem.
-
-### Transcript
-
-**[00:09:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=540s) · Blitzstein.** [unclear in audio] let's find the probability of a match. Now, it's a little bit easier to work with the complement first. So, let's find the probability of no match. Then we can always do one minus that to get the probability that there's at least one match. So, that's often a useful strategy. You want to think about, is it easier to find the probability of the event or the complement of the event? In this case, it's easier to do the complement. Okay, now, we're going to [unclear in audio] a [unclear in audio] bit of a [unclear in audio] Now this is really similar to homework, so I'll just do this quickly.
-
-**[00:09:30](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=570s) · Blitzstein.** We're just going to use the naive definition of probability. That's justified because I assumed equally likely.
-
-**[00:09:36](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=576s) · Blitzstein.** [unclear in audio] so that an omnidator, we immediately know that an omnidator is 365 to the k. It's just immediate from the multiplication rule. Numerator is just imagine the people coming into the, [unclear in audio] that we've given each person an ID number and imagine that they're coming to the party one by one in order of their ID number. That's the easiest way to think about it. First person could have any birthday, 365.
-
-**[00:10:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=600s) · Blitzstein.** Second person could have any birthday that's not the same as the first person, so that's 364. Multiplication rule again, so this is very, very straightforward from what we've done already. Next person could be any birthday except the first two, so 363, and so on, so you just multiply. And the only thing you have to be careful about is to make sure you have the correct number of terms here. If k equals 1, the probability of no match should be 1, because if k equals 1, the probability of no match should be 1. There's only one person that there's no one to match with.
-
-**[00:10:30](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=630s) · Blitzstein.** So this is going to be 365 minus k plus 1. It'll be really messed up if we forget the plus 1. That's another one, the most common mistakes in programming is to be off by 1 and not being careful about the number of terms. So I want to have k terms here because there are k people. So that's going to be 365 minus k plus 1.
-
-**[00:10:56](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=656s) · Blitzstein.** So we're already done with the problem, so this was easy. I did it quickly because you've done similar stuff at this point. So if you compute the, well, there are ways to [unclear in audio] this, to approximate this in terms of an exponential, and we'll talk about some of those approximations in a later lecture. But for now, this is something obviously you wouldn't do by hand, but something
-
-### Chalkboard and formulas
-
-[09:30](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=570s)–[11:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=660s). For $1\le k\le365$, count ordered birthday lists. The board divides the number of ordered lists with no repeated day by the number of all ordered lists:
-$$
-P(\text{no match})
-=\frac{365\cdot364\cdot363\cdots(365-k+1)}{365^k}.
-$$
-Thus $P(\text{match})=1-P(\text{no match})$. The denominator allows every day at each position. The numerator restricts the allowed entries at each position as previous distinct days are used.
-
-<a id="lec03.block004"></a>
-
-## lec03.block004 · Check the surprise by counting pairs
-
-**[00:11:17](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=677s)–00:17:40** · Collision probabilities and the number of potential matches
-
-**Textbook.** 1.4.10 Birthday problem.
-
-### Transcript
-
-**[00:11:17](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=677s) · Blitzstein.** you can do very easily on a computer or a calculator. And if you do the computation, what you get for the probability of a match, in a few cases. Well, as I mentioned, it's a little above 50%. So this is 50.7% if n equals 23, k equals 23.
-
-**[00:11:43](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=703s) · Blitzstein.** So that's the first case where it exceeds 50%. Now let's just look at a couple other cases. cases, if k equals, say, 50, so a little more than double of 23. So obviously, it's going to be more likely.
-
-**[00:11:59](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=719s) · Blitzstein.** The question, though, is how much more likely? Well, if you do the computation, you'll find that with 50 people, there's a 97% chance. So, it goes way up. And 50 people, again, that's way, most people's intuition was that with 150 people, it's still not even going to be 50-50. This says that with only 50, not 150, it's 97% likely. And suppose that we had 100 people. Well, 100 people, [unclear in audio] had 100 people.
-
-**[00:12:26](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=746s) · Blitzstein.** [unclear in audio] a fairly large number, but it's still less than a third of 365. It's not an enormous number. With 100 people, it's 99.999 something. I'll just say greater than 99.999%. I think it's 99.999 for, but maybe there's another nine in there. So it's at least 99.999% likely with 100 people.
-
-**[00:12:52](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=772s) · Blitzstein.** Okay, so that's the result of the birthday problem. But I want to, you know,
-
-**[00:12:59](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=779s) · Blitzstein.** I mean, mathematically, this is basically something that's hard to argue with. If anyone wants to argue, feel free, but your argument will be futile. This is, this is, this is, this is, kind of, unobjectionable, but it's not that intuitive yet. Like, how could, I mean, this is, you know, this is just correct. And you've, you've done similar problems now, but how could it get 100 people 99.999% likely? How could that be? So I want to talk a little more about the intuition.
-
-**[00:13:31](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=811s) · Blitzstein.** The basic intuition is that looking at k is sort of the, is intuitive, is just like how many people. That's actually not the most relevant quantity here. The more relevant quantity is not k, but $\binom{k}{2}$. There are k people, but there are $\binom{k}{2}$ pairs of people. So that's the more relevant thing to be looking at. $\binom{k}{2}$ is K, K minus 1 over 2.
-
-**[00:14:02](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=842s) · Blitzstein.** And for example, if we do 23 choose 2, so we said that it's just above 50% if you have 23 people. 23 choose 2 is 23 times 22 divided by 2, 23 times 11. Does everyone know how to easily multiply by 11? Add the 2 and the 3 and put it in the middle, 253. So with 23 people, there are 253 pairs of people. And now it's sounding a little more plausible, I think.
-
-**[00:14:32](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=872s) · Blitzstein.** With 23 is a fairly small number. With 253, that's a lot of possible pairs. Any one of those pairs, they may have the same birthday. So now this is getting closer to the order of 365, where it seems more plausible at that point. So we'll come back to later in the course some more complicated versions of this.
-
-**[00:15:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=900s) · Blitzstein.** So this one is straightforward at this point. But suppose we asked another question. Suppose, you know, because we're talking about coincidences. And if two people have birthdays that are one day apart, they also might find that a bit of a coincidence. It's not as surprising as having the same birthday. But it's like, oh, my birthday is the day after yours. That's a little bit surprising. So if we ask the same question,
-
-**[00:15:24](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=924s) · Blitzstein.** [unclear in audio] instead of saying they have to have the same birthday, it's the same or off by one, then the 23 reduces to 14. And that again surprises, mostly people, I think. With 14 people, there's a better than 50, 50 chance. The two of them have the same birthday, or just one day apart. Now, if you want to prove that result about the 14, it's much more complicated than this. You can try to do this and say, well, this should
-
-**[00:15:53](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=953s) · Blitzstein.** It should be 363 instead of 362 or 362 or something because I'm avoiding that day
-
-**[00:15:59](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=959s) · Blitzstein.** and the day before and the day after. So I guess you would try to subtract three from that. But then it doesn't work. Because you're filling in the year and you kind of have these gaps that you can't just multiply all these. That's a much harder problem. And later in the course we'll come back to ways to approximate more complicated problems like that. So the basic idea here is coincidences. There's a saying that the biggest coincidence of all would be, if there were no coincidences.
-
-**[00:16:28](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=988s) · Blitzstein.** You think of all the possible coincidences that there could ever be in the world as a mind-boggling number of possible coincidences. So some of them are going to happen. And what this is saying is it's only 23 people. That's 253 coincidences that could have occurred. So it's not at all surprising. So that's the birthday problem. And I also want to mention there's a very nice applet. There's a link on the course website
-
-**[00:16:54](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1014s) · Blitzstein.** [unclear in audio] with like probability by surprise, Applet developed at Stanford.
-
-**[00:17:01](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1021s) · Blitzstein.** [unclear in audio] to [unclear in audio] It helps build intuition, I think, by running a simulation.
-
-**[00:17:06](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1026s) · Blitzstein.** [unclear in audio] can easily find birthday problem [unclear in audio] Try it for yourself. Run simulations and see how the matches are coming. It seems only 23 people, but you can build some intuition that way. But that's one way to think of it. All right. So that's the birthday problem. So now let's come back to the non-neive definition of probability.
-
-**[00:17:35](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1055s) · Blitzstein.** And I'll just remind you, because we only did it quickly, and it's easy to state
-
-### Chalkboard and formulas
-
-[12:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=720s)–[16:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=960s). The board gives these approximate figures.
-
-| $k$ people | $P(\text{match})$ shown on the board |
-|---:|---:|
-| $23$ | $50.7\%$ |
-| $50$ | $97\%$ |
-| $100$ | $99.999\%$ |
-
-At [15:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=900s), the board compares those figures with
-$$
-\binom{k}{2}=\frac{k(k-1)}2,\qquad
-\binom{23}{2}=\frac{23\cdot22}{2}=253.
-$$
-The displayed percentages use the board's rounding. Direct evaluation gives about $99.999969\%$ for $k=100$. The pair count explains why the probability grows quickly. It measures opportunities for overlap and serves a different purpose from the exact probability calculation.
-
-<a id="lec03.block005"></a>
-
-## lec03.block005 · Recall the probability axioms
-
-**[00:17:40](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1060s)–00:22:42** · Normalization, countable additivity and the disjointness condition
-
-**Textbook.** 1.6 Non-naive definition of probability.
-
-### Transcript
-
-**[00:17:39](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1059s) · Blitzstein.** again. We only need two axioms. One, so we're defining this. Remember, we have the sample space, and we have a function p. p stands for probability. It's a pretty good notation. And there are only two axioms.
-
-**[00:17:53](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1073s) · Blitzstein.** [unclear in audio] is that probability of the empty set is 0, and the probability of the full
-
-**[00:18:02](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1082s) · Blitzstein.** [unclear in audio] And secondly, so this says that the empty set is an event. And if you're not yet clear on how to think of events as sets, then you really want to master that as soon as possible. The empty set is an event, but it's an event that can never occur. We give it probability zero. The full sample space is an event that always occurs. It's guaranteed. So just by convention, we want for impossible events to have probability zero and events that are certain we
-
-**[00:18:31](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1111s) · Blitzstein.** We want to have probability 1 by convention. And then there's only one other axiom, which is the fact that the probability of a union,
-
-**[00:18:47](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1127s) · Blitzstein.** this could be a finite union where I go from n equals 1 up to m, say, or up to infinity either way. I'm just going to write it this way because it's more general. But you shouldn't know that this also applies in
-
-**[00:19:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1140s) · Blitzstein.** the finite union case equals the sum of p of [unclear in audio] n n equals 1 to infinity. And then there's a very, very important condition that this is if the A1 through A2 and so on are disjoint events. That is, they don't overlap. So that's the key condition. And this should be pretty intuitive. If you think about a Venn diagram,
-
-**[00:19:30](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1170s) · Blitzstein.** though this is our sample space, S, and I'm not going to try to draw infinitely many, but let's just draw three events. So here we have a1, a2, a3, just three blobs or three ovals. As a first intuition of probability, we can think of probability as area. Later we'll see more sophisticated ways to think about it, but that's fine for now to just think of it as area. So suppose that this rectangle doesn't, it's a little too curtly a
-
-**[00:19:59](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1199s) · Blitzstein.** rectangle. What doesn't matter? Suppose that the area of this region is one. Think of probability as area. Then all it says is that the union is this, this, and this. The area is this area plus this area. That's it. So that's what the whole thing is saying. And it says we also want to extend that to if we have infinitely many of them. But it's the same idea. [unclear in audio] So that's the axiom. These are the axiom.
-
-**[00:20:26](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1226s) · Blitzstein.** I mean, I'll write the word axioms here, but it's just, these are the two conditions that P has to satisfy. And this was a big breakthrough. I mentioned before that a big breakthrough in probability was to think of it in terms of sets and events and unions and intersections and things like that. And the other big breakthrough, mathematically speaking, was just writing down these two axioms and exploring that. And Colmogorov was a famous mathematician,
-
-**[00:20:56](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1256s) · Blitzstein.** who's one of the people most responsible for this.
-
-**[00:21:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1260s) · Blitzstein.** Before we just had these axioms, it was harder to say what's a correct argument and probability, what's an incorrect argument. There were a lot of philosophical debates about what is the meaning of probability, and those debates continue to this day. Those debates in philosophy have continued for hundreds of years. I think in statistics, it's important to think about these foundations.
-
-**[00:21:26](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1286s) · Blitzstein.** [unclear in audio] issues, what does probability really mean?
-
-**[00:21:30](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1290s) · Blitzstein.** [unclear in audio] in the real world. It's important, but that's not the main subject for this course. And it didn't lead to as much progress as just having these rules, because basically, from a mathematical point of view, as long as you have a sample space and you have a function p satisfying this and this, and p is a function that takes events as inputs and returns a number between 0 and 1. satisfies this and this. As long as that's true, then we consider p a probability.
-
-**[00:22:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1320s) · Blitzstein.** And every theorem about probability that we do then is applicable. And we don't have to worry about what does it really mean. [unclear in audio] There are different interpretations of probability that people can debate and people can use. But as long as the interpretation satisfies this and this, then we'll be okay. So, just from these two simple rules, we can derive every theorem that's ever been derived about probability. Okay? So let's start with something simple.
-
-**[00:22:27](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1347s) · Blitzstein.** So let's just develop some simple consequences of these axioms. So let's start with something that should also be very intuitive. So I'll just call this properties.
-
-### Chalkboard and formulas
-
-[19:30](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1170s)–[22:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1320s). The board displays $P(\varnothing)=0$, $P(S)=1$, and
-$$
-P\!\left(\bigcup_{n=1}^{\infty} A_n\right)=\sum_{n=1}^{\infty}P(A_n)
-\quad\text{for pairwise disjoint events }A_n.
-$$
-Three nonoverlapping circles $A_1,A_2,A_3$ inside the rectangle $S$ illustrate disjointness.
-
-<a id="lec03.block006"></a>
-
-## lec03.block006 · Complement rule from the axioms
-
-**[00:22:42](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1362s)–00:24:50** · Prove the complement rule by a disjoint partition
-
-**Textbook.** 1.6 Non-naive definition of probability.
-
-### Transcript
-
-**[00:22:45](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1365s) · Blitzstein.** Some properties of probability that we can develop quickly from using these axioms. OK? So the first one is very, very simple. The probability of A complement equals one
-
-**[00:23:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1380s) · Blitzstein.** minus the probability of A. OK, so we've already used this fact before, because this fact is something you can see immediately in the case of the naive definition, because we're looking at favorable and unfavorable. So the total number of outcomes equals favorable outcomes [unclear in audio] number of favorable plus number of unfavorable. OK, but this says that this is always true, whether using the naive definition or not. In the picture, it's [unclear in audio] true. It should be intuitively clear, right?
-
-**[00:23:28](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1408s) · Blitzstein.** Because let a1 equal a, a complement is everything that's outside of a1 or outside of a. If the total area is 1, then if this is 0.3, that outside has to be 0.7. So that's intuitively obvious once you look at the Venn diagram. But how do we prove it? Well, proof is very short as well. So we know that one equals the probability of the whole space.
-
-**[00:23:59](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1439s) · Blitzstein.** That's axiom one. We also know that we can write S as A union A complement. S is the same thing as A, because that's everything that's inside A. That's everything that's outside A. Put those together. That's everything. Now, $P(A)$ union A complement is $P(A)$ plus $P(A)$ complement because A and A complement are disjoint. In set notation, we would write that as just saying
-
-**[00:24:29](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1469s) · Blitzstein.** that their intersection is empty. There's nothing that could be in a and its complement by definition. So they're disjoint. So I'm using axiom 2. That equals that plus that. And that's the same thing we were trying to do. So the proof is just immediate for use axiom 1, use axiom 2, and we're done. OK? All right, so that's property 1. I'm calling it.
-
-### Chalkboard and formulas
-
-[24:30](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1470s). Since $A\cap A^c=\varnothing$ and $S=A\cup A^c$,
-$$
-1=P(S)=P(A\cup A^c)=P(A)+P(A^c),\qquad P(A^c)=1-P(A).
-$$
-
-<a id="lec03.block007"></a>
-
-## lec03.block007 · Monotonicity
-
-**[00:24:50](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1490s)–00:27:55** · Use a disjoint decomposition and nonnegativity
-
-**Textbook.** 1.6 Non-naive definition of probability.
-
-### Transcript
-
-**[00:24:50](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1490s) · Blitzstein.** No one else calls it property 1, but property 1 for today. Property 2. Another useful fact,
-
-**[00:25:01](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1501s) · Blitzstein.** if A is contained in B, so A and B are events, but this event is inside of this event. In words, we would say that what this relationship means is that if A occurs, then B occurs. So this is a larger event. Then, $P(A)$ is less than or equal to $P(B)$.
-
-**[00:25:31](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1531s) · Blitzstein.** Again, this is obvious intuitively in terms of the Venn diagram, because it says like B is like a bigger oval containing the smaller one, it has a bigger area. That's obvious from the picture. But that's not a formal proof, and we want to prove this fact.
-
-**[00:25:47](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1547s) · Blitzstein.** [unclear in audio] so let's just quickly prove this using the axioms. So the proof would go, well, I'm still going to draw a little picture for some intuition. Here's A, and here's B.
-
-**[00:25:59](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1559s) · Blitzstein.** B is this bigger thing that contains A. Now, I'm going to think of B as being split into two parts. There's A, and then there's this ring of stuff that's in B that's not in A. So I'm going to decompose B into two parts. So I'm going to think of B as A union with this ring. This ring is the stuff that's in B that's not in A. So I'd write that as B intersect A complement.
-
-**[00:26:27](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1587s) · Blitzstein.** The stuff that's in B that's not in A. And this is disjoint. That is A is disjoint from this. That's just saying that A is disjoint from this ring. So these are disjoint. So therefore we know that $P(B)$ equals $P(A)$. It's just immediate from axiom two. $P(B)$ is $P(A)$ plus $P(B)$ intersect A [unclear in audio]
-
-**[00:26:55](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1615s) · Blitzstein.** And probability by definition probability has to be non-negative, so you're adding something here, adding something non-negative, so this is at least $P(A)$. So that's the end of the proof. So it's just almost immediate from the axiom, too. Question?
-
-**[00:27:15](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1635s) · Audience.** [The lecturer pauses for a question. His reply concerns nonnegativity. The question is faint.]
-
-**[00:27:17](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1637s) · Speaker uncertain.** Probably not supposed to be negative. [wording uncertain]
-
-**[00:27:18](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1638s) · Blitzstein.** Well, I didn't write that. I wrote that yesterday. P is between, you can call that an axiom. If you want, in that case, call this axiom zero. I stated that last time. I didn't write it again this time. The reason I didn't write it as one of the axioms is if you're writing out in full, you would say p is a function from,
-
-**[00:27:40](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1660s) · Blitzstein.** [unclear in audio] on events and taking values between zero and one such that this and this. But if you want to consider that an axiom, you can't. It's assumed that probably is always between zero and one by assumption. OK. So those are two simple
-
-### Chalkboard and formulas
-
-[26:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1560s)–[27:30](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1650s). An oval $A$ lies inside $B$ and the remaining portion of $B$ is marked. For $A\subseteq B$,
-$$
-B=A\cup(B\cap A^c),\qquad
-P(B)=P(A)+P(B\cap A^c)\ge P(A).
-$$
-The two pieces are disjoint and $P(B\cap A^c)\ge0$. At [27:26](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1646s) he calls the range condition $P(E)\in[0,1]$ an optional “axiom zero” in response to a question.
-
-<a id="lec03.block008"></a>
-
-## lec03.block008 · Disjointification for a union of two events
-
-**[00:27:55](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1675s)–00:34:03** · Proof of the two-event inclusion–exclusion formula
-
-**Textbook.** 1.6 Non-naive definition of probability; 1.6.3 Inclusion-exclusion.
-
-### Transcript
-
-**[00:27:55](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1675s) · Blitzstein.** properties. Let's do one that's a little more complicated and also very very very useful And that's, the question is, how do we get the probability of a union? Sorry, the boards are pretty squeaky. So this is property three. How do we get the probability of a union? Now we know that if A and B are disjoint, we can just do $P(A)$ plus $P(B)$, okay? But if you think about the Venn diagram again,
-
-**[00:28:24](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1704s) · Blitzstein.** [unclear in audio] here's A, here's B, and here's the intersection. Intuitively, if we want the area, what we should do is add the area of A plus the area of B, but then we've double counted the stuff in the intersection and we subtract that off again.
-
-**[00:28:46](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1726s) · Blitzstein.** [unclear in audio] So we're going to prove that that is, in fact, the correct way to do it, whether or not the Venn diagram picture is applicable or not, that suggests the intuition and then let's prove the result. And then I'll do an example of how you use this. We'll be using
-
-**[00:28:59](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1739s) · Blitzstein.** this kind of thing a lot, because we often want the probability of a union. And we're not necessarily so lucky as to have disjoint sets. So we want to know what happens if they're not disjoint. OK, and the result is that we can add up the probabilities, but we've double counted the intersection. So we subtract the probability of the intersection. OK, so let's prove that.
-
-**[00:29:30](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1770s) · Blitzstein.** Well, again, let's think of it, kind of a strategy here, when you're confronted with a problem like this, and you don't know how to prove it, a strategy to use would be, we know we have to somehow apply these axioms, but this, and axiom two is the most important one, but this only applies when they're disjoint, So somehow we have to make things disjoint, right? So that's the strategy. So I'm going to write $P(a)$ union
-
-**[00:29:59](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1799s) · Blitzstein.** B in a different way. Right here, I can't apply axiom 2 because they're not disjoint. So I'm going to write it in a disjoint way. I call this disjointification. And I think I coined that word, but I don't know. So we're going to do disjointification. I'll write the word. I'll probably regret this because it's a long word. I'll try to write it fast. So we're going to do disjointification. We're going to take A union B and we're going to try to write it disjointly. So how do we do that?
-
-**[00:30:26](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1826s) · Blitzstein.** [unclear in audio] while we take A, and then we take everything in B that we did not already have in A. So it's A union B intersect A complement. So that looks similar to that. The only difference is there, we were assuming that A is contained in B. And here, this is completely general. A and B are just any two events. So it says we take A, and then everything in B, we need that.
-
-**[00:30:55](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1855s) · Blitzstein.** but we don't need the stuff that we already had from A, so we're excluding it. Alright? this and this are disjoint, so we can immediately apply Axiom 2, and we get $P(A)$ plus $P(B)$ intersect A complement. Now, that's still not yet clear why is that the same as this. So here we use another proof strategy that I
-
-**[00:31:22](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1882s) · Blitzstein.** [unclear in audio] wishful thinking. So I wish, I'm going to put a question mark here. It's very, very bad practice to just start writing things you wish as equality without justification. But it's OK if you put a question mark. I'm going to put a question mark here, $P(a)$ plus $P(b)$ minus $P(a)$ intersect b. I wish this is true.
-
-**[00:31:49](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1909s) · Blitzstein.** Okay, now I know this is true, but I'm pretending I don't yet know this and I want to see whether it's true, okay? So that's my wish.
-
-**[00:32:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1920s) · Blitzstein.** Now I'm going to try to compare this and this. Well, let's see, $P(A)$ is the same as $P(A)$. That's okay. So, this will be true if and only if this term is the same as this difference. So, this is equivalent to, I'll just rewrite that as this equals this minus this, but it's going to be easier to write it without the minus sign. So, I'm going to move the $P(A)$ intersect B over there. So, that's equivalent to saying this.
-
-**[00:32:26](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1946s) · Blitzstein.** at $P(a)$ intersect b plus $P(b)$ intersect a complement equals $P(b)$. I just said for this to be true, what we want is for this to equal this difference. And then I just move that to the other side of the equation. OK, now we just have to check, is this true? Well, yes it is. This is true.
-
-**[00:32:52](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1972s) · Blitzstein.** It's immediate by axiom two because this is true because
-
-**[00:33:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1980s) · Blitzstein.** [unclear in audio] A complement, and I'll write it this way, A and B and A complement and [unclear in audio] are disjoint. Because if you had an element in both of these sets, it would be in both A and A complement, that's impossible. So, their disjoint and their union is B. Because, Because what we did was chopped B up into two parts.
-
-**[00:33:30](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2010s) · Blitzstein.** We split B into two cases. We have the part of B that's in A, and we have the part of B that's not in A. So there's two disjoint cases. So that's the end of the proof. So this rule is a simple case of what's called inclusion, exclusion. And let's do a more general version of inclusion, exclusion. And then I'll talk a little bit about why it's called that. Then we'll do an example of inclusion, exclusion. Okay?
-
-**[00:34:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2040s) · Blitzstein.** So here's the general inclusion
-
-### Chalkboard and formulas
-
-[30:30](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=1830s)–[34:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2040s). The board labels the method “disjointification.” The Venn diagram shows overlapping $A$ and $B$. Separate the full union into $A$ and the part of $B$ outside $A$:
-$$
-P(A\cup B)=P\bigl(A\cup(B\cap A^c)\bigr)=P(A)+P(B\cap A^c).
-$$
-Likewise, $B$ is the disjoint union of $A\cap B$ and $A^c\cap B$, so
-$$
-P(A\cap B)+P(B\cap A^c)=P(B).
-$$
-Substitution gives $P(A\cup B)=P(A)+P(B)-P(A\cap B)$.
-
-<a id="lec03.block009"></a>
-
-## lec03.block009 · From three events to inclusion–exclusion
-
-**[00:34:03](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2043s)–00:38:20** · Alternating corrections for repeated counting
-
-**Textbook.** 1.6.3 Inclusion-exclusion.
-
-### Transcript
-
-**[00:34:03](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2043s) · Blitzstein.** -exclusion formula. It looks ugly, but the idea is pretty simple. So I just want to extend that to the case where we have more than two events. So let's do the case with three of them first. $P(A)$ intersect B, sorry, A union B union C equals, and draw another little diagram.
-
-**[00:34:26](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2066s) · Blitzstein.** Now we have three events, A, B, and C, like draw linking rings kind of thing. And then we want the probability of the union. So we're going to start out just like we did there by adding the individual probabilities. And then we're going to adjust for double counting, things like that. So we're going to do $P(A)$
-
-**[00:34:56](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2096s) · Blitzstein.** clear just from thinking out the picture that we've added too much,
-
-**[00:35:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2100s) · Blitzstein.** that we've overcounted stuff. So what we have to do is subtract off the intersections. So we're going to subtract off A intersect B, and we're going to subtract off A intersect C, and we're going to subtract B intersect C. Well, now we've subtracted too much. Think carefully about this picture. What happened to the stuff in the triple intersection? Any stuff in the triple intersection? triple intersection, we added it three times, then we
-
-**[00:35:30](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2130s) · Blitzstein.** subtracted it three times, now we haven't counted it at all. Everything that's not in the triple intersection is correctly accounted for. Stuff that's in the triple intersection we have not counted yet, so we fixed that just by adding this back, A intersect B intersect C. So that's inclusion–exclusion. And you can prove this in a similar way to that. It's more tedious. I'm not going to write out the whole thing. There's also some more clever ways to do it that we might come to another
-
-**[00:35:59](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2159s) · Blitzstein.** another time. It's completely analogous, just a more tedious version of that. And in general, you can use induction, and I'm not going to write out the whole induction because the idea is exactly the same as this idea. The general case, when we have the union of n events, the general form of inclusion-exclusion,
-
-**[00:36:27](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2187s) · Blitzstein.** If you remember this, then it's really easy to write this down. It looks ugly, but it's the same idea. First, we add up the individual events. Then we subtract the intersections. So I'll just write this subtract i less than j, p of ai intersect aj. I wrote i less than j because then we don't have like a1 intersect a2 and a2 intersect a1, we only want to have that once.
-
-**[00:36:56](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2216s) · Blitzstein.** And then you add the triple, so it's alternating, just like this is plus minus plus. We then have triple intersections, let's say i less than j less than k, ai intersect aj intersect ak minus dot dot dot. And then the last term is the intersection of everything. And so they're going to be a plus or a minus. And I think it should be negative one to the n plus one, because if we think about the case
-
-**[00:37:23](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2243s) · Blitzstein.** [unclear in audio] n is 2, then we stopped by subtracting. In the case n equals 3, we stopped by adding. So it's negative 1 to the n plus 1. And then the intersection of everything. So hopefully you can see kind of what the intuition is for this. And why is it called inclusion-exclusion? Because just think of this case with three of them, we started by including all of these. But then we've overcounted, so we started excluding stuff. But then we have to adjust the other way. So we start including and excluding and keep
-
-**[00:37:53](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2273s) · Blitzstein.** [unclear in audio] alternating including and excluding, and it all works out. Okay. Here. This one does not have a summation because there's all n of them. So this is all of them. So there's only one of these. The rest of them will have summations. Okay. So let me do one famous interesting example of inclusion-exclusion. How you can apply this to a
-
-### Chalkboard and formulas
-
-[35:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2100s)–[36:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2160s). Three overlapping ovals show that the center is counted three times by the single-event sum and removed three times by pairwise subtraction. Add it back once:
-$$
-\begin{aligned}
-P(A\cup B\cup C)&=P(A)+P(B)+P(C)\\
- &\quad-P(A\cap B)-P(A\cap C)-P(B\cap C)+P(A\cap B\cap C).
-\end{aligned}
-$$
-[37:30](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2250s). For $n$ events, the board shows the alternating pattern
-$$
-P\!\left(\bigcup_{i=1}^{n}A_i\right)=
-\sum_{i=1}^{n}P(A_i)-\sum_{i<j}P(A_i\cap A_j)
-+\sum_{i<j<k}P(A_i\cap A_j\cap A_k)-\cdots
-+(-1)^{n+1}P(A_1\cap\cdots\cap A_n).
-$$
-
-<a id="lec03.block010"></a>
-
-## lec03.block010 · De Montmort’s matching problem
-
-**[00:38:20](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2300s)–00:43:14** · Define matches as fixed positions of a random permutation
-
-**Textbook.** 1.6.4 de Montmort’s matching problem.
-
-### Transcript
-
-**[00:38:20](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2300s) · Blitzstein.** problem. This is a very old problem. It goes back to the [unclear in audio]
-
-**[00:38:26](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2306s) · Blitzstein.** [unclear in audio] what's the guy's name, [unclear in audio] Montmorth problem, which was from 17 something. I wrote it down somewhere. 1713, yeah. And this goes by different names in the literature. Sometimes this is called the matching problem. Usually I'll just call it the matching problem, or I'll call it the
-
-**[00:38:55](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2335s) · Blitzstein.** [unclear in audio] Mortman's problem. I don't actually care if you know the name of the problem. I care that you know the concept. It goes by other names because it's a pretty natural problem that comes up in different contexts. So there are many different ways we could phrase this problem, different forms of the same thing in different disguises. But I'll tell you the original one. Not surprisingly, this originated from considering a gambling game.
-
-**[00:39:24](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2364s) · Blitzstein.** [unclear in audio] lot of different gambling problems. In 1713, probability was still in its infancy, and he was studying some of these gambling problems, which had real practical consequences for gamblers. There was a lot of money at stake in this. That was the motivation. So here's the problem. So consider the following card game. We have a deck of cards now.
-
-**[00:39:52](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2392s) · Blitzstein.** Rather than thinking like Ace of Spades and Seven of Clubs, it's simpler to just assume that the cards are labeled one through n. So imagine that I have a deck of n cards, and each card just has a number from 1 to n on it,
-
-**[00:40:05](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2405s) · Blitzstein.** [unclear in audio] number per card. So we have n cards labeled 1 through n. Here's the problem. So I'll describe the game. And I think they actually played this game back in 1700. Shuffle the cards.
-
-**[00:40:25](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2425s) · Blitzstein.** [unclear in audio] now basically I'm going to flip over cards one at a time. And you're going to count from one to n. Okay, so I'll flip over the first card, you say one. I'll flip over the second card, you say two. Flip over the third card, you say three. That will continue that way. Now if it ever happens that I flipped over a number and you said that same number, you win, otherwise you lose. That's the game. That's what I call it matching because it's like you win if, for example,
-
-**[00:40:53](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2453s) · Blitzstein.** [unclear in audio] example, the seventh card is card number seven. That is the card that's seventh in the deck has the number seven written on it.
-
-**[00:41:01](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2461s) · Blitzstein.** [unclear in audio] Does everyone understand what the game is? Do you want to know what's the probability that that will happen? That there will be at least one card whose position in the deck is the same as the number written on the card. All right, so I'm not going to write out that whole description just now because hopefully you understand what the game is now. So let's find the probability. Well, to find the probability, we need to define some events, right?
-
-**[00:41:22](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2482s) · Blitzstein.** [unclear in audio] By the way, you can try, you know, there's more than one way to solve this problem than you can try to do direct methods. But it's pretty hard to find a way to do this without inclusion exclusion, not impossible. But inclusion–exclusion is the easiest way to solve this, I think. And it's also a good example of it. So we need to define our events. So let's say, let's call it aj, be the event that I'll just say,
-
-**[00:41:51](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2511s) · Blitzstein.** And the event is that card jthcard matches. In other words, the jthcard in
-
-**[00:41:59](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2519s) · Blitzstein.** the deck is numbered as card j. So what we are interested in is the probability of the union. That is just the mathematical expression for the probability that at least one card matches. That's the probability that you win the game by having at least one match. [unclear in audio] So it's pretty hard to do directly, but inclusion–exclusion,
-
-**[00:42:29](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2549s) · Blitzstein.** you know, it looks kind of ugly. So I usually try to find non, when I'm trying to solve [unclear in audio] I usually try to avoid inclusion–exclusion at first. But if I don't think of another method, then I'm going to try this because it's just a very powerful general technique for finding the probability of a union.
-
-**[00:42:44](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2564s) · Blitzstein.** [unclear in audio] So well, we need to do inclusion–exclusion, right? So let's just start writing this out. Luckily, in this problem, we have a lot of symmetry, and we should take advantage of symmetry whenever we can. can. So initially, I would have to write out this sum, but actually, the probability of AJ... Well, let's just kind of do
-
-### Chalkboard and formulas
-
-[39:30](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2370s). The board titles the example “de Montmort’s Problem (1713), matching problem.” [42:30](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2550s). In a uniformly shuffled deck labeled $1,2,\ldots,n$, $A_j$ is the event that the $j$th card matches its position. The target is $P(A_1\cup\cdots\cup A_n)$.
-
-<a id="lec03.block011"></a>
-
-## lec03.block011 · Group intersections by symmetry
-
-**[00:43:14](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2594s)–00:46:20** · Count permutations with specified fixed positions
-
-**Textbook.** 1.6.4 de Montmort’s matching problem.
-
-### Transcript
-
-**[00:43:14](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2594s) · Blitzstein.** some kind of scratch calculations.
-
-**[00:43:19](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2599s) · Blitzstein.** [unclear in audio] some scratch work over here. $P(a)$ j, $P(a)$ j is the probability that the jth card in the deck is card j. Now you can do this using naive definition of probability, cuz we're assuming, there's two ways to think of this. One way would be to have $n!$ is the denominator, because we're using a naive definition, we're assuming all permutations of the deck are equally likely. So that'll be fine. But an easier way to think of it is just that it's 1 over n.
-
-**[00:43:49](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2629s) · Blitzstein.** It's 1 over n because all positions are equally likely, all positions are equally likely for the jth card.
-
-**[00:44:06](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2646s) · Blitzstein.** Also, for the card label j. [unclear in audio] So if the car, I'm looking for like the A's, imagine you have 52 cards and I'm looking for the ace of spades. ace of spades is equally likely to be anywhere. So there's a 1 in 52 chance that's in any specific position. So I have to immediately 1 over n. You can also derive this using the naive definition with an n
-
-**[00:44:30](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2670s) · Blitzstein.** [unclear in audio] e to the n minus 1 factor over n factor, that we get the same thing. Notice this does not depend on j. That's what saves us here. If we had some complicated thing involving j and n here, then we're going to have to do a summation. But there's no j here. So that means we're just going to multiply this by n. Now let's do p of a1 intersect a2. So I'm using symmetry. I could have written ai intersect a j where i0 [unclear in audio] j, but I may as well for concrete and let's pick one
-
-**[00:45:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2700s) · Blitzstein.** and two. Let's just think about what this is. Here I will do the naive definition. There are $n!$ possible permutations of the deck of cards. Now, what does this event say? It says that the card on top of the deck has a one on it. The card that's second has a two on it. The other n minus two cards can be in any order whatsoever. But so ever. So for the rest of them, it's n minus 2 factorial. And we can either leave it this way,
-
-**[00:45:30](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2730s) · Blitzstein.** or we can cancel some stuff out and write this as 1 over n n minus 1. Because everything else cancels. And continuing in this way, if we want p of a1 intersect, blah, blah, blah intersect. Let's say Ak. Well, what that says is that the first k
-
-**[00:45:56](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2756s) · Blitzstein.** [unclear in audio] are exactly one up to k. The remaining n minus k cards can be in any order whatsoever, so the denominator is still $n!$, the numerator is n minus $k!$. All right? So that looks kind of messy. But the nice thing is that we have symmetry, so this will work, [unclear in audio] know, whatever choices you put there. [unclear in audio]
-
-### Chalkboard and formulas
-
-[44:30](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2670s)–[46:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2760s). Symmetry gives $P(A_j)=1/n$ because the card labeled $j$ is equally likely at every position. In the two-position case, the board fixes cards 1 and 2 and permutes the rest:
-$$
-P(A_1\cap A_2)=\frac{(n-2)!}{n!}=\frac1{n(n-1)}.
-$$
-For $k$ distinct specified positions the same count is $(n-k)!/n!$.
-
-<a id="lec03.block012"></a>
-
-## lec03.block012 · Evaluate the matching probability
-
-**[00:46:20](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2780s)–00:48:54** · Group terms by intersection size and recognize the Taylor series
-
-**Textbook.** 1.6.4 de Montmort’s matching problem; A.8 Taylor series (approximate).
-
-### Transcript
-
-**[00:46:19](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2779s) · Blitzstein.** So now let's just quickly apply inclusion-exclusion. We start by adding up these ones. And there's n of them. So it's n times 1 over n. Now we add the next one. How many of these are there? Well, there's n choose two of these terms, except we're subtracting now because we alternate. And there's n choose two. But I'm going to write n choose two as n, n minus 1 over 2
-
-**[00:46:48](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2808s) · Blitzstein.** times that thing, 1 over n, n minus 1. So it's 1-2. And let's just do one more term, and then you'll get the idea. And choose three,
-
-**[00:47:00](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2820s) · Blitzstein.** I can also write it as this way over $\binom{n}{3}$ is N, N minus 1, N minus 2 over 3 factorial. I can think of this as 2 factorial if I want. Times, and then whatever this thing is, in this case, well, it looks like N, N minus 1, N minus 2. So you actually see something really nice happens, which is you have N, N minus 1.
-
-**[00:47:26](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2846s) · Blitzstein.** n and n cancels, n and n minus 1 cancels, n and n minus 1. Everything is basically canceling here. And what is left is these numbers, that's minus dot dot dot. So what this then works out to, it's going to look like this alternating sum. But I'll just say what it is approximately is 1. So it's 1 minus $1/2!$ plus $1/3!$.
-
-**[00:47:57](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2877s) · Blitzstein.** minus one over four factorial plus blah blah blah, blah. This is actually equal at this point. Okay, and then the last term is whatever it is, negative 1 to the something over 1 over $n!$. Just get whatever the pattern is for the last one. I'm gonna make sure I got the last term right. And so, yeah, so this is plus $(-1)^n/n!$. I'm just following this same pattern here.
-
-**[00:48:27](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2907s) · Blitzstein.** Okay, this looks messy, that's the exact answer. I know we're out of time, but this is the end, because this, we can immediately say, this looks familiar. This looks ugly, but it looks familiar, right? This should remind you of the Taylor series for e to the x. So in fact, this is approximately 1- 1 [unclear in audio] e.
-
-**[00:48:44](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2924s) · Blitzstein.** [unclear in audio] we're gonna see this number 1 over e a lot in this class. Seems like this problem has nothing to do with e, but here e comes up just because we have this sum. Okay, so have a good weekend.
-
-### Chalkboard and formulas
-
-[47:30](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2850s)–[48:30](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2910s). There are $\binom nk$ intersections of $k$ different specified match events, each with probability $(n-k)!/n!$. Each group therefore contributes magnitude $1/k!$:
-$$
-P\!\left(\bigcup_{j=1}^n A_j\right)
-=\sum_{k=1}^n(-1)^{k+1}\binom nk\frac{(n-k)!}{n!}
-=1-\frac1{2!}+\frac1{3!}-\frac1{4!}+\cdots+\frac{(-1)^{n+1}}{n!}.
-$$
-**Editorial sign check.** The board at [48:45](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2925s) gives $+(-1)^n/n!$ for the final term. The alternating sequence that begins with $+1/1!$ requires $+(-1)^{n+1}/n!$, as in the second edition, Example 1.6.4. For instance, for $n=2$ only one of the two permutations has a match, and the formula must yield $1-1/2!$.
-
-At [48:40](https://www.youtube.com/watch?v=LZ5Wergp_PA&t=2920s), Blitzstein recognizes the Taylor series for $e^x$ at $x=-1$ and gives $1-1/e$ as the approximation. Equivalently,
-$$
-\lim_{n\to\infty}P\!\left(\bigcup_{j=1}^n A_j\right)=1-e^{-1}\approx0.6321.
-$$
-The finite sum is exact. The limit explains the approximation for large $n$.
-
-## Quality and coverage
-
-**Source and verification.** The local recording was `Lecture 3_ Birthday Problem, Properties of Probability _ Statistics 110[640x480]_[get-from.net].mp4` (2934.35 seconds). The English audio was processed locally with faster-whisper `base.en` in 49 windows. Selected windows were checked with `small.en` and the board was checked using 30-second contact sheets and selected close checks. The timecodes refer to the local recording. The checked audio windows start at 08:00, 43:00, 48:00.
-
-49 source windows decoded across 00:48:54. The recognition output contained about 7,758 words before editorial cleanup.
-
-- Machine-assisted transcription with selective verification. Individual words and overlapping speech can remain inaccurate.
-- Board reviewed through sampled frames. Occlusion, off-camera writing and faint handwriting limit recovery.
-- Speaker attribution is selective. Not all audience utterances can be isolated.
-- Book references identify the nearest topic in the second edition. Video and book can use different examples or order.
+**[00:04:54,950]** This is everything. Because we wouldn't be-- if what I said was not true, we wouldn't be here having this conversation.
